@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-11-29T18:20:32.948078+00:00",
-  "generated_at_london": "2026-11-29T13:20:32.948078-05:00",
-  "news_generated_at": "2026-11-29T18:13:46.310840+00:00",
+  "generated_at": "2026-11-29T18:31:13.693313+00:00",
+  "generated_at_london": "2026-11-29T13:31:13.693313-05:00",
+  "news_generated_at": "2026-11-29T18:28:56.793843+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 721,
@@ -14,7 +14,7 @@
     "fail_story_count": 2,
     "critical_issue_count": 2,
     "warning_issue_count": 6,
-    "info_issue_count": 81,
+    "info_issue_count": 82,
     "healthy_source_count": 12,
     "review_source_count": 3,
     "error_source_count": 1,
@@ -102,7 +102,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -120,10 +120,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-11-29T16:53:36+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-11-29T17:09:39.722084+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -450,20 +450,21 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 80,
-      "average_words": 216,
-      "average_quality": 65,
+      "average_words": 238,
+      "average_quality": 63,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
+        "ctv:no-trusted-body": 1,
         "embedded-json:ctv": 8,
-        "ctv:summary-fallback": 2
+        "ctv:summary-fallback": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 7,
-      "latest_published": "2026-11-29T14:09:08.612000+00:00",
+      "info_issues": 8,
+      "latest_published": "2026-11-29T18:17:08.148000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-29T18:00:58.663645+00:00",
+      "last_scrape": "2026-11-29T18:16:51.119343+00:00",
       "last_error": ""
     },
     {
@@ -674,7 +675,7 @@
       "latest_published": "2026-11-29T17:33:35+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-29T18:11:29.087566+00:00",
+      "last_scrape": "2026-11-29T18:26:49.164416+00:00",
       "last_error": ""
     },
     {
@@ -1150,6 +1151,21 @@
       "word_count": 204,
       "quality_score": 69,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "e629706b921c8c95",
+      "source": "CTV News London",
+      "title": "Where to catch Santa and add your display to CTV’s holiday lights map",
+      "url": "https://www.ctvnews.ca/london/article/where-to-catch-santa-and-add-your-display-to-ctvs-holiday-lights-map",
+      "published": "2026-11-29T18:17:08.148000+00:00",
+      "content_status": "summary",
+      "word_count": 0,
+      "quality_score": 26,
+      "extraction_method": "ctv:no-trusted-body"
     },
     {
       "severity": "info",
@@ -2113,6 +2129,35 @@
       "issues": []
     },
     {
+      "id": "e629706b921c8c95",
+      "source": "CTV News London",
+      "title": "Where to catch Santa and add your display to CTV’s holiday lights map",
+      "url": "https://www.ctvnews.ca/london/article/where-to-catch-santa-and-add-your-display-to-ctvs-holiday-lights-map",
+      "published": "2026-11-29T18:17:08.148000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 0,
+      "paragraph_count": 0,
+      "inline_image_count": 0,
+      "quality_score": 26,
+      "quality_grade": "poor",
+      "extraction_method": "ctv:no-trusted-body",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "5cd4dd2933be1173",
       "source": "CTV News London",
       "title": "Montreal Carabins repeat as Vanier Cup champions, beat Western 19-16",
@@ -2357,28 +2402,6 @@
           "detail": "Local score 12/100"
         }
       ]
-    },
-    {
-      "id": "23464910faf478ff",
-      "source": "CTV News London",
-      "title": "Knights defeat Ice Dogs in overtime",
-      "url": "https://www.ctvnews.ca/london/article/knights-defeat-ice-dogs-in-overtime",
-      "published": "2026-11-28T03:38:26.306000+00:00",
-      "audit_status": "pass",
-      "audit_score": 100,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 0,
-      "content_status": "summary",
-      "word_count": 22,
-      "paragraph_count": 1,
-      "inline_image_count": 0,
-      "quality_score": 40,
-      "quality_grade": "poor",
-      "extraction_method": "ctv:summary-fallback",
-      "extraction_profile": "ctv",
-      "local_score": 36,
-      "issues": []
     },
     {
       "id": "28505cf113a0ba82",
