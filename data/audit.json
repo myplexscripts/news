@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-11-29T11:53:30.698314+00:00",
-  "generated_at_london": "2026-11-29T06:53:30.698314-05:00",
-  "news_generated_at": "2026-11-29T11:48:42.713055+00:00",
+  "generated_at": "2026-11-29T12:05:27.058341+00:00",
+  "generated_at_london": "2026-11-29T07:05:27.058341-05:00",
+  "news_generated_at": "2026-11-29T12:03:56.886142+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 709,
+    "archive_story_count": 710,
     "source_count": 28,
     "audited_story_count": 105,
     "pass_story_count": 97,
@@ -154,7 +154,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
@@ -172,10 +172,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-11-29T11:00:09+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-11-29T11:16:36.797738+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -515,7 +515,7 @@
       "latest_published": "2026-11-29T11:00:01+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-29T11:36:25.120542+00:00",
+      "last_scrape": "2026-11-29T11:50:39.831869+00:00",
       "last_error": ""
     },
     {
@@ -687,20 +687,21 @@
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 1366,
-      "average_quality": 81,
+      "usable_body_rate": 90,
+      "average_words": 1238,
+      "average_quality": 76,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:postmedia:article:strict": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-11-28T21:36:45+00:00",
+      "latest_published": "2026-11-29T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-29T11:47:05.756115+00:00",
+      "last_scrape": "2026-11-29T12:02:22.414324+00:00",
       "last_error": ""
     },
     {
@@ -1711,21 +1712,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "b6ffe2cf3fb9bab6",
-      "source": "National Post",
-      "title": "Judge’s ruling that a seized loaded gun couldn’t be used as evidence because of police racism is overturned",
-      "url": "https://nationalpost.com/news/crime-justice/judges-ruling-police-racism-overturned",
-      "published": "2026-11-27T23:23:23+00:00",
-      "content_status": "full",
-      "word_count": 1305,
-      "quality_score": 81,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "07b8896189592b18",
       "source": "National Post",
       "title": "Ontario ministers ask feds to ‘put rights of victims ahead of criminals’ after home invasions",
@@ -1765,6 +1751,21 @@
       "word_count": 865,
       "quality_score": 79,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "4be867693627d22d",
+      "source": "National Post",
+      "title": "Under Canada’s proposed new Maid bill, pulling away won’t necessarily be a sign people with dementia are resisting death",
+      "url": "https://nationalpost.com/news/canada-proposed-maid-bill-dementia-refusal",
+      "published": "2026-11-29T12:00:00+00:00",
+      "content_status": "summary",
+      "word_count": 31,
+      "quality_score": 32,
+      "extraction_method": "dom:postmedia:article:strict"
     },
     {
       "severity": "info",
@@ -4215,6 +4216,35 @@
       ]
     },
     {
+      "id": "4be867693627d22d",
+      "source": "National Post",
+      "title": "Under Canada’s proposed new Maid bill, pulling away won’t necessarily be a sign people with dementia are resisting death",
+      "url": "https://nationalpost.com/news/canada-proposed-maid-bill-dementia-refusal",
+      "published": "2026-11-29T12:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 31,
+      "paragraph_count": 2,
+      "inline_image_count": 0,
+      "quality_score": 32,
+      "quality_grade": "poor",
+      "extraction_method": "dom:postmedia:article:strict",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "c0dec1b256e9e45c",
       "source": "National Post",
       "title": "Danielle Smith makes highly anticipated unity plea to UCP amid party divisions",
@@ -4460,35 +4490,6 @@
       "content_status": "full",
       "word_count": 1849,
       "paragraph_count": 46,
-      "inline_image_count": 0,
-      "quality_score": 81,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "b6ffe2cf3fb9bab6",
-      "source": "National Post",
-      "title": "Judge’s ruling that a seized loaded gun couldn’t be used as evidence because of police racism is overturned",
-      "url": "https://nationalpost.com/news/crime-justice/judges-ruling-police-racism-overturned",
-      "published": "2026-11-27T23:23:23+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1305,
-      "paragraph_count": 39,
       "inline_image_count": 0,
       "quality_score": 81,
       "quality_grade": "good",
