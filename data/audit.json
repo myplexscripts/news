@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-11-29T12:09:50.004031+00:00",
-  "generated_at_london": "2026-11-29T07:09:50.004031-05:00",
-  "news_generated_at": "2026-11-29T12:03:56.886142+00:00",
+  "generated_at": "2026-11-29T12:22:20.066846+00:00",
+  "generated_at_london": "2026-11-29T07:22:20.066846-05:00",
+  "news_generated_at": "2026-11-29T12:20:13.109532+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 710,
+    "archive_story_count": 712,
     "source_count": 28,
     "audited_story_count": 105,
-    "pass_story_count": 97,
-    "review_story_count": 5,
-    "fail_story_count": 3,
-    "critical_issue_count": 3,
-    "warning_issue_count": 10,
+    "pass_story_count": 96,
+    "review_story_count": 7,
+    "fail_story_count": 2,
+    "critical_issue_count": 2,
+    "warning_issue_count": 14,
     "info_issue_count": 81,
     "healthy_source_count": 10,
     "review_source_count": 5,
@@ -154,28 +154,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
-      "fail": 2,
-      "pass_rate": 80,
+      "pass": 7,
+      "review": 2,
+      "fail": 1,
+      "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 474,
-      "average_quality": 96,
+      "average_words": 484,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
       },
-      "critical_issues": 2,
-      "warning_issues": 0,
+      "critical_issues": 1,
+      "warning_issues": 4,
       "info_issues": 10,
-      "latest_published": "2026-11-29T11:00:09+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-11-29T12:00:08+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-29T11:16:36.797738+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-11-29T12:18:03.679064+00:00",
+      "last_error": ""
     },
     {
       "source": "CBC News Canada",
@@ -515,7 +516,7 @@
       "latest_published": "2026-11-29T11:00:01+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-29T11:50:39.831869+00:00",
+      "last_scrape": "2026-11-29T12:06:06.266014+00:00",
       "last_error": ""
     },
     {
@@ -700,7 +701,7 @@
       "latest_published": "2026-11-29T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-29T12:02:22.414324+00:00",
+      "last_scrape": "2026-11-29T12:17:59.763166+00:00",
       "last_error": ""
     },
     {
@@ -758,21 +759,6 @@
       "published": "2026-11-29T09:00:06+00:00",
       "content_status": "full",
       "word_count": 22,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "63 words",
-      "story_id": "9dfa1641c24771b8",
-      "source": "Toronto Star",
-      "title": "Quebec coroner recommends review after woman dies following ER wait",
-      "url": "https://www.thestar.com/news/canada/quebec/quebec-coroner-recommends-review-after-woman-dies-following-er-wait/article_dd8c33e0-919e-59a7-9faa-0001cf24ece2.html",
-      "published": "2026-11-28T17:36:07+00:00",
-      "content_status": "full",
-      "word_count": 63,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -925,6 +911,66 @@
       "word_count": 7444,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "acc6196c81eae6f3",
+      "source": "Toronto Star",
+      "title": "Parents of soldier killed in Wainwright fire say no peace without more answers",
+      "url": "https://www.thestar.com/news/canada/alberta/parents-of-soldier-killed-in-wainwright-fire-say-no-peace-without-more-answers/article_4561e8c0-7567-5e1f-87be-f091e5d08658.html",
+      "published": "2026-11-29T12:00:08+00:00",
+      "content_status": "full",
+      "word_count": 192,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "acc6196c81eae6f3",
+      "source": "Toronto Star",
+      "title": "Parents of soldier killed in Wainwright fire say no peace without more answers",
+      "url": "https://www.thestar.com/news/canada/alberta/parents-of-soldier-killed-in-wainwright-fire-say-no-peace-without-more-answers/article_4561e8c0-7567-5e1f-87be-f091e5d08658.html",
+      "published": "2026-11-29T12:00:08+00:00",
+      "content_status": "full",
+      "word_count": 192,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "04d0c8397953cb62",
+      "source": "Toronto Star",
+      "title": "She’s been an Ontario nurse for three years — and is already burned out. Why so many young nurses are quitting",
+      "url": "https://www.thestar.com/news/canada/she-s-been-an-ontario-nurse-for-three-years-and-is-already-burned-out-why-so-many-young-nurses-are-quitting/article_9d6ee3c3-2fa2-4828-ab7b-ed44b7fe10df.html",
+      "published": "2026-11-29T12:00:00+00:00",
+      "content_status": "full",
+      "word_count": 200,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "04d0c8397953cb62",
+      "source": "Toronto Star",
+      "title": "She’s been an Ontario nurse for three years — and is already burned out. Why so many young nurses are quitting",
+      "url": "https://www.thestar.com/news/canada/she-s-been-an-ontario-nurse-for-three-years-and-is-already-burned-out-why-so-many-young-nurses-are-quitting/article_9d6ee3c3-2fa2-4828-ab7b-ed44b7fe10df.html",
+      "published": "2026-11-29T12:00:00+00:00",
+      "content_status": "full",
+      "word_count": 200,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2071,15 +2117,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "9dfa1641c24771b8",
+      "story_id": "acc6196c81eae6f3",
       "source": "Toronto Star",
-      "title": "Quebec coroner recommends review after woman dies following ER wait",
-      "url": "https://www.thestar.com/news/canada/quebec/quebec-coroner-recommends-review-after-woman-dies-following-er-wait/article_dd8c33e0-919e-59a7-9faa-0001cf24ece2.html",
-      "published": "2026-11-28T17:36:07+00:00",
+      "title": "Parents of soldier killed in Wainwright fire say no peace without more answers",
+      "url": "https://www.thestar.com/news/canada/alberta/parents-of-soldier-killed-in-wainwright-fire-say-no-peace-without-more-answers/article_4561e8c0-7567-5e1f-87be-f091e5d08658.html",
+      "published": "2026-11-29T12:00:08+00:00",
       "content_status": "full",
-      "word_count": 63,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 192,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2101,15 +2147,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "16b87e0b5305b2b0",
+      "story_id": "04d0c8397953cb62",
       "source": "Toronto Star",
-      "title": "Soldier injured in fire on military base discharged, 21 still in hospital: military",
-      "url": "https://www.thestar.com/news/canada/alberta/soldier-injured-in-fire-on-military-base-discharged-21-still-in-hospital-military/article_ea3420de-c306-5c48-8b8c-e72a73b4afea.html",
-      "published": "2026-11-28T17:27:51+00:00",
+      "title": "She’s been an Ontario nurse for three years — and is already burned out. Why so many young nurses are quitting",
+      "url": "https://www.thestar.com/news/canada/she-s-been-an-ontario-nurse-for-three-years-and-is-already-burned-out-why-so-many-young-nurses-are-quitting/article_9d6ee3c3-2fa2-4828-ab7b-ed44b7fe10df.html",
+      "published": "2026-11-29T12:00:00+00:00",
       "content_status": "full",
-      "word_count": 223,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 200,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4505,6 +4551,88 @@
       ]
     },
     {
+      "id": "acc6196c81eae6f3",
+      "source": "Toronto Star",
+      "title": "Parents of soldier killed in Wainwright fire say no peace without more answers",
+      "url": "https://www.thestar.com/news/canada/alberta/parents-of-soldier-killed-in-wainwright-fire-say-no-peace-without-more-answers/article_4561e8c0-7567-5e1f-87be-f091e5d08658.html",
+      "published": "2026-11-29T12:00:08+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 192,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "04d0c8397953cb62",
+      "source": "Toronto Star",
+      "title": "She’s been an Ontario nurse for three years — and is already burned out. Why so many young nurses are quitting",
+      "url": "https://www.thestar.com/news/canada/she-s-been-an-ontario-nurse-for-three-years-and-is-already-burned-out-why-so-many-young-nurses-are-quitting/article_9d6ee3c3-2fa2-4828-ab7b-ed44b7fe10df.html",
+      "published": "2026-11-29T12:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 200,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "89eab7ed6b8f76de",
       "source": "Toronto Star",
       "title": "Many nicotine pouches, vaping fluids used in Canada May be illegal: study",
@@ -4727,70 +4855,6 @@
       "content_status": "full",
       "word_count": 105,
       "paragraph_count": 9,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "9dfa1641c24771b8",
-      "source": "Toronto Star",
-      "title": "Quebec coroner recommends review after woman dies following ER wait",
-      "url": "https://www.thestar.com/news/canada/quebec/quebec-coroner-recommends-review-after-woman-dies-following-er-wait/article_dd8c33e0-919e-59a7-9faa-0001cf24ece2.html",
-      "published": "2026-11-28T17:36:07+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 63,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "63 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "16b87e0b5305b2b0",
-      "source": "Toronto Star",
-      "title": "Soldier injured in fire on military base discharged, 21 still in hospital: military",
-      "url": "https://www.thestar.com/news/canada/alberta/soldier-injured-in-fire-on-military-base-discharged-21-still-in-hospital-military/article_ea3420de-c306-5c48-8b8c-e72a73b4afea.html",
-      "published": "2026-11-28T17:27:51+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 223,
-      "paragraph_count": 13,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
