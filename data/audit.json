@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-11-30T23:10:12.931065+00:00",
-  "generated_at_london": "2026-11-30T18:10:12.931065-05:00",
+  "generated_at": "2026-11-30T23:13:59.018316+00:00",
+  "generated_at_london": "2026-11-30T18:13:59.018316-05:00",
   "news_generated_at": "2026-11-30T23:08:11.039753+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 733,
+    "archive_story_count": 732,
     "source_count": 28,
     "audited_story_count": 108,
-    "pass_story_count": 105,
-    "review_story_count": 2,
+    "pass_story_count": 104,
+    "review_story_count": 3,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 5,
+    "warning_issue_count": 6,
     "info_issue_count": 88,
-    "healthy_source_count": 15,
-    "review_source_count": 1,
+    "healthy_source_count": 14,
+    "review_source_count": 2,
     "error_source_count": 1,
     "waiting_source_count": 11
   },
@@ -71,6 +71,34 @@
       "found_this_run": 18,
       "tracked": 0,
       "last_scrape": "",
+      "last_error": ""
+    },
+    {
+      "source": "National Post",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "postmedia",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 791,
+      "average_quality": 78,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "trafilatura:postmedia-repair": 1,
+        "reader:semantic-rich-v1": 8,
+        "merge:reader:semantic-rich-v1": 1
+      },
+      "critical_issues": 0,
+      "warning_issues": 1,
+      "info_issues": 10,
+      "latest_published": "2026-11-30T22:17:02+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-11-30T23:06:10.990273+00:00",
       "last_error": ""
     },
     {
@@ -456,13 +484,12 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 662,
+      "average_words": 657,
       "average_quality": 92,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "dom:citynews:article": 1,
-        "reader:semantic-rich-v1": 8,
-        "dom:semantic-rich-v1": 1
+        "dom:semantic-rich-v1": 2,
+        "reader:semantic-rich-v1": 8
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -631,34 +658,6 @@
       "last_error": ""
     },
     {
-      "source": "National Post",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "postmedia",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 790,
-      "average_quality": 78,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "trafilatura:postmedia-last-resort": 1,
-        "reader:semantic-rich-v1": 8,
-        "merge:reader:semantic-rich-v1": 1
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-11-30T22:17:02+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-11-30T23:06:10.990273+00:00",
-      "last_error": ""
-    },
-    {
       "source": "The Globe and Mail",
       "status": "healthy",
       "collector_status": "healthy",
@@ -669,12 +668,11 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 555,
+      "average_words": 557,
       "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:globe:article#content-gate": 1,
-        "dom:semantic-rich-v1": 9
+        "dom:semantic-rich-v1": 10
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -828,6 +826,21 @@
       "word_count": 0,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "truncated_ending",
+      "message": "Article body appears to end with an ellipsis.",
+      "detail": "",
+      "story_id": "d9e5c31b3fd761cd",
+      "source": "National Post",
+      "title": "Tech giant Meta fends off lawsuit by Canadian authors over the use of books in AI training",
+      "url": "https://nationalpost.com/news/crime-justice/meta-lawsuit-canadian-authors-books-ai",
+      "published": "2026-11-30T22:17:02+00:00",
+      "content_status": "partial",
+      "word_count": 50,
+      "quality_score": 50,
+      "extraction_method": "trafilatura:postmedia-repair"
     },
     {
       "severity": "info",
@@ -1335,7 +1348,7 @@
       "url": "https://toronto.citynews.ca/2026/11/30/toronto-police-shut-down-event-allegedly-organized-by-terrorist-organization-masar-badil-in-downtown-toronto",
       "published": "2026-11-30T14:52:40+00:00",
       "content_status": "full",
-      "word_count": 765,
+      "word_count": 715,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -1367,7 +1380,7 @@
       "content_status": "full",
       "word_count": 379,
       "quality_score": 76,
-      "extraction_method": "dom:citynews:article"
+      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -1770,9 +1783,9 @@
       "url": "https://nationalpost.com/news/crime-justice/meta-lawsuit-canadian-authors-books-ai",
       "published": "2026-11-30T22:17:02+00:00",
       "content_status": "partial",
-      "word_count": 42,
-      "quality_score": 48,
-      "extraction_method": "trafilatura:postmedia-last-resort"
+      "word_count": 50,
+      "quality_score": 50,
+      "extraction_method": "trafilatura:postmedia-repair"
     },
     {
       "severity": "info",
@@ -1889,10 +1902,10 @@
       "title": "Ontario to charge data centres higher electricity rate under new AI strategy",
       "url": "https://www.theglobeandmail.com/business/technology/article-ontario-data-centres-high-electricity-rate-ai-strategy",
       "published": "2026-11-30T22:55:38.342000+00:00",
-      "content_status": "full",
-      "word_count": 809,
+      "content_status": "partial",
+      "word_count": 824,
       "quality_score": 86,
-      "extraction_method": "dom:globe:article#content-gate"
+      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -4011,13 +4024,13 @@
       "critical_count": 0,
       "warning_count": 0,
       "info_count": 1,
-      "content_status": "full",
-      "word_count": 809,
-      "paragraph_count": 26,
+      "content_status": "partial",
+      "word_count": 824,
+      "paragraph_count": 28,
       "inline_image_count": 0,
       "quality_score": 86,
-      "quality_grade": "excellent",
-      "extraction_method": "dom:globe:article#content-gate",
+      "quality_grade": "good",
+      "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
@@ -4308,21 +4321,27 @@
       "title": "Tech giant Meta fends off lawsuit by Canadian authors over the use of books in AI training",
       "url": "https://nationalpost.com/news/crime-justice/meta-lawsuit-canadian-authors-books-ai",
       "published": "2026-11-30T22:17:02+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
+      "audit_status": "review",
+      "audit_score": 85,
       "critical_count": 0,
-      "warning_count": 0,
+      "warning_count": 1,
       "info_count": 1,
       "content_status": "partial",
-      "word_count": 42,
-      "paragraph_count": 3,
-      "inline_image_count": 0,
-      "quality_score": 48,
+      "word_count": 50,
+      "paragraph_count": 2,
+      "inline_image_count": 2,
+      "quality_score": 50,
       "quality_grade": "partial",
-      "extraction_method": "trafilatura:postmedia-last-resort",
+      "extraction_method": "trafilatura:postmedia-repair",
       "extraction_profile": "postmedia",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "warning",
+          "code": "truncated_ending",
+          "message": "Article body appears to end with an ellipsis.",
+          "detail": ""
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4899,7 +4918,7 @@
       "inline_image_count": 0,
       "quality_score": 76,
       "quality_grade": "good",
-      "extraction_method": "dom:citynews:article",
+      "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "citynews",
       "local_score": 0,
       "issues": [
@@ -5068,8 +5087,8 @@
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 765,
-      "paragraph_count": 24,
+      "word_count": 715,
+      "paragraph_count": 21,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
