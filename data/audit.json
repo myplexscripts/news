@@ -1,8 +1,8 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-11-30T15:05:12.529816+00:00",
-  "generated_at_london": "2026-11-30T10:05:12.529816-05:00",
+  "generated_at": "2026-11-30T15:08:51.705314+00:00",
+  "generated_at_london": "2026-11-30T10:08:51.705314-05:00",
   "news_generated_at": "2026-11-30T15:03:50.896332+00:00",
   "sample_per_source": 10,
   "overview": {
@@ -450,13 +450,14 @@
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
-      "usable_body_rate": 70,
-      "average_words": 192,
-      "average_quality": 62,
+      "usable_body_rate": 80,
+      "average_words": 200,
+      "average_quality": 63,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 7,
-        "ctv:summary-fallback": 3
+        "trafilatura:ctv": 1,
+        "ctv:summary-fallback": 2
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -505,13 +506,12 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 516,
-      "average_quality": 90,
+      "average_words": 582,
+      "average_quality": 92,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "dom:citynews:article": 1,
-        "dom:semantic-rich-v1": 1,
-        "reader:semantic-rich-v1": 8
+        "reader:semantic-rich-v1": 9,
+        "dom:semantic-rich-v1": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -1104,10 +1104,10 @@
       "title": "Garth Brooks",
       "url": "https://www.ctvnews.ca/london/article/garth-brooks",
       "published": "2026-11-30T05:00:00+00:00",
-      "content_status": "summary",
-      "word_count": 16,
-      "quality_score": 40,
-      "extraction_method": "ctv:summary-fallback"
+      "content_status": "partial",
+      "word_count": 96,
+      "quality_score": 47,
+      "extraction_method": "trafilatura:ctv"
     },
     {
       "severity": "info",
@@ -1330,9 +1330,9 @@
       "url": "https://toronto.citynews.ca/2026/11/30/toronto-police-shut-down-event-allegedly-organized-by-terrorist-organization-masar-badil-in-downtown-toronto",
       "published": "2026-11-30T14:52:40+00:00",
       "content_status": "full",
-      "word_count": 321,
-      "quality_score": 76,
-      "extraction_method": "dom:citynews:article"
+      "word_count": 980,
+      "quality_score": 96,
+      "extraction_method": "reader:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -2221,13 +2221,13 @@
       "critical_count": 0,
       "warning_count": 0,
       "info_count": 1,
-      "content_status": "summary",
-      "word_count": 16,
-      "paragraph_count": 1,
-      "inline_image_count": 0,
-      "quality_score": 40,
-      "quality_grade": "poor",
-      "extraction_method": "ctv:summary-fallback",
+      "content_status": "partial",
+      "word_count": 96,
+      "paragraph_count": 6,
+      "inline_image_count": 1,
+      "quality_score": 47,
+      "quality_grade": "partial",
+      "extraction_method": "trafilatura:ctv",
       "extraction_profile": "ctv",
       "local_score": 0,
       "issues": [
@@ -4822,12 +4822,12 @@
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 321,
-      "paragraph_count": 11,
+      "word_count": 980,
+      "paragraph_count": 28,
       "inline_image_count": 0,
-      "quality_score": 76,
+      "quality_score": 96,
       "quality_grade": "good",
-      "extraction_method": "dom:citynews:article",
+      "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "citynews",
       "local_score": 0,
       "issues": [
