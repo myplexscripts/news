@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-11-30T10:44:28.445506+00:00",
-  "generated_at_london": "2026-11-30T05:44:28.445506-05:00",
-  "news_generated_at": "2026-11-30T10:39:39.044083+00:00",
+  "generated_at": "2026-11-30T10:56:42.350257+00:00",
+  "generated_at_london": "2026-11-30T05:56:42.350257-05:00",
+  "news_generated_at": "2026-11-30T10:55:25.488577+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 723,
+    "archive_story_count": 726,
     "source_count": 28,
     "audited_story_count": 104,
-    "pass_story_count": 101,
-    "review_story_count": 2,
+    "pass_story_count": 100,
+    "review_story_count": 3,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 5,
+    "warning_issue_count": 7,
     "info_issue_count": 81,
-    "healthy_source_count": 14,
-    "review_source_count": 1,
+    "healthy_source_count": 13,
+    "review_source_count": 2,
     "error_source_count": 1,
     "waiting_source_count": 12
   },
@@ -71,6 +71,33 @@
       "found_this_run": 18,
       "tracked": 1,
       "last_scrape": "2026-11-23T22:30:44.507504+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "The Globe and Mail",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "globe",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 977,
+      "average_quality": 95,
+      "primary_method": "dom:semantic-rich-v1",
+      "method_counts": {
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 13,
+      "latest_published": "2026-11-30T10:30:00+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-11-30T10:53:53.940199+00:00",
       "last_error": ""
     },
     {
@@ -399,7 +426,7 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 567,
+      "average_words": 610,
       "average_quality": 82,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
@@ -408,10 +435,10 @@
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 12,
-      "latest_published": "2026-11-30T00:17:03.802000+00:00",
-      "found_this_run": 6,
+      "latest_published": "2026-11-30T10:49:10.466000+00:00",
+      "found_this_run": 7,
       "tracked": 30,
-      "last_scrape": "2026-11-30T00:25:06.693486+00:00",
+      "last_scrape": "2026-11-30T10:53:51.232479+00:00",
       "last_error": ""
     },
     {
@@ -438,7 +465,7 @@
       "latest_published": "2026-11-30T05:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-30T10:28:06.680859+00:00",
+      "last_scrape": "2026-11-30T10:41:41.569089+00:00",
       "last_error": ""
     },
     {
@@ -650,33 +677,7 @@
       "latest_published": "2026-11-29T21:56:42+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-30T10:38:14.223023+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "The Globe and Mail",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "globe",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 741,
-      "average_quality": 95,
-      "primary_method": "dom:semantic-rich-v1",
-      "method_counts": {
-        "dom:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 13,
-      "latest_published": "2026-11-30T10:00:00+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-11-30T10:07:37.640884+00:00",
+      "last_scrape": "2026-11-30T10:53:54.691738+00:00",
       "last_error": ""
     },
     {
@@ -824,6 +825,36 @@
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "2cff78c685f16a71",
+      "source": "The Globe and Mail",
+      "title": "In Nunavut, the narwhal harvest is a way of life. But the system is failing those who rely on it",
+      "url": "https://www.theglobeandmail.com/canada/science/article-nunavut-narwhal-harvest-system-is-failing-those-who-rely-on-it",
+      "published": "2026-11-30T10:30:00+00:00",
+      "content_status": "full",
+      "word_count": 3249,
+      "quality_score": 97,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "warning",
+      "code": "image_gallery_leak",
+      "message": "Several images appear consecutively with no article text between them.",
+      "detail": "3 consecutive images",
+      "story_id": "2cff78c685f16a71",
+      "source": "The Globe and Mail",
+      "title": "In Nunavut, the narwhal harvest is a way of life. But the system is failing those who rely on it",
+      "url": "https://www.theglobeandmail.com/canada/science/article-nunavut-narwhal-harvest-system-is-failing-those-who-rely-on-it",
+      "published": "2026-11-30T10:30:00+00:00",
+      "content_status": "full",
+      "word_count": 3249,
+      "quality_score": 97,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
       "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
@@ -837,6 +868,21 @@
       "word_count": 698,
       "quality_score": 76,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "081287fccaf57a23",
+      "source": "CTV News Canada",
+      "title": "Cultural long-term care homes in Ontario are losing the people they were built for",
+      "url": "https://www.ctvnews.ca/canada/article/cultural-long-term-care-homes-in-ontario-are-losing-the-people-they-were-built-for",
+      "published": "2026-11-30T10:49:10.466000+00:00",
+      "content_status": "full",
+      "word_count": 1149,
+      "quality_score": 86,
+      "extraction_method": "embedded-json:ctv"
     },
     {
       "severity": "info",
@@ -866,21 +912,6 @@
       "content_status": "full",
       "word_count": 448,
       "quality_score": 83,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "5cbfc363cc11cf13",
-      "source": "CTV News Canada",
-      "title": "Immigration minister defends levels plan amid heavy criticism",
-      "url": "https://www.ctvnews.ca/canada/article/immigration-minister-defends-levels-plan-amid-heavy-criticism",
-      "published": "2026-11-27T16:47:20.879000+00:00",
-      "content_status": "full",
-      "word_count": 707,
-      "quality_score": 86,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -945,6 +976,36 @@
     },
     {
       "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "627c08df13c2bc1c",
+      "source": "CTV News Canada",
+      "title": "Ontario food banks see stark 129% rise in visits by employed people: report",
+      "url": "https://www.ctvnews.ca/canada/article/ontario-food-banks-see-stark-129-rise-in-visits-by-employed-people-report",
+      "published": "2026-11-30T10:45:43.581000+00:00",
+      "content_status": "full",
+      "word_count": 565,
+      "quality_score": 81,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "627c08df13c2bc1c",
+      "source": "CTV News Canada",
+      "title": "Ontario food banks see stark 129% rise in visits by employed people: report",
+      "url": "https://www.ctvnews.ca/canada/article/ontario-food-banks-see-stark-129-rise-in-visits-by-employed-people-report",
+      "published": "2026-11-30T10:45:43.581000+00:00",
+      "content_status": "full",
+      "word_count": 565,
+      "quality_score": 81,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
@@ -986,36 +1047,6 @@
       "content_status": "full",
       "word_count": 479,
       "quality_score": 86,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "41cec1e2ff191cfd",
-      "source": "CTV News Canada",
-      "title": "‘Important to tell this story’: Relatives of Holodomor survivors speak about famine, genocide 93 years later",
-      "url": "https://www.ctvnews.ca/canada/article/important-to-tell-this-story-relatives-of-holodomor-survivors-speak-about-famine-genocide-93-years-later",
-      "published": "2026-11-28T11:00:00+00:00",
-      "content_status": "full",
-      "word_count": 574,
-      "quality_score": 83,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "41cec1e2ff191cfd",
-      "source": "CTV News Canada",
-      "title": "‘Important to tell this story’: Relatives of Holodomor survivors speak about famine, genocide 93 years later",
-      "url": "https://www.ctvnews.ca/canada/article/important-to-tell-this-story-relatives-of-holodomor-survivors-speak-about-famine-genocide-93-years-later",
-      "published": "2026-11-28T11:00:00+00:00",
-      "content_status": "full",
-      "word_count": 574,
-      "quality_score": 83,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -1665,21 +1696,6 @@
     },
     {
       "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "7e0129988af9aa87",
-      "source": "The Globe and Mail",
-      "title": "AI can aggravate domestic violence, medical bias against women, MPs told",
-      "url": "https://www.theglobeandmail.com/canada/article-ai-domestic-violence-medical-bias-women",
-      "published": "2026-11-29T17:42:48.587000+00:00",
-      "content_status": "full",
-      "word_count": 893,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1737,6 +1753,21 @@
       "word_count": 690,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "2cff78c685f16a71",
+      "source": "The Globe and Mail",
+      "title": "In Nunavut, the narwhal harvest is a way of life. But the system is failing those who rely on it",
+      "url": "https://www.theglobeandmail.com/canada/science/article-nunavut-narwhal-harvest-system-is-failing-those-who-rely-on-it",
+      "published": "2026-11-30T10:30:00+00:00",
+      "content_status": "full",
+      "word_count": 3249,
+      "quality_score": 97,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -3449,6 +3480,70 @@
       ]
     },
     {
+      "id": "081287fccaf57a23",
+      "source": "CTV News Canada",
+      "title": "Cultural long-term care homes in Ontario are losing the people they were built for",
+      "url": "https://www.ctvnews.ca/canada/article/cultural-long-term-care-homes-in-ontario-are-losing-the-people-they-were-built-for",
+      "published": "2026-11-30T10:49:10.466000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1149,
+      "paragraph_count": 41,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "627c08df13c2bc1c",
+      "source": "CTV News Canada",
+      "title": "Ontario food banks see stark 129% rise in visits by employed people: report",
+      "url": "https://www.ctvnews.ca/canada/article/ontario-food-banks-see-stark-129-rise-in-visits-by-employed-people-report",
+      "published": "2026-11-30T10:45:43.581000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 565,
+      "paragraph_count": 18,
+      "inline_image_count": 0,
+      "quality_score": 81,
+      "quality_grade": "good",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "b9b51dfe69998827",
       "source": "CTV News Canada",
       "title": "New campaign urges holiday shoppers to buy local",
@@ -3687,61 +3782,38 @@
       ]
     },
     {
-      "id": "41cec1e2ff191cfd",
-      "source": "CTV News Canada",
-      "title": "‘Important to tell this story’: Relatives of Holodomor survivors speak about famine, genocide 93 years later",
-      "url": "https://www.ctvnews.ca/canada/article/important-to-tell-this-story-relatives-of-holodomor-survivors-speak-about-famine-genocide-93-years-later",
-      "published": "2026-11-28T11:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
+      "id": "2cff78c685f16a71",
+      "source": "The Globe and Mail",
+      "title": "In Nunavut, the narwhal harvest is a way of life. But the system is failing those who rely on it",
+      "url": "https://www.theglobeandmail.com/canada/science/article-nunavut-narwhal-harvest-system-is-failing-those-who-rely-on-it",
+      "published": "2026-11-30T10:30:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
       "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 574,
-      "paragraph_count": 27,
-      "inline_image_count": 0,
-      "quality_score": 83,
-      "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "5cbfc363cc11cf13",
-      "source": "CTV News Canada",
-      "title": "Immigration minister defends levels plan amid heavy criticism",
-      "url": "https://www.ctvnews.ca/canada/article/immigration-minister-defends-levels-plan-amid-heavy-criticism",
-      "published": "2026-11-27T16:47:20.879000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
+      "warning_count": 2,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 707,
-      "paragraph_count": 21,
-      "inline_image_count": 2,
-      "quality_score": 86,
+      "word_count": 3249,
+      "paragraph_count": 79,
+      "inline_image_count": 14,
+      "quality_score": 97,
       "quality_grade": "excellent",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "warning",
+          "code": "image_gallery_leak",
+          "message": "Several images appear consecutively with no article text between them.",
+          "detail": "3 consecutive images"
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4015,35 +4087,6 @@
       "word_count": 967,
       "paragraph_count": 38,
       "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "7e0129988af9aa87",
-      "source": "The Globe and Mail",
-      "title": "AI can aggravate domestic violence, medical bias against women, MPs told",
-      "url": "https://www.theglobeandmail.com/canada/article-ai-domestic-violence-medical-bias-women",
-      "published": "2026-11-29T17:42:48.587000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 893,
-      "paragraph_count": 29,
-      "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
