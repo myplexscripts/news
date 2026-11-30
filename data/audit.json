@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-11-30T16:45:53.353581+00:00",
-  "generated_at_london": "2026-11-30T11:45:53.353581-05:00",
-  "news_generated_at": "2026-11-30T16:38:23.402893+00:00",
+  "generated_at": "2026-11-30T16:56:23.862610+00:00",
+  "generated_at_london": "2026-11-30T11:56:23.862610-05:00",
+  "news_generated_at": "2026-11-30T16:54:07.521540+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 734,
+    "archive_story_count": 736,
     "source_count": 28,
-    "audited_story_count": 106,
-    "pass_story_count": 102,
-    "review_story_count": 3,
+    "audited_story_count": 105,
+    "pass_story_count": 98,
+    "review_story_count": 6,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 7,
-    "info_issue_count": 85,
-    "healthy_source_count": 14,
-    "review_source_count": 1,
+    "warning_issue_count": 13,
+    "info_issue_count": 84,
+    "healthy_source_count": 13,
+    "review_source_count": 2,
     "error_source_count": 1,
     "waiting_source_count": 12
   },
@@ -71,6 +71,33 @@
       "found_this_run": 18,
       "tracked": 1,
       "last_scrape": "2026-11-23T22:30:44.507504+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 7,
+      "review": 3,
+      "fail": 0,
+      "pass_rate": 70,
+      "usable_body_rate": 100,
+      "average_words": 537,
+      "average_quality": 91,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 3,
+        "reader:semantic-rich-v1": 7
+      },
+      "critical_issues": 0,
+      "warning_issues": 6,
+      "info_issues": 10,
+      "latest_published": "2026-11-30T16:37:52+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-11-30T16:51:56.818277+00:00",
       "last_error": ""
     },
     {
@@ -439,7 +466,7 @@
       "latest_published": "2026-11-30T13:14:14.395000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-30T16:24:35.293897+00:00",
+      "last_scrape": "2026-11-30T16:41:29.109768+00:00",
       "last_error": ""
     },
     {
@@ -651,7 +678,7 @@
       "latest_published": "2026-11-30T15:40:26+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-30T16:36:21.510484+00:00",
+      "last_scrape": "2026-11-30T16:51:52.370017+00:00",
       "last_error": ""
     },
     {
@@ -681,54 +708,28 @@
       "last_error": ""
     },
     {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 834,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-11-30T16:04:55+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-11-30T16:20:50.520269+00:00",
-      "last_error": ""
-    },
-    {
       "source": "Western News",
       "status": "healthy",
       "collector_status": "healthy",
       "profile": "western",
-      "sample_size": 6,
-      "pass": 6,
+      "sample_size": 5,
+      "pass": 5,
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 881,
+      "average_words": 898,
       "average_quality": 81,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 6
+        "reader:semantic-rich-v1": 5
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 2,
+      "info_issues": 1,
       "latest_published": "2026-11-27T16:56:20+00:00",
       "found_this_run": 10,
-      "tracked": 6,
+      "tracked": 5,
       "last_scrape": "2026-11-27T17:06:39.577450+00:00",
       "last_error": ""
     }
@@ -853,6 +854,96 @@
       "word_count": 0,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "432b129229b9e104",
+      "source": "Toronto Star",
+      "title": "Canada calls out Russian ambassador again over launch of missiles into Poland",
+      "url": "https://www.thestar.com/news/canada/canada-calls-out-russian-ambassador-again-over-launch-of-missiles-into-poland/article_bdf3c60c-fce4-5b2f-88bf-e665c8bfff0b.html",
+      "published": "2026-11-30T16:37:52+00:00",
+      "content_status": "full",
+      "word_count": 214,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "432b129229b9e104",
+      "source": "Toronto Star",
+      "title": "Canada calls out Russian ambassador again over launch of missiles into Poland",
+      "url": "https://www.thestar.com/news/canada/canada-calls-out-russian-ambassador-again-over-launch-of-missiles-into-poland/article_bdf3c60c-fce4-5b2f-88bf-e665c8bfff0b.html",
+      "published": "2026-11-30T16:37:52+00:00",
+      "content_status": "full",
+      "word_count": 214,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "8ccf22dc720e5f83",
+      "source": "Toronto Star",
+      "title": "Kinew stands by comments critical of Quebec law despite pushback",
+      "url": "https://www.thestar.com/news/canada/quebec/kinew-stands-by-comments-critical-of-quebec-law-despite-pushback/article_bada798c-8bb7-596a-8731-14a00031e55e.html",
+      "published": "2026-11-30T16:27:06+00:00",
+      "content_status": "full",
+      "word_count": 220,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "8ccf22dc720e5f83",
+      "source": "Toronto Star",
+      "title": "Kinew stands by comments critical of Quebec law despite pushback",
+      "url": "https://www.thestar.com/news/canada/quebec/kinew-stands-by-comments-critical-of-quebec-law-despite-pushback/article_bada798c-8bb7-596a-8731-14a00031e55e.html",
+      "published": "2026-11-30T16:27:06+00:00",
+      "content_status": "full",
+      "word_count": 220,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "f7e8c63b32c2385f",
+      "source": "Toronto Star",
+      "title": "Quebec government plans to tackle violence and civic responsibility in schools",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-government-plans-to-tackle-violence-and-civic-responsibility-in-schools/article_08fd9daf-062f-5447-b15a-64ec289d4f09.html",
+      "published": "2026-11-30T16:35:51+00:00",
+      "content_status": "full",
+      "word_count": 214,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "f7e8c63b32c2385f",
+      "source": "Toronto Star",
+      "title": "Quebec government plans to tackle violence and civic responsibility in schools",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-government-plans-to-tackle-violence-and-civic-responsibility-in-schools/article_08fd9daf-062f-5447-b15a-64ec289d4f09.html",
+      "published": "2026-11-30T16:35:51+00:00",
+      "content_status": "full",
+      "word_count": 214,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1969,15 +2060,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "e93e6de853ca4d7d",
+      "story_id": "432b129229b9e104",
       "source": "Toronto Star",
-      "title": "B.C. charity on CRA radar for decades loses status after failed legal challenge",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-charity-on-cra-radar-for-decades-loses-status-after-failed-legal-challenge/article_d670602a-0d70-57ea-a81c-20c42b772a68.html",
-      "published": "2026-11-30T09:00:16+00:00",
+      "title": "Canada calls out Russian ambassador again over launch of missiles into Poland",
+      "url": "https://www.thestar.com/news/canada/canada-calls-out-russian-ambassador-again-over-launch-of-missiles-into-poland/article_bdf3c60c-fce4-5b2f-88bf-e665c8bfff0b.html",
+      "published": "2026-11-30T16:37:52+00:00",
       "content_status": "full",
-      "word_count": 1142,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 214,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1999,21 +2090,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "ece21ea675626d4a",
-      "source": "Toronto Star",
-      "title": "Cultural long-term care homes in Ontario are losing the people they were built for",
-      "url": "https://www.thestar.com/news/ontario/cultural-long-term-care-homes-in-ontario-are-losing-the-people-they-were-built-for/article_6d5f11c2-b7b8-5da6-8036-d57fe2d09f03.html",
-      "published": "2026-11-30T09:00:08+00:00",
-      "content_status": "full",
-      "word_count": 1146,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "83de63909a44975a",
       "source": "Toronto Star",
       "title": "High winds and rough seas delay the launch of Canada's most lucrative lobster season",
@@ -2023,6 +2099,21 @@
       "word_count": 157,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "8ccf22dc720e5f83",
+      "source": "Toronto Star",
+      "title": "Kinew stands by comments critical of Quebec law despite pushback",
+      "url": "https://www.thestar.com/news/canada/quebec/kinew-stands-by-comments-critical-of-quebec-law-despite-pushback/article_bada798c-8bb7-596a-8731-14a00031e55e.html",
+      "published": "2026-11-30T16:27:06+00:00",
+      "content_status": "full",
+      "word_count": 220,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2059,15 +2150,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "4c0d286655d31e9e",
+      "story_id": "f7e8c63b32c2385f",
       "source": "Toronto Star",
-      "title": "The fallout of a Lancet study retracted 20 years after linking infant’s death to codeine in breast milk",
-      "url": "https://www.thestar.com/news/ontario/the-fallout-of-a-lancet-study-retracted-20-years-after-linking-infant-s-death-to-codeine-in-breast-milk/article_790ee818-5b7b-5d1b-8690-d0a0ab86d39d.html",
-      "published": "2026-11-30T09:00:11+00:00",
+      "title": "Quebec government plans to tackle violence and civic responsibility in schools",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-government-plans-to-tackle-violence-and-civic-responsibility-in-schools/article_08fd9daf-062f-5447-b15a-64ec289d4f09.html",
+      "published": "2026-11-30T16:35:51+00:00",
       "content_status": "full",
-      "word_count": 1326,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 214,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2112,21 +2203,6 @@
       "content_status": "full",
       "word_count": 625,
       "quality_score": 78,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "a345aa311e7acba0",
-      "source": "Western News",
-      "title": "Western PhD candidate studies trans experiences in higher education",
-      "url": "https://news.westernu.ca/2026/11/western-phd-candidate-studies-trans-experiences-in-higher-education",
-      "published": "2026-11-23T16:47:37+00:00",
-      "content_status": "full",
-      "word_count": 798,
-      "quality_score": 83,
       "extraction_method": "reader:semantic-rich-v1"
     }
   ],
@@ -3238,35 +3314,6 @@
       "extraction_profile": "western",
       "local_score": 26,
       "issues": []
-    },
-    {
-      "id": "a345aa311e7acba0",
-      "source": "Western News",
-      "title": "Western PhD candidate studies trans experiences in higher education",
-      "url": "https://news.westernu.ca/2026/11/western-phd-candidate-studies-trans-experiences-in-higher-education",
-      "published": "2026-11-23T16:47:37+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 798,
-      "paragraph_count": 24,
-      "inline_image_count": 0,
-      "quality_score": 83,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "western",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
     },
     {
       "id": "e30af6bebfd3157a",
@@ -4522,6 +4569,129 @@
       ]
     },
     {
+      "id": "432b129229b9e104",
+      "source": "Toronto Star",
+      "title": "Canada calls out Russian ambassador again over launch of missiles into Poland",
+      "url": "https://www.thestar.com/news/canada/canada-calls-out-russian-ambassador-again-over-launch-of-missiles-into-poland/article_bdf3c60c-fce4-5b2f-88bf-e665c8bfff0b.html",
+      "published": "2026-11-30T16:37:52+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 214,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "f7e8c63b32c2385f",
+      "source": "Toronto Star",
+      "title": "Quebec government plans to tackle violence and civic responsibility in schools",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-government-plans-to-tackle-violence-and-civic-responsibility-in-schools/article_08fd9daf-062f-5447-b15a-64ec289d4f09.html",
+      "published": "2026-11-30T16:35:51+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 214,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "8ccf22dc720e5f83",
+      "source": "Toronto Star",
+      "title": "Kinew stands by comments critical of Quebec law despite pushback",
+      "url": "https://www.thestar.com/news/canada/quebec/kinew-stands-by-comments-critical-of-quebec-law-despite-pushback/article_bada798c-8bb7-596a-8731-14a00031e55e.html",
+      "published": "2026-11-30T16:27:06+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 220,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "e1d14d939365109d",
       "source": "Toronto Star",
       "title": "Police arrest, release 84 at Toronto event allegedly organized by terrorist entity",
@@ -4709,93 +4879,6 @@
       "content_status": "full",
       "word_count": 1555,
       "paragraph_count": 70,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "e93e6de853ca4d7d",
-      "source": "Toronto Star",
-      "title": "B.C. charity on CRA radar for decades loses status after failed legal challenge",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-charity-on-cra-radar-for-decades-loses-status-after-failed-legal-challenge/article_d670602a-0d70-57ea-a81c-20c42b772a68.html",
-      "published": "2026-11-30T09:00:16+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1142,
-      "paragraph_count": 49,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "4c0d286655d31e9e",
-      "source": "Toronto Star",
-      "title": "The fallout of a Lancet study retracted 20 years after linking infant’s death to codeine in breast milk",
-      "url": "https://www.thestar.com/news/ontario/the-fallout-of-a-lancet-study-retracted-20-years-after-linking-infant-s-death-to-codeine-in-breast-milk/article_790ee818-5b7b-5d1b-8690-d0a0ab86d39d.html",
-      "published": "2026-11-30T09:00:11+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1326,
-      "paragraph_count": 57,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "ece21ea675626d4a",
-      "source": "Toronto Star",
-      "title": "Cultural long-term care homes in Ontario are losing the people they were built for",
-      "url": "https://www.thestar.com/news/ontario/cultural-long-term-care-homes-in-ontario-are-losing-the-people-they-were-built-for/article_6d5f11c2-b7b8-5da6-8036-d57fe2d09f03.html",
-      "published": "2026-11-30T09:00:08+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1146,
-      "paragraph_count": 42,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
