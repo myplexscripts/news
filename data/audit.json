@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-11-30T21:10:18.887925+00:00",
-  "generated_at_london": "2026-11-30T16:10:18.887925-05:00",
-  "news_generated_at": "2026-11-30T21:03:27.225782+00:00",
+  "generated_at": "2026-11-30T21:20:15.968268+00:00",
+  "generated_at_london": "2026-11-30T16:20:15.968268-05:00",
+  "news_generated_at": "2026-11-30T21:18:32.386145+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 737,
+    "archive_story_count": 736,
     "source_count": 28,
     "audited_story_count": 108,
     "pass_story_count": 103,
@@ -14,9 +14,9 @@
     "fail_story_count": 1,
     "critical_issue_count": 1,
     "warning_issue_count": 8,
-    "info_issue_count": 88,
-    "healthy_source_count": 14,
-    "review_source_count": 2,
+    "info_issue_count": 87,
+    "healthy_source_count": 13,
+    "review_source_count": 3,
     "error_source_count": 1,
     "waiting_source_count": 11
   },
@@ -98,6 +98,32 @@
       "tracked": 30,
       "last_scrape": "2026-11-30T20:30:09.044334+00:00",
       "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "degraded",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0,
+      "pass_rate": 100,
+      "usable_body_rate": 100,
+      "average_words": 269,
+      "average_quality": 96,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "reader:semantic-rich-v1": 10
+      },
+      "critical_issues": 0,
+      "warning_issues": 0,
+      "info_issues": 10,
+      "latest_published": "2026-11-30T20:41:11+00:00",
+      "found_this_run": 0,
+      "tracked": 30,
+      "last_scrape": "2026-11-30T21:01:44.931186+00:00",
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -401,8 +427,8 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 549,
-      "average_quality": 80,
+      "average_words": 521,
+      "average_quality": 78,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 10
@@ -410,10 +436,10 @@
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 11,
-      "latest_published": "2026-11-30T19:39:20.358000+00:00",
-      "found_this_run": 2,
+      "latest_published": "2026-11-30T21:13:14.477000+00:00",
+      "found_this_run": 3,
       "tracked": 30,
-      "last_scrape": "2026-11-30T19:46:44.175355+00:00",
+      "last_scrape": "2026-11-30T21:16:52.478835+00:00",
       "last_error": ""
     },
     {
@@ -653,7 +679,7 @@
       "latest_published": "2026-11-30T20:45:15+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-30T21:01:42.598026+00:00",
+      "last_scrape": "2026-11-30T21:16:58.046852+00:00",
       "last_error": ""
     },
     {
@@ -667,45 +693,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 524,
-      "average_quality": 93,
+      "average_words": 520,
+      "average_quality": 92,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 14,
-      "latest_published": "2026-11-30T19:56:09.415000+00:00",
+      "info_issues": 13,
+      "latest_published": "2026-11-30T20:47:30.794000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-11-30T20:14:26.367645+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 269,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-11-30T20:41:11+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-11-30T21:01:44.931186+00:00",
+      "last_scrape": "2026-11-30T21:16:54.204274+00:00",
       "last_error": ""
     },
     {
@@ -906,6 +907,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "9a7d9e20c38151d3",
+      "source": "CTV News Canada",
+      "title": "Canadians will be unable to process cheques through the U.S. Federal Reserves next month",
+      "url": "https://www.ctvnews.ca/canada/article/canadians-will-be-unable-to-process-cheques-through-the-us-federal-reserves-next-month",
+      "published": "2026-11-30T21:13:14.477000+00:00",
+      "content_status": "full",
+      "word_count": 170,
+      "quality_score": 66,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "081287fccaf57a23",
       "source": "CTV News Canada",
       "title": "Cultural long-term care homes in Ontario are losing the people they were built for",
@@ -914,21 +930,6 @@
       "content_status": "full",
       "word_count": 1149,
       "quality_score": 86,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "f0c3cf921daff8bc",
-      "source": "CTV News Canada",
-      "title": "How unsold groceries are helping feed Canadians in need",
-      "url": "https://www.ctvnews.ca/canada/article/how-unsold-groceries-are-helping-feed-canadians-in-need",
-      "published": "2026-11-29T11:00:00+00:00",
-      "content_status": "full",
-      "word_count": 448,
-      "quality_score": 83,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -1863,36 +1864,6 @@
     },
     {
       "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "9ce169a1c532c042",
-      "source": "The Globe and Mail",
-      "title": "Kepler furthers position in global space-data race with $615-million raise",
-      "url": "https://www.theglobeandmail.com/business/economy/article-kepler-communications-615-million-raise-georgian",
-      "published": "2026-11-30T12:00:00+00:00",
-      "content_status": "full",
-      "word_count": 859,
-      "quality_score": 89,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "9ce169a1c532c042",
-      "source": "The Globe and Mail",
-      "title": "Kepler furthers position in global space-data race with $615-million raise",
-      "url": "https://www.theglobeandmail.com/business/economy/article-kepler-communications-615-million-raise-georgian",
-      "published": "2026-11-30T12:00:00+00:00",
-      "content_status": "full",
-      "word_count": 859,
-      "quality_score": 89,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
@@ -1905,6 +1876,21 @@
       "word_count": 726,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "3efc6e90f6749f93",
+      "source": "The Globe and Mail",
+      "title": "New hydropower developer Energen aims to consolidate aging plants, dams in Eastern Canada",
+      "url": "https://www.theglobeandmail.com/business/article-hydropower-energen-aim-consolidate-aging-plants-dams-eastern-canada",
+      "published": "2026-11-30T20:47:30.794000+00:00",
+      "content_status": "full",
+      "word_count": 818,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -3753,6 +3739,35 @@
       ]
     },
     {
+      "id": "9a7d9e20c38151d3",
+      "source": "CTV News Canada",
+      "title": "Canadians will be unable to process cheques through the U.S. Federal Reserves next month",
+      "url": "https://www.ctvnews.ca/canada/article/canadians-will-be-unable-to-process-cheques-through-the-us-federal-reserves-next-month",
+      "published": "2026-11-30T21:13:14.477000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 170,
+      "paragraph_count": 7,
+      "inline_image_count": 0,
+      "quality_score": 66,
+      "quality_grade": "good",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "3c9aeb0efdc4b2ce",
       "source": "CTV News Canada",
       "title": "Yukon Firearms Act passes in 'first step to addressing federal overreach' on guns",
@@ -4020,24 +4035,24 @@
       ]
     },
     {
-      "id": "f0c3cf921daff8bc",
-      "source": "CTV News Canada",
-      "title": "How unsold groceries are helping feed Canadians in need",
-      "url": "https://www.ctvnews.ca/canada/article/how-unsold-groceries-are-helping-feed-canadians-in-need",
-      "published": "2026-11-29T11:00:00+00:00",
+      "id": "3efc6e90f6749f93",
+      "source": "The Globe and Mail",
+      "title": "New hydropower developer Energen aims to consolidate aging plants, dams in Eastern Canada",
+      "url": "https://www.theglobeandmail.com/business/article-hydropower-energen-aim-consolidate-aging-plants-dams-eastern-canada",
+      "published": "2026-11-30T20:47:30.794000+00:00",
       "audit_status": "pass",
       "audit_score": 97,
       "critical_count": 0,
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 448,
-      "paragraph_count": 14,
-      "inline_image_count": 1,
-      "quality_score": 83,
-      "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
+      "word_count": 818,
+      "paragraph_count": 22,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
         {
@@ -4319,41 +4334,6 @@
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "9ce169a1c532c042",
-      "source": "The Globe and Mail",
-      "title": "Kepler furthers position in global space-data race with $615-million raise",
-      "url": "https://www.theglobeandmail.com/business/economy/article-kepler-communications-615-million-raise-georgian",
-      "published": "2026-11-30T12:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 859,
-      "paragraph_count": 22,
-      "inline_image_count": 1,
-      "quality_score": 89,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
