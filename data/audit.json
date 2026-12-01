@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-01T10:07:12.773700+00:00",
-  "generated_at_london": "2026-12-01T05:07:12.773700-05:00",
+  "generated_at": "2026-12-01T10:11:40.115134+00:00",
+  "generated_at_london": "2026-12-01T05:11:40.115134-05:00",
   "news_generated_at": "2026-12-01T10:05:05.401255+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 729,
     "source_count": 28,
     "audited_story_count": 105,
-    "pass_story_count": 100,
-    "review_story_count": 3,
+    "pass_story_count": 99,
+    "review_story_count": 4,
     "fail_story_count": 2,
     "critical_issue_count": 2,
-    "warning_issue_count": 5,
+    "warning_issue_count": 6,
     "info_issue_count": 84,
-    "healthy_source_count": 13,
-    "review_source_count": 3,
+    "healthy_source_count": 12,
+    "review_source_count": 4,
     "error_source_count": 0,
     "waiting_source_count": 12
   },
@@ -71,6 +71,32 @@
       "found_this_run": 4,
       "tracked": 30,
       "last_scrape": "2026-12-01T03:21:32.006782+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "The Globe and Mail",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "globe",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 666,
+      "average_quality": 94,
+      "primary_method": "dom:semantic-rich-v1",
+      "method_counts": {
+        "dom:semantic-rich-v1": 10
+      },
+      "critical_issues": 0,
+      "warning_issues": 1,
+      "info_issues": 10,
+      "latest_published": "2026-12-01T09:45:00+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-01T10:03:03.150424+00:00",
       "last_error": ""
     },
     {
@@ -480,7 +506,7 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 577,
+      "average_words": 579,
       "average_quality": 92,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
@@ -508,11 +534,10 @@
       "pass_rate": 100,
       "usable_body_rate": 100,
       "average_words": 478,
-      "average_quality": 95,
+      "average_quality": 96,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:global:main:strict": 1,
-        "dom:semantic-rich-v1": 9
+        "dom:semantic-rich-v1": 10
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -682,33 +707,6 @@
       "last_error": ""
     },
     {
-      "source": "The Globe and Mail",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "globe",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 666,
-      "average_quality": 93,
-      "primary_method": "dom:semantic-rich-v1",
-      "method_counts": {
-        "dom:globe:article#content-gate": 1,
-        "dom:semantic-rich-v1": 9
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-01T09:45:00+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-01T10:03:03.150424+00:00",
-      "last_error": ""
-    },
-    {
       "source": "Western News",
       "status": "healthy",
       "collector_status": "healthy",
@@ -840,6 +838,21 @@
       "word_count": 590,
       "quality_score": 81,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "image_gallery_leak",
+      "message": "Several images appear consecutively with no article text between them.",
+      "detail": "4 consecutive images",
+      "story_id": "e2aec0c3d53c97d6",
+      "source": "The Globe and Mail",
+      "title": "Executor held liable for delaying sale of family home while it dropped $320,000 in value",
+      "url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-news/article-executor-held-liable-for-delaying-sale-of-family-home-while-it-dropped",
+      "published": "2026-12-01T09:45:00+00:00",
+      "content_status": "partial",
+      "word_count": 706,
+      "quality_score": 94,
+      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -1227,7 +1240,7 @@
       "url": "https://toronto.citynews.ca/2026/11/30/air-canada-amazon-walmart-among-companies-denying-use-of-surveillance-pricing",
       "published": "2026-11-30T19:01:14+00:00",
       "content_status": "full",
-      "word_count": 520,
+      "word_count": 541,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -1408,8 +1421,8 @@
       "published": "2026-12-01T10:00:07+00:00",
       "content_status": "full",
       "word_count": 687,
-      "quality_score": 83,
-      "extraction_method": "dom:global:main:strict"
+      "quality_score": 96,
+      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -1826,10 +1839,10 @@
       "title": "Executor held liable for delaying sale of family home while it dropped $320,000 in value",
       "url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-news/article-executor-held-liable-for-delaying-sale-of-family-home-while-it-dropped",
       "published": "2026-12-01T09:45:00+00:00",
-      "content_status": "full",
+      "content_status": "partial",
       "word_count": 706,
-      "quality_score": 88,
-      "extraction_method": "dom:globe:article#content-gate"
+      "quality_score": 94,
+      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -3281,10 +3294,10 @@
       "content_status": "full",
       "word_count": 687,
       "paragraph_count": 19,
-      "inline_image_count": 1,
-      "quality_score": 83,
+      "inline_image_count": 3,
+      "quality_score": 96,
       "quality_grade": "good",
-      "extraction_method": "dom:global:main:strict",
+      "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "global",
       "local_score": 0,
       "issues": [
@@ -3871,21 +3884,27 @@
       "title": "Executor held liable for delaying sale of family home while it dropped $320,000 in value",
       "url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-news/article-executor-held-liable-for-delaying-sale-of-family-home-while-it-dropped",
       "published": "2026-12-01T09:45:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
+      "audit_status": "review",
+      "audit_score": 85,
       "critical_count": 0,
-      "warning_count": 0,
+      "warning_count": 1,
       "info_count": 1,
-      "content_status": "full",
+      "content_status": "partial",
       "word_count": 706,
       "paragraph_count": 22,
-      "inline_image_count": 1,
-      "quality_score": 88,
-      "quality_grade": "excellent",
-      "extraction_method": "dom:globe:article#content-gate",
+      "inline_image_count": 5,
+      "quality_score": 94,
+      "quality_grade": "good",
+      "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "warning",
+          "code": "image_gallery_leak",
+          "message": "Several images appear consecutively with no article text between them.",
+          "detail": "4 consecutive images"
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4875,8 +4894,8 @@
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 520,
-      "paragraph_count": 20,
+      "word_count": 541,
+      "paragraph_count": 23,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
