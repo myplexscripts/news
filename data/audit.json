@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-01T09:54:26.403774+00:00",
-  "generated_at_london": "2026-12-01T04:54:26.403774-05:00",
-  "news_generated_at": "2026-12-01T09:48:38.067275+00:00",
+  "generated_at": "2026-12-01T10:07:12.773700+00:00",
+  "generated_at_london": "2026-12-01T05:07:12.773700-05:00",
+  "news_generated_at": "2026-12-01T10:05:05.401255+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 728,
+    "archive_story_count": 729,
     "source_count": 28,
     "audited_story_count": 105,
     "pass_story_count": 100,
@@ -14,7 +14,7 @@
     "fail_story_count": 2,
     "critical_issue_count": 2,
     "warning_issue_count": 5,
-    "info_issue_count": 85,
+    "info_issue_count": 84,
     "healthy_source_count": 13,
     "review_source_count": 3,
     "error_source_count": 0,
@@ -76,7 +76,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
@@ -94,10 +94,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-01T09:00:20+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-01T09:15:29.516482+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -507,19 +507,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 454,
-      "average_quality": 96,
+      "average_words": 478,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-01T03:16:01+00:00",
+      "latest_published": "2026-12-01T10:00:07+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-01T03:31:31.372101+00:00",
+      "last_scrape": "2026-12-01T10:03:01.064567+00:00",
       "last_error": ""
     },
     {
@@ -677,7 +678,7 @@
       "latest_published": "2026-12-01T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-01T09:46:47.991602+00:00",
+      "last_scrape": "2026-12-01T10:03:04.636666+00:00",
       "last_error": ""
     },
     {
@@ -691,19 +692,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 631,
-      "average_quality": 94,
+      "average_words": 666,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 11,
-      "latest_published": "2026-12-01T03:06:05.972000+00:00",
+      "info_issues": 10,
+      "latest_published": "2026-12-01T09:45:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-01T03:15:57.681123+00:00",
+      "last_scrape": "2026-12-01T10:03:03.150424+00:00",
       "last_error": ""
     },
     {
@@ -1369,21 +1371,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "cc6752d1422ac59c",
-      "source": "Global News Canada",
-      "title": "Air Canada agrees to bilingual messages after 2K+ complaints over CEO video",
-      "url": "https://globalnews.ca/news/12171747/air-canada-bilingual-messages",
-      "published": "2026-11-30T19:45:22+00:00",
-      "content_status": "full",
-      "word_count": 448,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "d7506689c45f4ec4",
       "source": "Global News Canada",
       "title": "B.C.’s new government ‘pondering’ a change to permanent Pacific Time",
@@ -1408,6 +1395,21 @@
       "word_count": 128,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "af390bc0274b8bdf",
+      "source": "Global News Canada",
+      "title": "Few Canadians understand total costs of buying a home, survey shows",
+      "url": "https://globalnews.ca/news/12166509/real-estate-homebuying-surprises",
+      "published": "2026-12-01T10:00:07+00:00",
+      "content_status": "full",
+      "word_count": 687,
+      "quality_score": 83,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -1819,6 +1821,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "e2aec0c3d53c97d6",
+      "source": "The Globe and Mail",
+      "title": "Executor held liable for delaying sale of family home while it dropped $320,000 in value",
+      "url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-news/article-executor-held-liable-for-delaying-sale-of-family-home-while-it-dropped",
+      "published": "2026-12-01T09:45:00+00:00",
+      "content_status": "full",
+      "word_count": 706,
+      "quality_score": 88,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "3efc6e90f6749f93",
       "source": "The Globe and Mail",
       "title": "New hydropower developer Energen aims to consolidate aging plants, dams in Eastern Canada",
@@ -1916,36 +1933,6 @@
       "published": "2026-11-30T23:21:02.622000+00:00",
       "content_status": "full",
       "word_count": 142,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "b4d6607f4ee409dd",
-      "source": "The Globe and Mail",
-      "title": "York police arrest 11 in alleged murder-for-hire network",
-      "url": "https://www.theglobeandmail.com/canada/toronto/article-york-police-murder-for-hire-network",
-      "published": "2026-11-30T19:56:09.415000+00:00",
-      "content_status": "full",
-      "word_count": 350,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "b4d6607f4ee409dd",
-      "source": "The Globe and Mail",
-      "title": "York police arrest 11 in alleged murder-for-hire network",
-      "url": "https://www.theglobeandmail.com/canada/toronto/article-york-police-murder-for-hire-network",
-      "published": "2026-11-30T19:56:09.415000+00:00",
-      "content_status": "full",
-      "word_count": 350,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -3281,6 +3268,35 @@
       "issues": []
     },
     {
+      "id": "af390bc0274b8bdf",
+      "source": "Global News Canada",
+      "title": "Few Canadians understand total costs of buying a home, survey shows",
+      "url": "https://globalnews.ca/news/12166509/real-estate-homebuying-surprises",
+      "published": "2026-12-01T10:00:07+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 687,
+      "paragraph_count": 19,
+      "inline_image_count": 1,
+      "quality_score": 83,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "552afbbc8526eef4",
       "source": "Global News Canada",
       "title": "Federal government detects potential AI-powered cyberthreat",
@@ -3526,35 +3542,6 @@
       "content_status": "full",
       "word_count": 628,
       "paragraph_count": 20,
-      "inline_image_count": 3,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "cc6752d1422ac59c",
-      "source": "Global News Canada",
-      "title": "Air Canada agrees to bilingual messages after 2K+ complaints over CEO video",
-      "url": "https://globalnews.ca/news/12171747/air-canada-bilingual-messages",
-      "published": "2026-11-30T19:45:22+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 448,
-      "paragraph_count": 17,
       "inline_image_count": 3,
       "quality_score": 96,
       "quality_grade": "good",
@@ -3879,6 +3866,35 @@
       ]
     },
     {
+      "id": "e2aec0c3d53c97d6",
+      "source": "The Globe and Mail",
+      "title": "Executor held liable for delaying sale of family home while it dropped $320,000 in value",
+      "url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-news/article-executor-held-liable-for-delaying-sale-of-family-home-while-it-dropped",
+      "published": "2026-12-01T09:45:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 706,
+      "paragraph_count": 22,
+      "inline_image_count": 1,
+      "quality_score": 88,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "ada14cf9d01bfc18",
       "source": "The Globe and Mail",
       "title": "Ontario Education Minister concerned about lack of inspections at provincially authorized private schools",
@@ -4131,41 +4147,6 @@
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "b4d6607f4ee409dd",
-      "source": "The Globe and Mail",
-      "title": "York police arrest 11 in alleged murder-for-hire network",
-      "url": "https://www.theglobeandmail.com/canada/toronto/article-york-police-murder-for-hire-network",
-      "published": "2026-11-30T19:56:09.415000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 350,
-      "paragraph_count": 11,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
