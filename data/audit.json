@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-01T19:21:55.489917+00:00",
-  "generated_at_london": "2026-12-01T14:21:55.489917-05:00",
-  "news_generated_at": "2026-12-01T19:15:32.289106+00:00",
+  "generated_at": "2026-12-01T19:31:52.928500+00:00",
+  "generated_at_london": "2026-12-01T14:31:52.928500-05:00",
+  "news_generated_at": "2026-12-01T19:30:34.339282+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 746,
+    "archive_story_count": 748,
     "source_count": 28,
     "audited_story_count": 108,
-    "pass_story_count": 105,
-    "review_story_count": 3,
+    "pass_story_count": 104,
+    "review_story_count": 4,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 5,
+    "warning_issue_count": 7,
     "info_issue_count": 101,
-    "healthy_source_count": 15,
-    "review_source_count": 2,
+    "healthy_source_count": 14,
+    "review_source_count": 3,
     "error_source_count": 0,
     "waiting_source_count": 11
   },
@@ -74,6 +74,33 @@
       "last_error": ""
     },
     {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 300,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 11,
+      "latest_published": "2026-12-01T19:20:17+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-01T19:29:11.056200+00:00",
+      "last_error": ""
+    },
+    {
       "source": "CBC News Canada",
       "status": "waiting",
       "collector_status": "error",
@@ -119,7 +146,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10003 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "Environment Canada London Alerts",
@@ -624,7 +651,7 @@
       "latest_published": "2026-12-01T18:10:23+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-01T19:13:53.464770+00:00",
+      "last_scrape": "2026-12-01T19:29:09.889241+00:00",
       "last_error": ""
     },
     {
@@ -664,45 +691,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 381,
-      "average_quality": 92,
+      "average_words": 383,
+      "average_quality": 89,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 14,
-      "latest_published": "2026-12-01T18:42:17.079000+00:00",
+      "latest_published": "2026-12-01T19:07:14.952000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-01T18:58:55.129051+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 306,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 11,
-      "latest_published": "2026-12-01T18:21:58+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-01T18:58:58.811089+00:00",
+      "last_scrape": "2026-12-01T19:29:09.144077+00:00",
       "last_error": ""
     },
     {
@@ -807,6 +809,36 @@
       "word_count": 590,
       "quality_score": 81,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "db2618966e5462ae",
+      "source": "Toronto Star",
+      "title": "Quebec court authorizes class-action against Google over Carney 'deepfakes'",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-court-authorizes-class-action-against-google-over-carney-deepfakes/article_9263ab85-ebf0-550a-8016-b07aa2f4cde6.html",
+      "published": "2026-12-01T19:20:17+00:00",
+      "content_status": "full",
+      "word_count": 217,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "db2618966e5462ae",
+      "source": "Toronto Star",
+      "title": "Quebec court authorizes class-action against Google over Carney 'deepfakes'",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-court-authorizes-class-action-against-google-over-carney-deepfakes/article_9263ab85-ebf0-550a-8016-b07aa2f4cde6.html",
+      "published": "2026-12-01T19:20:17+00:00",
+      "content_status": "full",
+      "word_count": 217,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1965,36 +1997,6 @@
     },
     {
       "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "71b5cf62d40d0621",
-      "source": "The Globe and Mail",
-      "title": "Engineering firm Stantec acquires Triton Environmental",
-      "url": "https://www.theglobeandmail.com/business/article-engineering-firm-stantec-acquires-triton-environmental",
-      "published": "2026-12-01T13:15:46.286000+00:00",
-      "content_status": "partial",
-      "word_count": 127,
-      "quality_score": 89,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "71b5cf62d40d0621",
-      "source": "The Globe and Mail",
-      "title": "Engineering firm Stantec acquires Triton Environmental",
-      "url": "https://www.theglobeandmail.com/business/article-engineering-firm-stantec-acquires-triton-environmental",
-      "published": "2026-12-01T13:15:46.286000+00:00",
-      "content_status": "partial",
-      "word_count": 127,
-      "quality_score": 89,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
@@ -2127,6 +2129,36 @@
       "word_count": 150,
       "quality_score": 86,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "99b6a77fdfb255e0",
+      "source": "The Globe and Mail",
+      "title": "Thousands of homes, businesses left without power in N.S. and N.B.",
+      "url": "https://www.theglobeandmail.com/business/article-nova-scotia-new-brunswick-wind-power",
+      "published": "2026-12-01T19:07:14.952000+00:00",
+      "content_status": "full",
+      "word_count": 148,
+      "quality_score": 57,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "99b6a77fdfb255e0",
+      "source": "The Globe and Mail",
+      "title": "Thousands of homes, businesses left without power in N.S. and N.B.",
+      "url": "https://www.theglobeandmail.com/business/article-nova-scotia-new-brunswick-wind-power",
+      "published": "2026-12-01T19:07:14.952000+00:00",
+      "content_status": "full",
+      "word_count": 148,
+      "quality_score": 57,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2268,15 +2300,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "5cdce529006d0f02",
+      "story_id": "db2618966e5462ae",
       "source": "Toronto Star",
-      "title": "Poll suggests Canadians overwhelmingly support Russia's exclusion from world juniors",
-      "url": "https://www.thestar.com/news/canada/poll-suggests-canadians-overwhelmingly-support-russia-s-exclusion-from-world-juniors/article_220b990c-3443-57fb-8d19-f4c0b870f63c.html",
-      "published": "2026-12-01T16:02:04+00:00",
+      "title": "Quebec court authorizes class-action against Google over Carney 'deepfakes'",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-court-authorizes-class-action-against-google-over-carney-deepfakes/article_9263ab85-ebf0-550a-8016-b07aa2f4cde6.html",
+      "published": "2026-12-01T19:20:17+00:00",
       "content_status": "full",
-      "word_count": 268,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 217,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4232,6 +4264,41 @@
       ]
     },
     {
+      "id": "99b6a77fdfb255e0",
+      "source": "The Globe and Mail",
+      "title": "Thousands of homes, businesses left without power in N.S. and N.B.",
+      "url": "https://www.theglobeandmail.com/business/article-nova-scotia-new-brunswick-wind-power",
+      "published": "2026-12-01T19:07:14.952000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 148,
+      "paragraph_count": 8,
+      "inline_image_count": 0,
+      "quality_score": 57,
+      "quality_grade": "partial",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "4ec17997cf630114",
       "source": "The Globe and Mail",
       "title": "Harbour Air completes purchase of Pacific Coastal Airlines",
@@ -4502,41 +4569,6 @@
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "71b5cf62d40d0621",
-      "source": "The Globe and Mail",
-      "title": "Engineering firm Stantec acquires Triton Environmental",
-      "url": "https://www.theglobeandmail.com/business/article-engineering-firm-stantec-acquires-triton-environmental",
-      "published": "2026-12-01T13:15:46.286000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "partial",
-      "word_count": 127,
-      "paragraph_count": 9,
-      "inline_image_count": 1,
-      "quality_score": 89,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4836,6 +4868,47 @@
       ]
     },
     {
+      "id": "db2618966e5462ae",
+      "source": "Toronto Star",
+      "title": "Quebec court authorizes class-action against Google over Carney 'deepfakes'",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-court-authorizes-class-action-against-google-over-carney-deepfakes/article_9263ab85-ebf0-550a-8016-b07aa2f4cde6.html",
+      "published": "2026-12-01T19:20:17+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 217,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "3c07d807efb30bc0",
       "source": "Toronto Star",
       "title": "Float plane operator Harbour Air completes purchase of Pacific Coastal Airlines",
@@ -5087,35 +5160,6 @@
       "content_status": "full",
       "word_count": 249,
       "paragraph_count": 19,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "5cdce529006d0f02",
-      "source": "Toronto Star",
-      "title": "Poll suggests Canadians overwhelmingly support Russia's exclusion from world juniors",
-      "url": "https://www.thestar.com/news/canada/poll-suggests-canadians-overwhelmingly-support-russia-s-exclusion-from-world-juniors/article_220b990c-3443-57fb-8d19-f4c0b870f63c.html",
-      "published": "2026-12-01T16:02:04+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 268,
-      "paragraph_count": 20,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
