@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-02T11:55:12.748285+00:00",
-  "generated_at_london": "2026-12-02T06:55:12.748285-05:00",
-  "news_generated_at": "2026-12-02T11:48:16.245309+00:00",
+  "generated_at": "2026-12-02T12:06:21.991922+00:00",
+  "generated_at_london": "2026-12-02T07:06:21.991922-05:00",
+  "news_generated_at": "2026-12-02T12:04:02.245193+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 739,
@@ -226,7 +226,7 @@
     {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -245,7 +245,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb0lMMjB2TUdJeGRERW9"
     },
     {
       "source": "Government of Canada News",
@@ -441,7 +441,7 @@
       "latest_published": "2026-12-02T11:41:56.696000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-02T11:44:45.053843+00:00",
+      "last_scrape": "2026-12-02T11:51:23.166644+00:00",
       "last_error": ""
     },
     {
@@ -652,7 +652,7 @@
       "latest_published": "2026-12-02T11:25:49+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-02T11:46:38.632503+00:00",
+      "last_scrape": "2026-12-02T12:01:59.473561+00:00",
       "last_error": ""
     },
     {
@@ -692,19 +692,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 962,
-      "average_quality": 96,
+      "average_words": 929,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 12,
-      "latest_published": "2026-12-02T11:00:00+00:00",
+      "latest_published": "2026-12-02T11:45:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-02T11:15:27.018310+00:00",
+      "last_scrape": "2026-12-02T12:01:57.806409+00:00",
       "last_error": ""
     },
     {
@@ -1940,6 +1941,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "3abdb0fccf8b74fc",
+      "source": "The Globe and Mail",
+      "title": "Ontario needs to expel surging grade inflation",
+      "url": "https://www.theglobeandmail.com/opinion/editorials/article-ontario-needs-to-expel-surging-grade-inflation",
+      "published": "2026-12-02T11:45:00+00:00",
+      "content_status": "full",
+      "word_count": 751,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "80b44d103a872ec9",
       "source": "The Globe and Mail",
       "title": "Ontario teachers’ union pushes for more government oversight amid grade-buying allegations",
@@ -1963,21 +1979,6 @@
       "content_status": "full",
       "word_count": 711,
       "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "32b764d3b2e7d50d",
-      "source": "The Globe and Mail",
-      "title": "Toronto couple held at gunpoint on vacation had thousands stolen from Wealthsimple",
-      "url": "https://www.theglobeandmail.com/investing/personal-finance/retirement/article-toronto-couple-money-stolen-vacation-wealthsimple-december-1",
-      "published": "2026-12-01T21:10:01.141000+00:00",
-      "content_status": "full",
-      "word_count": 1082,
-      "quality_score": 97,
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
@@ -4056,6 +4057,35 @@
       ]
     },
     {
+      "id": "3abdb0fccf8b74fc",
+      "source": "The Globe and Mail",
+      "title": "Ontario needs to expel surging grade inflation",
+      "url": "https://www.theglobeandmail.com/opinion/editorials/article-ontario-needs-to-expel-surging-grade-inflation",
+      "published": "2026-12-02T11:45:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 751,
+      "paragraph_count": 18,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "8a5cc511ac88acf6",
       "source": "The Globe and Mail",
       "title": "In the skies of North Bay, fighter pilots take flight",
@@ -4320,35 +4350,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "32b764d3b2e7d50d",
-      "source": "The Globe and Mail",
-      "title": "Toronto couple held at gunpoint on vacation had thousands stolen from Wealthsimple",
-      "url": "https://www.theglobeandmail.com/investing/personal-finance/retirement/article-toronto-couple-money-stolen-vacation-wealthsimple-december-1",
-      "published": "2026-12-01T21:10:01.141000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1082,
-      "paragraph_count": 28,
-      "inline_image_count": 0,
-      "quality_score": 97,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
