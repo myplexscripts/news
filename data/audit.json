@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-02T22:24:38.692326+00:00",
-  "generated_at_london": "2026-12-02T17:24:38.692326-05:00",
-  "news_generated_at": "2026-12-02T22:16:57.981299+00:00",
+  "generated_at": "2026-12-02T22:35:56.438087+00:00",
+  "generated_at_london": "2026-12-02T17:35:56.438087-05:00",
+  "news_generated_at": "2026-12-02T22:33:29.150033+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 761,
+    "archive_story_count": 763,
     "source_count": 28,
     "audited_story_count": 111,
-    "pass_story_count": 108,
-    "review_story_count": 3,
+    "pass_story_count": 107,
+    "review_story_count": 4,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 5,
-    "info_issue_count": 97,
-    "healthy_source_count": 16,
-    "review_source_count": 2,
+    "warning_issue_count": 7,
+    "info_issue_count": 98,
+    "healthy_source_count": 15,
+    "review_source_count": 3,
     "error_source_count": 0,
     "waiting_source_count": 10
   },
@@ -71,6 +71,33 @@
       "found_this_run": 10,
       "tracked": 1,
       "last_scrape": "2026-12-01T21:31:57.765228+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 256,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 12,
+      "latest_published": "2026-12-02T22:14:15+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-02T22:31:09.323018+00:00",
       "last_error": ""
     },
     {
@@ -627,7 +654,7 @@
       "latest_published": "2026-12-02T22:11:04+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-02T22:15:04.765672+00:00",
+      "last_scrape": "2026-12-02T22:31:06.495717+00:00",
       "last_error": ""
     },
     {
@@ -667,45 +694,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 448,
-      "average_quality": 95,
+      "average_words": 384,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 13,
-      "latest_published": "2026-12-02T20:21:43.804000+00:00",
+      "latest_published": "2026-12-02T22:15:10.258000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-02T20:40:38.308781+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 268,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 11,
-      "latest_published": "2026-12-02T21:35:39+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-02T21:44:01.957228+00:00",
+      "last_scrape": "2026-12-02T22:31:03.482010+00:00",
       "last_error": ""
     },
     {
@@ -810,6 +812,36 @@
       "word_count": 298,
       "quality_score": 85,
       "extraction_method": "merge:dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "b1bc5512527ac325",
+      "source": "Toronto Star",
+      "title": "Quebec premier promises in speech to cut immigration, defend province against Ottawa",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-premier-promises-in-speech-to-cut-immigration-defend-province-against-ottawa/article_cee4c8d6-e734-5aa1-8c3c-6cc5df23cbd2.html",
+      "published": "2026-12-02T22:14:15+00:00",
+      "content_status": "full",
+      "word_count": 211,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "b1bc5512527ac325",
+      "source": "Toronto Star",
+      "title": "Quebec premier promises in speech to cut immigration, defend province against Ottawa",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-premier-promises-in-speech-to-cut-immigration-defend-province-against-ottawa/article_cee4c8d6-e734-5aa1-8c3c-6cc5df23cbd2.html",
+      "published": "2026-12-02T22:14:15+00:00",
+      "content_status": "full",
+      "word_count": 211,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1863,21 +1895,6 @@
     },
     {
       "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "72b88de5488e339c",
-      "source": "The Globe and Mail",
-      "title": "An altered gold and glass-clad bank tower has its golden anniversary",
-      "url": "https://www.theglobeandmail.com/real-estate/toronto/article-royal-bank-plaza-golden-anniversary",
-      "published": "2026-12-02T14:00:00+00:00",
-      "content_status": "full",
-      "word_count": 981,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1965,6 +1982,21 @@
       "word_count": 238,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "51a36bf2596c2e8e",
+      "source": "The Globe and Mail",
+      "title": "Poilievre coy about which riding he’ll seek for next federal election",
+      "url": "https://www.theglobeandmail.com/canada/article-poilievre-coy-about-which-riding-hell-seek-for-next-federal-election",
+      "published": "2026-12-02T22:15:10.258000+00:00",
+      "content_status": "full",
+      "word_count": 337,
+      "quality_score": 76,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2076,21 +2108,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "2023a409b59b0d6e",
-      "source": "Toronto Star",
-      "title": "All B.C. government staff due to work on-site five days a week by early 2028: memo",
-      "url": "https://www.thestar.com/news/canada/british-columbia/all-b-c-government-staff-due-to-work-on-site-five-days-a-week-by-early-2028-memo/article_5607ba88-c1d6-5950-89af-a736539557e8.html",
-      "published": "2026-12-02T18:12:22+00:00",
-      "content_status": "full",
-      "word_count": 328,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "482cec12c371dba1",
       "source": "Toronto Star",
       "title": "B.C.'s new Premier Doerkson urges business leaders to stay as investment flows in",
@@ -2148,6 +2165,21 @@
     },
     {
       "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "79429e053eba9cb2",
+      "source": "Toronto Star",
+      "title": "Province to designate first special economic zone on southwestern Ontario highway",
+      "url": "https://www.thestar.com/news/ontario/province-to-designate-first-special-economic-zone-on-southwestern-ontario-highway/article_a4fe4367-4a8b-54d1-a959-607182a31b99.html",
+      "published": "2026-12-02T19:54:19+00:00",
+      "content_status": "full",
+      "word_count": 173,
+      "quality_score": 96,
+      "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 5/100",
@@ -2160,6 +2192,21 @@
       "word_count": 173,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "b1bc5512527ac325",
+      "source": "Toronto Star",
+      "title": "Quebec premier promises in speech to cut immigration, defend province against Ottawa",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-premier-promises-in-speech-to-cut-immigration-defend-province-against-ottawa/article_cee4c8d6-e734-5aa1-8c3c-6cc5df23cbd2.html",
+      "published": "2026-12-02T22:14:15+00:00",
+      "content_status": "full",
+      "word_count": 211,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4225,6 +4272,35 @@
       ]
     },
     {
+      "id": "51a36bf2596c2e8e",
+      "source": "The Globe and Mail",
+      "title": "Poilievre coy about which riding he’ll seek for next federal election",
+      "url": "https://www.theglobeandmail.com/canada/article-poilievre-coy-about-which-riding-hell-seek-for-next-federal-election",
+      "published": "2026-12-02T22:15:10.258000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 337,
+      "paragraph_count": 14,
+      "inline_image_count": 0,
+      "quality_score": 76,
+      "quality_grade": "good",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "58b8fc838b24c297",
       "source": "The Globe and Mail",
       "title": "Ontario to designate first special economic zone for southwestern highway expansion",
@@ -4489,35 +4565,6 @@
       "word_count": 277,
       "paragraph_count": 11,
       "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "72b88de5488e339c",
-      "source": "The Globe and Mail",
-      "title": "An altered gold and glass-clad bank tower has its golden anniversary",
-      "url": "https://www.theglobeandmail.com/real-estate/toronto/article-royal-bank-plaza-golden-anniversary",
-      "published": "2026-12-02T14:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 981,
-      "paragraph_count": 16,
-      "inline_image_count": 3,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4823,6 +4870,47 @@
       ]
     },
     {
+      "id": "b1bc5512527ac325",
+      "source": "Toronto Star",
+      "title": "Quebec premier promises in speech to cut immigration, defend province against Ottawa",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-premier-promises-in-speech-to-cut-immigration-defend-province-against-ottawa/article_cee4c8d6-e734-5aa1-8c3c-6cc5df23cbd2.html",
+      "published": "2026-12-02T22:14:15+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 211,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "9918d69782af40af",
       "source": "Toronto Star",
       "title": "Reservist charged in Toronto crypto abduction, stolen ammo now accused of fraud: CAF",
@@ -4887,10 +4975,10 @@
       "url": "https://www.thestar.com/news/ontario/province-to-designate-first-special-economic-zone-on-southwestern-ontario-highway/article_a4fe4367-4a8b-54d1-a959-607182a31b99.html",
       "published": "2026-12-02T19:54:19+00:00",
       "audit_status": "pass",
-      "audit_score": 97,
+      "audit_score": 94,
       "critical_count": 0,
       "warning_count": 0,
-      "info_count": 1,
+      "info_count": 2,
       "content_status": "full",
       "word_count": 173,
       "paragraph_count": 9,
@@ -4901,6 +4989,12 @@
       "extraction_profile": "star",
       "local_score": 5,
       "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -5081,35 +5175,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "2023a409b59b0d6e",
-      "source": "Toronto Star",
-      "title": "All B.C. government staff due to work on-site five days a week by early 2028: memo",
-      "url": "https://www.thestar.com/news/canada/british-columbia/all-b-c-government-staff-due-to-work-on-site-five-days-a-week-by-early-2028-memo/article_5607ba88-c1d6-5950-89af-a736539557e8.html",
-      "published": "2026-12-02T18:12:22+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 328,
-      "paragraph_count": 19,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
