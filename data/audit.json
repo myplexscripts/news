@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-03T15:59:24.286934+00:00",
-  "generated_at_london": "2026-12-03T10:59:24.286934-05:00",
-  "news_generated_at": "2026-12-03T15:51:40.249449+00:00",
+  "generated_at": "2026-12-03T16:10:11.613815+00:00",
+  "generated_at_london": "2026-12-03T11:10:11.613815-05:00",
+  "news_generated_at": "2026-12-03T16:07:41.421496+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 770,
     "source_count": 28,
-    "audited_story_count": 107,
+    "audited_story_count": 108,
     "pass_story_count": 98,
-    "review_story_count": 6,
+    "review_story_count": 7,
     "fail_story_count": 3,
     "critical_issue_count": 3,
-    "warning_issue_count": 8,
+    "warning_issue_count": 10,
     "info_issue_count": 90,
     "healthy_source_count": 12,
     "review_source_count": 5,
@@ -133,24 +133,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 7,
-      "review": 0,
+      "pass": 6,
+      "review": 1,
       "fail": 3,
-      "pass_rate": 70,
+      "pass_rate": 60,
       "usable_body_rate": 100,
-      "average_words": 485,
-      "average_quality": 96,
+      "average_words": 435,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 3,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-03T15:23:30+00:00",
+      "latest_published": "2026-12-03T15:42:33+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-03T15:49:26.379926+00:00",
+      "last_scrape": "2026-12-03T16:05:24.655149+00:00",
       "last_error": ""
     },
     {
@@ -466,7 +467,7 @@
       "latest_published": "2026-12-03T15:34:43.246000+00:00",
       "found_this_run": 2,
       "tracked": 30,
-      "last_scrape": "2026-12-03T15:49:22.245239+00:00",
+      "last_scrape": "2026-12-03T15:55:30.903605+00:00",
       "last_error": ""
     },
     {
@@ -678,7 +679,7 @@
       "latest_published": "2026-12-03T14:58:43+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-03T15:49:23.540451+00:00",
+      "last_scrape": "2026-12-03T16:05:21.762232+00:00",
       "last_error": ""
     },
     {
@@ -712,25 +713,26 @@
       "status": "healthy",
       "collector_status": "healthy",
       "profile": "western",
-      "sample_size": 8,
-      "pass": 8,
+      "sample_size": 9,
+      "pass": 9,
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1035,
-      "average_quality": 83,
+      "average_words": 969,
+      "average_quality": 82,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
+        "trafilatura:fallback": 1,
         "reader:semantic-rich-v1": 8
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 4,
-      "latest_published": "2026-12-02T15:17:15+00:00",
+      "latest_published": "2026-12-03T15:50:03+00:00",
       "found_this_run": 10,
-      "tracked": 8,
-      "last_scrape": "2026-12-02T15:24:51.662377+00:00",
+      "tracked": 9,
+      "last_scrape": "2026-12-03T16:04:12.430801+00:00",
       "last_error": ""
     }
   ],
@@ -899,6 +901,36 @@
       "word_count": 1078,
       "quality_score": 97,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "74107014b54147cc",
+      "source": "Toronto Star",
+      "title": "Federal government unveils $60-million Atlantic salmon conservation fund",
+      "url": "https://www.thestar.com/news/canada/federal-government-unveils-60-million-atlantic-salmon-conservation-fund/article_b8fe3f4c-99b7-51cb-b193-a147c3566406.html",
+      "published": "2026-12-03T15:42:33+00:00",
+      "content_status": "full",
+      "word_count": 210,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "74107014b54147cc",
+      "source": "Toronto Star",
+      "title": "Federal government unveils $60-million Atlantic salmon conservation fund",
+      "url": "https://www.thestar.com/news/canada/federal-government-unveils-60-million-atlantic-salmon-conservation-fund/article_b8fe3f4c-99b7-51cb-b193-a147c3566406.html",
+      "published": "2026-12-03T15:42:33+00:00",
+      "content_status": "full",
+      "word_count": 210,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2105,21 +2137,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "6f0f3bd6c913794f",
-      "source": "Toronto Star",
-      "title": "Astronaut Joshua Kutryk shares space food secrets with Winnipeg students",
-      "url": "https://www.thestar.com/news/canada/manitoba/astronaut-joshua-kutryk-shares-space-food-secrets-with-winnipeg-students/article_9ff2407d-c137-52a0-929a-d4b799e28a59.html",
-      "published": "2026-12-02T22:25:44+00:00",
-      "content_status": "full",
-      "word_count": 712,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "5ea7d391ac38e024",
       "source": "Toronto Star",
       "title": "B.C. asks High Court to delay hearing Dripa case until after spring session",
@@ -2144,6 +2161,21 @@
       "word_count": 655,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "74107014b54147cc",
+      "source": "Toronto Star",
+      "title": "Federal government unveils $60-million Atlantic salmon conservation fund",
+      "url": "https://www.thestar.com/news/canada/federal-government-unveils-60-million-atlantic-salmon-conservation-fund/article_b8fe3f4c-99b7-51cb-b193-a147c3566406.html",
+      "published": "2026-12-03T15:42:33+00:00",
+      "content_status": "full",
+      "word_count": 210,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3173,6 +3205,28 @@
           "detail": "Local score 5/100"
         }
       ]
+    },
+    {
+      "id": "db2f2213a8249afa",
+      "source": "Western News",
+      "title": "Western purchases downtown property to expand presence in London’s core",
+      "url": "https://news.westernu.ca/2026/12/western-purchases-downtown-property-to-expand-presence-london-core",
+      "published": "2026-12-03T15:50:03+00:00",
+      "audit_status": "pass",
+      "audit_score": 100,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 0,
+      "content_status": "full",
+      "word_count": 440,
+      "paragraph_count": 15,
+      "inline_image_count": 1,
+      "quality_score": 78,
+      "quality_grade": "good",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "western",
+      "local_score": 61,
+      "issues": []
     },
     {
       "id": "cacae09eaab5d5a5",
@@ -4701,6 +4755,47 @@
       ]
     },
     {
+      "id": "74107014b54147cc",
+      "source": "Toronto Star",
+      "title": "Federal government unveils $60-million Atlantic salmon conservation fund",
+      "url": "https://www.thestar.com/news/canada/federal-government-unveils-60-million-atlantic-salmon-conservation-fund/article_b8fe3f4c-99b7-51cb-b193-a147c3566406.html",
+      "published": "2026-12-03T15:42:33+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 210,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "fb701623f0c286cf",
       "source": "Toronto Star",
       "title": "Alberta government comes out against Quebecor's proposed takeover of Telus",
@@ -4971,35 +5066,6 @@
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "61 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "6f0f3bd6c913794f",
-      "source": "Toronto Star",
-      "title": "Astronaut Joshua Kutryk shares space food secrets with Winnipeg students",
-      "url": "https://www.thestar.com/news/canada/manitoba/astronaut-joshua-kutryk-shares-space-food-secrets-with-winnipeg-students/article_9ff2407d-c137-52a0-929a-d4b799e28a59.html",
-      "published": "2026-12-02T22:25:44+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 712,
-      "paragraph_count": 32,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
