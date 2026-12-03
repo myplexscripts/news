@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-03T04:02:02.145175+00:00",
-  "generated_at_london": "2026-12-02T23:02:02.145175-05:00",
+  "generated_at": "2026-12-03T04:07:09.669820+00:00",
+  "generated_at_london": "2026-12-02T23:07:09.669820-05:00",
   "news_generated_at": "2026-12-03T04:00:37.525461+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 768,
     "source_count": 28,
     "audited_story_count": 111,
-    "pass_story_count": 107,
+    "pass_story_count": 106,
     "review_story_count": 4,
-    "fail_story_count": 0,
-    "critical_issue_count": 0,
+    "fail_story_count": 1,
+    "critical_issue_count": 1,
     "warning_issue_count": 6,
     "info_issue_count": 96,
-    "healthy_source_count": 15,
-    "review_source_count": 3,
+    "healthy_source_count": 14,
+    "review_source_count": 4,
     "error_source_count": 0,
     "waiting_source_count": 10
   },
@@ -98,6 +98,32 @@
       "found_this_run": 10,
       "tracked": 1,
       "last_scrape": "2026-12-01T21:31:57.765228+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 0,
+      "fail": 1,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 465,
+      "average_quality": 96,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "reader:semantic-rich-v1": 10
+      },
+      "critical_issues": 1,
+      "warning_issues": 0,
+      "info_issues": 11,
+      "latest_published": "2026-12-02T22:59:21+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-02T23:17:27.078670+00:00",
       "last_error": ""
     },
     {
@@ -430,7 +456,7 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 591,
+      "average_words": 543,
       "average_quality": 89,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
@@ -683,32 +709,6 @@
       "last_error": ""
     },
     {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 482,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 11,
-      "latest_published": "2026-12-02T22:59:21+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-02T23:17:27.078670+00:00",
-      "last_error": ""
-    },
-    {
       "source": "Western News",
       "status": "healthy",
       "collector_status": "healthy",
@@ -736,6 +736,21 @@
     }
   ],
   "issues": [
+    {
+      "severity": "critical",
+      "code": "status_mismatch",
+      "message": "Story is marked full but the extracted body is extremely short.",
+      "detail": "64 words",
+      "story_id": "5b484b9efb6966c9",
+      "source": "Toronto Star",
+      "title": "A Quebec-born 25-year-old woman is in custody after forceful arrest in Miami Beach",
+      "url": "https://www.thestar.com/news/canada/quebec/a-quebec-born-25-year-old-woman-is-in-custody-after-forceful-arrest-in-miami-beach/article_7c72b001-bf4c-52ce-82b7-3a173af82eff.html",
+      "published": "2026-12-02T19:41:13+00:00",
+      "content_status": "full",
+      "word_count": 64,
+      "quality_score": 96,
+      "extraction_method": "reader:semantic-rich-v1"
+    },
     {
       "severity": "warning",
       "code": "too_many_images",
@@ -1302,7 +1317,7 @@
       "url": "https://toronto.citynews.ca/2026/12/02/ford-recalling-nearly-83000-vehicles-in-canada-due-to-potential-carbon-monoxide-leak-in-the-cabin",
       "published": "2026-12-02T14:28:54+00:00",
       "content_status": "full",
-      "word_count": 836,
+      "word_count": 354,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -2067,7 +2082,7 @@
       "url": "https://www.thestar.com/news/canada/quebec/a-quebec-born-25-year-old-woman-is-in-custody-after-forceful-arrest-in-miami-beach/article_7c72b001-bf4c-52ce-82b7-3a173af82eff.html",
       "published": "2026-12-02T19:41:13+00:00",
       "content_status": "full",
-      "word_count": 230,
+      "word_count": 64,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -5010,14 +5025,14 @@
       "title": "A Quebec-born 25-year-old woman is in custody after forceful arrest in Miami Beach",
       "url": "https://www.thestar.com/news/canada/quebec/a-quebec-born-25-year-old-woman-is-in-custody-after-forceful-arrest-in-miami-beach/article_7c72b001-bf4c-52ce-82b7-3a173af82eff.html",
       "published": "2026-12-02T19:41:13+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
+      "audit_status": "fail",
+      "audit_score": 62,
+      "critical_count": 1,
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 230,
-      "paragraph_count": 18,
+      "word_count": 64,
+      "paragraph_count": 2,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
@@ -5025,6 +5040,12 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "critical",
+          "code": "status_mismatch",
+          "message": "Story is marked full but the extracted body is extremely short.",
+          "detail": "64 words"
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -5277,8 +5298,8 @@
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 836,
-      "paragraph_count": 25,
+      "word_count": 354,
+      "paragraph_count": 12,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
