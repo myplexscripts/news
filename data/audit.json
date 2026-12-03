@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-03T20:25:35.496545+00:00",
-  "generated_at_london": "2026-12-03T15:25:35.496545-05:00",
-  "news_generated_at": "2026-12-03T20:19:16.090979+00:00",
+  "generated_at": "2026-12-03T20:36:49.464407+00:00",
+  "generated_at_london": "2026-12-03T15:36:49.464407-05:00",
+  "news_generated_at": "2026-12-03T20:35:02.347981+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 777,
+    "archive_story_count": 780,
     "source_count": 28,
     "audited_story_count": 108,
-    "pass_story_count": 103,
-    "review_story_count": 5,
+    "pass_story_count": 102,
+    "review_story_count": 6,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 7,
+    "warning_issue_count": 9,
     "info_issue_count": 96,
-    "healthy_source_count": 12,
-    "review_source_count": 4,
+    "healthy_source_count": 11,
+    "review_source_count": 5,
     "error_source_count": 0,
     "waiting_source_count": 12
   },
@@ -128,6 +128,33 @@
       "last_error": ""
     },
     {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 276,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 11,
+      "latest_published": "2026-12-03T20:00:00+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-03T20:33:09.377893+00:00",
+      "last_error": ""
+    },
+    {
       "source": "CBC News Canada",
       "status": "waiting",
       "collector_status": "error",
@@ -173,7 +200,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10003 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "Environment Canada London Alerts",
@@ -532,19 +559,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 451,
-      "average_quality": 96,
+      "average_words": 492,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 2,
+        "dom:semantic-rich-v1": 8
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-03T19:39:31+00:00",
+      "latest_published": "2026-12-03T20:28:47+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-03T19:45:59.555859+00:00",
+      "last_scrape": "2026-12-03T20:33:05.683767+00:00",
       "last_error": ""
     },
     {
@@ -650,7 +678,7 @@
       "latest_published": "2026-12-03T19:50:14+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-03T20:17:23.790997+00:00",
+      "last_scrape": "2026-12-03T20:33:07.899310+00:00",
       "last_error": ""
     },
     {
@@ -677,32 +705,6 @@
       "found_this_run": 10,
       "tracked": 3,
       "last_scrape": "2026-12-01T17:38:18.685215+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 272,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 11,
-      "latest_published": "2026-12-03T19:52:54+00:00",
-      "found_this_run": 9,
-      "tracked": 30,
-      "last_scrape": "2026-12-03T20:17:25.562027+00:00",
       "last_error": ""
     },
     {
@@ -837,6 +839,36 @@
       "word_count": 1027,
       "quality_score": 97,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "aab17f1c3a057a73",
+      "source": "Toronto Star",
+      "title": "The Globe and Mail warns subscribers personal information May have been exposed in data breach",
+      "url": "https://www.thestar.com/news/canada/globe-and-mail-warns-subscribers-personal-information-may-have-been-exposed-in-data-breach/article_848bc4ec-9fff-4797-b166-1894aa244536.html",
+      "published": "2026-12-03T20:00:00+00:00",
+      "content_status": "full",
+      "word_count": 216,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "aab17f1c3a057a73",
+      "source": "Toronto Star",
+      "title": "The Globe and Mail warns subscribers personal information May have been exposed in data breach",
+      "url": "https://www.thestar.com/news/canada/globe-and-mail-warns-subscribers-personal-information-may-have-been-exposed-in-data-breach/article_848bc4ec-9fff-4797-b166-1894aa244536.html",
+      "published": "2026-12-03T20:00:00+00:00",
+      "content_status": "full",
+      "word_count": 216,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1428,6 +1460,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "3394ce6dd25bed09",
+      "source": "Global News Canada",
+      "title": "AI minister says Canada urgently needs global safety board",
+      "url": "https://globalnews.ca/news/12177718/canada-ai-cyberattacks",
+      "published": "2026-12-03T20:28:47+00:00",
+      "content_status": "full",
+      "word_count": 422,
+      "quality_score": 83,
+      "extraction_method": "dom:global:main:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "352f440685fe849e",
       "source": "Global News Canada",
       "title": "Alberta government opposed to Quebecor’s proposed takeover of Telus",
@@ -1458,15 +1505,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "fccefbfad8c745bc",
+      "story_id": "6e85b7a5af055f44",
       "source": "Global News Canada",
-      "title": "Montreal-area riding flips back to Quebec Liberals after court challenge",
-      "url": "https://globalnews.ca/news/12177427/vachon-affine-lwalalika",
-      "published": "2026-12-03T18:14:33+00:00",
+      "title": "Canadian human rights museum CEO quits after criticism of Palestinian exhibit",
+      "url": "https://globalnews.ca/news/12177709/canadian-museum-for-human-rights-ceo",
+      "published": "2026-12-03T20:20:47+00:00",
       "content_status": "full",
-      "word_count": 180,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 483,
+      "quality_score": 83,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -1525,21 +1572,6 @@
       "published": "2026-12-03T19:03:23+00:00",
       "content_status": "full",
       "word_count": 571,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "65b28e3b3f980a33",
-      "source": "Global News Canada",
-      "title": "Quebec ombudsman flags shortcomings in health care, prisons and student services",
-      "url": "https://globalnews.ca/news/12177461/quebec-ombudsman-flags-shortcomings-in-health-care-prisons-and-student-services",
-      "published": "2026-12-03T18:29:55+00:00",
-      "content_status": "full",
-      "word_count": 310,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -2073,21 +2105,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "83aad38f9ac50cbe",
-      "source": "Toronto Star",
-      "title": "AI minister says need for global tech stability board is urgent",
-      "url": "https://www.thestar.com/news/canada/ai-minister-says-need-for-global-tech-stability-board-is-urgent/article_bd879c64-f184-5ddc-a0fd-2cd5eafd67a4.html",
-      "published": "2026-12-03T17:13:34+00:00",
-      "content_status": "full",
-      "word_count": 178,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "e42be164f8fdf351",
       "source": "Toronto Star",
       "title": "B.C. train derailment, gas leak set off by undetected rail fracture: TSB",
@@ -2172,6 +2189,21 @@
       "word_count": 378,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "aab17f1c3a057a73",
+      "source": "Toronto Star",
+      "title": "The Globe and Mail warns subscribers personal information May have been exposed in data breach",
+      "url": "https://www.thestar.com/news/canada/globe-and-mail-warns-subscribers-personal-information-may-have-been-exposed-in-data-breach/article_848bc4ec-9fff-4797-b166-1894aa244536.html",
+      "published": "2026-12-03T20:00:00+00:00",
+      "content_status": "full",
+      "word_count": 216,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3573,6 +3605,64 @@
       ]
     },
     {
+      "id": "3394ce6dd25bed09",
+      "source": "Global News Canada",
+      "title": "AI minister says Canada urgently needs global safety board",
+      "url": "https://globalnews.ca/news/12177718/canada-ai-cyberattacks",
+      "published": "2026-12-03T20:28:47+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 422,
+      "paragraph_count": 13,
+      "inline_image_count": 1,
+      "quality_score": 83,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "6e85b7a5af055f44",
+      "source": "Global News Canada",
+      "title": "Canadian human rights museum CEO quits after criticism of Palestinian exhibit",
+      "url": "https://globalnews.ca/news/12177709/canadian-museum-for-human-rights-ceo",
+      "published": "2026-12-03T20:20:47+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 483,
+      "paragraph_count": 19,
+      "inline_image_count": 1,
+      "quality_score": 83,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "181526eec5f4cdef",
       "source": "Global News Canada",
       "title": "Nova Scotia unveils new plan to tackle systemic anti-Black racism in justice system",
@@ -3790,64 +3880,6 @@
       "word_count": 1082,
       "paragraph_count": 34,
       "inline_image_count": 4,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "65b28e3b3f980a33",
-      "source": "Global News Canada",
-      "title": "Quebec ombudsman flags shortcomings in health care, prisons and student services",
-      "url": "https://globalnews.ca/news/12177461/quebec-ombudsman-flags-shortcomings-in-health-care-prisons-and-student-services",
-      "published": "2026-12-03T18:29:55+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 310,
-      "paragraph_count": 11,
-      "inline_image_count": 4,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "fccefbfad8c745bc",
-      "source": "Global News Canada",
-      "title": "Montreal-area riding flips back to Quebec Liberals after court challenge",
-      "url": "https://globalnews.ca/news/12177427/vachon-affine-lwalalika",
-      "published": "2026-12-03T18:14:33+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 180,
-      "paragraph_count": 6,
-      "inline_image_count": 2,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4775,6 +4807,47 @@
       ]
     },
     {
+      "id": "aab17f1c3a057a73",
+      "source": "Toronto Star",
+      "title": "The Globe and Mail warns subscribers personal information May have been exposed in data breach",
+      "url": "https://www.thestar.com/news/canada/globe-and-mail-warns-subscribers-personal-information-may-have-been-exposed-in-data-breach/article_848bc4ec-9fff-4797-b166-1894aa244536.html",
+      "published": "2026-12-03T20:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 216,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "2db60b11b837a831",
       "source": "Toronto Star",
       "title": "Toronto police arrest suspect in shooting that killed two teens, injured another",
@@ -5026,35 +5099,6 @@
       "content_status": "full",
       "word_count": 329,
       "paragraph_count": 20,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "83aad38f9ac50cbe",
-      "source": "Toronto Star",
-      "title": "AI minister says need for global tech stability board is urgent",
-      "url": "https://www.thestar.com/news/canada/ai-minister-says-need-for-global-tech-stability-board-is-urgent/article_bd879c64-f184-5ddc-a0fd-2cd5eafd67a4.html",
-      "published": "2026-12-03T17:13:34+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 178,
-      "paragraph_count": 9,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
