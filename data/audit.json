@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-03T02:44:52.932309+00:00",
-  "generated_at_london": "2026-12-02T21:44:52.932309-05:00",
+  "generated_at": "2026-12-03T02:49:03.415500+00:00",
+  "generated_at_london": "2026-12-02T21:49:03.415500-05:00",
   "news_generated_at": "2026-12-03T02:43:07.612577+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 767,
     "source_count": 28,
     "audited_story_count": 111,
-    "pass_story_count": 108,
-    "review_story_count": 3,
+    "pass_story_count": 107,
+    "review_story_count": 4,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 5,
+    "warning_issue_count": 6,
     "info_issue_count": 98,
-    "healthy_source_count": 16,
-    "review_source_count": 2,
+    "healthy_source_count": 15,
+    "review_source_count": 3,
     "error_source_count": 0,
     "waiting_source_count": 10
   },
@@ -45,6 +45,33 @@
       "found_this_run": 18,
       "tracked": 0,
       "last_scrape": "",
+      "last_error": ""
+    },
+    {
+      "source": "CTV News London",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "ctv",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 80,
+      "average_words": 245,
+      "average_quality": 64,
+      "primary_method": "embedded-json:ctv",
+      "method_counts": {
+        "embedded-json:ctv": 8,
+        "ctv:summary-fallback": 2
+      },
+      "critical_issues": 0,
+      "warning_issues": 1,
+      "info_issues": 12,
+      "latest_published": "2026-12-03T02:31:58.990000+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-03T02:39:30.089370+00:00",
       "last_error": ""
     },
     {
@@ -363,33 +390,6 @@
       "found_this_run": 1,
       "tracked": 30,
       "last_scrape": "2026-12-02T13:08:05.952324+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "CTV News London",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "ctv",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 80,
-      "average_words": 245,
-      "average_quality": 64,
-      "primary_method": "embedded-json:ctv",
-      "method_counts": {
-        "embedded-json:ctv": 8,
-        "ctv:summary-fallback": 2
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 12,
-      "latest_published": "2026-12-03T02:31:58.990000+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-03T02:39:30.089370+00:00",
       "last_error": ""
     },
     {
@@ -795,6 +795,21 @@
       "word_count": 714,
       "quality_score": 76,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "image_gallery_leak",
+      "message": "Several images appear consecutively with no article text between them.",
+      "detail": "4 consecutive images",
+      "story_id": "d4d1fe5cb653ff19",
+      "source": "CTV News London",
+      "title": "Almost 1 in 4 Londoners rate their quality of life as poor/very poor, again",
+      "url": "https://www.ctvnews.ca/london/article/almost-1-in-4-londoners-rate-their-quality-of-life-as-poorvery-poor-again",
+      "published": "2026-12-03T02:31:58.990000+00:00",
+      "content_status": "full",
+      "word_count": 505,
+      "quality_score": 81,
+      "extraction_method": "embedded-json:ctv"
     },
     {
       "severity": "warning",
@@ -2311,21 +2326,28 @@
       "title": "Almost 1 in 4 Londoners rate their quality of life as poor/very poor, again",
       "url": "https://www.ctvnews.ca/london/article/almost-1-in-4-londoners-rate-their-quality-of-life-as-poorvery-poor-again",
       "published": "2026-12-03T02:31:58.990000+00:00",
-      "audit_status": "pass",
-      "audit_score": 100,
+      "audit_status": "review",
+      "audit_score": 88,
       "critical_count": 0,
-      "warning_count": 0,
+      "warning_count": 1,
       "info_count": 0,
       "content_status": "full",
       "word_count": 505,
       "paragraph_count": 10,
-      "inline_image_count": 0,
+      "inline_image_count": 4,
       "quality_score": 81,
       "quality_grade": "good",
       "extraction_method": "embedded-json:ctv",
       "extraction_profile": "ctv",
       "local_score": 35,
-      "issues": []
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "image_gallery_leak",
+          "message": "Several images appear consecutively with no article text between them.",
+          "detail": "4 consecutive images"
+        }
+      ]
     },
     {
       "id": "ae87b3451193a568",
