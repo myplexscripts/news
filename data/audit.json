@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-03T12:17:56.914529+00:00",
-  "generated_at_london": "2026-12-03T07:17:56.914529-05:00",
-  "news_generated_at": "2026-12-03T12:10:23.291297+00:00",
+  "generated_at": "2026-12-03T12:28:39.956747+00:00",
+  "generated_at_london": "2026-12-03T07:28:39.956747-05:00",
+  "news_generated_at": "2026-12-03T12:26:22.476538+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 758,
+    "archive_story_count": 762,
     "source_count": 28,
     "audited_story_count": 108,
     "pass_story_count": 98,
@@ -111,11 +111,12 @@
       "fail": 0,
       "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 1027,
-      "average_quality": 95,
+      "average_words": 1017,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:semantic-rich-v1": 8,
+        "dom:globe:article#content-gate": 2
       },
       "critical_issues": 0,
       "warning_issues": 4,
@@ -123,7 +124,7 @@
       "latest_published": "2026-12-03T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-03T12:08:11.505681+00:00",
+      "last_scrape": "2026-12-03T12:23:58.062952+00:00",
       "last_error": ""
     },
     {
@@ -203,7 +204,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -219,10 +220,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 0,
+      "found_this_run": 1,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7afdaf96bb30>, 'Connection to weather.gc"
+      "last_error": ""
     },
     {
       "source": "Google News London Discovery",
@@ -267,7 +268,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 4,
+      "found_this_run": 5,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -678,7 +679,7 @@
       "latest_published": "2026-12-03T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-03T12:08:12.167280+00:00",
+      "last_scrape": "2026-12-03T12:23:58.881450+00:00",
       "last_error": ""
     },
     {
@@ -1952,18 +1953,33 @@
     },
     {
       "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "6bb9c776c2c2913e",
+      "source": "The Globe and Mail",
+      "title": "For some Quebec sovereigntists, no amount of consent for joining Canada is ever enough",
+      "url": "https://www.theglobeandmail.com/opinion/article-for-some-quebec-sovereigntists-no-amount-of-consent-for-joining-canada",
+      "published": "2026-12-03T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 821,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "6ccb9e4c837a611a",
+      "story_id": "6bb9c776c2c2913e",
       "source": "The Globe and Mail",
-      "title": "Casino operator Bally’s denies involvement in Doug Ford’s Niagara Falls vision",
-      "url": "https://www.theglobeandmail.com/canada/article-ontario-premier-doug-ford-niagara-falls-vision-casino-operator-ballys",
-      "published": "2026-12-03T01:35:46.556000+00:00",
+      "title": "For some Quebec sovereigntists, no amount of consent for joining Canada is ever enough",
+      "url": "https://www.theglobeandmail.com/opinion/article-for-some-quebec-sovereigntists-no-amount-of-consent-for-joining-canada",
+      "published": "2026-12-03T11:00:00+00:00",
       "content_status": "full",
-      "word_count": 936,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 821,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -1994,6 +2010,21 @@
       "word_count": 952,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "ca276266aaf0248c",
+      "source": "The Globe and Mail",
+      "title": "One simple trick to unclog Montreal’s streets",
+      "url": "https://www.theglobeandmail.com/opinion/editorials/article-one-simple-trick-to-unclog-montreals-streets",
+      "published": "2026-12-03T11:45:00+00:00",
+      "content_status": "full",
+      "word_count": 794,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2067,36 +2098,6 @@
       "published": "2026-12-03T11:00:00+00:00",
       "content_status": "partial",
       "word_count": 946,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "e436db3f2955e95a",
-      "source": "The Globe and Mail",
-      "title": "St-Pierre Plamondon softens tone on Quebec independence in National Assembly speech",
-      "url": "https://www.theglobeandmail.com/canada/article-st-pierre-plamondon-softens-tone-quebec-independence-national-assembly",
-      "published": "2026-12-03T01:40:50.956000+00:00",
-      "content_status": "full",
-      "word_count": 780,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "e436db3f2955e95a",
-      "source": "The Globe and Mail",
-      "title": "St-Pierre Plamondon softens tone on Quebec independence in National Assembly speech",
-      "url": "https://www.theglobeandmail.com/canada/article-st-pierre-plamondon-softens-tone-quebec-independence-national-assembly",
-      "published": "2026-12-03T01:40:50.956000+00:00",
-      "content_status": "full",
-      "word_count": 780,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -4276,6 +4277,35 @@
       ]
     },
     {
+      "id": "ca276266aaf0248c",
+      "source": "The Globe and Mail",
+      "title": "One simple trick to unclog Montreal’s streets",
+      "url": "https://www.theglobeandmail.com/opinion/editorials/article-one-simple-trick-to-unclog-montreals-streets",
+      "published": "2026-12-03T11:45:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 794,
+      "paragraph_count": 23,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "e3af0c5ec646ac8e",
       "source": "The Globe and Mail",
       "title": "Saskatchewan pronoun law is the next big Charter case at Supreme Court after Bill 21",
@@ -4336,6 +4366,41 @@
           "code": "image_gallery_leak",
           "message": "Several images appear consecutively with no article text between them.",
           "detail": "3 consecutive images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "6bb9c776c2c2913e",
+      "source": "The Globe and Mail",
+      "title": "For some Quebec sovereigntists, no amount of consent for joining Canada is ever enough",
+      "url": "https://www.theglobeandmail.com/opinion/article-for-some-quebec-sovereigntists-no-amount-of-consent-for-joining-canada",
+      "published": "2026-12-03T11:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 821,
+      "paragraph_count": 18,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
         },
         {
           "severity": "info",
@@ -4452,70 +4517,6 @@
       "content_status": "full",
       "word_count": 952,
       "paragraph_count": 26,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "e436db3f2955e95a",
-      "source": "The Globe and Mail",
-      "title": "St-Pierre Plamondon softens tone on Quebec independence in National Assembly speech",
-      "url": "https://www.theglobeandmail.com/canada/article-st-pierre-plamondon-softens-tone-quebec-independence-national-assembly",
-      "published": "2026-12-03T01:40:50.956000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 780,
-      "paragraph_count": 22,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "6ccb9e4c837a611a",
-      "source": "The Globe and Mail",
-      "title": "Casino operator Bally’s denies involvement in Doug Ford’s Niagara Falls vision",
-      "url": "https://www.theglobeandmail.com/canada/article-ontario-premier-doug-ford-niagara-falls-vision-casino-operator-ballys",
-      "published": "2026-12-03T01:35:46.556000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 936,
-      "paragraph_count": 28,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
