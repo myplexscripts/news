@@ -1,26 +1,53 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-03T14:08:21.360654+00:00",
-  "generated_at_london": "2026-12-03T09:08:21.360654-05:00",
-  "news_generated_at": "2026-12-03T14:00:21.353282+00:00",
+  "generated_at": "2026-12-03T14:19:18.989016+00:00",
+  "generated_at_london": "2026-12-03T09:19:18.989016-05:00",
+  "news_generated_at": "2026-12-03T14:16:44.412926+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 767,
+    "archive_story_count": 765,
     "source_count": 28,
     "audited_story_count": 107,
-    "pass_story_count": 96,
-    "review_story_count": 7,
+    "pass_story_count": 95,
+    "review_story_count": 8,
     "fail_story_count": 4,
     "critical_issue_count": 4,
-    "warning_issue_count": 10,
-    "info_issue_count": 91,
+    "warning_issue_count": 12,
+    "info_issue_count": 90,
     "healthy_source_count": 12,
-    "review_source_count": 5,
-    "error_source_count": 0,
+    "review_source_count": 4,
+    "error_source_count": 1,
     "waiting_source_count": 11
   },
   "source_reports": [
+    {
+      "source": "Toronto Star",
+      "status": "error",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 5,
+      "review": 1,
+      "fail": 4,
+      "pass_rate": 50,
+      "usable_body_rate": 100,
+      "average_words": 421,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 4,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-03T11:00:00+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-03T14:14:23.904294+00:00",
+      "last_error": ""
+    },
     {
       "source": "104.7 Heart FM",
       "status": "review",
@@ -125,32 +152,6 @@
       "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-03T13:11:28.355324+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "review",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 6,
-      "review": 0,
-      "fail": 4,
-      "pass_rate": 60,
-      "usable_body_rate": 100,
-      "average_words": 473,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 4,
-      "warning_issues": 0,
-      "info_issues": 11,
-      "latest_published": "2026-12-03T09:00:13+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-03T10:02:37.147868+00:00",
       "last_error": ""
     },
     {
@@ -678,7 +679,7 @@
       "latest_published": "2026-12-03T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-03T13:58:19.410931+00:00",
+      "last_scrape": "2026-12-03T14:14:21.459734+00:00",
       "last_error": ""
     },
     {
@@ -944,6 +945,36 @@
       "word_count": 2425,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "20d9e1c3fad8c23d",
+      "source": "Toronto Star",
+      "title": "'Your conduct terrorized innocent people,' judge tells man involved in fatal Niagara Falls tourist area shootout",
+      "url": "https://www.thestar.com/news/ontario/clifton-hill-niagara-falls-2022-shootout-sentencing/article_afb3f9e3-a417-521a-9fb5-37ff807a6276.html",
+      "published": "2026-12-03T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 205,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "20d9e1c3fad8c23d",
+      "source": "Toronto Star",
+      "title": "'Your conduct terrorized innocent people,' judge tells man involved in fatal Niagara Falls tourist area shootout",
+      "url": "https://www.thestar.com/news/ontario/clifton-hill-niagara-falls-2022-shootout-sentencing/article_afb3f9e3-a417-521a-9fb5-37ff807a6276.html",
+      "published": "2026-12-03T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 205,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2090,6 +2121,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "20d9e1c3fad8c23d",
+      "source": "Toronto Star",
+      "title": "'Your conduct terrorized innocent people,' judge tells man involved in fatal Niagara Falls tourist area shootout",
+      "url": "https://www.thestar.com/news/ontario/clifton-hill-niagara-falls-2022-shootout-sentencing/article_afb3f9e3-a417-521a-9fb5-37ff807a6276.html",
+      "published": "2026-12-03T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 205,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "a2dd62277e4e0d95",
       "source": "Toronto Star",
       "title": "Amnesty says a poster urging Canada not to send refugees to ICE was rejected by the Ttc’s ad agency. The agency says it misspoke",
@@ -2172,36 +2218,6 @@
       "published": "2026-12-03T07:30:09+00:00",
       "content_status": "full",
       "word_count": 27,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "79429e053eba9cb2",
-      "source": "Toronto Star",
-      "title": "Province to designate first special economic zone on southwestern Ontario highway",
-      "url": "https://www.thestar.com/news/ontario/province-to-designate-first-special-economic-zone-on-southwestern-ontario-highway/article_a4fe4367-4a8b-54d1-a959-607182a31b99.html",
-      "published": "2026-12-02T19:54:19+00:00",
-      "content_status": "full",
-      "word_count": 721,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 5/100",
-      "story_id": "79429e053eba9cb2",
-      "source": "Toronto Star",
-      "title": "Province to designate first special economic zone on southwestern Ontario highway",
-      "url": "https://www.thestar.com/news/ontario/province-to-designate-first-special-economic-zone-on-southwestern-ontario-highway/article_a4fe4367-4a8b-54d1-a959-607182a31b99.html",
-      "published": "2026-12-02T19:54:19+00:00",
-      "content_status": "full",
-      "word_count": 721,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -4773,6 +4789,47 @@
       ]
     },
     {
+      "id": "20d9e1c3fad8c23d",
+      "source": "Toronto Star",
+      "title": "'Your conduct terrorized innocent people,' judge tells man involved in fatal Niagara Falls tourist area shootout",
+      "url": "https://www.thestar.com/news/ontario/clifton-hill-niagara-falls-2022-shootout-sentencing/article_afb3f9e3-a417-521a-9fb5-37ff807a6276.html",
+      "published": "2026-12-03T11:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 205,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "13b4fed005412eab",
       "source": "Toronto Star",
       "title": "Carney's climate plan coming in video address today is more of a framework: source",
@@ -5054,41 +5111,6 @@
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
           "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "79429e053eba9cb2",
-      "source": "Toronto Star",
-      "title": "Province to designate first special economic zone on southwestern Ontario highway",
-      "url": "https://www.thestar.com/news/ontario/province-to-designate-first-special-economic-zone-on-southwestern-ontario-highway/article_a4fe4367-4a8b-54d1-a959-607182a31b99.html",
-      "published": "2026-12-02T19:54:19+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 721,
-      "paragraph_count": 26,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 5,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 5/100"
         }
       ]
     },
