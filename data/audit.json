@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-03T09:55:56.474971+00:00",
-  "generated_at_london": "2026-12-03T04:55:56.474971-05:00",
-  "news_generated_at": "2026-12-03T09:49:02.192068+00:00",
+  "generated_at": "2026-12-03T10:07:36.826285+00:00",
+  "generated_at_london": "2026-12-03T05:07:36.826285-05:00",
+  "news_generated_at": "2026-12-03T10:05:01.106332+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 760,
+    "archive_story_count": 755,
     "source_count": 28,
     "audited_story_count": 108,
     "pass_story_count": 100,
-    "review_story_count": 4,
-    "fail_story_count": 4,
-    "critical_issue_count": 4,
-    "warning_issue_count": 6,
+    "review_story_count": 5,
+    "fail_story_count": 3,
+    "critical_issue_count": 3,
+    "warning_issue_count": 8,
     "info_issue_count": 95,
     "healthy_source_count": 13,
     "review_source_count": 4,
@@ -107,23 +107,24 @@
       "profile": "star",
       "sample_size": 10,
       "pass": 6,
-      "review": 0,
-      "fail": 4,
+      "review": 1,
+      "fail": 3,
       "pass_rate": 60,
       "usable_body_rate": 100,
-      "average_words": 391,
-      "average_quality": 96,
+      "average_words": 404,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "reader:semantic-rich-v1": 9,
+        "dom:star:article": 1
       },
-      "critical_issues": 4,
-      "warning_issues": 0,
+      "critical_issues": 3,
+      "warning_issues": 2,
       "info_issues": 11,
       "latest_published": "2026-12-03T09:00:13+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-03T09:15:17.866507+00:00",
+      "last_scrape": "2026-12-03T10:02:37.147868+00:00",
       "last_error": ""
     },
     {
@@ -507,19 +508,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 544,
-      "average_quality": 96,
+      "average_words": 526,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-03T03:09:47+00:00",
+      "latest_published": "2026-12-03T10:00:52+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-03T03:12:27.396760+00:00",
+      "last_scrape": "2026-12-03T10:02:33.070500+00:00",
       "last_error": ""
     },
     {
@@ -651,7 +653,7 @@
       "latest_published": "2026-12-02T23:33:34+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-03T09:46:35.860950+00:00",
+      "last_scrape": "2026-12-03T10:02:34.553531+00:00",
       "last_error": ""
     },
     {
@@ -734,21 +736,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "64 words",
-      "story_id": "5b484b9efb6966c9",
-      "source": "Toronto Star",
-      "title": "A Quebec-born 25-year-old woman is in custody after forceful arrest in Miami Beach",
-      "url": "https://www.thestar.com/news/canada/quebec/a-quebec-born-25-year-old-woman-is-in-custody-after-forceful-arrest-in-miami-beach/article_7c72b001-bf4c-52ce-82b7-3a173af82eff.html",
-      "published": "2026-12-02T19:41:13+00:00",
-      "content_status": "full",
-      "word_count": 64,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
     {
       "severity": "critical",
       "code": "status_mismatch",
@@ -883,6 +870,36 @@
       "word_count": 298,
       "quality_score": 85,
       "extraction_method": "merge:dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "a2dd62277e4e0d95",
+      "source": "Toronto Star",
+      "title": "Amnesty says a poster urging Canada not to send refugees to ICE was rejected by the Ttc’s ad agency. The agency says it misspoke",
+      "url": "https://www.thestar.com/news/gta/poster-urging-canada-not-to-send-refugees-to-ice-rejected-by-ttc-s-ad-agency-it-now-says-it-misspoke/article_681c583c-a29c-4be9-99d2-95a4531f0503.html",
+      "published": "2026-12-03T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 199,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "a2dd62277e4e0d95",
+      "source": "Toronto Star",
+      "title": "Amnesty says a poster urging Canada not to send refugees to ICE was rejected by the Ttc’s ad agency. The agency says it misspoke",
+      "url": "https://www.thestar.com/news/gta/poster-urging-canada-not-to-send-refugees-to-ice-rejected-by-ttc-s-ad-agency-it-now-says-it-misspoke/article_681c583c-a29c-4be9-99d2-95a4531f0503.html",
+      "published": "2026-12-03T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 199,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1534,6 +1551,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "363c63012e4b34cf",
+      "source": "Global News Canada",
+      "title": "Quebec language commissioner renews call for restrictions on English universities",
+      "url": "https://globalnews.ca/news/12176594/quebec-language-commissioner-english-universities",
+      "published": "2026-12-03T10:00:52+00:00",
+      "content_status": "full",
+      "word_count": 354,
+      "quality_score": 80,
+      "extraction_method": "dom:global:main:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "5d686f4422e68ddd",
       "source": "Global News Canada",
       "title": "Renewed calls for safety improvements in wake of serious crash near Vernon",
@@ -1556,21 +1588,6 @@
       "published": "2026-12-02T21:50:29+00:00",
       "content_status": "full",
       "word_count": 907,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "80c61828afb01d23",
-      "source": "Global News Canada",
-      "title": "‘Less change’ in Canada-U.S. relations under Trump than many think: envoy",
-      "url": "https://globalnews.ca/news/12175985/canada-us-relations-donald-trump-tariffs-mark-wiseman",
-      "published": "2026-12-02T21:21:09+00:00",
-      "content_status": "full",
-      "word_count": 535,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -2089,15 +2106,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "5b484b9efb6966c9",
+      "story_id": "a2dd62277e4e0d95",
       "source": "Toronto Star",
-      "title": "A Quebec-born 25-year-old woman is in custody after forceful arrest in Miami Beach",
-      "url": "https://www.thestar.com/news/canada/quebec/a-quebec-born-25-year-old-woman-is-in-custody-after-forceful-arrest-in-miami-beach/article_7c72b001-bf4c-52ce-82b7-3a173af82eff.html",
-      "published": "2026-12-02T19:41:13+00:00",
+      "title": "Amnesty says a poster urging Canada not to send refugees to ICE was rejected by the Ttc’s ad agency. The agency says it misspoke",
+      "url": "https://www.thestar.com/news/gta/poster-urging-canada-not-to-send-refugees-to-ice-rejected-by-ttc-s-ad-agency-it-now-says-it-misspoke/article_681c583c-a29c-4be9-99d2-95a4531f0503.html",
+      "published": "2026-12-03T05:00:00+00:00",
       "content_status": "full",
-      "word_count": 64,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 199,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3605,6 +3622,35 @@
       "issues": []
     },
     {
+      "id": "363c63012e4b34cf",
+      "source": "Global News Canada",
+      "title": "Quebec language commissioner renews call for restrictions on English universities",
+      "url": "https://globalnews.ca/news/12176594/quebec-language-commissioner-english-universities",
+      "published": "2026-12-03T10:00:52+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 354,
+      "paragraph_count": 13,
+      "inline_image_count": 1,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "d7d7d067014b7efb",
       "source": "Global News Canada",
       "title": "Calgary Transit seeks funding boost as service improvements questioned by council",
@@ -3851,35 +3897,6 @@
       "word_count": 486,
       "paragraph_count": 15,
       "inline_image_count": 3,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "80c61828afb01d23",
-      "source": "Global News Canada",
-      "title": "‘Less change’ in Canada-U.S. relations under Trump than many think: envoy",
-      "url": "https://globalnews.ca/news/12175985/canada-us-relations-donald-trump-tariffs-mark-wiseman",
-      "published": "2026-12-02T21:21:09+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 535,
-      "paragraph_count": 16,
-      "inline_image_count": 2,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4882,6 +4899,47 @@
       ]
     },
     {
+      "id": "a2dd62277e4e0d95",
+      "source": "Toronto Star",
+      "title": "Amnesty says a poster urging Canada not to send refugees to ICE was rejected by the Ttc’s ad agency. The agency says it misspoke",
+      "url": "https://www.thestar.com/news/gta/poster-urging-canada-not-to-send-refugees-to-ice-rejected-by-ttc-s-ad-agency-it-now-says-it-misspoke/article_681c583c-a29c-4be9-99d2-95a4531f0503.html",
+      "published": "2026-12-03T05:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 199,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "5ea7d391ac38e024",
       "source": "Toronto Star",
       "title": "B.C. asks High Court to delay hearing Dripa case until after spring session",
@@ -5076,41 +5134,6 @@
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
           "detail": "Local score 5/100"
-        }
-      ]
-    },
-    {
-      "id": "5b484b9efb6966c9",
-      "source": "Toronto Star",
-      "title": "A Quebec-born 25-year-old woman is in custody after forceful arrest in Miami Beach",
-      "url": "https://www.thestar.com/news/canada/quebec/a-quebec-born-25-year-old-woman-is-in-custody-after-forceful-arrest-in-miami-beach/article_7c72b001-bf4c-52ce-82b7-3a173af82eff.html",
-      "published": "2026-12-02T19:41:13+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 64,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "64 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
         }
       ]
     },
