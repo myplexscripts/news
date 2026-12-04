@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-04T03:17:34.623856+00:00",
-  "generated_at_london": "2026-12-03T22:17:34.623856-05:00",
-  "news_generated_at": "2026-12-04T03:10:43.777683+00:00",
+  "generated_at": "2026-12-04T03:29:41.881710+00:00",
+  "generated_at_london": "2026-12-03T22:29:41.881710-05:00",
+  "news_generated_at": "2026-12-04T03:27:29.112688+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 789,
+    "archive_story_count": 791,
     "source_count": 28,
     "audited_story_count": 109,
     "pass_story_count": 104,
-    "review_story_count": 4,
-    "fail_story_count": 1,
-    "critical_issue_count": 1,
-    "warning_issue_count": 6,
+    "review_story_count": 5,
+    "fail_story_count": 0,
+    "critical_issue_count": 0,
+    "warning_issue_count": 8,
     "info_issue_count": 99,
     "healthy_source_count": 13,
     "review_source_count": 4,
@@ -106,23 +106,24 @@
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
-      "review": 0,
-      "fail": 1,
+      "review": 1,
+      "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 352,
-      "average_quality": 96,
+      "average_words": 371,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
-      "critical_issues": 1,
-      "warning_issues": 0,
+      "critical_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-03T23:05:05+00:00",
-      "found_this_run": 10,
+      "latest_published": "2026-12-04T03:05:00+00:00",
+      "found_this_run": 9,
       "tracked": 30,
-      "last_scrape": "2026-12-03T23:27:25.430368+00:00",
+      "last_scrape": "2026-12-04T03:25:15.257680+00:00",
       "last_error": ""
     },
     {
@@ -171,7 +172,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10003 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "Environment Canada London Alerts",
@@ -506,19 +507,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 455,
+      "average_words": 555,
       "average_quality": 96,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:article:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-04T01:47:01+00:00",
+      "latest_published": "2026-12-04T03:24:35+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-04T01:49:57.089428+00:00",
+      "last_scrape": "2026-12-04T03:25:07.273517+00:00",
       "last_error": ""
     },
     {
@@ -649,7 +651,7 @@
       "latest_published": "2026-12-03T23:33:46+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-04T03:09:06.681939+00:00",
+      "last_scrape": "2026-12-04T03:25:12.048000+00:00",
       "last_error": ""
     },
     {
@@ -732,21 +734,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "31 words",
-      "story_id": "2db60b11b837a831",
-      "source": "Toronto Star",
-      "title": "Toronto police arrest suspect in shooting that killed two teens, injured another",
-      "url": "https://www.thestar.com/news/ontario/toronto-police-arrest-suspect-in-shooting-that-killed-two-teens-injured-another/article_e2728660-ea36-50c7-8c33-b1fccdb892a1.html",
-      "published": "2026-12-03T19:52:54+00:00",
-      "content_status": "full",
-      "word_count": 31,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
     {
       "severity": "warning",
       "code": "too_many_images",
@@ -836,6 +823,36 @@
       "word_count": 298,
       "quality_score": 85,
       "extraction_method": "merge:dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "820c419baff6d9c9",
+      "source": "Toronto Star",
+      "title": "DoorDash says customers’ contact details exposed in AI-assisted security breach",
+      "url": "https://www.thestar.com/news/canada/doordash-says-customers-contact-details-exposed-in-ai-assisted-security-breach/article_0def755b-51aa-401a-9065-73bbff0261d9.html",
+      "published": "2026-12-04T03:05:00+00:00",
+      "content_status": "full",
+      "word_count": 221,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "820c419baff6d9c9",
+      "source": "Toronto Star",
+      "title": "DoorDash says customers’ contact details exposed in AI-assisted security breach",
+      "url": "https://www.thestar.com/news/canada/doordash-says-customers-contact-details-exposed-in-ai-assisted-security-breach/article_0def755b-51aa-401a-9065-73bbff0261d9.html",
+      "published": "2026-12-04T03:05:00+00:00",
+      "content_status": "full",
+      "word_count": 221,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1442,21 +1459,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "3394ce6dd25bed09",
-      "source": "Global News Canada",
-      "title": "AI minister says Canada urgently needs global safety board",
-      "url": "https://globalnews.ca/news/12177718/canada-ai-cyberattacks",
-      "published": "2026-12-03T20:28:47+00:00",
-      "content_status": "full",
-      "word_count": 422,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "c067fa4007961eb1",
       "source": "Global News Canada",
       "title": "Bill C-39 will soon be law. Here’s what it means for strikes in Canada",
@@ -1526,6 +1528,21 @@
       "word_count": 637,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "585be1510ada5ff3",
+      "source": "Global News Canada",
+      "title": "New court documents reveal details behind alleged Montreal police hair ‘trophies’",
+      "url": "https://globalnews.ca/news/12178556/montreal-police-hair-trophies-court-documents",
+      "published": "2026-12-04T03:24:35+00:00",
+      "content_status": "full",
+      "word_count": 1420,
+      "quality_score": 94,
+      "extraction_method": "dom:global:article:strict"
     },
     {
       "severity": "info",
@@ -2207,6 +2224,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "820c419baff6d9c9",
+      "source": "Toronto Star",
+      "title": "DoorDash says customers’ contact details exposed in AI-assisted security breach",
+      "url": "https://www.thestar.com/news/canada/doordash-says-customers-contact-details-exposed-in-ai-assisted-security-breach/article_0def755b-51aa-401a-9065-73bbff0261d9.html",
+      "published": "2026-12-04T03:05:00+00:00",
+      "content_status": "full",
+      "word_count": 221,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "aac74dca36da3dda",
       "source": "Toronto Star",
       "title": "Most Canadian drivers say headlight glare is a serious problem — and it's worse than 10 years ago, survey finds",
@@ -2244,21 +2276,6 @@
       "published": "2026-12-03T20:00:00+00:00",
       "content_status": "full",
       "word_count": 396,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "2db60b11b837a831",
-      "source": "Toronto Star",
-      "title": "Toronto police arrest suspect in shooting that killed two teens, injured another",
-      "url": "https://www.thestar.com/news/ontario/toronto-police-arrest-suspect-in-shooting-that-killed-two-teens-injured-another/article_e2728660-ea36-50c7-8c33-b1fccdb892a1.html",
-      "published": "2026-12-03T19:52:54+00:00",
-      "content_status": "full",
-      "word_count": 31,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3639,6 +3656,35 @@
       ]
     },
     {
+      "id": "585be1510ada5ff3",
+      "source": "Global News Canada",
+      "title": "New court documents reveal details behind alleged Montreal police hair ‘trophies’",
+      "url": "https://globalnews.ca/news/12178556/montreal-police-hair-trophies-court-documents",
+      "published": "2026-12-04T03:24:35+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1420,
+      "paragraph_count": 41,
+      "inline_image_count": 2,
+      "quality_score": 94,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:global:article:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "059e023fd12bf860",
       "source": "Global News Canada",
       "title": "Penticton outdoor rink to become skating-only facility",
@@ -3885,35 +3931,6 @@
       "word_count": 188,
       "paragraph_count": 9,
       "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "3394ce6dd25bed09",
-      "source": "Global News Canada",
-      "title": "AI minister says Canada urgently needs global safety board",
-      "url": "https://globalnews.ca/news/12177718/canada-ai-cyberattacks",
-      "published": "2026-12-03T20:28:47+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 422,
-      "paragraph_count": 13,
-      "inline_image_count": 3,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4859,6 +4876,47 @@
       ]
     },
     {
+      "id": "820c419baff6d9c9",
+      "source": "Toronto Star",
+      "title": "DoorDash says customers’ contact details exposed in AI-assisted security breach",
+      "url": "https://www.thestar.com/news/canada/doordash-says-customers-contact-details-exposed-in-ai-assisted-security-breach/article_0def755b-51aa-401a-9065-73bbff0261d9.html",
+      "published": "2026-12-04T03:05:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 221,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "d951b9653714e4b5",
       "source": "Toronto Star",
       "title": "B.C. student loans 'across the system' impacted by suspension, Milobar says",
@@ -5111,41 +5169,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "2db60b11b837a831",
-      "source": "Toronto Star",
-      "title": "Toronto police arrest suspect in shooting that killed two teens, injured another",
-      "url": "https://www.thestar.com/news/ontario/toronto-police-arrest-suspect-in-shooting-that-killed-two-teens-injured-another/article_e2728660-ea36-50c7-8c33-b1fccdb892a1.html",
-      "published": "2026-12-03T19:52:54+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 31,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "31 words"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
