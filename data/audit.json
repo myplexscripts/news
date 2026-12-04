@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-04T19:24:02.213339+00:00",
-  "generated_at_london": "2026-12-04T14:24:02.213339-05:00",
-  "news_generated_at": "2026-12-04T19:17:31.180038+00:00",
+  "generated_at": "2026-12-04T19:34:54.777698+00:00",
+  "generated_at_london": "2026-12-04T14:34:54.777698-05:00",
+  "news_generated_at": "2026-12-04T19:32:54.260040+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 758,
+    "archive_story_count": 756,
     "source_count": 28,
     "audited_story_count": 104,
-    "pass_story_count": 99,
-    "review_story_count": 5,
+    "pass_story_count": 98,
+    "review_story_count": 6,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 7,
+    "warning_issue_count": 9,
     "info_issue_count": 94,
     "healthy_source_count": 11,
     "review_source_count": 6,
@@ -70,7 +70,7 @@
       "latest_published": "2026-12-04T19:05:11.083000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-04T19:13:31.079918+00:00",
+      "last_scrape": "2026-12-04T19:20:35.826070+00:00",
       "last_error": ""
     },
     {
@@ -154,28 +154,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 9,
+      "review": 1,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 289,
-      "average_quality": 96,
+      "average_words": 265,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 9,
-      "latest_published": "2026-12-04T18:36:45+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-04T19:17:35+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-04T19:00:10.784343+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-04T19:30:54.791267+00:00",
+      "last_error": ""
     },
     {
       "source": "CBC News Canada",
@@ -463,7 +464,7 @@
       "info_issues": 0,
       "latest_published": "2026-12-04T16:49:24+00:00",
       "found_this_run": 10,
-      "tracked": 19,
+      "tracked": 18,
       "last_scrape": "2026-12-04T17:09:31.624710+00:00",
       "last_error": ""
     },
@@ -488,7 +489,7 @@
       "warning_issues": 0,
       "info_issues": 14,
       "latest_published": "2026-12-04T18:49:32.430000+00:00",
-      "found_this_run": 4,
+      "found_this_run": 3,
       "tracked": 30,
       "last_scrape": "2026-12-04T19:06:26.026664+00:00",
       "last_error": ""
@@ -674,7 +675,7 @@
       "latest_published": "2026-12-04T15:30:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-04T19:15:32.198732+00:00",
+      "last_scrape": "2026-12-04T19:30:53.399523+00:00",
       "last_error": ""
     },
     {
@@ -835,6 +836,36 @@
       "word_count": 2502,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "73b0e23a3067f8bb",
+      "source": "Toronto Star",
+      "title": "Canadian detained by ICE days after rafting down river during L.A. storm",
+      "url": "https://www.thestar.com/news/canada/canadian-detained-by-ice-days-after-rafting-down-river-during-l-a-storm/article_5262de00-d1f0-5c2f-b350-df7c1a477dfe.html",
+      "published": "2026-12-04T19:17:35+00:00",
+      "content_status": "full",
+      "word_count": 220,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "73b0e23a3067f8bb",
+      "source": "Toronto Star",
+      "title": "Canadian detained by ICE days after rafting down river during L.A. storm",
+      "url": "https://www.thestar.com/news/canada/canadian-detained-by-ice-days-after-rafting-down-river-during-l-a-storm/article_5262de00-d1f0-5c2f-b350-df7c1a477dfe.html",
+      "published": "2026-12-04T19:17:35+00:00",
+      "content_status": "full",
+      "word_count": 220,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2056,15 +2087,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "820c419baff6d9c9",
+      "story_id": "73b0e23a3067f8bb",
       "source": "Toronto Star",
-      "title": "DoorDash says customers’ contact details exposed in AI-assisted security breach",
-      "url": "https://www.thestar.com/news/canada/doordash-says-customers-contact-details-exposed-in-ai-assisted-security-breach/article_0def755b-51aa-401a-9065-73bbff0261d9.html",
-      "published": "2026-12-04T03:05:00+00:00",
+      "title": "Canadian detained by ICE days after rafting down river during L.A. storm",
+      "url": "https://www.thestar.com/news/canada/canadian-detained-by-ice-days-after-rafting-down-river-during-l-a-storm/article_5262de00-d1f0-5c2f-b350-df7c1a477dfe.html",
+      "published": "2026-12-04T19:17:35+00:00",
       "content_status": "full",
-      "word_count": 458,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 220,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4653,6 +4684,47 @@
       ]
     },
     {
+      "id": "73b0e23a3067f8bb",
+      "source": "Toronto Star",
+      "title": "Canadian detained by ICE days after rafting down river during L.A. storm",
+      "url": "https://www.thestar.com/news/canada/canadian-detained-by-ice-days-after-rafting-down-river-during-l-a-storm/article_5262de00-d1f0-5c2f-b350-df7c1a477dfe.html",
+      "published": "2026-12-04T19:17:35+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 220,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "9c3eb9989e0a9e48",
       "source": "Toronto Star",
       "title": "Nova Scotia group cuts free mental health counselling amid funding uncertainty",
@@ -4891,35 +4963,6 @@
       "content_status": "full",
       "word_count": 638,
       "paragraph_count": 21,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "820c419baff6d9c9",
-      "source": "Toronto Star",
-      "title": "DoorDash says customers’ contact details exposed in AI-assisted security breach",
-      "url": "https://www.thestar.com/news/canada/doordash-says-customers-contact-details-exposed-in-ai-assisted-security-breach/article_0def755b-51aa-401a-9065-73bbff0261d9.html",
-      "published": "2026-12-04T03:05:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 458,
-      "paragraph_count": 24,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
