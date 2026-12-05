@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-05T21:35:14.840463+00:00",
-  "generated_at_london": "2026-12-05T16:35:14.840463-05:00",
-  "news_generated_at": "2026-12-05T21:28:15.114374+00:00",
+  "generated_at": "2026-12-05T21:45:50.189817+00:00",
+  "generated_at_london": "2026-12-05T16:45:50.189817-05:00",
+  "news_generated_at": "2026-12-05T21:43:46.842174+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 755,
+    "archive_story_count": 753,
     "source_count": 28,
     "audited_story_count": 103,
     "pass_story_count": 97,
-    "review_story_count": 5,
-    "fail_story_count": 1,
-    "critical_issue_count": 1,
-    "warning_issue_count": 7,
+    "review_story_count": 6,
+    "fail_story_count": 0,
+    "critical_issue_count": 0,
+    "warning_issue_count": 9,
     "info_issue_count": 96,
     "healthy_source_count": 11,
     "review_source_count": 6,
@@ -68,7 +68,7 @@
       "warning_issues": 1,
       "info_issues": 13,
       "latest_published": "2026-12-05T20:13:01.565000+00:00",
-      "found_this_run": 9,
+      "found_this_run": 8,
       "tracked": 30,
       "last_scrape": "2026-12-05T20:28:36.482696+00:00",
       "last_error": ""
@@ -122,7 +122,7 @@
       "latest_published": "2026-12-05T13:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-05T21:25:59.266112+00:00",
+      "last_scrape": "2026-12-05T21:41:54.281146+00:00",
       "last_error": ""
     },
     {
@@ -159,23 +159,24 @@
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
-      "review": 0,
-      "fail": 1,
+      "review": 1,
+      "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 680,
-      "average_quality": 96,
+      "average_words": 697,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
-      "critical_issues": 1,
-      "warning_issues": 0,
+      "critical_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-05T20:17:39+00:00",
+      "latest_published": "2026-12-05T21:24:50+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-05T20:39:24.136086+00:00",
+      "last_scrape": "2026-12-05T21:41:55.808650+00:00",
       "last_error": ""
     },
     {
@@ -735,21 +736,6 @@
   ],
   "issues": [
     {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "64 words",
-      "story_id": "3fad4f1fb013449a",
-      "source": "Toronto Star",
-      "title": "Amber Alert issued for two young girls last seen in Hamilton, police searching for woman",
-      "url": "https://www.thestar.com/news/ontario/amber-alert-issued-for-two-young-girls-last-seen-in-hamilton-police-searching-for-woman/article_1a76dd24-88db-48d6-96a1-7c308aa3911f.html",
-      "published": "2026-12-05T02:25:00+00:00",
-      "content_status": "full",
-      "word_count": 64,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
       "severity": "warning",
       "code": "too_many_images",
       "message": "Article contains an unusually large number of inline images.",
@@ -853,6 +839,36 @@
       "word_count": 4460,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "8d7ae66100e1bd66",
+      "source": "Toronto Star",
+      "title": "Montreal protesters urge Quebec government to reopen immigration program",
+      "url": "https://www.thestar.com/news/canada/quebec/montreal-protesters-urge-quebec-government-to-reopen-immigration-program/article_6155a746-425a-5835-9974-c671bd8f7659.html",
+      "published": "2026-12-05T21:24:50+00:00",
+      "content_status": "full",
+      "word_count": 231,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "8d7ae66100e1bd66",
+      "source": "Toronto Star",
+      "title": "Montreal protesters urge Quebec government to reopen immigration program",
+      "url": "https://www.thestar.com/news/canada/quebec/montreal-protesters-urge-quebec-government-to-reopen-immigration-program/article_6155a746-425a-5835-9974-c671bd8f7659.html",
+      "published": "2026-12-05T21:24:50+00:00",
+      "content_status": "full",
+      "word_count": 231,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2104,21 +2120,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "3fad4f1fb013449a",
-      "source": "Toronto Star",
-      "title": "Amber Alert issued for two young girls last seen in Hamilton, police searching for woman",
-      "url": "https://www.thestar.com/news/ontario/amber-alert-issued-for-two-young-girls-last-seen-in-hamilton-police-searching-for-woman/article_1a76dd24-88db-48d6-96a1-7c308aa3911f.html",
-      "published": "2026-12-05T02:25:00+00:00",
-      "content_status": "full",
-      "word_count": 64,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "09be317a802918ff",
       "source": "Toronto Star",
       "title": "Canadians’ natural gas bills are among the lowest in the world — but not for long",
@@ -2143,6 +2144,21 @@
       "word_count": 1618,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "8d7ae66100e1bd66",
+      "source": "Toronto Star",
+      "title": "Montreal protesters urge Quebec government to reopen immigration program",
+      "url": "https://www.thestar.com/news/canada/quebec/montreal-protesters-urge-quebec-government-to-reopen-immigration-program/article_6155a746-425a-5835-9974-c671bd8f7659.html",
+      "published": "2026-12-05T21:24:50+00:00",
+      "content_status": "full",
+      "word_count": 231,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4679,6 +4695,47 @@
       ]
     },
     {
+      "id": "8d7ae66100e1bd66",
+      "source": "Toronto Star",
+      "title": "Montreal protesters urge Quebec government to reopen immigration program",
+      "url": "https://www.thestar.com/news/canada/quebec/montreal-protesters-urge-quebec-government-to-reopen-immigration-program/article_6155a746-425a-5835-9974-c671bd8f7659.html",
+      "published": "2026-12-05T21:24:50+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 231,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "4c7effa28dd207ad",
       "source": "Toronto Star",
       "title": "U.S. judge orders release of Tumbler Ridge shooter's ChatGPT conversations",
@@ -4931,41 +4988,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "3fad4f1fb013449a",
-      "source": "Toronto Star",
-      "title": "Amber Alert issued for two young girls last seen in Hamilton, police searching for woman",
-      "url": "https://www.thestar.com/news/ontario/amber-alert-issued-for-two-young-girls-last-seen-in-hamilton-police-searching-for-woman/article_1a76dd24-88db-48d6-96a1-7c308aa3911f.html",
-      "published": "2026-12-05T02:25:00+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 64,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "64 words"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
