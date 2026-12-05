@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-05T12:29:44.196363+00:00",
-  "generated_at_london": "2026-12-05T07:29:44.196363-05:00",
-  "news_generated_at": "2026-12-05T12:22:43.853728+00:00",
+  "generated_at": "2026-12-05T12:41:25.092480+00:00",
+  "generated_at_london": "2026-12-05T07:41:25.092480-05:00",
+  "news_generated_at": "2026-12-05T12:38:46.519938+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 756,
     "source_count": 28,
     "audited_story_count": 103,
-    "pass_story_count": 97,
-    "review_story_count": 4,
+    "pass_story_count": 96,
+    "review_story_count": 5,
     "fail_story_count": 2,
     "critical_issue_count": 2,
-    "warning_issue_count": 6,
+    "warning_issue_count": 8,
     "info_issue_count": 92,
     "healthy_source_count": 12,
     "review_source_count": 5,
@@ -96,7 +96,7 @@
       "latest_published": "2026-12-05T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-05T12:20:54.612244+00:00",
+      "last_scrape": "2026-12-05T12:36:21.593819+00:00",
       "last_error": ""
     },
     {
@@ -129,28 +129,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
+      "pass": 7,
+      "review": 1,
       "fail": 2,
-      "pass_rate": 80,
+      "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 514,
-      "average_quality": 96,
+      "average_words": 512,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 2,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-05T11:00:09+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-05T12:00:00+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-05T11:19:13.985363+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-05T12:36:23.529562+00:00",
+      "last_error": ""
     },
     {
       "source": "CBC News Canada",
@@ -852,6 +853,36 @@
       "word_count": 4131,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "a5a10fc177dac9fe",
+      "source": "Toronto Star",
+      "title": "Months after the wildfires, victims in northern Ontario face a winter without power — or phone service",
+      "url": "https://www.thestar.com/news/ontario/months-after-the-wildfires-victims-in-northern-ontario-face-a-winter-without-power-or-phone-service/article_ab69b2e6-ad80-4bcf-bbbf-71b934cfb00d.html",
+      "published": "2026-12-05T12:00:00+00:00",
+      "content_status": "full",
+      "word_count": 184,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "a5a10fc177dac9fe",
+      "source": "Toronto Star",
+      "title": "Months after the wildfires, victims in northern Ontario face a winter without power — or phone service",
+      "url": "https://www.thestar.com/news/ontario/months-after-the-wildfires-victims-in-northern-ontario-face-a-winter-without-power-or-phone-service/article_ab69b2e6-ad80-4bcf-bbbf-71b934cfb00d.html",
+      "published": "2026-12-05T12:00:00+00:00",
+      "content_status": "full",
+      "word_count": 184,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2088,21 +2119,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "17ba99bbcf78bb76",
-      "source": "Toronto Star",
-      "title": "Five charged with murder in death of inmate at Millhaven Institution",
-      "url": "https://www.thestar.com/news/ontario/five-charged-with-murder-in-death-of-inmate-at-millhaven-institution/article_0f7b6b0f-c3bb-5e49-84ae-0ebdbe29fda8.html",
-      "published": "2026-12-04T22:07:05+00:00",
-      "content_status": "full",
-      "word_count": 199,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "16ad5a495cbe9b2e",
       "source": "Toronto Star",
       "title": "Government workers in Yukon vote against tentative collective agreement",
@@ -2112,6 +2128,21 @@
       "word_count": 222,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "a5a10fc177dac9fe",
+      "source": "Toronto Star",
+      "title": "Months after the wildfires, victims in northern Ontario face a winter without power — or phone service",
+      "url": "https://www.thestar.com/news/ontario/months-after-the-wildfires-victims-in-northern-ontario-face-a-winter-without-power-or-phone-service/article_ab69b2e6-ad80-4bcf-bbbf-71b934cfb00d.html",
+      "published": "2026-12-05T12:00:00+00:00",
+      "content_status": "full",
+      "word_count": 184,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4593,6 +4624,47 @@
       ]
     },
     {
+      "id": "a5a10fc177dac9fe",
+      "source": "Toronto Star",
+      "title": "Months after the wildfires, victims in northern Ontario face a winter without power — or phone service",
+      "url": "https://www.thestar.com/news/ontario/months-after-the-wildfires-victims-in-northern-ontario-face-a-winter-without-power-or-phone-service/article_ab69b2e6-ad80-4bcf-bbbf-71b934cfb00d.html",
+      "published": "2026-12-05T12:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 184,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "83a9ae07e0544cc4",
       "source": "Toronto Star",
       "title": "Activists demand aid transparency as Israel restricts critical shipments to Gaza",
@@ -4850,35 +4922,6 @@
       "content_status": "full",
       "word_count": 128,
       "paragraph_count": 9,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "17ba99bbcf78bb76",
-      "source": "Toronto Star",
-      "title": "Five charged with murder in death of inmate at Millhaven Institution",
-      "url": "https://www.thestar.com/news/ontario/five-charged-with-murder-in-death-of-inmate-at-millhaven-institution/article_0f7b6b0f-c3bb-5e49-84ae-0ebdbe29fda8.html",
-      "published": "2026-12-04T22:07:05+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 199,
-      "paragraph_count": 18,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
