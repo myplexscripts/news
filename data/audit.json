@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-05T13:12:38.126443+00:00",
-  "generated_at_london": "2026-12-05T08:12:38.126443-05:00",
+  "generated_at": "2026-12-05T13:16:54.133796+00:00",
+  "generated_at_london": "2026-12-05T08:16:54.133796-05:00",
   "news_generated_at": "2026-12-05T13:09:59.852754+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 758,
     "source_count": 28,
     "audited_story_count": 103,
-    "pass_story_count": 97,
-    "review_story_count": 4,
+    "pass_story_count": 96,
+    "review_story_count": 5,
     "fail_story_count": 2,
     "critical_issue_count": 2,
-    "warning_issue_count": 6,
-    "info_issue_count": 93,
-    "healthy_source_count": 12,
-    "review_source_count": 5,
+    "warning_issue_count": 7,
+    "info_issue_count": 92,
+    "healthy_source_count": 11,
+    "review_source_count": 6,
     "error_source_count": 0,
     "waiting_source_count": 11
   },
@@ -45,6 +45,32 @@
       "found_this_run": 18,
       "tracked": 0,
       "last_scrape": "",
+      "last_error": ""
+    },
+    {
+      "source": "CTV News Canada",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "ctv",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 597,
+      "average_quality": 80,
+      "primary_method": "embedded-json:ctv",
+      "method_counts": {
+        "embedded-json:ctv": 10
+      },
+      "critical_issues": 0,
+      "warning_issues": 1,
+      "info_issues": 13,
+      "latest_published": "2026-12-05T12:58:32.140000+00:00",
+      "found_this_run": 7,
+      "tracked": 30,
+      "last_scrape": "2026-12-05T13:07:29.595552+00:00",
       "last_error": ""
     },
     {
@@ -84,12 +110,11 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 1051,
-      "average_quality": 76,
+      "average_words": 1203,
+      "average_quality": 79,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "trafilatura:postmedia-last-resort": 1,
-        "reader:semantic-rich-v1": 9
+        "reader:semantic-rich-v1": 10
       },
       "critical_issues": 0,
       "warning_issues": 1,
@@ -444,32 +469,6 @@
       "last_error": ""
     },
     {
-      "source": "CTV News Canada",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "ctv",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 597,
-      "average_quality": 80,
-      "primary_method": "embedded-json:ctv",
-      "method_counts": {
-        "embedded-json:ctv": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 14,
-      "latest_published": "2026-12-05T12:58:32.140000+00:00",
-      "found_this_run": 7,
-      "tracked": 30,
-      "last_scrape": "2026-12-05T13:07:29.595552+00:00",
-      "last_error": ""
-    },
-    {
       "source": "CTV News London",
       "status": "healthy",
       "collector_status": "healthy",
@@ -537,8 +536,7 @@
       "average_quality": 92,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "dom:citynews:article": 1,
-        "reader:semantic-rich-v1": 8,
+        "reader:semantic-rich-v1": 9,
         "dom:semantic-rich-v1": 1
       },
       "critical_issues": 0,
@@ -797,6 +795,21 @@
     },
     {
       "severity": "warning",
+      "code": "image_gallery_leak",
+      "message": "Several images appear consecutively with no article text between them.",
+      "detail": "3 consecutive images",
+      "story_id": "016a4390102c6a2e",
+      "source": "CTV News Canada",
+      "title": "‘Where is this money?’: Activists ask how much Canadian aid is reaching Gaza",
+      "url": "https://www.ctvnews.ca/canada/article/where-is-this-money-activists-ask-how-much-canadian-aid-is-reaching-palestinians",
+      "published": "2026-12-05T12:58:32.140000+00:00",
+      "content_status": "full",
+      "word_count": 1118,
+      "quality_score": 86,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
       "code": "truncated_ending",
       "message": "Article body appears to end with an ellipsis.",
       "detail": "",
@@ -1052,21 +1065,6 @@
     },
     {
       "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "016a4390102c6a2e",
-      "source": "CTV News Canada",
-      "title": "‘Where is this money?’: Activists ask how much Canadian aid is reaching Gaza",
-      "url": "https://www.ctvnews.ca/canada/article/where-is-this-money-activists-ask-how-much-canadian-aid-is-reaching-palestinians",
-      "published": "2026-12-05T12:58:32.140000+00:00",
-      "content_status": "full",
-      "word_count": 1118,
-      "quality_score": 86,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
@@ -1303,7 +1301,7 @@
       "content_status": "full",
       "word_count": 1268,
       "quality_score": 86,
-      "extraction_method": "dom:citynews:article"
+      "extraction_method": "reader:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -1660,10 +1658,10 @@
       "title": "CBC faces questions over prize-winning submissions alleged to be likely AI-written",
       "url": "https://nationalpost.com/news/canada/cbc-faces-questions-over-prize-winning-submissions-alleged-to-be-likely-ai-written",
       "published": "2026-12-05T13:00:00+00:00",
-      "content_status": "partial",
-      "word_count": 46,
-      "quality_score": 48,
-      "extraction_method": "trafilatura:postmedia-last-resort"
+      "content_status": "full",
+      "word_count": 1570,
+      "quality_score": 79,
+      "extraction_method": "reader:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -3697,15 +3695,15 @@
       "title": "‘Where is this money?’: Activists ask how much Canadian aid is reaching Gaza",
       "url": "https://www.ctvnews.ca/canada/article/where-is-this-money-activists-ask-how-much-canadian-aid-is-reaching-palestinians",
       "published": "2026-12-05T12:58:32.140000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
+      "audit_status": "review",
+      "audit_score": 85,
       "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
+      "warning_count": 1,
+      "info_count": 1,
       "content_status": "full",
       "word_count": 1118,
       "paragraph_count": 39,
-      "inline_image_count": 0,
+      "inline_image_count": 3,
       "quality_score": 86,
       "quality_grade": "excellent",
       "extraction_method": "embedded-json:ctv",
@@ -3713,10 +3711,10 @@
       "local_score": 0,
       "issues": [
         {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
+          "severity": "warning",
+          "code": "image_gallery_leak",
+          "message": "Several images appear consecutively with no article text between them.",
+          "detail": "3 consecutive images"
         },
         {
           "severity": "info",
@@ -4330,13 +4328,13 @@
       "critical_count": 0,
       "warning_count": 0,
       "info_count": 1,
-      "content_status": "partial",
-      "word_count": 46,
-      "paragraph_count": 3,
+      "content_status": "full",
+      "word_count": 1570,
+      "paragraph_count": 49,
       "inline_image_count": 0,
-      "quality_score": 48,
-      "quality_grade": "partial",
-      "extraction_method": "trafilatura:postmedia-last-resort",
+      "quality_score": 79,
+      "quality_grade": "good",
+      "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
       "local_score": 0,
       "issues": [
@@ -4933,8 +4931,8 @@
       "paragraph_count": 38,
       "inline_image_count": 0,
       "quality_score": 86,
-      "quality_grade": "excellent",
-      "extraction_method": "dom:citynews:article",
+      "quality_grade": "good",
+      "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "citynews",
       "local_score": 5,
       "issues": [
