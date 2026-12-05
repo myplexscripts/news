@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-05T23:35:00.417653+00:00",
-  "generated_at_london": "2026-12-05T18:35:00.417653-05:00",
+  "generated_at": "2026-12-05T23:39:24.784144+00:00",
+  "generated_at_london": "2026-12-05T18:39:24.784144-05:00",
   "news_generated_at": "2026-12-05T23:32:49.997044+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 754,
     "source_count": 28,
     "audited_story_count": 103,
-    "pass_story_count": 98,
+    "pass_story_count": 97,
     "review_story_count": 5,
-    "fail_story_count": 0,
-    "critical_issue_count": 0,
+    "fail_story_count": 1,
+    "critical_issue_count": 1,
     "warning_issue_count": 7,
     "info_issue_count": 95,
-    "healthy_source_count": 12,
-    "review_source_count": 5,
+    "healthy_source_count": 11,
+    "review_source_count": 6,
     "error_source_count": 0,
     "waiting_source_count": 11
   },
@@ -150,6 +150,32 @@
       "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-05T21:10:31.203388+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 0,
+      "fail": 1,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 760,
+      "average_quality": 96,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "reader:semantic-rich-v1": 10
+      },
+      "critical_issues": 1,
+      "warning_issues": 0,
+      "info_issues": 10,
+      "latest_published": "2026-12-05T21:24:50+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-05T21:41:55.808650+00:00",
       "last_error": ""
     },
     {
@@ -453,12 +479,12 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 80,
-      "average_words": 249,
+      "average_words": 245,
       "average_quality": 66,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
-        "embedded-json:ctv": 9,
-        "ctv:summary-fallback": 1
+        "ctv:summary-fallback": 2,
+        "embedded-json:ctv": 8
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -681,32 +707,6 @@
       "last_error": ""
     },
     {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 764,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-05T21:24:50+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-05T21:41:55.808650+00:00",
-      "last_error": ""
-    },
-    {
       "source": "Western News",
       "status": "healthy",
       "collector_status": "healthy",
@@ -734,6 +734,21 @@
     }
   ],
   "issues": [
+    {
+      "severity": "critical",
+      "code": "status_mismatch",
+      "message": "Story is marked full but the extracted body is extremely short.",
+      "detail": "62 words",
+      "story_id": "8517e02925c9b0b5",
+      "source": "Toronto Star",
+      "title": "Toronto police say man shot by officers in city's northwest early Saturday",
+      "url": "https://www.thestar.com/news/ontario/toronto-police-say-man-shot-by-officers-in-city-s-northwest-early-saturday/article_98328dcc-da42-5296-9343-8c31b7c2c611.html",
+      "published": "2026-12-05T15:10:00+00:00",
+      "content_status": "full",
+      "word_count": 62,
+      "quality_score": 96,
+      "extraction_method": "reader:semantic-rich-v1"
+    },
     {
       "severity": "warning",
       "code": "too_many_images",
@@ -1195,9 +1210,9 @@
       "url": "https://www.ctvnews.ca/london/article/st-thomas-police-investigate-possible-military-ordnance-discovery",
       "published": "2026-12-05T23:23:03.109000+00:00",
       "content_status": "summary",
-      "word_count": 54,
-      "quality_score": 44,
-      "extraction_method": "embedded-json:ctv"
+      "word_count": 21,
+      "quality_score": 40,
+      "extraction_method": "ctv:summary-fallback"
     },
     {
       "severity": "info",
@@ -2170,7 +2185,7 @@
       "url": "https://www.thestar.com/news/ontario/toronto-police-say-man-shot-by-officers-in-city-s-northwest-early-saturday/article_98328dcc-da42-5296-9343-8c31b7c2c611.html",
       "published": "2026-12-05T15:10:00+00:00",
       "content_status": "full",
-      "word_count": 102,
+      "word_count": 62,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -2300,12 +2315,12 @@
       "warning_count": 0,
       "info_count": 1,
       "content_status": "summary",
-      "word_count": 54,
-      "paragraph_count": 4,
+      "word_count": 21,
+      "paragraph_count": 1,
       "inline_image_count": 0,
-      "quality_score": 44,
+      "quality_score": 40,
       "quality_grade": "poor",
-      "extraction_method": "embedded-json:ctv",
+      "extraction_method": "ctv:summary-fallback",
       "extraction_profile": "ctv",
       "local_score": 18,
       "issues": [
@@ -4735,14 +4750,14 @@
       "title": "Toronto police say man shot by officers in city's northwest early Saturday",
       "url": "https://www.thestar.com/news/ontario/toronto-police-say-man-shot-by-officers-in-city-s-northwest-early-saturday/article_98328dcc-da42-5296-9343-8c31b7c2c611.html",
       "published": "2026-12-05T15:10:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
+      "audit_status": "fail",
+      "audit_score": 62,
+      "critical_count": 1,
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 102,
-      "paragraph_count": 9,
+      "word_count": 62,
+      "paragraph_count": 2,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
@@ -4750,6 +4765,12 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "critical",
+          "code": "status_mismatch",
+          "message": "Story is marked full but the extracted body is extremely short.",
+          "detail": "62 words"
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
