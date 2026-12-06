@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-06T22:56:48.938715+00:00",
-  "generated_at_london": "2026-12-06T17:56:48.938715-05:00",
-  "news_generated_at": "2026-12-06T22:50:49.366562+00:00",
+  "generated_at": "2026-12-06T23:07:48.036553+00:00",
+  "generated_at_london": "2026-12-06T18:07:48.036553-05:00",
+  "news_generated_at": "2026-12-06T23:05:57.642066+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 746,
     "source_count": 28,
     "audited_story_count": 103,
-    "pass_story_count": 99,
-    "review_story_count": 4,
+    "pass_story_count": 98,
+    "review_story_count": 5,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 5,
+    "warning_issue_count": 7,
     "info_issue_count": 96,
-    "healthy_source_count": 13,
-    "review_source_count": 4,
+    "healthy_source_count": 12,
+    "review_source_count": 5,
     "error_source_count": 0,
     "waiting_source_count": 11
   },
@@ -122,7 +122,34 @@
       "latest_published": "2026-12-06T18:30:23+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-06T22:48:48.529111+00:00",
+      "last_scrape": "2026-12-06T23:04:16.639253+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 563,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 9,
+      "latest_published": "2026-12-06T22:53:34+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-06T23:04:17.777849+00:00",
       "last_error": ""
     },
     {
@@ -664,45 +691,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 686,
-      "average_quality": 96,
+      "average_words": 666,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 13,
-      "latest_published": "2026-12-06T21:45:33.294000+00:00",
+      "latest_published": "2026-12-06T22:54:29.552000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-06T22:02:31.679292+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 608,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 9,
-      "latest_published": "2026-12-06T19:25:44+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-06T19:43:40.373376+00:00",
+      "last_scrape": "2026-12-06T23:04:13.206634+00:00",
       "last_error": ""
     },
     {
@@ -807,6 +809,36 @@
       "word_count": 187,
       "quality_score": 58,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "c00eaca1d259a2af",
+      "source": "Toronto Star",
+      "title": "Conditional sentence for B.C. man in $100K Lululemon theft investigation",
+      "url": "https://www.thestar.com/news/canada/british-columbia/conditional-sentence-for-b-c-man-in-100k-lululemon-theft-investigation/article_a750ad44-15eb-5dda-ac9e-233c14fb5cee.html",
+      "published": "2026-12-06T22:53:34+00:00",
+      "content_status": "full",
+      "word_count": 223,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "c00eaca1d259a2af",
+      "source": "Toronto Star",
+      "title": "Conditional sentence for B.C. man in $100K Lululemon theft investigation",
+      "url": "https://www.thestar.com/news/canada/british-columbia/conditional-sentence-for-b-c-man-in-100k-lululemon-theft-investigation/article_a750ad44-15eb-5dda-ac9e-233c14fb5cee.html",
+      "published": "2026-12-06T22:53:34+00:00",
+      "content_status": "full",
+      "word_count": 223,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1998,15 +2030,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "fceeaa30b54e24f6",
+      "story_id": "d9651e1d63a3ba90",
       "source": "The Globe and Mail",
-      "title": "Santa Gerry’s goodbye: A Christmastime story",
-      "url": "https://www.theglobeandmail.com/life/article-santa-gerrys-goodbye-a-christmastime-story",
-      "published": "2026-12-05T11:30:00+00:00",
+      "title": "Six federal by-elections to test party leaders Monday",
+      "url": "https://www.theglobeandmail.com/politics/article-six-federal-by-elections-ontario-quebec-saskatchewan-monday",
+      "published": "2026-12-06T22:54:29.552000+00:00",
       "content_status": "full",
-      "word_count": 977,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 777,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2082,6 +2114,21 @@
       "word_count": 130,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "c00eaca1d259a2af",
+      "source": "Toronto Star",
+      "title": "Conditional sentence for B.C. man in $100K Lululemon theft investigation",
+      "url": "https://www.thestar.com/news/canada/british-columbia/conditional-sentence-for-b-c-man-in-100k-lululemon-theft-investigation/article_a750ad44-15eb-5dda-ac9e-233c14fb5cee.html",
+      "published": "2026-12-06T22:53:34+00:00",
+      "content_status": "full",
+      "word_count": 223,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2170,21 +2217,6 @@
       "published": "2026-12-06T17:01:04+00:00",
       "content_status": "full",
       "word_count": 197,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "4c7effa28dd207ad",
-      "source": "Toronto Star",
-      "title": "U.S. judge orders release of Tumbler Ridge shooter's ChatGPT conversations",
-      "url": "https://www.thestar.com/news/canada/u-s-judge-orders-release-of-tumbler-ridge-shooter-s-chatgpt-conversations/article_da8303e2-9b2d-5d11-9ca6-072e9b27e759.html",
-      "published": "2026-12-05T20:17:39+00:00",
-      "content_status": "full",
-      "word_count": 672,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -4023,6 +4055,35 @@
       ]
     },
     {
+      "id": "d9651e1d63a3ba90",
+      "source": "The Globe and Mail",
+      "title": "Six federal by-elections to test party leaders Monday",
+      "url": "https://www.theglobeandmail.com/politics/article-six-federal-by-elections-ontario-quebec-saskatchewan-monday",
+      "published": "2026-12-06T22:54:29.552000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 777,
+      "paragraph_count": 24,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "ab1a6cb0ee6fe000",
       "source": "The Globe and Mail",
       "title": "Alberta MLA who raised corruption concerns resigns as Progressive Tory leader",
@@ -4287,35 +4348,6 @@
       "word_count": 596,
       "paragraph_count": 20,
       "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "fceeaa30b54e24f6",
-      "source": "The Globe and Mail",
-      "title": "Santa Gerry’s goodbye: A Christmastime story",
-      "url": "https://www.theglobeandmail.com/life/article-santa-gerrys-goodbye-a-christmastime-story",
-      "published": "2026-12-05T11:30:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 977,
-      "paragraph_count": 28,
-      "inline_image_count": 3,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4627,6 +4659,47 @@
       ]
     },
     {
+      "id": "c00eaca1d259a2af",
+      "source": "Toronto Star",
+      "title": "Conditional sentence for B.C. man in $100K Lululemon theft investigation",
+      "url": "https://www.thestar.com/news/canada/british-columbia/conditional-sentence-for-b-c-man-in-100k-lululemon-theft-investigation/article_a750ad44-15eb-5dda-ac9e-233c14fb5cee.html",
+      "published": "2026-12-06T22:53:34+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 223,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "d67b0f90d0c0759b",
       "source": "Toronto Star",
       "title": "Federal minister approves army support for Nunavut power outage response",
@@ -4865,35 +4938,6 @@
       "content_status": "full",
       "word_count": 827,
       "paragraph_count": 28,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "4c7effa28dd207ad",
-      "source": "Toronto Star",
-      "title": "U.S. judge orders release of Tumbler Ridge shooter's ChatGPT conversations",
-      "url": "https://www.thestar.com/news/canada/u-s-judge-orders-release-of-tumbler-ridge-shooter-s-chatgpt-conversations/article_da8303e2-9b2d-5d11-9ca6-072e9b27e759.html",
-      "published": "2026-12-05T20:17:39+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 672,
-      "paragraph_count": 22,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
