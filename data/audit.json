@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-06T21:07:36.548923+00:00",
-  "generated_at_london": "2026-12-06T16:07:36.548923-05:00",
-  "news_generated_at": "2026-12-06T21:02:35.542095+00:00",
+  "generated_at": "2026-12-06T21:19:40.106868+00:00",
+  "generated_at_london": "2026-12-06T16:19:40.106868-05:00",
+  "news_generated_at": "2026-12-06T21:17:50.014518+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 747,
@@ -14,7 +14,7 @@
     "fail_story_count": 0,
     "critical_issue_count": 0,
     "warning_issue_count": 7,
-    "info_issue_count": 97,
+    "info_issue_count": 96,
     "healthy_source_count": 12,
     "review_source_count": 5,
     "error_source_count": 0,
@@ -122,7 +122,7 @@
       "latest_published": "2026-12-06T18:30:23+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-06T21:00:55.550919+00:00",
+      "last_scrape": "2026-12-06T21:16:07.238289+00:00",
       "last_error": ""
     },
     {
@@ -136,19 +136,20 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 1112,
+      "average_words": 1094,
       "average_quality": 96,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 2,
-      "info_issues": 13,
-      "latest_published": "2026-12-06T19:00:00+00:00",
+      "info_issues": 12,
+      "latest_published": "2026-12-06T20:56:14.874000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-06T19:59:09.802739+00:00",
+      "last_scrape": "2026-12-06T21:16:04.530633+00:00",
       "last_error": ""
     },
     {
@@ -1950,6 +1951,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "7ceb13be393687da",
+      "source": "The Globe and Mail",
+      "title": "Polytechnique marks 37th anniversary of massacre as concerns mount over rising misogyny",
+      "url": "https://www.theglobeandmail.com/canada/article-polytechnique-marks-37th-anniversary-of-massacre-as-concerns-mount",
+      "published": "2026-12-06T20:56:14.874000+00:00",
+      "content_status": "full",
+      "word_count": 714,
+      "quality_score": 90,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -2066,36 +2082,6 @@
       "content_status": "partial",
       "word_count": 1051,
       "quality_score": 97,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "67386c0b67bc5475",
-      "source": "The Globe and Mail",
-      "title": "We must build homes people actually want",
-      "url": "https://www.theglobeandmail.com/opinion/article-we-must-build-homes-people-actually-want",
-      "published": "2026-12-05T11:00:00+00:00",
-      "content_status": "full",
-      "word_count": 898,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "67386c0b67bc5475",
-      "source": "The Globe and Mail",
-      "title": "We must build homes people actually want",
-      "url": "https://www.theglobeandmail.com/opinion/article-we-must-build-homes-people-actually-want",
-      "published": "2026-12-05T11:00:00+00:00",
-      "content_status": "full",
-      "word_count": 898,
-      "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
@@ -4074,6 +4060,35 @@
       ]
     },
     {
+      "id": "7ceb13be393687da",
+      "source": "The Globe and Mail",
+      "title": "Polytechnique marks 37th anniversary of massacre as concerns mount over rising misogyny",
+      "url": "https://www.theglobeandmail.com/canada/article-polytechnique-marks-37th-anniversary-of-massacre-as-concerns-mount",
+      "published": "2026-12-06T20:56:14.874000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 714,
+      "paragraph_count": 29,
+      "inline_image_count": 2,
+      "quality_score": 90,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "7ea5327d455df75e",
       "source": "The Globe and Mail",
       "title": "Vancouver owners of $1.19-million condo had a strict rule about housing as a share of their net worth",
@@ -4349,41 +4364,6 @@
           "code": "image_gallery_leak",
           "message": "Several images appear consecutively with no article text between them.",
           "detail": "3 consecutive images"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "67386c0b67bc5475",
-      "source": "The Globe and Mail",
-      "title": "We must build homes people actually want",
-      "url": "https://www.theglobeandmail.com/opinion/article-we-must-build-homes-people-actually-want",
-      "published": "2026-12-05T11:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 898,
-      "paragraph_count": 23,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
         },
         {
           "severity": "info",
