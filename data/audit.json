@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-07T02:52:05.226844+00:00",
-  "generated_at_london": "2026-12-06T21:52:05.226844-05:00",
-  "news_generated_at": "2026-12-07T02:46:45.297789+00:00",
+  "generated_at": "2026-12-07T03:03:44.899703+00:00",
+  "generated_at_london": "2026-12-06T22:03:44.899703-05:00",
+  "news_generated_at": "2026-12-07T03:02:13.178630+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 743,
+    "archive_story_count": 744,
     "source_count": 28,
     "audited_story_count": 103,
     "pass_story_count": 98,
@@ -122,7 +122,7 @@
       "latest_published": "2026-12-06T18:30:23+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-07T02:45:09.975128+00:00",
+      "last_scrape": "2026-12-07T03:00:46.046479+00:00",
       "last_error": ""
     },
     {
@@ -226,7 +226,7 @@
     {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -245,7 +245,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb0lMMjB2TUdJeGRERW9"
     },
     {
       "source": "Government of Canada News",
@@ -506,11 +506,12 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 587,
-      "average_quality": 88,
+      "average_words": 562,
+      "average_quality": 85,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 9,
+        "reader:semantic-rich-v1": 8,
+        "dom:citynews:article": 1,
         "dom:semantic-rich-v1": 1
       },
       "critical_issues": 0,
@@ -519,7 +520,7 @@
       "latest_published": "2026-12-06T21:28:42+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-07T00:52:10.552387+00:00",
+      "last_scrape": "2026-12-07T03:00:51.096312+00:00",
       "last_error": ""
     },
     {
@@ -1323,15 +1324,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "d7420752e4196f13",
+      "story_id": "e3fe48d89c9684fc",
       "source": "CityNews Canada",
-      "title": "Man ordered to pay $75,000 after threatening B.C. woman with intimate images",
-      "url": "https://toronto.citynews.ca/2026/12/04/man-ordered-to-pay-75000-after-threatening-b-c-woman-with-intimate-images",
-      "published": "2026-12-04T16:56:04+00:00",
+      "title": "Ontario man missing for days in Latvia found dead in Riga canal: state police",
+      "url": "https://toronto.citynews.ca/2026/12/06/canadian-man-missing-for-days-in-latvia-found-dead-in-riga-canal-state-police",
+      "published": "2026-12-06T17:54:32+00:00",
       "content_status": "full",
-      "word_count": 432,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 184,
+      "quality_score": 69,
+      "extraction_method": "dom:citynews:article"
     },
     {
       "severity": "info",
@@ -4947,6 +4948,35 @@
       ]
     },
     {
+      "id": "e3fe48d89c9684fc",
+      "source": "CityNews Canada",
+      "title": "Ontario man missing for days in Latvia found dead in Riga canal: state police",
+      "url": "https://toronto.citynews.ca/2026/12/06/canadian-man-missing-for-days-in-latvia-found-dead-in-riga-canal-state-police",
+      "published": "2026-12-06T17:54:32+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 184,
+      "paragraph_count": 10,
+      "inline_image_count": 0,
+      "quality_score": 69,
+      "quality_grade": "good",
+      "extraction_method": "dom:citynews:article",
+      "extraction_profile": "citynews",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "23c79347fe4318ee",
       "source": "CityNews Canada",
       "title": "Police use of GTA VI trend highlights broader issue with forces’ social media: expert",
@@ -5144,35 +5174,6 @@
       "quality_score": 70,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "citynews",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "d7420752e4196f13",
-      "source": "CityNews Canada",
-      "title": "Man ordered to pay $75,000 after threatening B.C. woman with intimate images",
-      "url": "https://toronto.citynews.ca/2026/12/04/man-ordered-to-pay-75000-after-threatening-b-c-woman-with-intimate-images",
-      "published": "2026-12-04T16:56:04+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 432,
-      "paragraph_count": 17,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "citynews",
       "local_score": 0,
       "issues": [
