@@ -1,52 +1,26 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-07T11:52:59.521269+00:00",
-  "generated_at_london": "2026-12-07T06:52:59.521269-05:00",
-  "news_generated_at": "2026-12-07T11:47:01.858267+00:00",
+  "generated_at": "2026-12-07T12:04:20.632269+00:00",
+  "generated_at_london": "2026-12-07T07:04:20.632269-05:00",
+  "news_generated_at": "2026-12-07T12:02:43.341383+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 733,
+    "archive_story_count": 731,
     "source_count": 28,
-    "audited_story_count": 100,
+    "audited_story_count": 99,
     "pass_story_count": 93,
-    "review_story_count": 4,
+    "review_story_count": 3,
     "fail_story_count": 3,
     "critical_issue_count": 3,
-    "warning_issue_count": 5,
-    "info_issue_count": 93,
+    "warning_issue_count": 3,
+    "info_issue_count": 92,
     "healthy_source_count": 11,
-    "review_source_count": 5,
+    "review_source_count": 4,
     "error_source_count": 0,
-    "waiting_source_count": 12
+    "waiting_source_count": 13
   },
   "source_reports": [
-    {
-      "source": "104.7 Heart FM",
-      "status": "review",
-      "collector_status": "waiting",
-      "profile": "heartfm",
-      "sample_size": 1,
-      "pass": 0,
-      "review": 1,
-      "fail": 0,
-      "pass_rate": 0,
-      "usable_body_rate": 100,
-      "average_words": 714,
-      "average_quality": 76,
-      "primary_method": "dom:semantic-rich-v1",
-      "method_counts": {
-        "dom:semantic-rich-v1": 1
-      },
-      "critical_issues": 0,
-      "warning_issues": 2,
-      "info_issues": 1,
-      "latest_published": "2026-11-30T11:57:45+00:00",
-      "found_this_run": 18,
-      "tracked": 0,
-      "last_scrape": "",
-      "last_error": ""
-    },
     {
       "source": "CTV News Canada",
       "status": "review",
@@ -68,7 +42,7 @@
       "warning_issues": 1,
       "info_issues": 15,
       "latest_published": "2026-12-07T11:24:35.012000+00:00",
-      "found_this_run": 6,
+      "found_this_run": 5,
       "tracked": 30,
       "last_scrape": "2026-12-07T11:34:13.865223+00:00",
       "last_error": ""
@@ -110,25 +84,26 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 1058,
-      "average_quality": 78,
+      "average_words": 960,
+      "average_quality": 74,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "trafilatura:postmedia-last-resort": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 1,
       "info_issues": 10,
-      "latest_published": "2026-12-06T18:30:23+00:00",
+      "latest_published": "2026-12-07T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-07T11:45:28.951960+00:00",
+      "last_scrape": "2026-12-07T12:01:22.486777+00:00",
       "last_error": ""
     },
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 7,
@@ -146,9 +121,33 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-07T11:00:00+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-07T11:14:36.662320+00:00",
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+    },
+    {
+      "source": "104.7 Heart FM",
+      "status": "waiting",
+      "collector_status": "waiting",
+      "profile": "heartfm",
+      "sample_size": 0,
+      "pass": 0,
+      "review": 0,
+      "fail": 0,
+      "pass_rate": 0,
+      "usable_body_rate": 0,
+      "average_words": 0,
+      "average_quality": 0,
+      "primary_method": "unknown",
+      "method_counts": {},
+      "critical_issues": 0,
+      "warning_issues": 0,
+      "info_issues": 0,
+      "latest_published": "",
+      "found_this_run": 18,
+      "tracked": 0,
+      "last_scrape": "",
       "last_error": ""
     },
     {
@@ -776,36 +775,6 @@
     },
     {
       "severity": "warning",
-      "code": "too_many_images",
-      "message": "Article contains an unusually large number of inline images.",
-      "detail": "18 inline images",
-      "story_id": "5c38942b39742734",
-      "source": "104.7 Heart FM",
-      "title": "Navy Vets Recap - Nov 27th to Nov 29th",
-      "url": "https://www.heartfm.ca/news/local-news/navy-vets-recap-nov-27th-to-nov-29th",
-      "published": "2026-11-30T11:57:45+00:00",
-      "content_status": "full",
-      "word_count": 714,
-      "quality_score": 76,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "warning",
-      "code": "image_gallery_leak",
-      "message": "Several images appear consecutively with no article text between them.",
-      "detail": "18 consecutive images",
-      "story_id": "5c38942b39742734",
-      "source": "104.7 Heart FM",
-      "title": "Navy Vets Recap - Nov 27th to Nov 29th",
-      "url": "https://www.heartfm.ca/news/local-news/navy-vets-recap-nov-27th-to-nov-29th",
-      "published": "2026-11-30T11:57:45+00:00",
-      "content_status": "full",
-      "word_count": 714,
-      "quality_score": 76,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "warning",
       "code": "image_gallery_leak",
       "message": "Several images appear consecutively with no article text between them.",
       "detail": "3 consecutive images",
@@ -848,21 +817,6 @@
       "word_count": 187,
       "quality_score": 58,
       "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 10/100",
-      "story_id": "5c38942b39742734",
-      "source": "104.7 Heart FM",
-      "title": "Navy Vets Recap - Nov 27th to Nov 29th",
-      "url": "https://www.heartfm.ca/news/local-news/navy-vets-recap-nov-27th-to-nov-29th",
-      "published": "2026-11-30T11:57:45+00:00",
-      "content_status": "full",
-      "word_count": 714,
-      "quality_score": 76,
-      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -1678,21 +1632,6 @@
       "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "67622a14f14709fb",
-      "source": "National Post",
-      "title": "High-risk sexual offender back behind bars eight days after his statutory release",
-      "url": "https://nationalpost.com/news/canada/high-risk-sex-offender-back-in-jail-days-after-statutory-release",
-      "published": "2026-12-04T22:52:06+00:00",
-      "content_status": "full",
-      "word_count": 1029,
-      "quality_score": 81,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
       "detail": "Local score 5/100",
       "story_id": "c11c861d0a1ce5df",
       "source": "National Post",
@@ -1718,6 +1657,21 @@
       "word_count": 1001,
       "quality_score": 81,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "eef57ee0cc68093a",
+      "source": "National Post",
+      "title": "Jewish health professionals forced to ‘watch what they say at work,’ lawyer says",
+      "url": "https://nationalpost.com/news/canada/jewish-health-professionals-careful-what-they-say-at-work",
+      "published": "2026-12-07T12:00:00+00:00",
+      "content_status": "partial",
+      "word_count": 46,
+      "quality_score": 48,
+      "extraction_method": "trafilatura:postmedia-last-resort"
     },
     {
       "severity": "info",
@@ -2873,47 +2827,6 @@
           "code": "missing_hero_image",
           "message": "Story has no hero image.",
           "detail": ""
-        }
-      ]
-    },
-    {
-      "id": "5c38942b39742734",
-      "source": "104.7 Heart FM",
-      "title": "Navy Vets Recap - Nov 27th to Nov 29th",
-      "url": "https://www.heartfm.ca/news/local-news/navy-vets-recap-nov-27th-to-nov-29th",
-      "published": "2026-11-30T11:57:45+00:00",
-      "audit_status": "review",
-      "audit_score": 73,
-      "critical_count": 0,
-      "warning_count": 2,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 714,
-      "paragraph_count": 8,
-      "inline_image_count": 18,
-      "quality_score": 76,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "heartfm",
-      "local_score": 10,
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "too_many_images",
-          "message": "Article contains an unusually large number of inline images.",
-          "detail": "18 inline images"
-        },
-        {
-          "severity": "warning",
-          "code": "image_gallery_leak",
-          "message": "Several images appear consecutively with no article text between them.",
-          "detail": "18 consecutive images"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 10/100"
         }
       ]
     },
@@ -4235,6 +4148,35 @@
       ]
     },
     {
+      "id": "eef57ee0cc68093a",
+      "source": "National Post",
+      "title": "Jewish health professionals forced to ‘watch what they say at work,’ lawyer says",
+      "url": "https://nationalpost.com/news/canada/jewish-health-professionals-careful-what-they-say-at-work",
+      "published": "2026-12-07T12:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "partial",
+      "word_count": 46,
+      "paragraph_count": 3,
+      "inline_image_count": 0,
+      "quality_score": 48,
+      "quality_grade": "partial",
+      "extraction_method": "trafilatura:postmedia-last-resort",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "4ab7da148b14850b",
       "source": "National Post",
       "title": "Canadian municipalities pressured to keep Christianity out of city hall",
@@ -4488,35 +4430,6 @@
       "paragraph_count": 33,
       "inline_image_count": 0,
       "quality_score": 83,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "67622a14f14709fb",
-      "source": "National Post",
-      "title": "High-risk sexual offender back behind bars eight days after his statutory release",
-      "url": "https://nationalpost.com/news/canada/high-risk-sex-offender-back-in-jail-days-after-statutory-release",
-      "published": "2026-12-04T22:52:06+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1029,
-      "paragraph_count": 34,
-      "inline_image_count": 0,
-      "quality_score": 81,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
