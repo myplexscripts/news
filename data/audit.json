@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-08T14:02:43.982592+00:00",
-  "generated_at_london": "2026-12-08T09:02:43.982592-05:00",
-  "news_generated_at": "2026-12-08T13:56:52.549772+00:00",
+  "generated_at": "2026-12-08T14:13:51.116120+00:00",
+  "generated_at_london": "2026-12-08T09:13:51.116120-05:00",
+  "news_generated_at": "2026-12-08T14:12:25.411029+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 734,
+    "archive_story_count": 736,
     "source_count": 28,
     "audited_story_count": 101,
     "pass_story_count": 86,
-    "review_story_count": 10,
-    "fail_story_count": 5,
-    "critical_issue_count": 5,
-    "warning_issue_count": 11,
+    "review_story_count": 11,
+    "fail_story_count": 4,
+    "critical_issue_count": 4,
+    "warning_issue_count": 13,
     "info_issue_count": 89,
     "healthy_source_count": 11,
     "review_source_count": 4,
@@ -24,28 +24,29 @@
     {
       "source": "Toronto Star",
       "status": "error",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
       "pass": 5,
-      "review": 0,
-      "fail": 5,
+      "review": 1,
+      "fail": 4,
       "pass_rate": 50,
       "usable_body_rate": 100,
-      "average_words": 321,
-      "average_quality": 96,
+      "average_words": 335,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
-      "critical_issues": 5,
-      "warning_issues": 0,
+      "critical_issues": 4,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-08T11:30:00+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-08T13:50:36+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-08T12:05:40.451865+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-08T14:11:07.611630+00:00",
+      "last_error": ""
     },
     {
       "source": "104.7 Heart FM",
@@ -149,7 +150,7 @@
       "latest_published": "2026-12-08T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-08T13:55:09.398745+00:00",
+      "last_scrape": "2026-12-08T14:11:06.404887+00:00",
       "last_error": ""
     },
     {
@@ -291,7 +292,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 7,
+      "found_this_run": 8,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -559,20 +560,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 642,
-      "average_quality": 93,
+      "average_words": 641,
+      "average_quality": 89,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:global:main:strict": 2,
-        "dom:semantic-rich-v1": 8
+        "dom:global:main:strict": 3,
+        "dom:semantic-rich-v1": 7
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-08T13:18:32+00:00",
+      "latest_published": "2026-12-08T13:56:40+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-08T13:24:13.257963+00:00",
+      "last_scrape": "2026-12-08T14:10:59.346069+00:00",
       "last_error": ""
     },
     {
@@ -735,21 +736,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "63 words",
-      "story_id": "ab26f82d6874d12f",
-      "source": "Toronto Star",
-      "title": "CP NewsAlert: Conservatives hold onto Saskatchewan riding of Yorkton-Melville",
-      "url": "https://www.thestar.com/news/canada/saskatchewan/cp-newsalert-conservatives-hold-onto-saskatchewan-riding-of-yorkton-melville/article_e5b8ddba-ce1a-5c89-9a23-c10637dc8224.html",
-      "published": "2026-12-08T03:20:05+00:00",
-      "content_status": "full",
-      "word_count": 63,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
     {
       "severity": "critical",
       "code": "status_mismatch",
@@ -974,6 +960,36 @@
       "word_count": 815,
       "quality_score": 91,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "6feb72a2222f4df5",
+      "source": "Toronto Star",
+      "title": "OPP investigate fatal wrong-way crash on Highway 401 west of Toronto",
+      "url": "https://www.thestar.com/news/ontario/opp-investigate-fatal-wrong-way-crash-on-highway-401-west-of-toronto/article_9712d021-d62b-56fa-a868-75bbc93016b4.html",
+      "published": "2026-12-08T13:50:36+00:00",
+      "content_status": "full",
+      "word_count": 203,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "6feb72a2222f4df5",
+      "source": "Toronto Star",
+      "title": "OPP investigate fatal wrong-way crash on Highway 401 west of Toronto",
+      "url": "https://www.thestar.com/news/ontario/opp-investigate-fatal-wrong-way-crash-on-highway-401-west-of-toronto/article_9712d021-d62b-56fa-a868-75bbc93016b4.html",
+      "published": "2026-12-08T13:50:36+00:00",
+      "content_status": "full",
+      "word_count": 203,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1565,6 +1581,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "56b507006ead1e84",
+      "source": "Global News Canada",
+      "title": "One person dead after wrong-way crash with transport truck on Highway 401",
+      "url": "https://globalnews.ca/news/12183548/highway-401-wrong-way-crash-renforth",
+      "published": "2026-12-08T13:56:40+00:00",
+      "content_status": "full",
+      "word_count": 134,
+      "quality_score": 61,
+      "extraction_method": "dom:global:main:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "a63be0c6930e658d",
       "source": "Global News Canada",
       "title": "Proposed tax increase sits at 14.93% as Calgary city council continues marathon debate",
@@ -1632,21 +1663,6 @@
       "published": "2026-12-08T00:54:05+00:00",
       "content_status": "full",
       "word_count": 564,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "7c9286c2c308cd5a",
-      "source": "Global News Canada",
-      "title": "Transit police shut down SkyTrain, SeaBus and West Coast Express due to ‘incident’",
-      "url": "https://globalnews.ca/news/12182850/skytrain-seabus-incident-multiple-stations-evacuation",
-      "published": "2026-12-07T23:02:17+00:00",
-      "content_status": "full",
-      "word_count": 143,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -2105,21 +2121,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "ab26f82d6874d12f",
-      "source": "Toronto Star",
-      "title": "CP NewsAlert: Conservatives hold onto Saskatchewan riding of Yorkton-Melville",
-      "url": "https://www.thestar.com/news/canada/saskatchewan/cp-newsalert-conservatives-hold-onto-saskatchewan-riding-of-yorkton-melville/article_e5b8ddba-ce1a-5c89-9a23-c10637dc8224.html",
-      "published": "2026-12-08T03:20:05+00:00",
-      "content_status": "full",
-      "word_count": 63,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "cb7673fe58373e75",
       "source": "Toronto Star",
       "title": "CP NewsAlert: Liberals defeat Bloc in Saint-Hyacinthe—Bagot—Acton byelection",
@@ -2219,6 +2220,21 @@
       "word_count": 130,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "6feb72a2222f4df5",
+      "source": "Toronto Star",
+      "title": "OPP investigate fatal wrong-way crash on Highway 401 west of Toronto",
+      "url": "https://www.thestar.com/news/ontario/opp-investigate-fatal-wrong-way-crash-on-highway-401-west-of-toronto/article_9712d021-d62b-56fa-a868-75bbc93016b4.html",
+      "published": "2026-12-08T13:50:36+00:00",
+      "content_status": "full",
+      "word_count": 203,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3392,6 +3408,35 @@
       ]
     },
     {
+      "id": "56b507006ead1e84",
+      "source": "Global News Canada",
+      "title": "One person dead after wrong-way crash with transport truck on Highway 401",
+      "url": "https://globalnews.ca/news/12183548/highway-401-wrong-way-crash-renforth",
+      "published": "2026-12-08T13:56:40+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 134,
+      "paragraph_count": 7,
+      "inline_image_count": 1,
+      "quality_score": 61,
+      "quality_grade": "partial",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "4844b23b903002eb",
       "source": "Global News Canada",
       "title": "RCMP watchdog to release report on controversial community-industry response group",
@@ -3638,35 +3683,6 @@
       "word_count": 896,
       "paragraph_count": 29,
       "inline_image_count": 5,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "7c9286c2c308cd5a",
-      "source": "Global News Canada",
-      "title": "Transit police shut down SkyTrain, SeaBus and West Coast Express due to ‘incident’",
-      "url": "https://globalnews.ca/news/12182850/skytrain-seabus-incident-multiple-stations-evacuation",
-      "published": "2026-12-07T23:02:17+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 143,
-      "paragraph_count": 7,
-      "inline_image_count": 1,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4636,6 +4652,47 @@
       ]
     },
     {
+      "id": "6feb72a2222f4df5",
+      "source": "Toronto Star",
+      "title": "OPP investigate fatal wrong-way crash on Highway 401 west of Toronto",
+      "url": "https://www.thestar.com/news/ontario/opp-investigate-fatal-wrong-way-crash-on-highway-401-west-of-toronto/article_9712d021-d62b-56fa-a868-75bbc93016b4.html",
+      "published": "2026-12-08T13:50:36+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 203,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "757f07cda962af39",
       "source": "Toronto Star",
       "title": "The American stiff-arm strategy behind the snubs of Canada's military",
@@ -4911,41 +4968,6 @@
           "code": "status_mismatch",
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "65 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "ab26f82d6874d12f",
-      "source": "Toronto Star",
-      "title": "CP NewsAlert: Conservatives hold onto Saskatchewan riding of Yorkton-Melville",
-      "url": "https://www.thestar.com/news/canada/saskatchewan/cp-newsalert-conservatives-hold-onto-saskatchewan-riding-of-yorkton-melville/article_e5b8ddba-ce1a-5c89-9a23-c10637dc8224.html",
-      "published": "2026-12-08T03:20:05+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 63,
-      "paragraph_count": 4,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "63 words"
         },
         {
           "severity": "info",
