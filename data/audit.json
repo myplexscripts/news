@@ -1,18 +1,18 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-08T04:10:02.595829+00:00",
-  "generated_at_london": "2026-12-07T23:10:02.595829-05:00",
-  "news_generated_at": "2026-12-08T04:04:45.639204+00:00",
+  "generated_at": "2026-12-08T04:21:32.483928+00:00",
+  "generated_at_london": "2026-12-07T23:21:32.483928-05:00",
+  "news_generated_at": "2026-12-08T04:19:53.996447+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 747,
+    "archive_story_count": 748,
     "source_count": 28,
     "audited_story_count": 103,
-    "pass_story_count": 99,
+    "pass_story_count": 98,
     "review_story_count": 3,
-    "fail_story_count": 1,
-    "critical_issue_count": 1,
+    "fail_story_count": 2,
+    "critical_issue_count": 2,
     "warning_issue_count": 4,
     "info_issue_count": 97,
     "healthy_source_count": 12,
@@ -53,25 +53,25 @@
       "collector_status": "healthy",
       "profile": "ctv",
       "sample_size": 10,
-      "pass": 9,
+      "pass": 8,
       "review": 1,
-      "fail": 0,
-      "pass_rate": 90,
+      "fail": 1,
+      "pass_rate": 80,
       "usable_body_rate": 60,
-      "average_words": 285,
-      "average_quality": 59,
+      "average_words": 274,
+      "average_quality": 58,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
-        "ctv:summary-fallback": 4,
-        "embedded-json:ctv": 6
+        "embedded-json:ctv": 6,
+        "ctv:summary-fallback": 4
       },
-      "critical_issues": 0,
+      "critical_issues": 1,
       "warning_issues": 1,
       "info_issues": 14,
-      "latest_published": "2026-12-08T03:42:39.438000+00:00",
+      "latest_published": "2026-12-08T04:06:07.921000+00:00",
       "found_this_run": 3,
       "tracked": 30,
-      "last_scrape": "2026-12-08T03:47:11.037104+00:00",
+      "last_scrape": "2026-12-08T04:18:23.150685+00:00",
       "last_error": ""
     },
     {
@@ -103,7 +103,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -121,10 +121,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-08T03:50:20+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-08T04:03:06.521794+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -177,7 +177,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -193,10 +193,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 0,
+      "found_this_run": 1,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x73ad051299d0>, 'Connection to weather.gc"
+      "last_error": ""
     },
     {
       "source": "Google News London Discovery",
@@ -241,7 +241,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 5,
+      "found_this_run": 6,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -650,7 +650,7 @@
       "latest_published": "2026-12-07T22:24:01+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-08T04:03:04.613144+00:00",
+      "last_scrape": "2026-12-08T04:18:29.723359+00:00",
       "last_error": ""
     },
     {
@@ -735,6 +735,21 @@
     }
   ],
   "issues": [
+    {
+      "severity": "critical",
+      "code": "status_mismatch",
+      "message": "Story is marked full but the extracted body is extremely short.",
+      "detail": "69 words",
+      "story_id": "4166d8e60e35b8c7",
+      "source": "CTV News Canada",
+      "title": "Liberals flip longtime Conservative Ontario riding, CTV News projects. Live updates here.",
+      "url": "https://www.ctvnews.ca/canada/article/liberals-flip-longtime-conservative-ontario-riding-ctv-news-projects-live-updates-here",
+      "published": "2026-12-08T04:06:07.921000+00:00",
+      "content_status": "full",
+      "word_count": 69,
+      "quality_score": 55,
+      "extraction_method": "embedded-json:ctv"
+    },
     {
       "severity": "critical",
       "code": "status_mismatch",
@@ -935,14 +950,14 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "b3f803e076905987",
+      "story_id": "4166d8e60e35b8c7",
       "source": "CTV News Canada",
-      "title": "Man with ties to Western missing for days in Latvia found dead in Riga canal: state police",
-      "url": "https://www.ctvnews.ca/canada/article/man-with-ties-to-western-missing-for-days-in-latvia-found-dead-in-riga-canal-state-police",
-      "published": "2026-12-07T13:15:47.726000+00:00",
+      "title": "Liberals flip longtime Conservative Ontario riding, CTV News projects. Live updates here.",
+      "url": "https://www.ctvnews.ca/canada/article/liberals-flip-longtime-conservative-ontario-riding-ctv-news-projects-live-updates-here",
+      "published": "2026-12-08T04:06:07.921000+00:00",
       "content_status": "full",
-      "word_count": 187,
-      "quality_score": 68,
+      "word_count": 69,
+      "quality_score": 55,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -3721,6 +3736,41 @@
       ]
     },
     {
+      "id": "4166d8e60e35b8c7",
+      "source": "CTV News Canada",
+      "title": "Liberals flip longtime Conservative Ontario riding, CTV News projects. Live updates here.",
+      "url": "https://www.ctvnews.ca/canada/article/liberals-flip-longtime-conservative-ontario-riding-ctv-news-projects-live-updates-here",
+      "published": "2026-12-08T04:06:07.921000+00:00",
+      "audit_status": "fail",
+      "audit_score": 62,
+      "critical_count": 1,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 69,
+      "paragraph_count": 4,
+      "inline_image_count": 0,
+      "quality_score": 55,
+      "quality_grade": "partial",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "status_mismatch",
+          "message": "Story is marked full but the extracted body is extremely short.",
+          "detail": "69 words"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "380b1e6e54034fd2",
       "source": "CTV News Canada",
       "title": "Conservatives, Liberals projected to win one seat each, four still up for grabs. Live updates here.",
@@ -4003,35 +4053,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "b3f803e076905987",
-      "source": "CTV News Canada",
-      "title": "Man with ties to Western missing for days in Latvia found dead in Riga canal: state police",
-      "url": "https://www.ctvnews.ca/canada/article/man-with-ties-to-western-missing-for-days-in-latvia-found-dead-in-riga-canal-state-police",
-      "published": "2026-12-07T13:15:47.726000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 187,
-      "paragraph_count": 9,
-      "inline_image_count": 2,
-      "quality_score": 68,
-      "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
