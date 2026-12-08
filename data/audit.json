@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-08T02:35:58.964420+00:00",
-  "generated_at_london": "2026-12-07T21:35:58.964420-05:00",
-  "news_generated_at": "2026-12-08T02:30:58.064862+00:00",
+  "generated_at": "2026-12-08T02:48:06.139196+00:00",
+  "generated_at_london": "2026-12-07T21:48:06.139196-05:00",
+  "news_generated_at": "2026-12-08T02:46:36.726729+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 746,
+    "archive_story_count": 748,
     "source_count": 28,
     "audited_story_count": 103,
-    "pass_story_count": 100,
+    "pass_story_count": 99,
     "review_story_count": 3,
-    "fail_story_count": 0,
-    "critical_issue_count": 0,
+    "fail_story_count": 1,
+    "critical_issue_count": 1,
     "warning_issue_count": 4,
-    "info_issue_count": 99,
+    "info_issue_count": 98,
     "healthy_source_count": 13,
     "review_source_count": 3,
     "error_source_count": 0,
@@ -53,25 +53,25 @@
       "collector_status": "healthy",
       "profile": "ctv",
       "sample_size": 10,
-      "pass": 9,
+      "pass": 8,
       "review": 1,
-      "fail": 0,
-      "pass_rate": 90,
+      "fail": 1,
+      "pass_rate": 80,
       "usable_body_rate": 80,
-      "average_words": 415,
-      "average_quality": 67,
+      "average_words": 353,
+      "average_quality": 65,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 8,
         "ctv:summary-fallback": 2
       },
-      "critical_issues": 0,
+      "critical_issues": 1,
       "warning_issues": 1,
-      "info_issues": 16,
-      "latest_published": "2026-12-08T02:11:13.649000+00:00",
+      "info_issues": 15,
+      "latest_published": "2026-12-08T02:33:37.029000+00:00",
       "found_this_run": 3,
       "tracked": 30,
-      "last_scrape": "2026-12-08T02:14:27.974540+00:00",
+      "last_scrape": "2026-12-08T02:44:56.543538+00:00",
       "last_error": ""
     },
     {
@@ -175,7 +175,7 @@
     {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -194,7 +194,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb0lMMjB2TUdJeGRER"
+      "last_error": ""
     },
     {
       "source": "Government of Canada News",
@@ -480,19 +480,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 665,
-      "average_quality": 92,
+      "average_words": 628,
+      "average_quality": 90,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:citynews:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-07T19:38:47+00:00",
+      "latest_published": "2026-12-08T02:31:10+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-07T23:23:38.207225+00:00",
+      "last_scrape": "2026-12-08T02:45:07.290718+00:00",
       "last_error": ""
     },
     {
@@ -623,7 +624,7 @@
       "latest_published": "2026-12-07T22:24:01+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-08T02:29:34.509722+00:00",
+      "last_scrape": "2026-12-08T02:45:03.306240+00:00",
       "last_error": ""
     },
     {
@@ -675,7 +676,7 @@
       "warning_issues": 0,
       "info_issues": 14,
       "latest_published": "2026-12-07T20:24:18.176000+00:00",
-      "found_this_run": 6,
+      "found_this_run": 5,
       "tracked": 30,
       "last_scrape": "2026-12-07T23:23:20.096708+00:00",
       "last_error": ""
@@ -734,6 +735,21 @@
     }
   ],
   "issues": [
+    {
+      "severity": "critical",
+      "code": "status_mismatch",
+      "message": "Story is marked full but the extracted body is extremely short.",
+      "detail": "69 words",
+      "story_id": "240fbee324d56780",
+      "source": "CTV News Canada",
+      "title": "Polls close for six federal byelections in Ontario, Quebec and Saskatchewan. Live updates here.",
+      "url": "https://www.ctvnews.ca/canada/article/polls-close-for-six-federal-byelections-in-ontario-quebec-and-saskatchewan-live-updates-here",
+      "published": "2026-12-08T02:33:37.029000+00:00",
+      "content_status": "full",
+      "word_count": 69,
+      "quality_score": 55,
+      "extraction_method": "embedded-json:ctv"
+    },
     {
       "severity": "warning",
       "code": "too_many_images",
@@ -946,32 +962,17 @@
     },
     {
       "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "b095aea015b8ad99",
-      "source": "CTV News Canada",
-      "title": "Ottawa commemorates 37th anniversary of the Polytechnique massacre",
-      "url": "https://www.ctvnews.ca/canada/article/ottawa-commemorates-37th-anniversary-of-the-polytechnique-massacre",
-      "published": "2026-12-07T01:09:34.718000+00:00",
-      "content_status": "full",
-      "word_count": 682,
-      "quality_score": 81,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "b095aea015b8ad99",
+      "story_id": "240fbee324d56780",
       "source": "CTV News Canada",
-      "title": "Ottawa commemorates 37th anniversary of the Polytechnique massacre",
-      "url": "https://www.ctvnews.ca/canada/article/ottawa-commemorates-37th-anniversary-of-the-polytechnique-massacre",
-      "published": "2026-12-07T01:09:34.718000+00:00",
+      "title": "Polls close for six federal byelections in Ontario, Quebec and Saskatchewan. Live updates here.",
+      "url": "https://www.ctvnews.ca/canada/article/polls-close-for-six-federal-byelections-in-ontario-quebec-and-saskatchewan-live-updates-here",
+      "published": "2026-12-08T02:33:37.029000+00:00",
       "content_status": "full",
-      "word_count": 682,
-      "quality_score": 81,
+      "word_count": 69,
+      "quality_score": 55,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -1279,21 +1280,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "0e1be335244ba944",
-      "source": "CityNews Canada",
-      "title": "Advocates sound alarm as misogynist views grow amid rise in Quebec femicides",
-      "url": "https://toronto.citynews.ca/2026/12/06/advocates-sound-alarm-as-misogynist-views-grow-amid-rise-in-quebec-femicides",
-      "published": "2026-12-06T21:28:42+00:00",
-      "content_status": "full",
-      "word_count": 750,
-      "quality_score": 86,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "ab7af19410dcaaf4",
       "source": "CityNews Canada",
       "title": "Bank of Canada widely expected to hike key rate for 2nd time in a row this week",
@@ -1333,6 +1319,21 @@
       "word_count": 684,
       "quality_score": 81,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "a93cdcc08cf1869c",
+      "source": "CityNews Canada",
+      "title": "Ontario construction workers criticize ‘unfair’ pension plan changes",
+      "url": "https://toronto.citynews.ca/2026/12/07/ontario-construction-workers-criticize-unfair-pension-plan-changes",
+      "published": "2026-12-08T02:31:10+00:00",
+      "content_status": "full",
+      "word_count": 382,
+      "quality_score": 76,
+      "extraction_method": "dom:citynews:article"
     },
     {
       "severity": "info",
@@ -3735,6 +3736,41 @@
       ]
     },
     {
+      "id": "240fbee324d56780",
+      "source": "CTV News Canada",
+      "title": "Polls close for six federal byelections in Ontario, Quebec and Saskatchewan. Live updates here.",
+      "url": "https://www.ctvnews.ca/canada/article/polls-close-for-six-federal-byelections-in-ontario-quebec-and-saskatchewan-live-updates-here",
+      "published": "2026-12-08T02:33:37.029000+00:00",
+      "audit_status": "fail",
+      "audit_score": 62,
+      "critical_count": 1,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 69,
+      "paragraph_count": 4,
+      "inline_image_count": 0,
+      "quality_score": 55,
+      "quality_grade": "partial",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "status_mismatch",
+          "message": "Story is marked full but the extracted body is extremely short.",
+          "detail": "69 words"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "bb31abd29667a058",
       "source": "CTV News Canada",
       "title": "Polls will soon close for six federal byelections in Ontario, Quebec and Saskatchewan. Live updates here.",
@@ -4009,41 +4045,6 @@
       "info_count": 2,
       "content_status": "full",
       "word_count": 662,
-      "paragraph_count": 28,
-      "inline_image_count": 1,
-      "quality_score": 81,
-      "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "b095aea015b8ad99",
-      "source": "CTV News Canada",
-      "title": "Ottawa commemorates 37th anniversary of the Polytechnique massacre",
-      "url": "https://www.ctvnews.ca/canada/article/ottawa-commemorates-37th-anniversary-of-the-polytechnique-massacre",
-      "published": "2026-12-07T01:09:34.718000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 682,
       "paragraph_count": 28,
       "inline_image_count": 1,
       "quality_score": 81,
@@ -4961,6 +4962,35 @@
       ]
     },
     {
+      "id": "a93cdcc08cf1869c",
+      "source": "CityNews Canada",
+      "title": "Ontario construction workers criticize ‘unfair’ pension plan changes",
+      "url": "https://toronto.citynews.ca/2026/12/07/ontario-construction-workers-criticize-unfair-pension-plan-changes",
+      "published": "2026-12-08T02:31:10+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 382,
+      "paragraph_count": 13,
+      "inline_image_count": 0,
+      "quality_score": 76,
+      "quality_grade": "good",
+      "extraction_method": "dom:citynews:article",
+      "extraction_profile": "citynews",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "0384b40ea02b7ed7",
       "source": "CityNews Canada",
       "title": "Senators grill ministers on environmental, labour concerns in major projects bill",
@@ -5208,35 +5238,6 @@
       "paragraph_count": 32,
       "inline_image_count": 0,
       "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "citynews",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "0e1be335244ba944",
-      "source": "CityNews Canada",
-      "title": "Advocates sound alarm as misogynist views grow amid rise in Quebec femicides",
-      "url": "https://toronto.citynews.ca/2026/12/06/advocates-sound-alarm-as-misogynist-views-grow-amid-rise-in-quebec-femicides",
-      "published": "2026-12-06T21:28:42+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 750,
-      "paragraph_count": 27,
-      "inline_image_count": 0,
-      "quality_score": 86,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "citynews",
