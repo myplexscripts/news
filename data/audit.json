@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-09T21:24:44.696311+00:00",
-  "generated_at_london": "2026-12-09T16:24:44.696311-05:00",
-  "news_generated_at": "2026-12-09T21:19:03.991322+00:00",
+  "generated_at": "2026-12-09T21:36:35.881413+00:00",
+  "generated_at_london": "2026-12-09T16:36:35.881413-05:00",
+  "news_generated_at": "2026-12-09T21:34:16.494107+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 730,
+    "archive_story_count": 731,
     "source_count": 28,
     "audited_story_count": 107,
-    "pass_story_count": 103,
-    "review_story_count": 4,
+    "pass_story_count": 102,
+    "review_story_count": 5,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 5,
+    "warning_issue_count": 7,
     "info_issue_count": 88,
-    "healthy_source_count": 12,
-    "review_source_count": 4,
+    "healthy_source_count": 11,
+    "review_source_count": 5,
     "error_source_count": 0,
     "waiting_source_count": 12
   },
@@ -124,6 +124,33 @@
       "found_this_run": 10,
       "tracked": 5,
       "last_scrape": "2026-12-09T16:35:57.979402+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 244,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-09T21:15:25+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-09T21:32:13.246073+00:00",
       "last_error": ""
     },
     {
@@ -504,20 +531,21 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 788,
+      "average_words": 770,
       "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 9,
+        "dom:citynews:article": 1,
+        "reader:semantic-rich-v1": 8,
         "dom:semantic-rich-v1": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-09T18:08:42+00:00",
+      "latest_published": "2026-12-09T19:21:50+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-09T18:41:28.658200+00:00",
+      "last_scrape": "2026-12-09T21:32:14.732830+00:00",
       "last_error": ""
     },
     {
@@ -648,7 +676,7 @@
       "latest_published": "2026-12-09T20:10:48+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-09T21:16:59.334846+00:00",
+      "last_scrape": "2026-12-09T21:32:11.306896+00:00",
       "last_error": ""
     },
     {
@@ -675,32 +703,6 @@
       "found_this_run": 7,
       "tracked": 30,
       "last_scrape": "2026-12-09T14:48:59.987980+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 308,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-09T20:45:40+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-09T19:58:53.234370+00:00",
       "last_error": ""
     },
     {
@@ -805,6 +807,36 @@
       "word_count": 197,
       "quality_score": 85,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "0fb24024722992ad",
+      "source": "Toronto Star",
+      "title": "Digital safety bill could help reduce likelihood of another Tumbler Ridge: expert",
+      "url": "https://www.thestar.com/news/canada/digital-safety-bill-could-help-reduce-likelihood-of-another-tumbler-ridge-expert/article_f6c8da63-1207-555b-9ae8-3de9a5af6cfc.html",
+      "published": "2026-12-09T21:15:25+00:00",
+      "content_status": "full",
+      "word_count": 233,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "0fb24024722992ad",
+      "source": "Toronto Star",
+      "title": "Digital safety bill could help reduce likelihood of another Tumbler Ridge: expert",
+      "url": "https://www.thestar.com/news/canada/digital-safety-bill-could-help-reduce-likelihood-of-another-tumbler-ridge-expert/article_f6c8da63-1207-555b-9ae8-3de9a5af6cfc.html",
+      "published": "2026-12-09T21:15:25+00:00",
+      "content_status": "full",
+      "word_count": 233,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1246,6 +1278,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "36bba448285c98e6",
+      "source": "CityNews Canada",
+      "title": "Disability groups ask Ottawa to pause expansion of Maid to include advance requests",
+      "url": "https://toronto.citynews.ca/2026/12/09/disability-groups-ask-ottawa-to-pause-expansion-of-maid-to-allow-for-advance-requests",
+      "published": "2026-12-09T19:21:50+00:00",
+      "content_status": "full",
+      "word_count": 899,
+      "quality_score": 86,
+      "extraction_method": "dom:citynews:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "52c0afb725916c0e",
       "source": "CityNews Canada",
       "title": "Fluoride shortage hits cities across Canada, including Ottawa and Winnipeg",
@@ -1299,21 +1346,6 @@
       "content_status": "full",
       "word_count": 708,
       "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "9aa3f92ca887e508",
-      "source": "CityNews Canada",
-      "title": "This Toronto woman was homeless for 5 years. She battled cancer while living in a shelter",
-      "url": "https://toronto.citynews.ca/2026/12/09/this-toronto-woman-was-homeless-for-5-years-she-battled-cancer-while-living-in-a-shelter",
-      "published": "2026-12-09T09:00:08+00:00",
-      "content_status": "full",
-      "word_count": 1088,
-      "quality_score": 86,
       "extraction_method": "reader:semantic-rich-v1"
     },
     {
@@ -1951,6 +1983,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "0fb24024722992ad",
+      "source": "Toronto Star",
+      "title": "Digital safety bill could help reduce likelihood of another Tumbler Ridge: expert",
+      "url": "https://www.thestar.com/news/canada/digital-safety-bill-could-help-reduce-likelihood-of-another-tumbler-ridge-expert/article_f6c8da63-1207-555b-9ae8-3de9a5af6cfc.html",
+      "published": "2026-12-09T21:15:25+00:00",
+      "content_status": "full",
+      "word_count": 233,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "516711c43b25b8f4",
       "source": "Toronto Star",
       "title": "Disability groups ask Ottawa to pause expansion of Maid to allow for advance requests",
@@ -2063,21 +2110,6 @@
       "published": "2026-12-09T16:22:13+00:00",
       "content_status": "full",
       "word_count": 206,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 12/100",
-      "story_id": "dcf2bfb26c8cef68",
-      "source": "Toronto Star",
-      "title": "Why Louise Arbour's silence on Israel, international law and other political matters is golden",
-      "url": "https://www.thestar.com/news/canada/why-louise-arbour-s-silence-on-israel-international-law-and-other-political-matters-is-golden/article_1d96e54f-0dea-4027-a49e-a05083ae55b9.html",
-      "published": "2026-12-09T11:15:00+00:00",
-      "content_status": "full",
-      "word_count": 874,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -4545,6 +4577,47 @@
       ]
     },
     {
+      "id": "0fb24024722992ad",
+      "source": "Toronto Star",
+      "title": "Digital safety bill could help reduce likelihood of another Tumbler Ridge: expert",
+      "url": "https://www.thestar.com/news/canada/digital-safety-bill-could-help-reduce-likelihood-of-another-tumbler-ridge-expert/article_f6c8da63-1207-555b-9ae8-3de9a5af6cfc.html",
+      "published": "2026-12-09T21:15:25+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 233,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "ec292dd01c716ef0",
       "source": "Toronto Star",
       "title": "Halifax-based company recalls squeeze toys after asbestos found inside some products",
@@ -4806,31 +4879,31 @@
       ]
     },
     {
-      "id": "dcf2bfb26c8cef68",
-      "source": "Toronto Star",
-      "title": "Why Louise Arbour's silence on Israel, international law and other political matters is golden",
-      "url": "https://www.thestar.com/news/canada/why-louise-arbour-s-silence-on-israel-international-law-and-other-political-matters-is-golden/article_1d96e54f-0dea-4027-a49e-a05083ae55b9.html",
-      "published": "2026-12-09T11:15:00+00:00",
+      "id": "36bba448285c98e6",
+      "source": "CityNews Canada",
+      "title": "Disability groups ask Ottawa to pause expansion of Maid to include advance requests",
+      "url": "https://toronto.citynews.ca/2026/12/09/disability-groups-ask-ottawa-to-pause-expansion-of-maid-to-allow-for-advance-requests",
+      "published": "2026-12-09T19:21:50+00:00",
       "audit_status": "pass",
       "audit_score": 97,
       "critical_count": 0,
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 874,
-      "paragraph_count": 32,
+      "word_count": 899,
+      "paragraph_count": 30,
       "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 12,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:citynews:article",
+      "extraction_profile": "citynews",
+      "local_score": 0,
       "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
-          "detail": "Local score 12/100"
+          "detail": "Local score 0/100"
         }
       ]
     },
@@ -5080,35 +5153,6 @@
       "content_status": "full",
       "word_count": 1339,
       "paragraph_count": 62,
-      "inline_image_count": 0,
-      "quality_score": 86,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "citynews",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "9aa3f92ca887e508",
-      "source": "CityNews Canada",
-      "title": "This Toronto woman was homeless for 5 years. She battled cancer while living in a shelter",
-      "url": "https://toronto.citynews.ca/2026/12/09/this-toronto-woman-was-homeless-for-5-years-she-battled-cancer-while-living-in-a-shelter",
-      "published": "2026-12-09T09:00:08+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1088,
-      "paragraph_count": 47,
       "inline_image_count": 0,
       "quality_score": 86,
       "quality_grade": "good",
