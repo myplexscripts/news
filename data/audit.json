@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-09T23:30:11.154546+00:00",
-  "generated_at_london": "2026-12-09T18:30:11.154546-05:00",
-  "news_generated_at": "2026-12-09T23:23:27.565681+00:00",
+  "generated_at": "2026-12-09T23:40:22.244393+00:00",
+  "generated_at_london": "2026-12-09T18:40:22.244393-05:00",
+  "news_generated_at": "2026-12-09T23:38:43.718065+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 725,
@@ -14,9 +14,9 @@
     "fail_story_count": 0,
     "critical_issue_count": 0,
     "warning_issue_count": 5,
-    "info_issue_count": 88,
-    "healthy_source_count": 11,
-    "review_source_count": 5,
+    "info_issue_count": 89,
+    "healthy_source_count": 12,
+    "review_source_count": 4,
     "error_source_count": 0,
     "waiting_source_count": 12
   },
@@ -57,20 +57,20 @@
       "review": 1,
       "fail": 0,
       "pass_rate": 90,
-      "usable_body_rate": 100,
-      "average_words": 498,
-      "average_quality": 81,
+      "usable_body_rate": 90,
+      "average_words": 456,
+      "average_quality": 77,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 10
       },
       "critical_issues": 0,
       "warning_issues": 1,
-      "info_issues": 13,
-      "latest_published": "2026-12-09T23:12:57.234000+00:00",
-      "found_this_run": 4,
+      "info_issues": 14,
+      "latest_published": "2026-12-09T23:27:57.333000+00:00",
+      "found_this_run": 5,
       "tracked": 30,
-      "last_scrape": "2026-12-09T23:21:20.075640+00:00",
+      "last_scrape": "2026-12-09T23:37:08.701691+00:00",
       "last_error": ""
     },
     {
@@ -125,32 +125,6 @@
       "tracked": 5,
       "last_scrape": "2026-12-09T16:35:57.979402+00:00",
       "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "review",
-      "collector_status": "degraded",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 313,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-09T22:37:08+00:00",
-      "found_this_run": 0,
-      "tracked": 30,
-      "last_scrape": "2026-12-09T22:50:10.142092+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -674,7 +648,7 @@
       "latest_published": "2026-12-09T22:33:33+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-09T23:21:24.324279+00:00",
+      "last_scrape": "2026-12-09T23:37:11.808486+00:00",
       "last_error": ""
     },
     {
@@ -698,9 +672,35 @@
       "warning_issues": 0,
       "info_issues": 11,
       "latest_published": "2026-12-09T13:30:36.503000+00:00",
-      "found_this_run": 5,
+      "found_this_run": 4,
       "tracked": 30,
       "last_scrape": "2026-12-09T14:48:59.987980+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "healthy",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0,
+      "pass_rate": 100,
+      "usable_body_rate": 100,
+      "average_words": 313,
+      "average_quality": 96,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "reader:semantic-rich-v1": 10
+      },
+      "critical_issues": 0,
+      "warning_issues": 0,
+      "info_issues": 10,
+      "latest_published": "2026-12-09T22:37:08+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-09T22:50:10.142092+00:00",
       "last_error": ""
     },
     {
@@ -958,17 +958,32 @@
     },
     {
       "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "1d1d50f4b5d8ca01",
+      "source": "CTV News Canada",
+      "title": "RCMP had seized rifle, then returned it before Tumbler Ridge shootings",
+      "url": "https://www.ctvnews.ca/canada/article/rcmp-had-seized-rifle-then-returned-it-before-tumbler-ridge-shootings",
+      "published": "2026-12-09T23:27:57.333000+00:00",
+      "content_status": "summary",
+      "word_count": 45,
+      "quality_score": 44,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "745e201677af4bfb",
+      "story_id": "1d1d50f4b5d8ca01",
       "source": "CTV News Canada",
-      "title": "Saskatoon family creates ‘timeless’ Christmas tradition",
-      "url": "https://www.ctvnews.ca/canada/article/saskatoon-family-creates-timeless-christmas-tradition",
-      "published": "2026-12-08T19:33:20.115000+00:00",
-      "content_status": "full",
-      "word_count": 474,
-      "quality_score": 86,
+      "title": "RCMP had seized rifle, then returned it before Tumbler Ridge shootings",
+      "url": "https://www.ctvnews.ca/canada/article/rcmp-had-seized-rifle-then-returned-it-before-tumbler-ridge-shootings",
+      "published": "2026-12-09T23:27:57.333000+00:00",
+      "content_status": "summary",
+      "word_count": 45,
+      "quality_score": 44,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -3623,6 +3638,41 @@
       ]
     },
     {
+      "id": "1d1d50f4b5d8ca01",
+      "source": "CTV News Canada",
+      "title": "RCMP had seized rifle, then returned it before Tumbler Ridge shootings",
+      "url": "https://www.ctvnews.ca/canada/article/rcmp-had-seized-rifle-then-returned-it-before-tumbler-ridge-shootings",
+      "published": "2026-12-09T23:27:57.333000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "summary",
+      "word_count": 45,
+      "paragraph_count": 3,
+      "inline_image_count": 0,
+      "quality_score": 44,
+      "quality_grade": "poor",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "4ac58da6d7f133d5",
       "source": "CTV News Canada",
       "title": "Winnipeg housing prices expected to rise in 2027, higher than national average: report",
@@ -3899,35 +3949,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "745e201677af4bfb",
-      "source": "CTV News Canada",
-      "title": "Saskatoon family creates ‘timeless’ Christmas tradition",
-      "url": "https://www.ctvnews.ca/canada/article/saskatoon-family-creates-timeless-christmas-tradition",
-      "published": "2026-12-08T19:33:20.115000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 474,
-      "paragraph_count": 28,
-      "inline_image_count": 2,
-      "quality_score": 86,
-      "quality_grade": "excellent",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
