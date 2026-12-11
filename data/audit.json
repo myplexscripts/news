@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-11T12:15:01.340727+00:00",
-  "generated_at_london": "2026-12-11T07:15:01.340727-05:00",
-  "news_generated_at": "2026-12-11T12:10:17.657702+00:00",
+  "generated_at": "2026-12-11T12:27:53.504939+00:00",
+  "generated_at_london": "2026-12-11T07:27:53.504939-05:00",
+  "news_generated_at": "2026-12-11T12:26:30.992460+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 672,
+    "archive_story_count": 674,
     "source_count": 28,
     "audited_story_count": 99,
     "pass_story_count": 90,
@@ -58,8 +58,8 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 90,
-      "average_words": 394,
-      "average_quality": 73,
+      "average_words": 377,
+      "average_quality": 71,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 8,
@@ -69,7 +69,7 @@
       "critical_issues": 0,
       "warning_issues": 1,
       "info_issues": 11,
-      "latest_published": "2026-12-11T11:30:00+00:00",
+      "latest_published": "2026-12-11T12:23:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-11T11:40:55.769427+00:00",
@@ -150,7 +150,7 @@
       "latest_published": "2026-12-11T11:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-11T12:08:47.066998+00:00",
+      "last_scrape": "2026-12-11T12:24:31.123531+00:00",
       "last_error": ""
     },
     {
@@ -191,25 +191,26 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 1032,
+      "average_words": 1053,
       "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 1,
       "info_issues": 15,
-      "latest_published": "2026-12-11T11:06:45.436000+00:00",
+      "latest_published": "2026-12-11T12:10:15.360000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-11T11:21:35.015296+00:00",
+      "last_scrape": "2026-12-11T12:24:29.436361+00:00",
       "last_error": ""
     },
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
@@ -228,10 +229,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-11T10:00:09+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-11T10:34:30.858390+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -284,7 +285,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -300,10 +301,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 1,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7c0b7a1bd2e0>, 'Connection to weather.gc"
     },
     {
       "source": "Google News London Discovery",
@@ -348,7 +349,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 6,
+      "found_this_run": 5,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -1126,6 +1127,21 @@
     },
     {
       "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "16c46c9a0796c884",
+      "source": "CTV News London",
+      "title": "Audiobook listening jumps 21% at London Public Library in 2026",
+      "url": "https://www.ctvnews.ca/london/article/audiobook-listening-jumps-21-at-london-public-library-in-2026",
+      "published": "2026-12-11T12:23:00+00:00",
+      "content_status": "full",
+      "word_count": 214,
+      "quality_score": 69,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
@@ -1228,21 +1244,6 @@
       "word_count": 14,
       "quality_score": 40,
       "extraction_method": "ctv:summary-fallback"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 18/100",
-      "story_id": "36463c2687d9caf6",
-      "source": "CTV News London",
-      "title": "Vandals slice light cords, leaving Strathroy Hospital holiday campaign in the dark",
-      "url": "https://www.ctvnews.ca/london/article/vandals-slice-light-cords-leaving-strathroy-hospital-holiday-campaign-in-the-dark",
-      "published": "2026-12-10T22:16:19.443000+00:00",
-      "content_status": "full",
-      "word_count": 384,
-      "quality_score": 81,
-      "extraction_method": "embedded-json:ctv"
     },
     {
       "severity": "info",
@@ -1924,6 +1925,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "5268d6cd320f0fae",
+      "source": "The Globe and Mail",
+      "title": "Business magnate Frank Stronach to be sentenced for indecent assault conviction",
+      "url": "https://www.theglobeandmail.com/canada/article-business-magnate-frank-stronach-sentencing-indecent-assault-conviction",
+      "published": "2026-12-11T12:10:15.360000+00:00",
+      "content_status": "full",
+      "word_count": 675,
+      "quality_score": 81,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "e637490a8e449cce",
       "source": "The Globe and Mail",
       "title": "Cancelled condo projects leave pockets of wasteland around Toronto, Vancouver in their wake",
@@ -1977,21 +1993,6 @@
       "content_status": "full",
       "word_count": 1155,
       "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "1b721aa901fc342a",
-      "source": "The Globe and Mail",
-      "title": "John DiMichele to retire as Trreb chief executive, Kevin Crigger named successor",
-      "url": "https://www.theglobeandmail.com/business/article-trreb-john-dimichele-retiring-kevin-crigger",
-      "published": "2026-12-10T22:39:39.524000+00:00",
-      "content_status": "full",
-      "word_count": 467,
-      "quality_score": 86,
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
@@ -2355,6 +2356,35 @@
       "issues": []
     },
     {
+      "id": "16c46c9a0796c884",
+      "source": "CTV News London",
+      "title": "Audiobook listening jumps 21% at London Public Library in 2026",
+      "url": "https://www.ctvnews.ca/london/article/audiobook-listening-jumps-21-at-london-public-library-in-2026",
+      "published": "2026-12-11T12:23:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 214,
+      "paragraph_count": 11,
+      "inline_image_count": 0,
+      "quality_score": 69,
+      "quality_grade": "good",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 35,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        }
+      ]
+    },
+    {
       "id": "0383199c04feb394",
       "source": "CTV News London",
       "title": "TechAlliance brings London’s tech community together to reflect on past year",
@@ -2624,35 +2654,6 @@
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
           "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "36463c2687d9caf6",
-      "source": "CTV News London",
-      "title": "Vandals slice light cords, leaving Strathroy Hospital holiday campaign in the dark",
-      "url": "https://www.ctvnews.ca/london/article/vandals-slice-light-cords-leaving-strathroy-hospital-holiday-campaign-in-the-dark",
-      "published": "2026-12-10T22:16:19.443000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 384,
-      "paragraph_count": 15,
-      "inline_image_count": 3,
-      "quality_score": 81,
-      "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 18,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 18/100"
         }
       ]
     },
@@ -3948,6 +3949,35 @@
       ]
     },
     {
+      "id": "5268d6cd320f0fae",
+      "source": "The Globe and Mail",
+      "title": "Business magnate Frank Stronach to be sentenced for indecent assault conviction",
+      "url": "https://www.theglobeandmail.com/canada/article-business-magnate-frank-stronach-sentencing-indecent-assault-conviction",
+      "published": "2026-12-11T12:10:15.360000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 675,
+      "paragraph_count": 26,
+      "inline_image_count": 0,
+      "quality_score": 81,
+      "quality_grade": "good",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "502a68b3a9e01216",
       "source": "The Globe and Mail",
       "title": "Business Brief: Welcome to Canada’s condo collapse",
@@ -4231,35 +4261,6 @@
       "paragraph_count": 21,
       "inline_image_count": 0,
       "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "1b721aa901fc342a",
-      "source": "The Globe and Mail",
-      "title": "John DiMichele to retire as Trreb chief executive, Kevin Crigger named successor",
-      "url": "https://www.theglobeandmail.com/business/article-trreb-john-dimichele-retiring-kevin-crigger",
-      "published": "2026-12-10T22:39:39.524000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 467,
-      "paragraph_count": 11,
-      "inline_image_count": 0,
-      "quality_score": 86,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "globe",
