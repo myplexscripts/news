@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-11T02:39:24.468912+00:00",
-  "generated_at_london": "2026-12-10T21:39:24.468912-05:00",
-  "news_generated_at": "2026-12-11T02:32:35.429312+00:00",
+  "generated_at": "2026-12-11T02:49:27.340849+00:00",
+  "generated_at_london": "2026-12-10T21:49:27.340849-05:00",
+  "news_generated_at": "2026-12-11T02:47:38.577745+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 671,
@@ -14,7 +14,7 @@
     "fail_story_count": 4,
     "critical_issue_count": 4,
     "warning_issue_count": 7,
-    "info_issue_count": 90,
+    "info_issue_count": 91,
     "healthy_source_count": 11,
     "review_source_count": 6,
     "error_source_count": 0,
@@ -58,8 +58,8 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 382,
-      "average_quality": 75,
+      "average_words": 360,
+      "average_quality": 74,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 9,
@@ -67,11 +67,11 @@
       },
       "critical_issues": 0,
       "warning_issues": 1,
-      "info_issues": 8,
-      "latest_published": "2026-12-11T00:09:55.815000+00:00",
+      "info_issues": 9,
+      "latest_published": "2026-12-11T02:43:31.750000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-11T01:32:28.765541+00:00",
+      "last_scrape": "2026-12-11T02:43:48.874393+00:00",
       "last_error": ""
     },
     {
@@ -156,7 +156,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 6,
@@ -174,10 +174,10 @@
       "warning_issues": 0,
       "info_issues": 9,
       "latest_published": "2026-12-11T00:19:00+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-11T01:28:32.060831+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -676,7 +676,7 @@
       "latest_published": "2026-12-10T23:00:32+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-11T02:30:31.240945+00:00",
+      "last_scrape": "2026-12-11T02:45:45.363464+00:00",
       "last_error": ""
     },
     {
@@ -1226,6 +1226,21 @@
       "content_status": "full",
       "word_count": 384,
       "quality_score": 81,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "46a5d415a3d20f72",
+      "source": "CTV News London",
+      "title": "‘At least I’m golfing’: Warm weather brings smiles to the golf course, delays ski season",
+      "url": "https://www.ctvnews.ca/london/article/at-least-im-golfing-warm-weather-brings-smiles-to-the-golf-course-delays-ski-season",
+      "published": "2026-12-11T02:43:31.750000+00:00",
+      "content_status": "full",
+      "word_count": 397,
+      "quality_score": 76,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -2324,6 +2339,35 @@
       "issues": []
     },
     {
+      "id": "46a5d415a3d20f72",
+      "source": "CTV News London",
+      "title": "‘At least I’m golfing’: Warm weather brings smiles to the golf course, delays ski season",
+      "url": "https://www.ctvnews.ca/london/article/at-least-im-golfing-warm-weather-brings-smiles-to-the-golf-course-delays-ski-season",
+      "published": "2026-12-11T02:43:31.750000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 397,
+      "paragraph_count": 16,
+      "inline_image_count": 0,
+      "quality_score": 76,
+      "quality_grade": "good",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "2eb2ea4efaa7d01f",
       "source": "CTV News London",
       "title": "Vehicle crashes into University Hospital, roads closed in area",
@@ -2582,28 +2626,6 @@
           "detail": "Local score 0/100"
         }
       ]
-    },
-    {
-      "id": "327a6001115d0de4",
-      "source": "CTV News London",
-      "title": "Sports Notes: Knights lose but set OHL record for teddy bears, Sydney Brown gets new NFL contract, Brandon Prust named Strathroy Rockets head coach",
-      "url": "https://www.ctvnews.ca/london/article/sports-notes-knights-lose-but-set-ohl-record-for-teddy-bears-sydney-brown-gets-new-nfl-contract-brandon-prust-named-strathroy-rockets-head-coach",
-      "published": "2026-12-10T02:28:08.150000+00:00",
-      "audit_status": "pass",
-      "audit_score": 100,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 0,
-      "content_status": "full",
-      "word_count": 625,
-      "paragraph_count": 22,
-      "inline_image_count": 5,
-      "quality_score": 86,
-      "quality_grade": "excellent",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 54,
-      "issues": []
     },
     {
       "id": "edaf23ef03caba0c",
