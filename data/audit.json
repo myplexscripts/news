@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-11T21:36:21.052514+00:00",
-  "generated_at_london": "2026-12-11T16:36:21.052514-05:00",
-  "news_generated_at": "2026-12-11T21:31:46.021449+00:00",
+  "generated_at": "2026-12-11T21:49:12.095271+00:00",
+  "generated_at_london": "2026-12-11T16:49:12.095271-05:00",
+  "news_generated_at": "2026-12-11T21:47:38.817319+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 673,
@@ -15,8 +15,8 @@
     "critical_issue_count": 0,
     "warning_issue_count": 6,
     "info_issue_count": 88,
-    "healthy_source_count": 12,
-    "review_source_count": 5,
+    "healthy_source_count": 13,
+    "review_source_count": 4,
     "error_source_count": 0,
     "waiting_source_count": 11
   },
@@ -125,32 +125,6 @@
       "tracked": 5,
       "last_scrape": "2026-12-09T16:35:57.979402+00:00",
       "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "review",
-      "collector_status": "degraded",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 268,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-11T20:57:42+00:00",
-      "found_this_run": 0,
-      "tracked": 30,
-      "last_scrape": "2026-12-11T21:14:34.553960+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -675,7 +649,7 @@
       "latest_published": "2026-12-11T19:56:05+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-11T21:30:20.642068+00:00",
+      "last_scrape": "2026-12-11T21:45:56.408471+00:00",
       "last_error": ""
     },
     {
@@ -689,11 +663,12 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 526,
-      "average_quality": 93,
+      "average_words": 624,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:semantic-rich-v1": 9,
+        "dom:globe:article#content-gate": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -701,7 +676,33 @@
       "latest_published": "2026-12-11T20:40:38.764000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-11T20:58:56.296348+00:00",
+      "last_scrape": "2026-12-11T21:45:51.882961+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "healthy",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0,
+      "pass_rate": 100,
+      "usable_body_rate": 100,
+      "average_words": 268,
+      "average_quality": 96,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "reader:semantic-rich-v1": 10
+      },
+      "critical_issues": 0,
+      "warning_issues": 0,
+      "info_issues": 10,
+      "latest_published": "2026-12-11T20:57:42+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-11T21:14:34.553960+00:00",
       "last_error": ""
     },
     {
@@ -1799,21 +1800,6 @@
     },
     {
       "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "063b014dbead92bd",
-      "source": "The Globe and Mail",
-      "title": "Amazon bans off-duty worker gatherings to thwart union drive, Unifor alleges",
-      "url": "https://www.theglobeandmail.com/business/article-amazon-bans-off-duty-worker-gatherings-to-thwart-union-drive-unifor",
-      "published": "2026-12-11T14:06:34.867000+00:00",
-      "content_status": "partial",
-      "word_count": 986,
-      "quality_score": 86,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1961,6 +1947,21 @@
       "word_count": 994,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "8f8becb1c9a90daf",
+      "source": "The Globe and Mail",
+      "title": "What the Supreme Court’s Bill 21 decision means for Quebec and the rest of Canada, according to our experts",
+      "url": "https://www.theglobeandmail.com/canada/article-bill-21-supreme-court-quebec-expert-answers",
+      "published": "2026-12-11T20:20:15.683000+00:00",
+      "content_status": "full",
+      "word_count": 1966,
+      "quality_score": 97,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -3856,6 +3857,35 @@
       ]
     },
     {
+      "id": "8f8becb1c9a90daf",
+      "source": "The Globe and Mail",
+      "title": "What the Supreme Court’s Bill 21 decision means for Quebec and the rest of Canada, according to our experts",
+      "url": "https://www.theglobeandmail.com/canada/article-bill-21-supreme-court-quebec-expert-answers",
+      "published": "2026-12-11T20:20:15.683000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1966,
+      "paragraph_count": 45,
+      "inline_image_count": 3,
+      "quality_score": 97,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "34c5bd89aea4465e",
       "source": "The Globe and Mail",
       "title": "Queen’s Park, Toronto clash over data-centre freeze as budget rift deepens",
@@ -4055,35 +4085,6 @@
       "content_status": "partial",
       "word_count": 113,
       "paragraph_count": 6,
-      "inline_image_count": 0,
-      "quality_score": 86,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "063b014dbead92bd",
-      "source": "The Globe and Mail",
-      "title": "Amazon bans off-duty worker gatherings to thwart union drive, Unifor alleges",
-      "url": "https://www.theglobeandmail.com/business/article-amazon-bans-off-duty-worker-gatherings-to-thwart-union-drive-unifor",
-      "published": "2026-12-11T14:06:34.867000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 986,
-      "paragraph_count": 22,
       "inline_image_count": 0,
       "quality_score": 86,
       "quality_grade": "good",
