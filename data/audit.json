@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-11T22:37:29.892939+00:00",
-  "generated_at_london": "2026-12-11T17:37:29.892939-05:00",
-  "news_generated_at": "2026-12-11T22:33:13.006677+00:00",
+  "generated_at": "2026-12-11T22:50:17.971326+00:00",
+  "generated_at_london": "2026-12-11T17:50:17.971326-05:00",
+  "news_generated_at": "2026-12-11T22:48:56.465351+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 668,
+    "archive_story_count": 669,
     "source_count": 28,
     "audited_story_count": 100,
-    "pass_story_count": 95,
-    "review_story_count": 5,
+    "pass_story_count": 94,
+    "review_story_count": 6,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 6,
+    "warning_issue_count": 8,
     "info_issue_count": 87,
-    "healthy_source_count": 13,
-    "review_source_count": 4,
+    "healthy_source_count": 12,
+    "review_source_count": 5,
     "error_source_count": 0,
     "waiting_source_count": 11
   },
@@ -124,6 +124,33 @@
       "found_this_run": 10,
       "tracked": 5,
       "last_scrape": "2026-12-09T16:35:57.979402+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 264,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-11T22:23:55+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-11T22:47:28.164708+00:00",
       "last_error": ""
     },
     {
@@ -649,7 +676,7 @@
       "latest_published": "2026-12-11T19:56:05+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-11T22:31:56.535063+00:00",
+      "last_scrape": "2026-12-11T22:47:27.058537+00:00",
       "last_error": ""
     },
     {
@@ -676,32 +703,6 @@
       "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-11T22:16:41.981214+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 268,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-11T20:57:42+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-11T21:14:34.553960+00:00",
       "last_error": ""
     },
     {
@@ -821,6 +822,36 @@
       "word_count": 197,
       "quality_score": 85,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "58169246503c0ae1",
+      "source": "Toronto Star",
+      "title": "Contractor in major Vancouver housing development charged with safety violations",
+      "url": "https://www.thestar.com/news/canada/contractor-in-major-vancouver-housing-development-charged-with-safety-violations/article_02def5a2-3189-5b37-b099-fe2ec8edac75.html",
+      "published": "2026-12-11T22:23:55+00:00",
+      "content_status": "full",
+      "word_count": 213,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "58169246503c0ae1",
+      "source": "Toronto Star",
+      "title": "Contractor in major Vancouver housing development charged with safety violations",
+      "url": "https://www.thestar.com/news/canada/contractor-in-major-vancouver-housing-development-charged-with-safety-violations/article_02def5a2-3189-5b37-b099-fe2ec8edac75.html",
+      "published": "2026-12-11T22:23:55+00:00",
+      "content_status": "full",
+      "word_count": 213,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1952,21 +1983,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "d8ac424abde266b6",
-      "source": "Toronto Star",
-      "title": "Arbec signs intent letter as it mulls New Brunswick mill purchase: minister",
-      "url": "https://www.thestar.com/news/canada/new-brunswick/arbec-signs-intent-letter-as-it-mulls-new-brunswick-mill-purchase-minister/article_a0ce7419-adb2-5a6e-9858-59f0edf1e854.html",
-      "published": "2026-12-11T16:08:48+00:00",
-      "content_status": "full",
-      "word_count": 251,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "9a6227c35308f999",
       "source": "Toronto Star",
       "title": "B.C. could find itself an hour ahead of Washington state permanently",
@@ -1976,6 +1992,21 @@
       "word_count": 281,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 10/100",
+      "story_id": "58169246503c0ae1",
+      "source": "Toronto Star",
+      "title": "Contractor in major Vancouver housing development charged with safety violations",
+      "url": "https://www.thestar.com/news/canada/contractor-in-major-vancouver-housing-development-charged-with-safety-violations/article_02def5a2-3189-5b37-b099-fe2ec8edac75.html",
+      "published": "2026-12-11T22:23:55+00:00",
+      "content_status": "full",
+      "word_count": 213,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4391,6 +4422,47 @@
       ]
     },
     {
+      "id": "58169246503c0ae1",
+      "source": "Toronto Star",
+      "title": "Contractor in major Vancouver housing development charged with safety violations",
+      "url": "https://www.thestar.com/news/canada/contractor-in-major-vancouver-housing-development-charged-with-safety-violations/article_02def5a2-3189-5b37-b099-fe2ec8edac75.html",
+      "published": "2026-12-11T22:23:55+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 213,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 10,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 10/100"
+        }
+      ]
+    },
+    {
       "id": "afb1060dcce7a414",
       "source": "Toronto Star",
       "title": "Respiratory virus hospitalizations increase as flu activity rises in Canada",
@@ -4636,35 +4708,6 @@
       "content_status": "full",
       "word_count": 250,
       "paragraph_count": 18,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "d8ac424abde266b6",
-      "source": "Toronto Star",
-      "title": "Arbec signs intent letter as it mulls New Brunswick mill purchase: minister",
-      "url": "https://www.thestar.com/news/canada/new-brunswick/arbec-signs-intent-letter-as-it-mulls-new-brunswick-mill-purchase-minister/article_a0ce7419-adb2-5a6e-9858-59f0edf1e854.html",
-      "published": "2026-12-11T16:08:48+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 251,
-      "paragraph_count": 19,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
