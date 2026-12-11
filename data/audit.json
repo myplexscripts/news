@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-11T21:06:08.718666+00:00",
-  "generated_at_london": "2026-12-11T16:06:08.718666-05:00",
-  "news_generated_at": "2026-12-11T21:00:25.985134+00:00",
+  "generated_at": "2026-12-11T21:17:50.726177+00:00",
+  "generated_at_london": "2026-12-11T16:17:50.726177-05:00",
+  "news_generated_at": "2026-12-11T21:16:15.903881+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 675,
     "source_count": 28,
     "audited_story_count": 99,
-    "pass_story_count": 94,
-    "review_story_count": 5,
+    "pass_story_count": 93,
+    "review_story_count": 6,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 6,
+    "warning_issue_count": 8,
     "info_issue_count": 88,
-    "healthy_source_count": 13,
-    "review_source_count": 4,
+    "healthy_source_count": 12,
+    "review_source_count": 5,
     "error_source_count": 0,
     "waiting_source_count": 11
   },
@@ -124,6 +124,33 @@
       "found_this_run": 10,
       "tracked": 5,
       "last_scrape": "2026-12-09T16:35:57.979402+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 267,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-11T20:57:42+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-11T21:14:34.553960+00:00",
       "last_error": ""
     },
     {
@@ -480,11 +507,12 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 815,
-      "average_quality": 94,
+      "average_words": 875,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "reader:semantic-rich-v1": 9,
+        "dom:citynews:article": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -492,7 +520,7 @@
       "latest_published": "2026-12-11T18:49:46+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-11T20:12:29.162134+00:00",
+      "last_scrape": "2026-12-11T21:14:38.084213+00:00",
       "last_error": ""
     },
     {
@@ -649,7 +677,7 @@
       "latest_published": "2026-12-11T19:56:05+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-11T20:58:58.990817+00:00",
+      "last_scrape": "2026-12-11T21:14:33.126581+00:00",
       "last_error": ""
     },
     {
@@ -676,32 +704,6 @@
       "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-11T20:58:56.296348+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 270,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-11T20:26:22+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-11T20:43:38.968865+00:00",
       "last_error": ""
     },
     {
@@ -821,6 +823,36 @@
       "word_count": 197,
       "quality_score": 85,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "afb1060dcce7a414",
+      "source": "Toronto Star",
+      "title": "Respiratory virus hospitalizations increase as flu activity rises in Canada",
+      "url": "https://www.thestar.com/news/ontario/respiratory-virus-hospitalizations-increase-as-flu-activity-rises-in-canada/article_5874fd73-bcb1-50f4-8dd0-723c4fd31156.html",
+      "published": "2026-12-11T20:57:42+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "afb1060dcce7a414",
+      "source": "Toronto Star",
+      "title": "Respiratory virus hospitalizations increase as flu activity rises in Canada",
+      "url": "https://www.thestar.com/news/ontario/respiratory-virus-hospitalizations-increase-as-flu-activity-rises-in-canada/article_5874fd73-bcb1-50f4-8dd0-723c4fd31156.html",
+      "published": "2026-12-11T20:57:42+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1307,15 +1339,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "3e12a46b7f18b11b",
+      "story_id": "12d2957b3ad068bd",
       "source": "CityNews Canada",
-      "title": "Military police release details of deadly fire at CFB Wainwright",
-      "url": "https://toronto.citynews.ca/2026/12/10/military-police-release-details-of-deadly-fire-at-cfb-wainwright",
-      "published": "2026-12-11T04:13:05+00:00",
+      "title": "Judge eased gun ban for Tumbler Ridge killer due to ‘passion’ for shooting: court doc",
+      "url": "https://toronto.citynews.ca/2026/12/11/student-flagged-tumbler-ridge-shooters-behaviour-almost-three-years-before-killings",
+      "published": "2026-12-11T18:45:19+00:00",
       "content_status": "full",
-      "word_count": 310,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 910,
+      "quality_score": 86,
+      "extraction_method": "dom:citynews:article"
     },
     {
       "severity": "info",
@@ -2057,21 +2089,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "97307eb7e8aa872b",
-      "source": "Toronto Star",
-      "title": "P.E.I.'s electric utility proposes annual 9.5 per cent rate increases for three years",
-      "url": "https://www.thestar.com/news/canada/prince-edward-island/p-e-i-s-electric-utility-proposes-annual-9-5-per-cent-rate-increases-for-three-years/article_6e43cf8f-8462-5e66-b204-b7f18a5a7565.html",
-      "published": "2026-12-11T15:55:30+00:00",
-      "content_status": "full",
-      "word_count": 241,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "2eca34e8dd9ec3fc",
       "source": "Toronto Star",
       "title": "Province urges Toronto to reverse data centre moratorium",
@@ -2096,6 +2113,21 @@
       "word_count": 318,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "afb1060dcce7a414",
+      "source": "Toronto Star",
+      "title": "Respiratory virus hospitalizations increase as flu activity rises in Canada",
+      "url": "https://www.thestar.com/news/ontario/respiratory-virus-hospitalizations-increase-as-flu-activity-rises-in-canada/article_5874fd73-bcb1-50f4-8dd0-723c4fd31156.html",
+      "published": "2026-12-11T20:57:42+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4390,6 +4422,47 @@
       ]
     },
     {
+      "id": "afb1060dcce7a414",
+      "source": "Toronto Star",
+      "title": "Respiratory virus hospitalizations increase as flu activity rises in Canada",
+      "url": "https://www.thestar.com/news/ontario/respiratory-virus-hospitalizations-increase-as-flu-activity-rises-in-canada/article_5874fd73-bcb1-50f4-8dd0-723c4fd31156.html",
+      "published": "2026-12-11T20:57:42+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 212,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "273da5c1841bb30e",
       "source": "Toronto Star",
       "title": "Minority Parti Québécois government survives confidence vote as it wraps up session",
@@ -4651,35 +4724,6 @@
       ]
     },
     {
-      "id": "97307eb7e8aa872b",
-      "source": "Toronto Star",
-      "title": "P.E.I.'s electric utility proposes annual 9.5 per cent rate increases for three years",
-      "url": "https://www.thestar.com/news/canada/prince-edward-island/p-e-i-s-electric-utility-proposes-annual-9-5-per-cent-rate-increases-for-three-years/article_6e43cf8f-8462-5e66-b204-b7f18a5a7565.html",
-      "published": "2026-12-11T15:55:30+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 241,
-      "paragraph_count": 20,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
       "id": "fe36ed94565c0ef4",
       "source": "CityNews Canada",
       "title": "‘He had me and I had him’: B.C. man recalls high-stakes fight with crocodile in Mexico",
@@ -4697,6 +4741,35 @@
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
+      "extraction_profile": "citynews",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "12d2957b3ad068bd",
+      "source": "CityNews Canada",
+      "title": "Judge eased gun ban for Tumbler Ridge killer due to ‘passion’ for shooting: court doc",
+      "url": "https://toronto.citynews.ca/2026/12/11/student-flagged-tumbler-ridge-shooters-behaviour-almost-three-years-before-killings",
+      "published": "2026-12-11T18:45:19+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 910,
+      "paragraph_count": 30,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:citynews:article",
       "extraction_profile": "citynews",
       "local_score": 0,
       "issues": [
@@ -4925,35 +4998,6 @@
       "content_status": "full",
       "word_count": 1073,
       "paragraph_count": 37,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "citynews",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "3e12a46b7f18b11b",
-      "source": "CityNews Canada",
-      "title": "Military police release details of deadly fire at CFB Wainwright",
-      "url": "https://toronto.citynews.ca/2026/12/10/military-police-release-details-of-deadly-fire-at-cfb-wainwright",
-      "published": "2026-12-11T04:13:05+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 310,
-      "paragraph_count": 13,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
