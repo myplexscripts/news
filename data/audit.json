@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-12T03:31:05.708081+00:00",
-  "generated_at_london": "2026-12-11T22:31:05.708081-05:00",
+  "generated_at": "2026-12-12T03:35:44.605070+00:00",
+  "generated_at_london": "2026-12-11T22:35:44.605070-05:00",
   "news_generated_at": "2026-12-12T03:29:45.872168+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 663,
     "source_count": 28,
     "audited_story_count": 101,
-    "pass_story_count": 96,
+    "pass_story_count": 95,
     "review_story_count": 5,
-    "fail_story_count": 0,
-    "critical_issue_count": 0,
+    "fail_story_count": 1,
+    "critical_issue_count": 1,
     "warning_issue_count": 6,
     "info_issue_count": 87,
-    "healthy_source_count": 13,
-    "review_source_count": 4,
+    "healthy_source_count": 12,
+    "review_source_count": 5,
     "error_source_count": 0,
     "waiting_source_count": 11
   },
@@ -124,6 +124,32 @@
       "found_this_run": 10,
       "tracked": 5,
       "last_scrape": "2026-12-09T16:35:57.979402+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 0,
+      "fail": 1,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 409,
+      "average_quality": 96,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "reader:semantic-rich-v1": 10
+      },
+      "critical_issues": 1,
+      "warning_issues": 0,
+      "info_issues": 10,
+      "latest_published": "2026-12-11T22:45:57+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-12T03:13:13.932276+00:00",
       "last_error": ""
     },
     {
@@ -531,12 +557,11 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 470,
-      "average_quality": 95,
+      "average_words": 467,
+      "average_quality": 96,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:global:main:strict": 1,
-        "dom:semantic-rich-v1": 9
+        "dom:semantic-rich-v1": 10
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -679,32 +704,6 @@
       "last_error": ""
     },
     {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 430,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-11T22:45:57+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-12T03:13:13.932276+00:00",
-      "last_error": ""
-    },
-    {
       "source": "Western News",
       "status": "healthy",
       "collector_status": "healthy",
@@ -732,6 +731,21 @@
     }
   ],
   "issues": [
+    {
+      "severity": "critical",
+      "code": "status_mismatch",
+      "message": "Story is marked full but the extracted body is extremely short.",
+      "detail": "70 words",
+      "story_id": "9a6227c35308f999",
+      "source": "Toronto Star",
+      "title": "B.C. could find itself an hour ahead of Washington state permanently",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-could-find-itself-an-hour-ahead-of-washington-state-permanently/article_5875dacd-bde0-54b9-b917-ceb5b46c451d.html",
+      "published": "2026-12-11T18:59:52+00:00",
+      "content_status": "full",
+      "word_count": 70,
+      "quality_score": 96,
+      "extraction_method": "reader:semantic-rich-v1"
+    },
     {
       "severity": "warning",
       "code": "too_many_images",
@@ -1388,9 +1402,9 @@
       "url": "https://globalnews.ca/news/12189136/calgary-mayor-farkas-budget-property-tax-police-spending",
       "published": "2026-12-12T03:26:51+00:00",
       "content_status": "full",
-      "word_count": 887,
-      "quality_score": 90,
-      "extraction_method": "dom:global:main:strict"
+      "word_count": 853,
+      "quality_score": 96,
+      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -1958,7 +1972,7 @@
       "url": "https://www.thestar.com/news/canada/british-columbia/b-c-could-find-itself-an-hour-ahead-of-washington-state-permanently/article_5875dacd-bde0-54b9-b917-ceb5b46c451d.html",
       "published": "2026-12-11T18:59:52+00:00",
       "content_status": "full",
-      "word_count": 281,
+      "word_count": 70,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3229,12 +3243,12 @@
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 887,
+      "word_count": 853,
       "paragraph_count": 24,
-      "inline_image_count": 1,
-      "quality_score": 90,
-      "quality_grade": "excellent",
-      "extraction_method": "dom:global:main:strict",
+      "inline_image_count": 3,
+      "quality_score": 96,
+      "quality_grade": "good",
+      "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "global",
       "local_score": 0,
       "issues": [
@@ -4593,14 +4607,14 @@
       "title": "B.C. could find itself an hour ahead of Washington state permanently",
       "url": "https://www.thestar.com/news/canada/british-columbia/b-c-could-find-itself-an-hour-ahead-of-washington-state-permanently/article_5875dacd-bde0-54b9-b917-ceb5b46c451d.html",
       "published": "2026-12-11T18:59:52+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
+      "audit_status": "fail",
+      "audit_score": 62,
+      "critical_count": 1,
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 281,
-      "paragraph_count": 20,
+      "word_count": 70,
+      "paragraph_count": 2,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
@@ -4608,6 +4622,12 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "critical",
+          "code": "status_mismatch",
+          "message": "Story is marked full but the extracted body is extremely short.",
+          "detail": "70 words"
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
