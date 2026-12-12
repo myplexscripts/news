@@ -1,18 +1,18 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-12T09:45:42.686115+00:00",
-  "generated_at_london": "2026-12-12T04:45:42.686115-05:00",
-  "news_generated_at": "2026-12-12T09:39:59.404734+00:00",
+  "generated_at": "2026-12-12T09:56:37.965600+00:00",
+  "generated_at_london": "2026-12-12T04:56:37.965600-05:00",
+  "news_generated_at": "2026-12-12T09:55:15.342635+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 666,
+    "archive_story_count": 667,
     "source_count": 28,
     "audited_story_count": 101,
-    "pass_story_count": 93,
+    "pass_story_count": 92,
     "review_story_count": 5,
-    "fail_story_count": 3,
-    "critical_issue_count": 3,
+    "fail_story_count": 4,
+    "critical_issue_count": 4,
     "warning_issue_count": 6,
     "info_issue_count": 88,
     "healthy_source_count": 12,
@@ -129,28 +129,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 7,
+      "pass": 6,
       "review": 0,
-      "fail": 3,
-      "pass_rate": 70,
+      "fail": 4,
+      "pass_rate": 60,
       "usable_body_rate": 100,
-      "average_words": 447,
-      "average_quality": 96,
+      "average_words": 421,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
-      "critical_issues": 3,
+      "critical_issues": 4,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-11T22:45:57+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-12T09:00:09+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-12T03:13:13.932276+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-12T09:53:50.143778+00:00",
+      "last_error": ""
     },
     {
       "source": "CBC News Canada",
@@ -674,7 +675,7 @@
       "latest_published": "2026-12-12T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-12T09:38:32.624246+00:00",
+      "last_scrape": "2026-12-12T09:53:48.921362+00:00",
       "last_error": ""
     },
     {
@@ -775,6 +776,21 @@
       "word_count": 68,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "critical",
+      "code": "status_mismatch",
+      "message": "Story is marked full but the extracted body is extremely short.",
+      "detail": "65 words",
+      "story_id": "96674d9f40e3c239",
+      "source": "Toronto Star",
+      "title": "What is known about AI psychosis and who is vulnerable?",
+      "url": "https://www.thestar.com/news/canada/what-is-known-about-ai-psychosis-and-who-is-vulnerable/article_5bd8f963-0b6a-5698-a020-e9d506e2ccd9.html",
+      "published": "2026-12-12T09:00:09+00:00",
+      "content_status": "full",
+      "word_count": 65,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "warning",
@@ -2116,21 +2132,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "7b22ca0e6f0d0b18",
-      "source": "Toronto Star",
-      "title": "Quebec ban on energy drink sales to children under 16 takes effect",
-      "url": "https://www.thestar.com/news/canada/quebec/quebec-ban-on-energy-drink-sales-to-children-under-16-takes-effect/article_0fb51a5f-ccf3-51f8-808c-df7356001cb3.html",
-      "published": "2026-12-11T18:19:09+00:00",
-      "content_status": "full",
-      "word_count": 318,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "afb1060dcce7a414",
       "source": "Toronto Star",
       "title": "Respiratory virus hospitalizations increase as flu activity rises in Canada",
@@ -2155,6 +2156,21 @@
       "word_count": 1109,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "96674d9f40e3c239",
+      "source": "Toronto Star",
+      "title": "What is known about AI psychosis and who is vulnerable?",
+      "url": "https://www.thestar.com/news/canada/what-is-known-about-ai-psychosis-and-who-is-vulnerable/article_5bd8f963-0b6a-5698-a020-e9d506e2ccd9.html",
+      "published": "2026-12-12T09:00:09+00:00",
+      "content_status": "full",
+      "word_count": 65,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4479,6 +4495,41 @@
       ]
     },
     {
+      "id": "96674d9f40e3c239",
+      "source": "Toronto Star",
+      "title": "What is known about AI psychosis and who is vulnerable?",
+      "url": "https://www.thestar.com/news/canada/what-is-known-about-ai-psychosis-and-who-is-vulnerable/article_5bd8f963-0b6a-5698-a020-e9d506e2ccd9.html",
+      "published": "2026-12-12T09:00:09+00:00",
+      "audit_status": "fail",
+      "audit_score": 62,
+      "critical_count": 1,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 65,
+      "paragraph_count": 2,
+      "inline_image_count": 6,
+      "quality_score": 62,
+      "quality_grade": "partial",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "status_mismatch",
+          "message": "Story is marked full but the extracted body is extremely short.",
+          "detail": "65 words"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "daa1f1e60881497a",
       "source": "Toronto Star",
       "title": "B.C. gas station fined for multi-year leak that released 105,000 litres of fuel",
@@ -4742,35 +4793,6 @@
       "content_status": "full",
       "word_count": 894,
       "paragraph_count": 31,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "7b22ca0e6f0d0b18",
-      "source": "Toronto Star",
-      "title": "Quebec ban on energy drink sales to children under 16 takes effect",
-      "url": "https://www.thestar.com/news/canada/quebec/quebec-ban-on-energy-drink-sales-to-children-under-16-takes-effect/article_0fb51a5f-ccf3-51f8-808c-df7356001cb3.html",
-      "published": "2026-12-11T18:19:09+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 318,
-      "paragraph_count": 20,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
