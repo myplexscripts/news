@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-12T19:03:47.429111+00:00",
-  "generated_at_london": "2026-12-12T14:03:47.429111-05:00",
-  "news_generated_at": "2026-12-12T18:58:52.937609+00:00",
+  "generated_at": "2026-12-12T19:15:54.288966+00:00",
+  "generated_at_london": "2026-12-12T14:15:54.288966-05:00",
+  "news_generated_at": "2026-12-12T19:14:33.331345+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 656,
+    "archive_story_count": 658,
     "source_count": 28,
     "audited_story_count": 101,
     "pass_story_count": 91,
-    "review_story_count": 7,
-    "fail_story_count": 3,
-    "critical_issue_count": 3,
-    "warning_issue_count": 9,
+    "review_story_count": 8,
+    "fail_story_count": 2,
+    "critical_issue_count": 2,
+    "warning_issue_count": 11,
     "info_issue_count": 83,
     "healthy_source_count": 11,
     "review_source_count": 6,
@@ -159,23 +159,24 @@
       "profile": "star",
       "sample_size": 10,
       "pass": 7,
-      "review": 0,
-      "fail": 3,
+      "review": 1,
+      "fail": 2,
       "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 431,
-      "average_quality": 96,
+      "average_words": 446,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "reader:semantic-rich-v1": 9,
+        "dom:star:article": 1
       },
-      "critical_issues": 3,
-      "warning_issues": 0,
+      "critical_issues": 2,
+      "warning_issues": 2,
       "info_issues": 10,
       "latest_published": "2026-12-12T16:52:20+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-12T17:08:47.360163+00:00",
+      "last_scrape": "2026-12-12T19:13:03.276024+00:00",
       "last_error": ""
     },
     {
@@ -583,19 +584,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 645,
-      "average_quality": 96,
+      "average_words": 640,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-12T17:57:04+00:00",
+      "latest_published": "2026-12-12T19:11:16+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-12T18:10:52.867629+00:00",
+      "last_scrape": "2026-12-12T19:12:59.672305+00:00",
       "last_error": ""
     },
     {
@@ -700,7 +702,7 @@
       "latest_published": "2026-12-12T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-12T18:57:12.384007+00:00",
+      "last_scrape": "2026-12-12T19:13:02.110596+00:00",
       "last_error": ""
     },
     {
@@ -731,21 +733,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "70 words",
-      "story_id": "9a6227c35308f999",
-      "source": "Toronto Star",
-      "title": "B.C. could find itself an hour ahead of Washington state permanently",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-could-find-itself-an-hour-ahead-of-washington-state-permanently/article_5875dacd-bde0-54b9-b917-ceb5b46c451d.html",
-      "published": "2026-12-11T18:59:52+00:00",
-      "content_status": "full",
-      "word_count": 70,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
     {
       "severity": "critical",
       "code": "status_mismatch",
@@ -910,6 +897,36 @@
       "word_count": 5725,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "1c113fc56737c277",
+      "source": "Toronto Star",
+      "title": "Modi’s Canada visit draws cheering crowds and protesters — with a landmark trade deal in the balance",
+      "url": "https://www.thestar.com/news/canada/modi-s-canada-visit-draws-cheering-crowds-and-protesters-with-a-landmark-trade-deal-in-the-balance/article_4b1427a2-16ab-46c9-92d8-cc3a20491d54.html",
+      "published": "2026-12-12T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 221,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "1c113fc56737c277",
+      "source": "Toronto Star",
+      "title": "Modi’s Canada visit draws cheering crowds and protesters — with a landmark trade deal in the balance",
+      "url": "https://www.thestar.com/news/canada/modi-s-canada-visit-draws-cheering-crowds-and-protesters-with-a-landmark-trade-deal-in-the-balance/article_4b1427a2-16ab-46c9-92d8-cc3a20491d54.html",
+      "published": "2026-12-12T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 221,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1411,21 +1428,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "2c0b055135b1437c",
-      "source": "Global News Canada",
-      "title": "Arbec signs intent letter as it mulls New Brunswick mill purchase: minister",
-      "url": "https://globalnews.ca/news/12189204/arbec-signs-intent-letter-nackawic-mill",
-      "published": "2026-12-11T16:58:52+00:00",
-      "content_status": "full",
-      "word_count": 171,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "e2268ae81a217893",
       "source": "Global News Canada",
       "title": "Calgary’s mayor defends budget spending while demanding ‘extraordinary results’ from police",
@@ -1480,6 +1482,21 @@
       "word_count": 161,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "43de4e5808dc2f9b",
+      "source": "Global News Canada",
+      "title": "Paras wheat-free flour recalled over undeclared wheat",
+      "url": "https://globalnews.ca/news/12190381/paras-wheat-free-flour-recall",
+      "published": "2026-12-12T19:11:16+00:00",
+      "content_status": "full",
+      "word_count": 119,
+      "quality_score": 63,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -1981,21 +1998,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "9a6227c35308f999",
-      "source": "Toronto Star",
-      "title": "B.C. could find itself an hour ahead of Washington state permanently",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-could-find-itself-an-hour-ahead-of-washington-state-permanently/article_5875dacd-bde0-54b9-b917-ceb5b46c451d.html",
-      "published": "2026-12-11T18:59:52+00:00",
-      "content_status": "full",
-      "word_count": 70,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "daa1f1e60881497a",
       "source": "Toronto Star",
       "title": "B.C. gas station fined for multi-year leak that released 105,000 litres of fuel",
@@ -2050,6 +2052,21 @@
       "word_count": 653,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "1c113fc56737c277",
+      "source": "Toronto Star",
+      "title": "Modi’s Canada visit draws cheering crowds and protesters — with a landmark trade deal in the balance",
+      "url": "https://www.thestar.com/news/canada/modi-s-canada-visit-draws-cheering-crowds-and-protesters-with-a-landmark-trade-deal-in-the-balance/article_4b1427a2-16ab-46c9-92d8-cc3a20491d54.html",
+      "published": "2026-12-12T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 221,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3233,6 +3250,35 @@
       ]
     },
     {
+      "id": "43de4e5808dc2f9b",
+      "source": "Global News Canada",
+      "title": "Paras wheat-free flour recalled over undeclared wheat",
+      "url": "https://globalnews.ca/news/12190381/paras-wheat-free-flour-recall",
+      "published": "2026-12-12T19:11:16+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 119,
+      "paragraph_count": 7,
+      "inline_image_count": 2,
+      "quality_score": 63,
+      "quality_grade": "partial",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "97c062cc637e2395",
       "source": "Global News Canada",
       "title": "Canadian Parks and Wilderness Society Quebec chapter see mass resignations",
@@ -3479,35 +3525,6 @@
       "word_count": 492,
       "paragraph_count": 17,
       "inline_image_count": 3,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "2c0b055135b1437c",
-      "source": "Global News Canada",
-      "title": "Arbec signs intent letter as it mulls New Brunswick mill purchase: minister",
-      "url": "https://globalnews.ca/news/12189204/arbec-signs-intent-letter-nackawic-mill",
-      "published": "2026-12-11T16:58:52+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 171,
-      "paragraph_count": 7,
-      "inline_image_count": 1,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4521,6 +4538,47 @@
       ]
     },
     {
+      "id": "1c113fc56737c277",
+      "source": "Toronto Star",
+      "title": "Modi’s Canada visit draws cheering crowds and protesters — with a landmark trade deal in the balance",
+      "url": "https://www.thestar.com/news/canada/modi-s-canada-visit-draws-cheering-crowds-and-protesters-with-a-landmark-trade-deal-in-the-balance/article_4b1427a2-16ab-46c9-92d8-cc3a20491d54.html",
+      "published": "2026-12-12T05:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 221,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "daa1f1e60881497a",
       "source": "Toronto Star",
       "title": "B.C. gas station fined for multi-year leak that released 105,000 litres of fuel",
@@ -4697,41 +4755,6 @@
           "code": "status_mismatch",
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "68 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "9a6227c35308f999",
-      "source": "Toronto Star",
-      "title": "B.C. could find itself an hour ahead of Washington state permanently",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-could-find-itself-an-hour-ahead-of-washington-state-permanently/article_5875dacd-bde0-54b9-b917-ceb5b46c451d.html",
-      "published": "2026-12-11T18:59:52+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 70,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "70 words"
         },
         {
           "severity": "info",
