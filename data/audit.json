@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-12T20:51:10.002744+00:00",
-  "generated_at_london": "2026-12-12T15:51:10.002744-05:00",
-  "news_generated_at": "2026-12-12T20:46:38.045410+00:00",
+  "generated_at": "2026-12-12T21:04:28.841683+00:00",
+  "generated_at_london": "2026-12-12T16:04:28.841683-05:00",
+  "news_generated_at": "2026-12-12T21:02:44.681857+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 657,
+    "archive_story_count": 659,
     "source_count": 28,
     "audited_story_count": 101,
     "pass_story_count": 92,
@@ -14,7 +14,7 @@
     "fail_story_count": 2,
     "critical_issue_count": 2,
     "warning_issue_count": 9,
-    "info_issue_count": 85,
+    "info_issue_count": 88,
     "healthy_source_count": 11,
     "review_source_count": 6,
     "error_source_count": 0,
@@ -155,7 +155,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
@@ -173,10 +173,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-12T16:52:20+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-12T19:13:03.276024+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -479,20 +479,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 90,
-      "average_words": 241,
-      "average_quality": 67,
+      "average_words": 237,
+      "average_quality": 66,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
-        "ctv:summary-fallback": 1,
-        "embedded-json:ctv": 9
+        "embedded-json:ctv": 9,
+        "ctv:summary-fallback": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 8,
-      "latest_published": "2026-12-12T19:31:54.974000+00:00",
+      "info_issues": 11,
+      "latest_published": "2026-12-12T20:59:21.762000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-12T19:41:43.928347+00:00",
+      "last_scrape": "2026-12-12T20:58:55.360162+00:00",
       "last_error": ""
     },
     {
@@ -701,7 +701,7 @@
       "latest_published": "2026-12-12T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-12T20:45:21.039490+00:00",
+      "last_scrape": "2026-12-12T21:00:58.428804+00:00",
       "last_error": ""
     },
     {
@@ -1157,21 +1157,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "1670169b244099fb",
-      "source": "CTV News London",
-      "title": "OPP investigating serious two-vehicle crash in Zorra Township",
-      "url": "https://www.ctvnews.ca/london/article/opp-investigating-serious-two-vehicle-crash-in-zorra-township",
-      "published": "2026-12-11T18:38:53.009000+00:00",
-      "content_status": "full",
-      "word_count": 94,
-      "quality_score": 53,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "dd8ddc80a7a96b7c",
       "source": "CTV News London",
       "title": "Plans move forward for major hydrogen facility in Sarnia-Lambton",
@@ -1195,6 +1180,66 @@
       "content_status": "full",
       "word_count": 307,
       "quality_score": 76,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "ddf05144b2266be0",
+      "source": "CTV News London",
+      "title": "St. Thomas Police remove body from garage on Wilson Avenue",
+      "url": "https://www.ctvnews.ca/london/article/st-thomas-police-remove-body-from-garage-on-wilson-avenue",
+      "published": "2026-12-12T20:59:21.762000+00:00",
+      "content_status": "full",
+      "word_count": 116,
+      "quality_score": 55,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 18/100",
+      "story_id": "ddf05144b2266be0",
+      "source": "CTV News London",
+      "title": "St. Thomas Police remove body from garage on Wilson Avenue",
+      "url": "https://www.ctvnews.ca/london/article/st-thomas-police-remove-body-from-garage-on-wilson-avenue",
+      "published": "2026-12-12T20:59:21.762000+00:00",
+      "content_status": "full",
+      "word_count": 116,
+      "quality_score": 55,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "3ead20b86b9a8d67",
+      "source": "CTV News London",
+      "title": "Two dead after fire at Stratford motel",
+      "url": "https://www.ctvnews.ca/london/article/two-dead-after-fire-at-stratford-motel",
+      "published": "2026-12-12T20:49:31.834000+00:00",
+      "content_status": "partial",
+      "word_count": 78,
+      "quality_score": 44,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "3ead20b86b9a8d67",
+      "source": "CTV News London",
+      "title": "Two dead after fire at Stratford motel",
+      "url": "https://www.ctvnews.ca/london/article/two-dead-after-fire-at-stratford-motel",
+      "published": "2026-12-12T20:49:31.834000+00:00",
+      "content_status": "partial",
+      "word_count": 78,
+      "quality_score": 44,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -2226,6 +2271,76 @@
       "issues": []
     },
     {
+      "id": "ddf05144b2266be0",
+      "source": "CTV News London",
+      "title": "St. Thomas Police remove body from garage on Wilson Avenue",
+      "url": "https://www.ctvnews.ca/london/article/st-thomas-police-remove-body-from-garage-on-wilson-avenue",
+      "published": "2026-12-12T20:59:21.762000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 116,
+      "paragraph_count": 5,
+      "inline_image_count": 1,
+      "quality_score": 55,
+      "quality_grade": "partial",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 18,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 18/100"
+        }
+      ]
+    },
+    {
+      "id": "3ead20b86b9a8d67",
+      "source": "CTV News London",
+      "title": "Two dead after fire at Stratford motel",
+      "url": "https://www.ctvnews.ca/london/article/two-dead-after-fire-at-stratford-motel",
+      "published": "2026-12-12T20:49:31.834000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "partial",
+      "word_count": 78,
+      "paragraph_count": 5,
+      "inline_image_count": 0,
+      "quality_score": 44,
+      "quality_grade": "poor",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "28607c832af1c876",
       "source": "CTV News London",
       "title": "Active investigation underway on Wilson Avenue, St. Thomas",
@@ -2437,57 +2552,6 @@
       "inline_image_count": 0,
       "quality_score": 80,
       "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c1ad057c2d924382",
-      "source": "CTV News London",
-      "title": "London police seek witnesses after vehicle slams into University Hospital lobby",
-      "url": "https://www.ctvnews.ca/london/article/london-police-seek-witnesses-after-vehicle-slams-into-university-hospital-lobby",
-      "published": "2026-12-11T18:54:34.294000+00:00",
-      "audit_status": "pass",
-      "audit_score": 100,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 0,
-      "content_status": "full",
-      "word_count": 137,
-      "paragraph_count": 6,
-      "inline_image_count": 0,
-      "quality_score": 57,
-      "quality_grade": "partial",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 28,
-      "issues": []
-    },
-    {
-      "id": "1670169b244099fb",
-      "source": "CTV News London",
-      "title": "OPP investigating serious two-vehicle crash in Zorra Township",
-      "url": "https://www.ctvnews.ca/london/article/opp-investigating-serious-two-vehicle-crash-in-zorra-township",
-      "published": "2026-12-11T18:38:53.009000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 94,
-      "paragraph_count": 5,
-      "inline_image_count": 0,
-      "quality_score": 53,
-      "quality_grade": "partial",
       "extraction_method": "embedded-json:ctv",
       "extraction_profile": "ctv",
       "local_score": 0,
