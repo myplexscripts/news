@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-12T12:05:07.272870+00:00",
-  "generated_at_london": "2026-12-12T07:05:07.272870-05:00",
-  "news_generated_at": "2026-12-12T12:00:13.970588+00:00",
+  "generated_at": "2026-12-12T12:15:45.443193+00:00",
+  "generated_at_london": "2026-12-12T07:15:45.443193-05:00",
+  "news_generated_at": "2026-12-12T12:14:39.244523+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 657,
+    "archive_story_count": 658,
     "source_count": 28,
     "audited_story_count": 101,
     "pass_story_count": 91,
@@ -155,7 +155,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 7,
@@ -173,10 +173,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-12T09:00:09+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-12T09:53:50.143778+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -688,19 +688,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 920,
-      "average_quality": 79,
+      "average_words": 799,
+      "average_quality": 76,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "trafilatura:postmedia-last-resort": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-12T11:00:00+00:00",
+      "latest_published": "2026-12-12T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-12T11:58:25.319014+00:00",
+      "last_scrape": "2026-12-12T12:13:22.711732+00:00",
       "last_error": ""
     },
     {
@@ -1786,15 +1787,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "a800f45d501d19d7",
+      "story_id": "060a0f28275f65d8",
       "source": "National Post",
-      "title": "‘The signalling is pretty obvious’: Is Canada teaming up with India to show Trump it has options?",
-      "url": "https://nationalpost.com/news/canada-india-modi-donald-trump",
-      "published": "2026-12-11T09:00:00+00:00",
-      "content_status": "full",
-      "word_count": 1256,
-      "quality_score": 79,
-      "extraction_method": "reader:semantic-rich-v1"
+      "title": "‘Pain, purpose, love and light’: The grieving mothers of Israel",
+      "url": "https://nationalpost.com/news/world/israel-middle-east/ima-the-grieving-mothers-of-israel",
+      "published": "2026-12-12T12:00:00+00:00",
+      "content_status": "partial",
+      "word_count": 49,
+      "quality_score": 48,
+      "extraction_method": "trafilatura:postmedia-last-resort"
     },
     {
       "severity": "info",
@@ -4209,6 +4210,35 @@
       ]
     },
     {
+      "id": "060a0f28275f65d8",
+      "source": "National Post",
+      "title": "‘Pain, purpose, love and light’: The grieving mothers of Israel",
+      "url": "https://nationalpost.com/news/world/israel-middle-east/ima-the-grieving-mothers-of-israel",
+      "published": "2026-12-12T12:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "partial",
+      "word_count": 49,
+      "paragraph_count": 3,
+      "inline_image_count": 0,
+      "quality_score": 48,
+      "quality_grade": "partial",
+      "extraction_method": "trafilatura:postmedia-last-resort",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "2680495632a28a69",
       "source": "National Post",
       "title": "After losing Guilbeault’s old riding, have the Liberals reached ‘peak Carney’?",
@@ -4457,35 +4487,6 @@
       "inline_image_count": 1,
       "quality_score": 59,
       "quality_grade": "partial",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "a800f45d501d19d7",
-      "source": "National Post",
-      "title": "‘The signalling is pretty obvious’: Is Canada teaming up with India to show Trump it has options?",
-      "url": "https://nationalpost.com/news/canada-india-modi-donald-trump",
-      "published": "2026-12-11T09:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1256,
-      "paragraph_count": 40,
-      "inline_image_count": 0,
-      "quality_score": 79,
-      "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
       "local_score": 0,
