@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-13T22:26:35.824497+00:00",
-  "generated_at_london": "2026-12-13T17:26:35.824497-05:00",
-  "news_generated_at": "2026-12-13T22:21:57.130048+00:00",
+  "generated_at": "2026-12-13T22:39:10.598771+00:00",
+  "generated_at_london": "2026-12-13T17:39:10.598771-05:00",
+  "news_generated_at": "2026-12-13T22:37:30.952843+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 650,
+    "archive_story_count": 651,
     "source_count": 28,
     "audited_story_count": 100,
     "pass_story_count": 94,
-    "review_story_count": 5,
-    "fail_story_count": 1,
-    "critical_issue_count": 1,
-    "warning_issue_count": 7,
+    "review_story_count": 6,
+    "fail_story_count": 0,
+    "critical_issue_count": 0,
+    "warning_issue_count": 9,
     "info_issue_count": 88,
     "healthy_source_count": 11,
     "review_source_count": 6,
@@ -159,23 +159,24 @@
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
-      "review": 0,
-      "fail": 1,
+      "review": 1,
+      "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 718,
-      "average_quality": 96,
+      "average_words": 732,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
-      "critical_issues": 1,
-      "warning_issues": 0,
+      "critical_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-13T20:58:24+00:00",
+      "latest_published": "2026-12-13T22:11:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-13T21:18:01.457774+00:00",
+      "last_scrape": "2026-12-13T22:35:40.935076+00:00",
       "last_error": ""
     },
     {
@@ -702,7 +703,7 @@
       "latest_published": "2026-12-13T18:25:30+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-13T22:20:09.568493+00:00",
+      "last_scrape": "2026-12-13T22:35:39.297975+00:00",
       "last_error": ""
     },
     {
@@ -733,21 +734,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "65 words",
-      "story_id": "daa1f1e60881497a",
-      "source": "Toronto Star",
-      "title": "B.C. gas station fined for multi-year leak that released 105,000 litres of fuel",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-gas-station-fined-for-multi-year-leak-that-released-105-000-litres-of-fuel/article_f79369f2-ad8f-556f-8433-ac8c7adebe89.html",
-      "published": "2026-12-11T22:45:57+00:00",
-      "content_status": "full",
-      "word_count": 65,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
     {
       "severity": "warning",
       "code": "too_many_images",
@@ -852,6 +838,36 @@
       "word_count": 5756,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "df4abac46965474f",
+      "source": "Toronto Star",
+      "title": "Toronto get flood notice as forecast calls for up to 50 mm of rain",
+      "url": "https://www.thestar.com/news/ontario/toronto-get-flood-notice-as-forecast-calls-for-up-to-50-mm-of-rain/article_d34e8756-34ec-5169-9d13-e70f81404a11.html",
+      "published": "2026-12-13T22:11:00+00:00",
+      "content_status": "full",
+      "word_count": 211,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "df4abac46965474f",
+      "source": "Toronto Star",
+      "title": "Toronto get flood notice as forecast calls for up to 50 mm of rain",
+      "url": "https://www.thestar.com/news/ontario/toronto-get-flood-notice-as-forecast-calls-for-up-to-50-mm-of-rain/article_d34e8756-34ec-5169-9d13-e70f81404a11.html",
+      "published": "2026-12-13T22:11:00+00:00",
+      "content_status": "full",
+      "word_count": 211,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2013,21 +2029,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "daa1f1e60881497a",
-      "source": "Toronto Star",
-      "title": "B.C. gas station fined for multi-year leak that released 105,000 litres of fuel",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-gas-station-fined-for-multi-year-leak-that-released-105-000-litres-of-fuel/article_f79369f2-ad8f-556f-8433-ac8c7adebe89.html",
-      "published": "2026-12-11T22:45:57+00:00",
-      "content_status": "full",
-      "word_count": 65,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "e3b51211182a4d43",
       "source": "Toronto Star",
       "title": "B.C. premier, MP encourage donations after visiting Tumbler Ridge victim Maya Gebala",
@@ -2127,6 +2128,21 @@
       "word_count": 1410,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "df4abac46965474f",
+      "source": "Toronto Star",
+      "title": "Toronto get flood notice as forecast calls for up to 50 mm of rain",
+      "url": "https://www.thestar.com/news/ontario/toronto-get-flood-notice-as-forecast-calls-for-up-to-50-mm-of-rain/article_d34e8756-34ec-5169-9d13-e70f81404a11.html",
+      "published": "2026-12-13T22:11:00+00:00",
+      "content_status": "full",
+      "word_count": 211,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4447,6 +4463,47 @@
       ]
     },
     {
+      "id": "df4abac46965474f",
+      "source": "Toronto Star",
+      "title": "Toronto get flood notice as forecast calls for up to 50 mm of rain",
+      "url": "https://www.thestar.com/news/ontario/toronto-get-flood-notice-as-forecast-calls-for-up-to-50-mm-of-rain/article_d34e8756-34ec-5169-9d13-e70f81404a11.html",
+      "published": "2026-12-13T22:11:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 211,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "e3b51211182a4d43",
       "source": "Toronto Star",
       "title": "B.C. premier, MP encourage donations after visiting Tumbler Ridge victim Maya Gebala",
@@ -4699,41 +4756,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "daa1f1e60881497a",
-      "source": "Toronto Star",
-      "title": "B.C. gas station fined for multi-year leak that released 105,000 litres of fuel",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-gas-station-fined-for-multi-year-leak-that-released-105-000-litres-of-fuel/article_f79369f2-ad8f-556f-8433-ac8c7adebe89.html",
-      "published": "2026-12-11T22:45:57+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 65,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "65 words"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
