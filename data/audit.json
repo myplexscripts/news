@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-14T15:12:23.663824+00:00",
-  "generated_at_london": "2026-12-14T10:12:23.663824-05:00",
-  "news_generated_at": "2026-12-14T15:07:29.423983+00:00",
+  "generated_at": "2026-12-14T15:24:56.996876+00:00",
+  "generated_at_london": "2026-12-14T10:24:56.996876-05:00",
+  "news_generated_at": "2026-12-14T15:23:17.471859+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 657,
+    "archive_story_count": 658,
     "source_count": 28,
-    "audited_story_count": 101,
-    "pass_story_count": 95,
+    "audited_story_count": 102,
+    "pass_story_count": 96,
     "review_story_count": 5,
     "fail_story_count": 1,
     "critical_issue_count": 1,
     "warning_issue_count": 8,
-    "info_issue_count": 93,
+    "info_issue_count": 94,
     "healthy_source_count": 12,
     "review_source_count": 5,
     "error_source_count": 0,
@@ -78,26 +78,27 @@
       "status": "review",
       "collector_status": "healthy",
       "profile": "generic",
-      "sample_size": 4,
-      "pass": 3,
+      "sample_size": 5,
+      "pass": 4,
       "review": 1,
       "fail": 0,
-      "pass_rate": 75,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 667,
-      "average_quality": 74,
+      "average_words": 560,
+      "average_quality": 70,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
+        "dom:generic:main": 1,
         "dom:semantic-rich-v1": 1,
         "reader:semantic-rich-v1": 3
       },
       "critical_issues": 0,
       "warning_issues": 1,
-      "info_issues": 3,
-      "latest_published": "2026-12-09T05:00:00+00:00",
+      "info_issues": 4,
+      "latest_published": "2026-12-14T05:00:00+00:00",
       "found_this_run": 10,
-      "tracked": 4,
-      "last_scrape": "2026-12-13T05:16:07.562073+00:00",
+      "tracked": 5,
+      "last_scrape": "2026-12-14T15:20:28.855345+00:00",
       "last_error": ""
     },
     {
@@ -129,7 +130,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -147,10 +148,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-14T12:30:00+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-14T12:46:53.825660+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -703,7 +704,7 @@
       "latest_published": "2026-12-14T14:25:38+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T15:06:00.623953+00:00",
+      "last_scrape": "2026-12-14T15:21:34.382156+00:00",
       "last_error": ""
     },
     {
@@ -1873,6 +1874,21 @@
       "word_count": 833,
       "quality_score": 72,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "2b5e4e334429755f",
+      "source": "Thames Valley District School Board",
+      "title": "Upcoming Environmental Leadership Project Information Night – January 7, 2027",
+      "url": "https://www.tvdsb.ca/news/posts/upcoming-environmental-leadership-project-information-night-january-7-2027",
+      "published": "2026-12-14T05:00:00+00:00",
+      "content_status": "partial",
+      "word_count": 131,
+      "quality_score": 52,
+      "extraction_method": "dom:generic:main"
     },
     {
       "severity": "info",
@@ -3209,6 +3225,35 @@
       "extraction_profile": "generic",
       "local_score": 26,
       "issues": []
+    },
+    {
+      "id": "2b5e4e334429755f",
+      "source": "Thames Valley District School Board",
+      "title": "Upcoming Environmental Leadership Project Information Night – January 7, 2027",
+      "url": "https://www.tvdsb.ca/news/posts/upcoming-environmental-leadership-project-information-night-january-7-2027",
+      "published": "2026-12-14T05:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "partial",
+      "word_count": 131,
+      "paragraph_count": 4,
+      "inline_image_count": 0,
+      "quality_score": 52,
+      "quality_grade": "partial",
+      "extraction_method": "dom:generic:main",
+      "extraction_profile": "generic",
+      "local_score": 24,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        }
+      ]
     },
     {
       "id": "fb1d3c1e7ac487da",
