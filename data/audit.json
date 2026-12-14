@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-14T09:02:20.207331+00:00",
-  "generated_at_london": "2026-12-14T04:02:20.207331-05:00",
-  "news_generated_at": "2026-12-14T08:57:17.955846+00:00",
+  "generated_at": "2026-12-14T09:12:57.222741+00:00",
+  "generated_at_london": "2026-12-14T04:12:57.222741-05:00",
+  "news_generated_at": "2026-12-14T09:11:36.759929+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 654,
+    "archive_story_count": 655,
     "source_count": 28,
     "audited_story_count": 99,
     "pass_story_count": 92,
@@ -129,7 +129,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
@@ -147,10 +147,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-13T23:58:09+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-14T00:24:12.325308+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -690,19 +690,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1102,
-      "average_quality": 81,
+      "average_words": 1037,
+      "average_quality": 78,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "trafilatura:postmedia-last-resort": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-13T18:25:30+00:00",
+      "latest_published": "2026-12-14T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T08:55:32.796465+00:00",
+      "last_scrape": "2026-12-14T09:10:21.433773+00:00",
       "last_error": ""
     },
     {
@@ -1653,21 +1654,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "5066776092ac708a",
-      "source": "National Post",
-      "title": "Alberta hospitals minister says Ottawa is working collaboratively on ‘dual practice’ system",
-      "url": "https://nationalpost.com/news/canadian-politics/alberta-hospitals-minister-says-ottawa-is-working-collaboratively-with-province-on-dual-practice-system",
-      "published": "2026-12-11T18:50:04+00:00",
-      "content_status": "full",
-      "word_count": 696,
-      "quality_score": 74,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "d86e1eac0d383f46",
       "source": "National Post",
       "title": "Arbour ‘can’t stay’ as Governor General after Israel genocide comments, former Opposition leader Mulcair says",
@@ -1752,6 +1738,21 @@
       "word_count": 1191,
       "quality_score": 83,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "dcee887d46aa6a0e",
+      "source": "National Post",
+      "title": "Which Trudeau policy will Carney kill next? He’s got a few options",
+      "url": "https://nationalpost.com/news/canada/which-trudeau-policy-will-carney-kill-next-hes-got-a-few-options",
+      "published": "2026-12-14T09:00:00+00:00",
+      "content_status": "partial",
+      "word_count": 44,
+      "quality_score": 48,
+      "extraction_method": "trafilatura:postmedia-last-resort"
     },
     {
       "severity": "info",
@@ -4192,6 +4193,35 @@
       ]
     },
     {
+      "id": "dcee887d46aa6a0e",
+      "source": "National Post",
+      "title": "Which Trudeau policy will Carney kill next? He’s got a few options",
+      "url": "https://nationalpost.com/news/canada/which-trudeau-policy-will-carney-kill-next-hes-got-a-few-options",
+      "published": "2026-12-14T09:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "partial",
+      "word_count": 44,
+      "paragraph_count": 3,
+      "inline_image_count": 0,
+      "quality_score": 48,
+      "quality_grade": "partial",
+      "extraction_method": "trafilatura:postmedia-last-resort",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "4c5becd53d7cfd10",
       "source": "National Post",
       "title": "Man convicted of antisemitic acts against Toronto Jewish store and charity",
@@ -4439,35 +4469,6 @@
       "paragraph_count": 51,
       "inline_image_count": 0,
       "quality_score": 83,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "5066776092ac708a",
-      "source": "National Post",
-      "title": "Alberta hospitals minister says Ottawa is working collaboratively on ‘dual practice’ system",
-      "url": "https://nationalpost.com/news/canadian-politics/alberta-hospitals-minister-says-ottawa-is-working-collaboratively-with-province-on-dual-practice-system",
-      "published": "2026-12-11T18:50:04+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 696,
-      "paragraph_count": 24,
-      "inline_image_count": 0,
-      "quality_score": 74,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
