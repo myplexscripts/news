@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-14T00:00:22.099737+00:00",
-  "generated_at_london": "2026-12-13T19:00:22.099737-05:00",
-  "news_generated_at": "2026-12-13T23:55:18.325447+00:00",
+  "generated_at": "2026-12-14T00:11:17.770824+00:00",
+  "generated_at_london": "2026-12-13T19:11:17.770824-05:00",
+  "news_generated_at": "2026-12-14T00:09:51.788083+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 651,
+    "archive_story_count": 653,
     "source_count": 28,
     "audited_story_count": 100,
-    "pass_story_count": 95,
-    "review_story_count": 5,
+    "pass_story_count": 94,
+    "review_story_count": 6,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 7,
+    "warning_issue_count": 9,
     "info_issue_count": 88,
     "healthy_source_count": 12,
     "review_source_count": 5,
@@ -132,24 +132,25 @@
       "collector_status": "healthy",
       "profile": "globe",
       "sample_size": 10,
-      "pass": 9,
-      "review": 1,
+      "pass": 8,
+      "review": 2,
       "fail": 0,
-      "pass_rate": 90,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 1328,
+      "average_words": 1827,
       "average_quality": 96,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 2,
+      "warning_issues": 4,
       "info_issues": 13,
-      "latest_published": "2026-12-13T20:27:05.440000+00:00",
+      "latest_published": "2026-12-13T23:40:02.750000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-13T20:47:06.168537+00:00",
+      "last_scrape": "2026-12-14T00:08:26.126316+00:00",
       "last_error": ""
     },
     {
@@ -559,19 +560,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 519,
+      "average_words": 582,
       "average_quality": 96,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-13T23:49:54+00:00",
+      "latest_published": "2026-12-13T23:57:56+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-13T23:53:21.987580+00:00",
+      "last_scrape": "2026-12-14T00:08:22.534483+00:00",
       "last_error": ""
     },
     {
@@ -676,7 +678,7 @@
       "latest_published": "2026-12-13T18:25:30+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-13T23:53:24.621623+00:00",
+      "last_scrape": "2026-12-14T00:08:27.986526+00:00",
       "last_error": ""
     },
     {
@@ -837,6 +839,36 @@
       "word_count": 5756,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "oversized_body",
+      "message": "Extracted body is unusually long and may contain page furniture.",
+      "detail": "6445 words",
+      "story_id": "af7aee201b0a6572",
+      "source": "The Globe and Mail",
+      "title": "Paul Martin, former prime minister and deficit-slayer, dies at age 88",
+      "url": "https://www.theglobeandmail.com/canada/article-paul-martin-former-prime-minister-obituary",
+      "published": "2026-12-13T23:40:02.750000+00:00",
+      "content_status": "full",
+      "word_count": 6445,
+      "quality_score": 91,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "af7aee201b0a6572",
+      "source": "The Globe and Mail",
+      "title": "Paul Martin, former prime minister and deficit-slayer, dies at age 88",
+      "url": "https://www.theglobeandmail.com/canada/article-paul-martin-former-prime-minister-obituary",
+      "published": "2026-12-13T23:40:02.750000+00:00",
+      "content_status": "full",
+      "word_count": 6445,
+      "quality_score": 91,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -1428,21 +1460,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "43de4e5808dc2f9b",
-      "source": "Global News Canada",
-      "title": "Paras wheat-free flour recalled over undeclared wheat",
-      "url": "https://globalnews.ca/news/12190381/paras-wheat-free-flour-recall",
-      "published": "2026-12-12T19:11:16+00:00",
-      "content_status": "full",
-      "word_count": 141,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "c225dae20510da82",
       "source": "Global News Canada",
       "title": "Paul Martin, former prime minister, dies at 88",
@@ -1482,6 +1499,21 @@
       "word_count": 729,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "07258421010aa3e5",
+      "source": "Global News Canada",
+      "title": "Vancouver Whitecaps to return to MLS final after Western Conference win",
+      "url": "https://globalnews.ca/news/12191127/vancouver-whitecaps-return-to-mls-championship-final",
+      "published": "2026-12-13T23:57:56+00:00",
+      "content_status": "full",
+      "word_count": 768,
+      "quality_score": 92,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -1860,6 +1892,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "af7aee201b0a6572",
+      "source": "The Globe and Mail",
+      "title": "Paul Martin, former prime minister and deficit-slayer, dies at age 88",
+      "url": "https://www.theglobeandmail.com/canada/article-paul-martin-former-prime-minister-obituary",
+      "published": "2026-12-13T23:40:02.750000+00:00",
+      "content_status": "full",
+      "word_count": 6445,
+      "quality_score": 91,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1915,21 +1962,6 @@
       "published": "2026-12-13T20:27:05.440000+00:00",
       "content_status": "partial",
       "word_count": 805,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "127c7996e45c5632",
-      "source": "The Globe and Mail",
-      "title": "Tumbler Ridge shooter sought help from professionals before turning to strangers and chatbots",
-      "url": "https://www.theglobeandmail.com/canada/article-tumbler-ridge-bc-shooter-help-professionals-strangers-chatbots-mass",
-      "published": "2026-12-12T10:00:00+00:00",
-      "content_status": "full",
-      "word_count": 1454,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -3225,6 +3257,35 @@
       ]
     },
     {
+      "id": "07258421010aa3e5",
+      "source": "Global News Canada",
+      "title": "Vancouver Whitecaps to return to MLS final after Western Conference win",
+      "url": "https://globalnews.ca/news/12191127/vancouver-whitecaps-return-to-mls-championship-final",
+      "published": "2026-12-13T23:57:56+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 768,
+      "paragraph_count": 30,
+      "inline_image_count": 2,
+      "quality_score": 92,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "515c791172886932",
       "source": "Global News Canada",
       "title": "Quebec class-action launched against menopause pill maker amid complaints",
@@ -3471,35 +3532,6 @@
       "word_count": 527,
       "paragraph_count": 20,
       "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "43de4e5808dc2f9b",
-      "source": "Global News Canada",
-      "title": "Paras wheat-free flour recalled over undeclared wheat",
-      "url": "https://globalnews.ca/news/12190381/paras-wheat-free-flour-recall",
-      "published": "2026-12-12T19:11:16+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 141,
-      "paragraph_count": 7,
-      "inline_image_count": 3,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -3823,6 +3855,47 @@
       ]
     },
     {
+      "id": "af7aee201b0a6572",
+      "source": "The Globe and Mail",
+      "title": "Paul Martin, former prime minister and deficit-slayer, dies at age 88",
+      "url": "https://www.theglobeandmail.com/canada/article-paul-martin-former-prime-minister-obituary",
+      "published": "2026-12-13T23:40:02.750000+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 6445,
+      "paragraph_count": 130,
+      "inline_image_count": 13,
+      "quality_score": 91,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "oversized_body",
+          "message": "Extracted body is unusually long and may contain page furniture.",
+          "detail": "6445 words"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "1a3f5ace65f896c2",
       "source": "The Globe and Mail",
       "title": "Trade deal and Toronto rally seen as a double-barrelled win for Modi in India",
@@ -4098,35 +4171,6 @@
       "word_count": 825,
       "paragraph_count": 24,
       "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "127c7996e45c5632",
-      "source": "The Globe and Mail",
-      "title": "Tumbler Ridge shooter sought help from professionals before turning to strangers and chatbots",
-      "url": "https://www.theglobeandmail.com/canada/article-tumbler-ridge-bc-shooter-help-professionals-strangers-chatbots-mass",
-      "published": "2026-12-12T10:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1454,
-      "paragraph_count": 39,
-      "inline_image_count": 2,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
