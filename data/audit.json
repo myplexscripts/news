@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-14T17:47:15.688372+00:00",
-  "generated_at_london": "2026-12-14T12:47:15.688372-05:00",
-  "news_generated_at": "2026-12-14T17:42:02.540804+00:00",
+  "generated_at": "2026-12-14T17:59:53.254902+00:00",
+  "generated_at_london": "2026-12-14T12:59:53.254902-05:00",
+  "news_generated_at": "2026-12-14T17:58:10.345354+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 645,
@@ -15,8 +15,8 @@
     "critical_issue_count": 0,
     "warning_issue_count": 9,
     "info_issue_count": 95,
-    "healthy_source_count": 14,
-    "review_source_count": 4,
+    "healthy_source_count": 13,
+    "review_source_count": 5,
     "error_source_count": 0,
     "waiting_source_count": 10
   },
@@ -106,24 +106,52 @@
       "collector_status": "healthy",
       "profile": "globe",
       "sample_size": 10,
-      "pass": 8,
-      "review": 2,
+      "pass": 9,
+      "review": 1,
       "fail": 0,
-      "pass_rate": 80,
+      "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 1536,
-      "average_quality": 94,
+      "average_words": 959,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 3,
+      "warning_issues": 1,
       "info_issues": 12,
-      "latest_published": "2026-12-14T16:30:00+00:00",
+      "latest_published": "2026-12-14T17:32:19.121000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T16:54:22.125575+00:00",
+      "last_scrape": "2026-12-14T17:56:20.371865+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 499,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-14T17:37:09+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-14T17:56:24.679831+00:00",
       "last_error": ""
     },
     {
@@ -442,7 +470,7 @@
       "latest_published": "2026-12-14T17:31:33.332000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T11:49:30.391149+00:00",
+      "last_scrape": "2026-12-14T17:44:47.497829+00:00",
       "last_error": ""
     },
     {
@@ -679,33 +707,7 @@
       "latest_published": "2026-12-14T17:26:20+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T17:40:30.946286+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 525,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-14T17:26:33+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-14T17:40:33.369892+00:00",
+      "last_scrape": "2026-12-14T17:56:23.158358+00:00",
       "last_error": ""
     },
     {
@@ -843,33 +845,33 @@
     },
     {
       "severity": "warning",
-      "code": "oversized_body",
-      "message": "Extracted body is unusually long and may contain page furniture.",
-      "detail": "6491 words",
-      "story_id": "af7aee201b0a6572",
-      "source": "The Globe and Mail",
-      "title": "Paul Martin, former prime minister and deficit-slayer, dies at age 88",
-      "url": "https://www.theglobeandmail.com/canada/article-paul-martin-former-prime-minister-obituary",
-      "published": "2026-12-13T23:40:02.750000+00:00",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "21edb64f0c8f6552",
+      "source": "Toronto Star",
+      "title": "Eighty-year-old pedestrian who was struck by a vehicle in Quebec City has died",
+      "url": "https://www.thestar.com/news/canada/quebec/eighty-year-old-pedestrian-who-was-struck-by-a-vehicle-in-quebec-city-has-died/article_91e8ad8f-f55a-5874-a852-a31f09dadee2.html",
+      "published": "2026-12-14T17:37:09+00:00",
       "content_status": "full",
-      "word_count": 6491,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 198,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "warning",
       "code": "too_many_images",
       "message": "Article contains an unusually large number of inline images.",
-      "detail": "11 inline images",
-      "story_id": "af7aee201b0a6572",
-      "source": "The Globe and Mail",
-      "title": "Paul Martin, former prime minister and deficit-slayer, dies at age 88",
-      "url": "https://www.theglobeandmail.com/canada/article-paul-martin-former-prime-minister-obituary",
-      "published": "2026-12-13T23:40:02.750000+00:00",
+      "detail": "13 inline images",
+      "story_id": "21edb64f0c8f6552",
+      "source": "Toronto Star",
+      "title": "Eighty-year-old pedestrian who was struck by a vehicle in Quebec City has died",
+      "url": "https://www.thestar.com/news/canada/quebec/eighty-year-old-pedestrian-who-was-struck-by-a-vehicle-in-quebec-city-has-died/article_91e8ad8f-f55a-5874-a852-a31f09dadee2.html",
+      "published": "2026-12-14T17:37:09+00:00",
       "content_status": "full",
-      "word_count": 6491,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 198,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2046,15 +2048,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "af7aee201b0a6572",
+      "story_id": "a9cf33288828c5ff",
       "source": "The Globe and Mail",
-      "title": "Paul Martin, former prime minister and deficit-slayer, dies at age 88",
-      "url": "https://www.theglobeandmail.com/canada/article-paul-martin-former-prime-minister-obituary",
-      "published": "2026-12-13T23:40:02.750000+00:00",
+      "title": "Ontario open to using notwithstanding clause in supervised drug-use sites case",
+      "url": "https://www.theglobeandmail.com/canada/article-ontario-notwithstanding-clause-supervised-drug-use-sites",
+      "published": "2026-12-14T17:32:19.121000+00:00",
       "content_status": "full",
-      "word_count": 6491,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 723,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2166,6 +2168,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "21edb64f0c8f6552",
+      "source": "Toronto Star",
+      "title": "Eighty-year-old pedestrian who was struck by a vehicle in Quebec City has died",
+      "url": "https://www.thestar.com/news/canada/quebec/eighty-year-old-pedestrian-who-was-struck-by-a-vehicle-in-quebec-city-has-died/article_91e8ad8f-f55a-5874-a852-a31f09dadee2.html",
+      "published": "2026-12-14T17:37:09+00:00",
+      "content_status": "full",
+      "word_count": 198,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "65e28c6b23e069d9",
       "source": "Toronto Star",
       "title": "Ontario career colleges worry about proposed Osap ban on online programs",
@@ -2233,21 +2250,6 @@
       "published": "2026-12-14T12:30:00+00:00",
       "content_status": "full",
       "word_count": 735,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "90d1301396526915",
-      "source": "Toronto Star",
-      "title": "What people are saying following the death of former prime minister Paul Martin",
-      "url": "https://www.thestar.com/news/canada/what-people-are-saying-following-the-death-of-former-prime-minister-paul-martin/article_2bdfc781-1483-5601-9673-cef6066b17e1.html",
-      "published": "2026-12-13T23:58:09+00:00",
-      "content_status": "full",
-      "word_count": 457,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -4078,6 +4080,35 @@
       ]
     },
     {
+      "id": "a9cf33288828c5ff",
+      "source": "The Globe and Mail",
+      "title": "Ontario open to using notwithstanding clause in supervised drug-use sites case",
+      "url": "https://www.theglobeandmail.com/canada/article-ontario-notwithstanding-clause-supervised-drug-use-sites",
+      "published": "2026-12-14T17:32:19.121000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 723,
+      "paragraph_count": 24,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "7ee05dc3dd174e6f",
       "source": "The Globe and Mail",
       "title": "Canada is the world’s largest legal exporter of narwhal tusks. But gaps leave it open to illegal trade",
@@ -4348,47 +4379,6 @@
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "af7aee201b0a6572",
-      "source": "The Globe and Mail",
-      "title": "Paul Martin, former prime minister and deficit-slayer, dies at age 88",
-      "url": "https://www.theglobeandmail.com/canada/article-paul-martin-former-prime-minister-obituary",
-      "published": "2026-12-13T23:40:02.750000+00:00",
-      "audit_status": "review",
-      "audit_score": 73,
-      "critical_count": 0,
-      "warning_count": 2,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 6491,
-      "paragraph_count": 129,
-      "inline_image_count": 11,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "oversized_body",
-          "message": "Extracted body is unusually long and may contain page furniture.",
-          "detail": "6491 words"
-        },
-        {
-          "severity": "warning",
-          "code": "too_many_images",
-          "message": "Article contains an unusually large number of inline images.",
-          "detail": "11 inline images"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4688,6 +4678,47 @@
       ]
     },
     {
+      "id": "21edb64f0c8f6552",
+      "source": "Toronto Star",
+      "title": "Eighty-year-old pedestrian who was struck by a vehicle in Quebec City has died",
+      "url": "https://www.thestar.com/news/canada/quebec/eighty-year-old-pedestrian-who-was-struck-by-a-vehicle-in-quebec-city-has-died/article_91e8ad8f-f55a-5874-a852-a31f09dadee2.html",
+      "published": "2026-12-14T17:37:09+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 198,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "668abcdedff7c241",
       "source": "Toronto Star",
       "title": "Several inmates injured in 'co-ordinated' B.C. prison attacks at two facilities",
@@ -4934,35 +4965,6 @@
       "word_count": 590,
       "paragraph_count": 23,
       "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "90d1301396526915",
-      "source": "Toronto Star",
-      "title": "What people are saying following the death of former prime minister Paul Martin",
-      "url": "https://www.thestar.com/news/canada/what-people-are-saying-following-the-death-of-former-prime-minister-paul-martin/article_2bdfc781-1483-5601-9673-cef6066b17e1.html",
-      "published": "2026-12-13T23:58:09+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 457,
-      "paragraph_count": 28,
-      "inline_image_count": 2,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
