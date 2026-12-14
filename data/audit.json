@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-14T14:25:53.973652+00:00",
-  "generated_at_london": "2026-12-14T09:25:53.973652-05:00",
-  "news_generated_at": "2026-12-14T14:20:59.932544+00:00",
+  "generated_at": "2026-12-14T14:37:50.051128+00:00",
+  "generated_at_london": "2026-12-14T09:37:50.051128-05:00",
+  "news_generated_at": "2026-12-14T14:36:29.774462+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 654,
+    "archive_story_count": 655,
     "source_count": 28,
     "audited_story_count": 101,
     "pass_story_count": 95,
@@ -129,7 +129,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -147,10 +147,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-14T12:30:00+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-14T12:46:53.825660+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -198,7 +198,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10001 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "Environment Canada London Alerts",
@@ -691,19 +691,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1264,
-      "average_quality": 81,
+      "average_words": 1131,
+      "average_quality": 78,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "trafilatura:postmedia-last-resort": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-14T10:00:00+00:00",
+      "latest_published": "2026-12-14T14:25:38+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T14:19:45.392740+00:00",
+      "last_scrape": "2026-12-14T14:35:02.389128+00:00",
       "last_error": ""
     },
     {
@@ -1684,6 +1685,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "53f510fb8797c87d",
+      "source": "National Post",
+      "title": "Another pro-Israel charity fending off potential CRA revocation",
+      "url": "https://nationalpost.com/news/canada/another-pro-israel-charity-fending-off-potential-cra-revocation",
+      "published": "2026-12-14T14:25:38+00:00",
+      "content_status": "partial",
+      "word_count": 48,
+      "quality_score": 48,
+      "extraction_method": "trafilatura:postmedia-last-resort"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "d86e1eac0d383f46",
       "source": "National Post",
       "title": "Arbour ‘can’t stay’ as Governor General after Israel genocide comments, former Opposition leader Mulcair says",
@@ -1782,21 +1798,6 @@
       "content_status": "full",
       "word_count": 1342,
       "quality_score": 83,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "1ff6de8d526fa952",
-      "source": "National Post",
-      "title": "‘A new energy’: Modi praises closer Canada-India ties during spirited rally at Toronto stadium",
-      "url": "https://nationalpost.com/news/india-narendra-modi-toronto-rally",
-      "published": "2026-12-12T02:50:48+00:00",
-      "content_status": "full",
-      "word_count": 1384,
-      "quality_score": 79,
       "extraction_method": "reader:semantic-rich-v1"
     },
     {
@@ -4287,6 +4288,35 @@
       ]
     },
     {
+      "id": "53f510fb8797c87d",
+      "source": "National Post",
+      "title": "Another pro-Israel charity fending off potential CRA revocation",
+      "url": "https://nationalpost.com/news/canada/another-pro-israel-charity-fending-off-potential-cra-revocation",
+      "published": "2026-12-14T14:25:38+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "partial",
+      "word_count": 48,
+      "paragraph_count": 3,
+      "inline_image_count": 0,
+      "quality_score": 48,
+      "quality_grade": "partial",
+      "extraction_method": "trafilatura:postmedia-last-resort",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "b11b0642a99f09ed",
       "source": "National Post",
       "title": "Refugee housing centre in small-town Ontario sparks suspicion, anger and rewrites its political landscape",
@@ -4534,35 +4564,6 @@
       "paragraph_count": 39,
       "inline_image_count": 0,
       "quality_score": 83,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "1ff6de8d526fa952",
-      "source": "National Post",
-      "title": "‘A new energy’: Modi praises closer Canada-India ties during spirited rally at Toronto stadium",
-      "url": "https://nationalpost.com/news/india-narendra-modi-toronto-rally",
-      "published": "2026-12-12T02:50:48+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1384,
-      "paragraph_count": 37,
-      "inline_image_count": 0,
-      "quality_score": 79,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
