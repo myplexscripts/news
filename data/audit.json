@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-14T16:46:05.401196+00:00",
-  "generated_at_london": "2026-12-14T11:46:05.401196-05:00",
-  "news_generated_at": "2026-12-14T16:40:32.824970+00:00",
+  "generated_at": "2026-12-14T16:57:51.242640+00:00",
+  "generated_at_london": "2026-12-14T11:57:51.242640-05:00",
+  "news_generated_at": "2026-12-14T16:56:06.704505+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 653,
+    "archive_story_count": 650,
     "source_count": 28,
     "audited_story_count": 104,
-    "pass_story_count": 98,
-    "review_story_count": 5,
+    "pass_story_count": 97,
+    "review_story_count": 6,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 8,
-    "info_issue_count": 94,
+    "warning_issue_count": 9,
+    "info_issue_count": 93,
     "healthy_source_count": 13,
     "review_source_count": 5,
     "error_source_count": 0,
@@ -106,24 +106,25 @@
       "collector_status": "healthy",
       "profile": "globe",
       "sample_size": 10,
-      "pass": 9,
-      "review": 1,
+      "pass": 8,
+      "review": 2,
       "fail": 0,
-      "pass_rate": 90,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 1269,
+      "average_words": 1533,
       "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 2,
-      "info_issues": 13,
-      "latest_published": "2026-12-14T15:38:26.637000+00:00",
+      "warning_issues": 3,
+      "info_issues": 12,
+      "latest_published": "2026-12-14T16:30:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T15:52:22.273280+00:00",
+      "last_scrape": "2026-12-14T16:54:22.125575+00:00",
       "last_error": ""
     },
     {
@@ -439,7 +440,7 @@
       "warning_issues": 0,
       "info_issues": 14,
       "latest_published": "2026-12-14T14:41:42.268000+00:00",
-      "found_this_run": 5,
+      "found_this_run": 4,
       "tracked": 30,
       "last_scrape": "2026-12-14T14:54:17.790443+00:00",
       "last_error": ""
@@ -597,7 +598,7 @@
       "warning_issues": 0,
       "info_issues": 1,
       "latest_published": "2026-12-14T05:00:00+00:00",
-      "found_this_run": 7,
+      "found_this_run": 6,
       "tracked": 1,
       "last_scrape": "2026-12-14T16:39:18.313071+00:00",
       "last_error": ""
@@ -705,7 +706,7 @@
       "latest_published": "2026-12-14T14:25:38+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T16:39:07.126012+00:00",
+      "last_scrape": "2026-12-14T16:54:23.277301+00:00",
       "last_error": ""
     },
     {
@@ -840,6 +841,21 @@
       "word_count": 197,
       "quality_score": 85,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "11 inline images",
+      "story_id": "7ee05dc3dd174e6f",
+      "source": "The Globe and Mail",
+      "title": "Canada is the world’s largest legal exporter of narwhal tusks. But gaps leave it open to illegal trade",
+      "url": "https://www.theglobeandmail.com/canada/science/article-canada-narwhal-tusks-legal-exports-system-gaps-illegal-trade",
+      "published": "2026-12-14T16:30:00+00:00",
+      "content_status": "full",
+      "word_count": 3438,
+      "quality_score": 97,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "warning",
@@ -1908,6 +1924,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "7ee05dc3dd174e6f",
+      "source": "The Globe and Mail",
+      "title": "Canada is the world’s largest legal exporter of narwhal tusks. But gaps leave it open to illegal trade",
+      "url": "https://www.theglobeandmail.com/canada/science/article-canada-narwhal-tusks-legal-exports-system-gaps-illegal-trade",
+      "published": "2026-12-14T16:30:00+00:00",
+      "content_status": "full",
+      "word_count": 3438,
+      "quality_score": 97,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -2038,36 +2069,6 @@
       "published": "2026-12-14T04:46:53.871000+00:00",
       "content_status": "full",
       "word_count": 142,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "1a3f5ace65f896c2",
-      "source": "The Globe and Mail",
-      "title": "Trade deal and Toronto rally seen as a double-barrelled win for Modi in India",
-      "url": "https://www.theglobeandmail.com/world/article-trade-deal-and-toronto-rally-double-barrelled-win-for-modi-in-india",
-      "published": "2026-12-13T20:27:05.440000+00:00",
-      "content_status": "full",
-      "word_count": 797,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "1a3f5ace65f896c2",
-      "source": "The Globe and Mail",
-      "title": "Trade deal and Toronto rally seen as a double-barrelled win for Modi in India",
-      "url": "https://www.theglobeandmail.com/world/article-trade-deal-and-toronto-rally-double-barrelled-win-for-modi-in-india",
-      "published": "2026-12-13T20:27:05.440000+00:00",
-      "content_status": "full",
-      "word_count": 797,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -4050,6 +4051,41 @@
       ]
     },
     {
+      "id": "7ee05dc3dd174e6f",
+      "source": "The Globe and Mail",
+      "title": "Canada is the world’s largest legal exporter of narwhal tusks. But gaps leave it open to illegal trade",
+      "url": "https://www.theglobeandmail.com/canada/science/article-canada-narwhal-tusks-legal-exports-system-gaps-illegal-trade",
+      "published": "2026-12-14T16:30:00+00:00",
+      "audit_status": "review",
+      "audit_score": 85,
+      "critical_count": 0,
+      "warning_count": 1,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 3438,
+      "paragraph_count": 94,
+      "inline_image_count": 11,
+      "quality_score": 97,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "11 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "942ec1fafa6116e1",
       "source": "The Globe and Mail",
       "title": "Stellantis to pause production at Windsor plant, eight others in U.S. and Mexico",
@@ -4325,41 +4361,6 @@
           "code": "too_many_images",
           "message": "Article contains an unusually large number of inline images.",
           "detail": "11 inline images"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "1a3f5ace65f896c2",
-      "source": "The Globe and Mail",
-      "title": "Trade deal and Toronto rally seen as a double-barrelled win for Modi in India",
-      "url": "https://www.theglobeandmail.com/world/article-trade-deal-and-toronto-rally-double-barrelled-win-for-modi-in-india",
-      "published": "2026-12-13T20:27:05.440000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 797,
-      "paragraph_count": 15,
-      "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
         },
         {
           "severity": "info",
