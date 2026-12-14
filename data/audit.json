@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-14T15:28:52.972920+00:00",
-  "generated_at_london": "2026-12-14T10:28:52.972920-05:00",
-  "news_generated_at": "2026-12-14T15:23:17.471859+00:00",
+  "generated_at": "2026-12-14T15:40:24.596150+00:00",
+  "generated_at_london": "2026-12-14T10:40:24.596150-05:00",
+  "news_generated_at": "2026-12-14T15:38:37.193249+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 658,
+    "archive_story_count": 657,
     "source_count": 28,
     "audited_story_count": 102,
-    "pass_story_count": 96,
-    "review_story_count": 5,
+    "pass_story_count": 95,
+    "review_story_count": 6,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 8,
+    "warning_issue_count": 10,
     "info_issue_count": 94,
     "healthy_source_count": 12,
     "review_source_count": 5,
@@ -129,28 +129,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 9,
-      "review": 0,
+      "pass": 8,
+      "review": 1,
       "fail": 1,
-      "pass_rate": 90,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 590,
-      "average_quality": 96,
+      "average_words": 598,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 1,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-14T12:30:00+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-14T15:15:50+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T12:46:53.825660+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-14T15:36:50.179221+00:00",
+      "last_error": ""
     },
     {
       "source": "CBC News Canada",
@@ -275,7 +276,7 @@
     {
       "source": "London District Catholic School Board",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -291,10 +292,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 8,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='www.ldcsb.ca', port=443): Max retries exceeded with url: /apps/news/category/11195?pageIndex=1 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.ldcsb.ca', port=443): Read timed out. (read timeout=8)\"))"
     },
     {
       "source": "London Free Press",
@@ -585,19 +586,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 611,
+      "average_words": 599,
       "average_quality": 96,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-14T13:42:25+00:00",
+      "latest_published": "2026-12-14T15:31:21+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T13:48:37.199884+00:00",
+      "last_scrape": "2026-12-14T15:36:45.159987+00:00",
       "last_error": ""
     },
     {
@@ -703,7 +705,7 @@
       "latest_published": "2026-12-14T14:25:38+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T15:21:34.382156+00:00",
+      "last_scrape": "2026-12-14T15:36:48.503495+00:00",
       "last_error": ""
     },
     {
@@ -868,6 +870,36 @@
       "word_count": 6445,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "2cdab43b6e266c83",
+      "source": "Toronto Star",
+      "title": "Sisson Mine in New Brunswick named a 'strategic project' by the European Union",
+      "url": "https://www.thestar.com/news/canada/new-brunswick/sisson-mine-in-new-brunswick-named-a-strategic-project-by-the-european-union/article_47ba0234-2a28-51d4-baa6-e4de02854de2.html",
+      "published": "2026-12-14T15:15:50+00:00",
+      "content_status": "full",
+      "word_count": 201,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "2cdab43b6e266c83",
+      "source": "Toronto Star",
+      "title": "Sisson Mine in New Brunswick named a 'strategic project' by the European Union",
+      "url": "https://www.thestar.com/news/canada/new-brunswick/sisson-mine-in-new-brunswick-named-a-strategic-project-by-the-european-union/article_47ba0234-2a28-51d4-baa6-e4de02854de2.html",
+      "published": "2026-12-14T15:15:50+00:00",
+      "content_status": "full",
+      "word_count": 201,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1459,21 +1491,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "fe08ad41332546df",
-      "source": "Global News Canada",
-      "title": "B.C. public safety minister vows to go after Indian extortion gang leaders",
-      "url": "https://globalnews.ca/news/12190746/jessy-sahota-interview-indian-extortion-gang-leaders-crackdown-west-block",
-      "published": "2026-12-14T10:00:17+00:00",
-      "content_status": "full",
-      "word_count": 856,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "3fefbf76a30c733c",
       "source": "Global News Canada",
       "title": "Carney not scheduled for one-on-one with Trump at G20 summit",
@@ -1513,6 +1530,21 @@
       "word_count": 166,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "f3ae10075ace6e49",
+      "source": "Global News Canada",
+      "title": "Growing list of cheeses are being recalled in Canada ahead of holidays",
+      "url": "https://globalnews.ca/news/12191586/cheese-recall-listeria-canada",
+      "published": "2026-12-14T15:31:21+00:00",
+      "content_status": "full",
+      "word_count": 735,
+      "quality_score": 92,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -2179,15 +2211,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "179b7926ae215261",
+      "story_id": "2cdab43b6e266c83",
       "source": "Toronto Star",
-      "title": "SIU investigating police collision in Brampton",
-      "url": "https://www.thestar.com/news/ontario/siu-investigating-police-collision-in-brampton/article_96ce4dc5-7d7f-5d4d-a244-08813c027ac9.html",
-      "published": "2026-12-13T20:25:14+00:00",
+      "title": "Sisson Mine in New Brunswick named a 'strategic project' by the European Union",
+      "url": "https://www.thestar.com/news/canada/new-brunswick/sisson-mine-in-new-brunswick-named-a-strategic-project-by-the-european-union/article_47ba0234-2a28-51d4-baa6-e4de02854de2.html",
+      "published": "2026-12-14T15:15:50+00:00",
       "content_status": "full",
-      "word_count": 120,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 201,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3422,6 +3454,35 @@
       ]
     },
     {
+      "id": "f3ae10075ace6e49",
+      "source": "Global News Canada",
+      "title": "Growing list of cheeses are being recalled in Canada ahead of holidays",
+      "url": "https://globalnews.ca/news/12191586/cheese-recall-listeria-canada",
+      "published": "2026-12-14T15:31:21+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 735,
+      "paragraph_count": 17,
+      "inline_image_count": 1,
+      "quality_score": 92,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "ea16016ab73c1799",
       "source": "Global News Canada",
       "title": "Rainfall bringing ‘higher potential for flooding’ in Toronto region: Trca",
@@ -3667,35 +3728,6 @@
       "content_status": "full",
       "word_count": 297,
       "paragraph_count": 10,
-      "inline_image_count": 3,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "fe08ad41332546df",
-      "source": "Global News Canada",
-      "title": "B.C. public safety minister vows to go after Indian extortion gang leaders",
-      "url": "https://globalnews.ca/news/12190746/jessy-sahota-interview-indian-extortion-gang-leaders-crackdown-west-block",
-      "published": "2026-12-14T10:00:17+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 856,
-      "paragraph_count": 30,
       "inline_image_count": 3,
       "quality_score": 96,
       "quality_grade": "good",
@@ -4642,6 +4674,47 @@
       ]
     },
     {
+      "id": "2cdab43b6e266c83",
+      "source": "Toronto Star",
+      "title": "Sisson Mine in New Brunswick named a 'strategic project' by the European Union",
+      "url": "https://www.thestar.com/news/canada/new-brunswick/sisson-mine-in-new-brunswick-named-a-strategic-project-by-the-european-union/article_47ba0234-2a28-51d4-baa6-e4de02854de2.html",
+      "published": "2026-12-14T15:15:50+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 201,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "6352cfecb754642c",
       "source": "Toronto Star",
       "title": "The final Canada Pension Plan payment of the year is coming. Here’s how much you could get",
@@ -4900,35 +4973,6 @@
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "61 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "179b7926ae215261",
-      "source": "Toronto Star",
-      "title": "SIU investigating police collision in Brampton",
-      "url": "https://www.thestar.com/news/ontario/siu-investigating-police-collision-in-brampton/article_96ce4dc5-7d7f-5d4d-a244-08813c027ac9.html",
-      "published": "2026-12-13T20:25:14+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 120,
-      "paragraph_count": 9,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
