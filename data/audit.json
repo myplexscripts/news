@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-14T16:14:47.274725+00:00",
-  "generated_at_london": "2026-12-14T11:14:47.274725-05:00",
-  "news_generated_at": "2026-12-14T16:09:42.398729+00:00",
+  "generated_at": "2026-12-14T16:26:21.683386+00:00",
+  "generated_at_london": "2026-12-14T11:26:21.683386-05:00",
+  "news_generated_at": "2026-12-14T16:24:58.707734+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 658,
+    "archive_story_count": 657,
     "source_count": 28,
     "audited_story_count": 103,
     "pass_story_count": 97,
@@ -129,7 +129,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -147,10 +147,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-14T15:46:01+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-14T16:08:21.094363+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "CBC News Canada",
@@ -198,7 +198,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10003 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "Environment Canada London Alerts",
@@ -586,18 +586,19 @@
       "pass_rate": 100,
       "usable_body_rate": 100,
       "average_words": 571,
-      "average_quality": 96,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-14T15:53:08+00:00",
+      "latest_published": "2026-12-14T16:12:19+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T16:08:16.481524+00:00",
+      "last_scrape": "2026-12-14T16:23:28.402316+00:00",
       "last_error": ""
     },
     {
@@ -703,7 +704,7 @@
       "latest_published": "2026-12-14T14:25:38+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T16:08:19.856499+00:00",
+      "last_scrape": "2026-12-14T16:23:31.421525+00:00",
       "last_error": ""
     },
     {
@@ -1459,21 +1460,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "bf2ab6285fea9491",
-      "source": "Global News Canada",
-      "title": "Flair Airlines says customer data was accessed in recent breach",
-      "url": "https://globalnews.ca/news/12191493/flair-airlines-data-breach",
-      "published": "2026-12-14T12:51:39+00:00",
-      "content_status": "full",
-      "word_count": 166,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "f3ae10075ace6e49",
       "source": "Global News Canada",
       "title": "Growing list of cheeses are being recalled in Canada ahead of holidays",
@@ -1498,6 +1484,21 @@
       "word_count": 535,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "7cef2e1b9ed767ce",
+      "source": "Global News Canada",
+      "title": "Notwithstanding clause an option on Ontario consumption site law: minister",
+      "url": "https://globalnews.ca/news/12191684/ontario-consumption-site-law-notwithstanding-clause",
+      "published": "2026-12-14T16:12:19+00:00",
+      "content_status": "full",
+      "word_count": 167,
+      "quality_score": 70,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -3429,6 +3430,35 @@
       ]
     },
     {
+      "id": "7cef2e1b9ed767ce",
+      "source": "Global News Canada",
+      "title": "Notwithstanding clause an option on Ontario consumption site law: minister",
+      "url": "https://globalnews.ca/news/12191684/ontario-consumption-site-law-notwithstanding-clause",
+      "published": "2026-12-14T16:12:19+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 167,
+      "paragraph_count": 6,
+      "inline_image_count": 1,
+      "quality_score": 70,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "9f5ff7767c905553",
       "source": "Global News Canada",
       "title": "‘Green glowing eyes’: Wild African cat trapped in Halifax after multi-day search",
@@ -3675,35 +3705,6 @@
       "word_count": 870,
       "paragraph_count": 27,
       "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "bf2ab6285fea9491",
-      "source": "Global News Canada",
-      "title": "Flair Airlines says customer data was accessed in recent breach",
-      "url": "https://globalnews.ca/news/12191493/flair-airlines-data-breach",
-      "published": "2026-12-14T12:51:39+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 166,
-      "paragraph_count": 7,
-      "inline_image_count": 1,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
