@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-14T16:00:58.239456+00:00",
-  "generated_at_london": "2026-12-14T11:00:58.239456-05:00",
-  "news_generated_at": "2026-12-14T15:54:12.027733+00:00",
+  "generated_at": "2026-12-14T16:11:00.759505+00:00",
+  "generated_at_london": "2026-12-14T11:11:00.759505-05:00",
+  "news_generated_at": "2026-12-14T16:09:42.398729+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 657,
+    "archive_story_count": 658,
     "source_count": 28,
     "audited_story_count": 103,
     "pass_story_count": 96,
-    "review_story_count": 5,
-    "fail_story_count": 2,
-    "critical_issue_count": 2,
-    "warning_issue_count": 8,
+    "review_story_count": 6,
+    "fail_story_count": 1,
+    "critical_issue_count": 1,
+    "warning_issue_count": 10,
     "info_issue_count": 93,
     "healthy_source_count": 12,
     "review_source_count": 5,
@@ -133,23 +133,24 @@
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
-      "review": 0,
-      "fail": 2,
+      "review": 1,
+      "fail": 1,
       "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 572,
-      "average_quality": 96,
+      "average_words": 586,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
-      "critical_issues": 2,
-      "warning_issues": 0,
+      "critical_issues": 1,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-14T15:15:50+00:00",
+      "latest_published": "2026-12-14T15:46:01+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T12:46:53.825660+00:00",
+      "last_scrape": "2026-12-14T16:08:21.094363+00:00",
       "last_error": ""
     },
     {
@@ -585,19 +586,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 585,
-      "average_quality": 96,
+      "average_words": 571,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-14T15:48:03+00:00",
+      "latest_published": "2026-12-14T15:53:08+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T15:52:20.460063+00:00",
+      "last_scrape": "2026-12-14T16:08:16.481524+00:00",
       "last_error": ""
     },
     {
@@ -703,7 +705,7 @@
       "latest_published": "2026-12-14T14:25:38+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T15:52:24.258540+00:00",
+      "last_scrape": "2026-12-14T16:08:19.856499+00:00",
       "last_error": ""
     },
     {
@@ -734,21 +736,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "61 words",
-      "story_id": "e3b51211182a4d43",
-      "source": "Toronto Star",
-      "title": "B.C. premier, MP encourage donations after visiting Tumbler Ridge victim Maya Gebala",
-      "url": "https://www.thestar.com/news/canada/b-c-premier-mp-encourage-donations-after-visiting-tumbler-ridge-victim-maya-gebala/article_44b46aa6-0f4f-56a5-92f4-6852b64fea0f.html",
-      "published": "2026-12-13T20:58:24+00:00",
-      "content_status": "full",
-      "word_count": 61,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
     {
       "severity": "critical",
       "code": "status_mismatch",
@@ -883,6 +870,36 @@
       "word_count": 6445,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "5513f241825862a1",
+      "source": "Toronto Star",
+      "title": "Ontario health minister says notwithstanding clause an option on consumption site law",
+      "url": "https://www.thestar.com/news/ontario/ontario-health-minister-says-notwithstanding-clause-an-option-on-consumption-site-law/article_47169bb1-9de8-5d07-bf7e-8ab6afdb09da.html",
+      "published": "2026-12-14T15:46:01+00:00",
+      "content_status": "full",
+      "word_count": 200,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "5513f241825862a1",
+      "source": "Toronto Star",
+      "title": "Ontario health minister says notwithstanding clause an option on consumption site law",
+      "url": "https://www.thestar.com/news/ontario/ontario-health-minister-says-notwithstanding-clause-an-option-on-consumption-site-law/article_47169bb1-9de8-5d07-bf7e-8ab6afdb09da.html",
+      "published": "2026-12-14T15:46:01+00:00",
+      "content_status": "full",
+      "word_count": 200,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1474,21 +1491,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "38416ce656e1369e",
-      "source": "Global News Canada",
-      "title": "Federal departments expand AI use to find contraband, other areas",
-      "url": "https://globalnews.ca/news/12191487/federal-departments-ai-use",
-      "published": "2026-12-14T12:39:19+00:00",
-      "content_status": "full",
-      "word_count": 927,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "bf2ab6285fea9491",
       "source": "Global News Canada",
       "title": "Flair Airlines says customer data was accessed in recent breach",
@@ -1603,6 +1605,21 @@
       "word_count": 185,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "9f5ff7767c905553",
+      "source": "Global News Canada",
+      "title": "‘Green glowing eyes’: Wild African cat trapped in Halifax after multi-day search",
+      "url": "https://globalnews.ca/news/12191669/halifax-serval-trapped-search",
+      "published": "2026-12-14T15:53:08+00:00",
+      "content_status": "full",
+      "word_count": 785,
+      "quality_score": 90,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -2119,21 +2136,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "e3b51211182a4d43",
-      "source": "Toronto Star",
-      "title": "B.C. premier, MP encourage donations after visiting Tumbler Ridge victim Maya Gebala",
-      "url": "https://www.thestar.com/news/canada/b-c-premier-mp-encourage-donations-after-visiting-tumbler-ridge-victim-maya-gebala/article_44b46aa6-0f4f-56a5-92f4-6852b64fea0f.html",
-      "published": "2026-12-13T20:58:24+00:00",
-      "content_status": "full",
-      "word_count": 61,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "e527b8c85e3cbe10",
       "source": "Toronto Star",
       "title": "Carney has one-on-one time with several world leaders at G20, but not with Trump",
@@ -2158,6 +2160,21 @@
       "word_count": 949,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "5513f241825862a1",
+      "source": "Toronto Star",
+      "title": "Ontario health minister says notwithstanding clause an option on consumption site law",
+      "url": "https://www.thestar.com/news/ontario/ontario-health-minister-says-notwithstanding-clause-an-option-on-consumption-site-law/article_47169bb1-9de8-5d07-bf7e-8ab6afdb09da.html",
+      "published": "2026-12-14T15:46:01+00:00",
+      "content_status": "full",
+      "word_count": 200,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3444,6 +3461,35 @@
       ]
     },
     {
+      "id": "9f5ff7767c905553",
+      "source": "Global News Canada",
+      "title": "‘Green glowing eyes’: Wild African cat trapped in Halifax after multi-day search",
+      "url": "https://globalnews.ca/news/12191669/halifax-serval-trapped-search",
+      "published": "2026-12-14T15:53:08+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 785,
+      "paragraph_count": 29,
+      "inline_image_count": 2,
+      "quality_score": 90,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "9b0f217c3dcd60b3",
       "source": "Global News Canada",
       "title": "Sisson Mine in New Brunswick named a ‘strategic project’ by the European Union",
@@ -3690,35 +3736,6 @@
       "word_count": 166,
       "paragraph_count": 7,
       "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "38416ce656e1369e",
-      "source": "Global News Canada",
-      "title": "Federal departments expand AI use to find contraband, other areas",
-      "url": "https://globalnews.ca/news/12191487/federal-departments-ai-use",
-      "published": "2026-12-14T12:39:19+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 927,
-      "paragraph_count": 29,
-      "inline_image_count": 3,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4658,6 +4675,47 @@
       ]
     },
     {
+      "id": "5513f241825862a1",
+      "source": "Toronto Star",
+      "title": "Ontario health minister says notwithstanding clause an option on consumption site law",
+      "url": "https://www.thestar.com/news/ontario/ontario-health-minister-says-notwithstanding-clause-an-option-on-consumption-site-law/article_47169bb1-9de8-5d07-bf7e-8ab6afdb09da.html",
+      "published": "2026-12-14T15:46:01+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 200,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "2cdab43b6e266c83",
       "source": "Toronto Star",
       "title": "Sisson Mine in New Brunswick named a 'strategic project' by the European Union",
@@ -4916,41 +4974,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "e3b51211182a4d43",
-      "source": "Toronto Star",
-      "title": "B.C. premier, MP encourage donations after visiting Tumbler Ridge victim Maya Gebala",
-      "url": "https://www.thestar.com/news/canada/b-c-premier-mp-encourage-donations-after-visiting-tumbler-ridge-victim-maya-gebala/article_44b46aa6-0f4f-56a5-92f4-6852b64fea0f.html",
-      "published": "2026-12-13T20:58:24+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 61,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "61 words"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
