@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-15T01:25:09.718408+00:00",
-  "generated_at_london": "2026-12-14T20:25:09.718408-05:00",
-  "news_generated_at": "2026-12-15T01:20:13.529178+00:00",
+  "generated_at": "2026-12-15T01:36:32.767231+00:00",
+  "generated_at_london": "2026-12-14T20:36:32.767231-05:00",
+  "news_generated_at": "2026-12-15T01:35:18.922878+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 642,
+    "archive_story_count": 643,
     "source_count": 28,
     "audited_story_count": 102,
-    "pass_story_count": 96,
-    "review_story_count": 6,
+    "pass_story_count": 95,
+    "review_story_count": 7,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 8,
+    "warning_issue_count": 10,
     "info_issue_count": 99,
     "healthy_source_count": 11,
     "review_source_count": 6,
@@ -155,28 +155,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 9,
+      "review": 1,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 281,
-      "average_quality": 96,
+      "average_words": 291,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "reader:semantic-rich-v1": 9,
+        "dom:star:article": 1
       },
       "critical_issues": 0,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 14,
       "latest_published": "2026-12-14T23:22:46+00:00",
-      "found_this_run": 0,
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-14T23:29:35.970603+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-15T01:33:51.972711+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -702,7 +703,7 @@
       "latest_published": "2026-12-14T21:33:57+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-15T01:18:25.423588+00:00",
+      "last_scrape": "2026-12-15T01:33:49.095630+00:00",
       "last_error": ""
     },
     {
@@ -852,6 +853,36 @@
       "word_count": 3459,
       "quality_score": 97,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "798f099ded08b574",
+      "source": "Toronto Star",
+      "title": "Federal agencies announce more security measures at major Canadian airports",
+      "url": "https://www.thestar.com/news/federal-agencies-announce-more-security-measures-at-major-canadian-airports/article_55736dca-22a8-4af4-b4c9-7dac2bd6cbb8.html",
+      "published": "2026-12-14T22:16:00+00:00",
+      "content_status": "full",
+      "word_count": 223,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "798f099ded08b574",
+      "source": "Toronto Star",
+      "title": "Federal agencies announce more security measures at major Canadian airports",
+      "url": "https://www.thestar.com/news/federal-agencies-announce-more-security-measures-at-major-canadian-airports/article_55736dca-22a8-4af4-b4c9-7dac2bd6cbb8.html",
+      "published": "2026-12-14T22:16:00+00:00",
+      "content_status": "full",
+      "word_count": 223,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2133,15 +2164,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "21edb64f0c8f6552",
+      "story_id": "798f099ded08b574",
       "source": "Toronto Star",
-      "title": "Eighty-year-old pedestrian who was struck by a vehicle in Quebec City has died",
-      "url": "https://www.thestar.com/news/canada/quebec/eighty-year-old-pedestrian-who-was-struck-by-a-vehicle-in-quebec-city-has-died/article_91e8ad8f-f55a-5874-a852-a31f09dadee2.html",
-      "published": "2026-12-14T17:37:09+00:00",
+      "title": "Federal agencies announce more security measures at major Canadian airports",
+      "url": "https://www.thestar.com/news/federal-agencies-announce-more-security-measures-at-major-canadian-airports/article_55736dca-22a8-4af4-b4c9-7dac2bd6cbb8.html",
+      "published": "2026-12-14T22:16:00+00:00",
       "content_status": "full",
-      "word_count": 124,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 223,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4709,6 +4740,47 @@
       ]
     },
     {
+      "id": "798f099ded08b574",
+      "source": "Toronto Star",
+      "title": "Federal agencies announce more security measures at major Canadian airports",
+      "url": "https://www.thestar.com/news/federal-agencies-announce-more-security-measures-at-major-canadian-airports/article_55736dca-22a8-4af4-b4c9-7dac2bd6cbb8.html",
+      "published": "2026-12-14T22:16:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 223,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "07098c7e866a1d12",
       "source": "Toronto Star",
       "title": "B.C. Conservative base will have to make choice about me, says Premier Doerkson",
@@ -4949,35 +5021,6 @@
       "content_status": "full",
       "word_count": 347,
       "paragraph_count": 21,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "21edb64f0c8f6552",
-      "source": "Toronto Star",
-      "title": "Eighty-year-old pedestrian who was struck by a vehicle in Quebec City has died",
-      "url": "https://www.thestar.com/news/canada/quebec/eighty-year-old-pedestrian-who-was-struck-by-a-vehicle-in-quebec-city-has-died/article_91e8ad8f-f55a-5874-a852-a31f09dadee2.html",
-      "published": "2026-12-14T17:37:09+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 124,
-      "paragraph_count": 10,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
