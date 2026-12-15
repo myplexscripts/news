@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-15T19:49:10.644537+00:00",
-  "generated_at_london": "2026-12-15T14:49:10.644537-05:00",
-  "news_generated_at": "2026-12-15T19:43:16.468623+00:00",
+  "generated_at": "2026-12-15T20:00:15.629974+00:00",
+  "generated_at_london": "2026-12-15T15:00:15.629974-05:00",
+  "news_generated_at": "2026-12-15T19:58:55.001074+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 622,
     "source_count": 28,
     "audited_story_count": 100,
-    "pass_story_count": 93,
-    "review_story_count": 7,
+    "pass_story_count": 92,
+    "review_story_count": 8,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 10,
+    "warning_issue_count": 12,
     "info_issue_count": 87,
-    "healthy_source_count": 12,
-    "review_source_count": 5,
+    "healthy_source_count": 11,
+    "review_source_count": 6,
     "error_source_count": 0,
     "waiting_source_count": 11
   },
@@ -124,7 +124,7 @@
       "latest_published": "2026-12-15T19:15:19+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-15T19:41:26.403529+00:00",
+      "last_scrape": "2026-12-15T19:57:17.255012+00:00",
       "last_error": ""
     },
     {
@@ -152,6 +152,33 @@
       "found_this_run": 10,
       "tracked": 5,
       "last_scrape": "2026-12-14T15:20:28.855345+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 287,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-15T19:32:41+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-15T19:57:20.402095+00:00",
       "last_error": ""
     },
     {
@@ -439,7 +466,7 @@
       "warning_issues": 0,
       "info_issues": 13,
       "latest_published": "2026-12-15T15:31:47.312000+00:00",
-      "found_this_run": 3,
+      "found_this_run": 2,
       "tracked": 30,
       "last_scrape": "2026-12-15T15:52:37.526235+00:00",
       "last_error": ""
@@ -681,32 +708,6 @@
       "last_error": ""
     },
     {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 302,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-15T19:14:05+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-15T19:26:14.480558+00:00",
-      "last_error": ""
-    },
-    {
       "source": "Western News",
       "status": "healthy",
       "collector_status": "healthy",
@@ -883,6 +884,36 @@
       "word_count": 197,
       "quality_score": 85,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "3052d5722da3e898",
+      "source": "Toronto Star",
+      "title": "B.C. lifts restrictions on its lawyers in court disputes with First Nations",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-lifts-restrictions-on-its-lawyers-in-court-disputes-with-first-nations/article_45340466-8fe1-5fd6-9254-9a07b82a8957.html",
+      "published": "2026-12-15T19:32:41+00:00",
+      "content_status": "full",
+      "word_count": 214,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "3052d5722da3e898",
+      "source": "Toronto Star",
+      "title": "B.C. lifts restrictions on its lawyers in court disputes with First Nations",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-lifts-restrictions-on-its-lawyers-in-court-disputes-with-first-nations/article_45340466-8fe1-5fd6-9254-9a07b82a8957.html",
+      "published": "2026-12-15T19:32:41+00:00",
+      "content_status": "full",
+      "word_count": 214,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2029,15 +2060,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "ca546fbc7714a0d1",
+      "story_id": "3052d5722da3e898",
       "source": "Toronto Star",
-      "title": "Canada, Brazil and Mexico forming group to counter Trump's influence",
-      "url": "https://www.thestar.com/news/canada/brazil-canada-mexico-to-form-group-to-counter-trump-influence/article_c5e9fd4e-50e2-590e-9d72-48c6e4457945.html",
-      "published": "2026-12-15T13:14:00+00:00",
+      "title": "B.C. lifts restrictions on its lawyers in court disputes with First Nations",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-lifts-restrictions-on-its-lawyers-in-court-disputes-with-first-nations/article_45340466-8fe1-5fd6-9254-9a07b82a8957.html",
+      "published": "2026-12-15T19:32:41+00:00",
       "content_status": "full",
-      "word_count": 365,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 214,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4447,6 +4478,47 @@
       ]
     },
     {
+      "id": "3052d5722da3e898",
+      "source": "Toronto Star",
+      "title": "B.C. lifts restrictions on its lawyers in court disputes with First Nations",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-lifts-restrictions-on-its-lawyers-in-court-disputes-with-first-nations/article_45340466-8fe1-5fd6-9254-9a07b82a8957.html",
+      "published": "2026-12-15T19:32:41+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 214,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "457e1b3f76c4afa1",
       "source": "Toronto Star",
       "title": "Maine wants new study on veterans’ exposures to chemicals at CFB Gagetown in N.B.",
@@ -4693,35 +4765,6 @@
       "word_count": 188,
       "paragraph_count": 8,
       "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "ca546fbc7714a0d1",
-      "source": "Toronto Star",
-      "title": "Canada, Brazil and Mexico forming group to counter Trump's influence",
-      "url": "https://www.thestar.com/news/canada/brazil-canada-mexico-to-form-group-to-counter-trump-influence/article_c5e9fd4e-50e2-590e-9d72-48c6e4457945.html",
-      "published": "2026-12-15T13:14:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 365,
-      "paragraph_count": 11,
-      "inline_image_count": 1,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
