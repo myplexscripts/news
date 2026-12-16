@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-16T18:12:22.855040+00:00",
-  "generated_at_london": "2026-12-16T13:12:22.855040-05:00",
-  "news_generated_at": "2026-12-16T17:58:26.667408+00:00",
+  "generated_at": "2026-12-16T18:15:03.626241+00:00",
+  "generated_at_london": "2026-12-16T13:15:03.626241-05:00",
+  "news_generated_at": "2026-12-16T18:13:30.337502+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 626,
+    "archive_story_count": 628,
     "source_count": 28,
     "audited_story_count": 98,
     "pass_story_count": 88,
     "review_story_count": 9,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 13,
+    "warning_issue_count": 14,
     "info_issue_count": 92,
     "healthy_source_count": 11,
     "review_source_count": 6,
@@ -163,19 +163,20 @@
       "fail": 1,
       "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 1140,
-      "average_quality": 96,
+      "average_words": 666,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 1,
-      "warning_issues": 1,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-16T17:37:21+00:00",
-      "found_this_run": 10,
+      "latest_published": "2026-12-16T17:56:11+00:00",
+      "found_this_run": 9,
       "tracked": 30,
-      "last_scrape": "2026-12-16T17:56:16.015315+00:00",
+      "last_scrape": "2026-12-16T18:11:51.739530+00:00",
       "last_error": ""
     },
     {
@@ -532,19 +533,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 641,
-      "average_quality": 96,
+      "average_words": 561,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 2,
+        "dom:semantic-rich-v1": 8
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-16T17:35:06+00:00",
+      "latest_published": "2026-12-16T18:11:09+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T17:40:22.626499+00:00",
+      "last_scrape": "2026-12-16T18:11:46.777609+00:00",
       "last_error": ""
     },
     {
@@ -677,7 +679,7 @@
       "latest_published": "2026-12-16T17:31:30+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T17:56:14.444518+00:00",
+      "last_scrape": "2026-12-16T18:11:50.504005+00:00",
       "last_error": ""
     },
     {
@@ -932,18 +934,33 @@
     },
     {
       "severity": "warning",
-      "code": "oversized_body",
-      "message": "Extracted body is unusually long and may contain page furniture.",
-      "detail": "4950 words",
-      "story_id": "3ce616884f5350e3",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "77c347c0930408ee",
       "source": "Toronto Star",
-      "title": "Year in review: A look at events in November 2026",
-      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-november-2026/article_fc29aa46-bf02-5b56-a5d3-b0093facbdfc.html",
-      "published": "2026-12-16T08:50:02+00:00",
+      "title": "Saskatchewan Premier Moe ends crackdown on senior hockey 50-50 fundraising raffles",
+      "url": "https://www.thestar.com/news/canada/saskatchewan/saskatchewan-premier-moe-ends-crackdown-on-senior-hockey-50-50-fundraising-raffles/article_0aa4c51a-f37c-578c-a261-3c830e980a05.html",
+      "published": "2026-12-16T17:56:11+00:00",
       "content_status": "full",
-      "word_count": 4950,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 202,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "77c347c0930408ee",
+      "source": "Toronto Star",
+      "title": "Saskatchewan Premier Moe ends crackdown on senior hockey 50-50 fundraising raffles",
+      "url": "https://www.thestar.com/news/canada/saskatchewan/saskatchewan-premier-moe-ends-crackdown-on-senior-hockey-50-50-fundraising-raffles/article_0aa4c51a-f37c-578c-a261-3c830e980a05.html",
+      "published": "2026-12-16T17:56:11+00:00",
+      "content_status": "full",
+      "word_count": 202,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1550,6 +1567,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "f58a638ab75a279b",
+      "source": "Global News Canada",
+      "title": "Csis says it helped disrupt 4 violent extremist attacks on Canada in 2026",
+      "url": "https://globalnews.ca/news/12194993/csis-dan-rogers-2026-annual-speech",
+      "published": "2026-12-16T18:11:09+00:00",
+      "content_status": "full",
+      "word_count": 283,
+      "quality_score": 80,
+      "extraction_method": "dom:global:main:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "2cc5c5d16a315701",
       "source": "Global News Canada",
       "title": "Doctor proposed mushrooms to Tumbler Ridge shooter, mom said. Advocates are skeptical",
@@ -1557,21 +1589,6 @@
       "published": "2026-12-16T13:24:33+00:00",
       "content_status": "full",
       "word_count": 1069,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "c0047aaebd79dc01",
-      "source": "Global News Canada",
-      "title": "Houston warned Ottawa last year that wind tower tariff could hurt Nova Scotia",
-      "url": "https://globalnews.ca/news/12194581/wind-tower-tariff-nova-scotia",
-      "published": "2026-12-16T13:00:04+00:00",
-      "content_status": "full",
-      "word_count": 661,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -1640,15 +1657,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "5a287ef7984cca1d",
+      "story_id": "f2ceefc1352d4491",
       "source": "Global News Canada",
-      "title": "Youth turning to AI for mental health support. What parents should know",
-      "url": "https://globalnews.ca/news/12194568/youth-mental-health-support-ai",
-      "published": "2026-12-16T12:28:10+00:00",
+      "title": "Strengthen Criminal Code for home invasions, Ford tells Carney",
+      "url": "https://globalnews.ca/news/12194768/ford-carney-home-invasion-criminal-code",
+      "published": "2026-12-16T18:03:29+00:00",
       "content_status": "full",
-      "word_count": 955,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 531,
+      "quality_score": 87,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -2225,6 +2242,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "77c347c0930408ee",
+      "source": "Toronto Star",
+      "title": "Saskatchewan Premier Moe ends crackdown on senior hockey 50-50 fundraising raffles",
+      "url": "https://www.thestar.com/news/canada/saskatchewan/saskatchewan-premier-moe-ends-crackdown-on-senior-hockey-50-50-fundraising-raffles/article_0aa4c51a-f37c-578c-a261-3c830e980a05.html",
+      "published": "2026-12-16T17:56:11+00:00",
+      "content_status": "full",
+      "word_count": 202,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "67ce1aece99638c0",
       "source": "Toronto Star",
       "title": "Singapore's prime minister expected to talk trade during visit to Canada",
@@ -2262,21 +2294,6 @@
       "published": "2026-12-16T08:55:02+00:00",
       "content_status": "full",
       "word_count": 2526,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "3ce616884f5350e3",
-      "source": "Toronto Star",
-      "title": "Year in review: A look at events in November 2026",
-      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-november-2026/article_fc29aa46-bf02-5b56-a5d3-b0093facbdfc.html",
-      "published": "2026-12-16T08:50:02+00:00",
-      "content_status": "full",
-      "word_count": 4950,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3363,6 +3380,64 @@
       "issues": []
     },
     {
+      "id": "f58a638ab75a279b",
+      "source": "Global News Canada",
+      "title": "Csis says it helped disrupt 4 violent extremist attacks on Canada in 2026",
+      "url": "https://globalnews.ca/news/12194993/csis-dan-rogers-2026-annual-speech",
+      "published": "2026-12-16T18:11:09+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 283,
+      "paragraph_count": 9,
+      "inline_image_count": 1,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "f2ceefc1352d4491",
+      "source": "Global News Canada",
+      "title": "Strengthen Criminal Code for home invasions, Ford tells Carney",
+      "url": "https://globalnews.ca/news/12194768/ford-carney-home-invasion-criminal-code",
+      "published": "2026-12-16T18:03:29+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 531,
+      "paragraph_count": 17,
+      "inline_image_count": 1,
+      "quality_score": 87,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "4f8e93f0e0206b80",
       "source": "Global News Canada",
       "title": "Loblaw faces proposed class action lawsuits over massive data breach",
@@ -3579,64 +3654,6 @@
       "content_status": "full",
       "word_count": 1299,
       "paragraph_count": 49,
-      "inline_image_count": 6,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c0047aaebd79dc01",
-      "source": "Global News Canada",
-      "title": "Houston warned Ottawa last year that wind tower tariff could hurt Nova Scotia",
-      "url": "https://globalnews.ca/news/12194581/wind-tower-tariff-nova-scotia",
-      "published": "2026-12-16T13:00:04+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 661,
-      "paragraph_count": 16,
-      "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "5a287ef7984cca1d",
-      "source": "Global News Canada",
-      "title": "Youth turning to AI for mental health support. What parents should know",
-      "url": "https://globalnews.ca/news/12194568/youth-mental-health-support-ai",
-      "published": "2026-12-16T12:28:10+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 955,
-      "paragraph_count": 30,
       "inline_image_count": 6,
       "quality_score": 96,
       "quality_grade": "good",
@@ -4583,6 +4600,47 @@
       ]
     },
     {
+      "id": "77c347c0930408ee",
+      "source": "Toronto Star",
+      "title": "Saskatchewan Premier Moe ends crackdown on senior hockey 50-50 fundraising raffles",
+      "url": "https://www.thestar.com/news/canada/saskatchewan/saskatchewan-premier-moe-ends-crackdown-on-senior-hockey-50-50-fundraising-raffles/article_0aa4c51a-f37c-578c-a261-3c830e980a05.html",
+      "published": "2026-12-16T17:56:11+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 202,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "0cef044ed37a0738",
       "source": "Toronto Star",
       "title": "B.C. energy minister says new oil and gas royalties regime will pay off in jobs",
@@ -4841,41 +4899,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "3ce616884f5350e3",
-      "source": "Toronto Star",
-      "title": "Year in review: A look at events in November 2026",
-      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-november-2026/article_fc29aa46-bf02-5b56-a5d3-b0093facbdfc.html",
-      "published": "2026-12-16T08:50:02+00:00",
-      "audit_status": "review",
-      "audit_score": 85,
-      "critical_count": 0,
-      "warning_count": 1,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 4950,
-      "paragraph_count": 60,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "oversized_body",
-          "message": "Extracted body is unusually long and may contain page furniture.",
-          "detail": "4950 words"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
