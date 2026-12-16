@@ -1,26 +1,53 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-16T08:20:32.383084+00:00",
-  "generated_at_london": "2026-12-16T03:20:32.383084-05:00",
-  "news_generated_at": "2026-12-16T08:15:15.998129+00:00",
+  "generated_at": "2026-12-16T08:32:44.936595+00:00",
+  "generated_at_london": "2026-12-16T03:32:44.936595-05:00",
+  "news_generated_at": "2026-12-16T08:31:29.741026+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 618,
+    "archive_story_count": 622,
     "source_count": 28,
     "audited_story_count": 96,
-    "pass_story_count": 90,
-    "review_story_count": 5,
+    "pass_story_count": 86,
+    "review_story_count": 9,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 8,
-    "info_issue_count": 91,
-    "healthy_source_count": 13,
+    "warning_issue_count": 16,
+    "info_issue_count": 90,
+    "healthy_source_count": 12,
     "review_source_count": 4,
-    "error_source_count": 0,
+    "error_source_count": 1,
     "waiting_source_count": 11
   },
   "source_reports": [
+    {
+      "source": "Toronto Star",
+      "status": "error",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 5,
+      "review": 4,
+      "fail": 1,
+      "pass_rate": 50,
+      "usable_body_rate": 100,
+      "average_words": 2251,
+      "average_quality": 92,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "trafilatura:fallback": 4,
+        "reader:semantic-rich-v1": 6
+      },
+      "critical_issues": 1,
+      "warning_issues": 8,
+      "info_issues": 10,
+      "latest_published": "2026-12-16T08:15:03+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-16T08:29:28.597087+00:00",
+      "last_error": ""
+    },
     {
       "source": "104.7 Heart FM",
       "status": "review",
@@ -100,30 +127,30 @@
       "last_error": ""
     },
     {
-      "source": "Toronto Star",
+      "source": "The Globe and Mail",
       "status": "review",
-      "collector_status": "healthy",
-      "profile": "star",
+      "collector_status": "degraded",
+      "profile": "globe",
       "sample_size": 10,
-      "pass": 9,
+      "pass": 10,
       "review": 0,
-      "fail": 1,
-      "pass_rate": 90,
+      "fail": 0,
+      "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 574,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
+      "average_words": 779,
+      "average_quality": 95,
+      "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:semantic-rich-v1": 10
       },
-      "critical_issues": 1,
+      "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 11,
-      "latest_published": "2026-12-16T02:11:46+00:00",
-      "found_this_run": 10,
+      "latest_published": "2026-12-16T03:43:07.268000+00:00",
+      "found_this_run": 0,
       "tracked": 30,
-      "last_scrape": "2026-12-16T02:28:35.715488+00:00",
-      "last_error": ""
+      "last_scrape": "2026-12-16T04:02:15.407954+00:00",
+      "last_error": "403 Client Error: Forbidden for url: https://www.theglobeandmail.com/canada/"
     },
     {
       "source": "106.9 The X",
@@ -200,7 +227,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -216,10 +243,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 1,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x773082ff9fd0>, 'Connection to weather.gc"
     },
     {
       "source": "Google News London Discovery",
@@ -540,7 +567,7 @@
       "warning_issues": 0,
       "info_issues": 1,
       "latest_published": "2026-12-14T05:00:00+00:00",
-      "found_this_run": 8,
+      "found_this_run": 7,
       "tracked": 1,
       "last_scrape": "2026-12-14T16:39:18.313071+00:00",
       "last_error": ""
@@ -648,7 +675,7 @@
       "latest_published": "2026-12-15T21:02:52+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T08:13:14.405812+00:00",
+      "last_scrape": "2026-12-16T08:29:20.711906+00:00",
       "last_error": ""
     },
     {
@@ -676,32 +703,6 @@
       "found_this_run": 10,
       "tracked": 3,
       "last_scrape": "2026-12-14T15:20:28.855345+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "The Globe and Mail",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "globe",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 779,
-      "average_quality": 95,
-      "primary_method": "dom:semantic-rich-v1",
-      "method_counts": {
-        "dom:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 11,
-      "latest_published": "2026-12-16T03:43:07.268000+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-16T04:02:15.407954+00:00",
       "last_error": ""
     },
     {
@@ -866,6 +867,126 @@
       "word_count": 360,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "oversized_body",
+      "message": "Extracted body is unusually long and may contain page furniture.",
+      "detail": "5098 words",
+      "story_id": "8f96f6fd4a2fa3b5",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in April 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-april-2026/article_a9cc306f-c28f-510b-ab61-ed06f2ddef72.html",
+      "published": "2026-12-16T08:15:03+00:00",
+      "content_status": "full",
+      "word_count": 5098,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "10 inline images",
+      "story_id": "8f96f6fd4a2fa3b5",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in April 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-april-2026/article_a9cc306f-c28f-510b-ab61-ed06f2ddef72.html",
+      "published": "2026-12-16T08:15:03+00:00",
+      "content_status": "full",
+      "word_count": 5098,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "oversized_body",
+      "message": "Extracted body is unusually long and may contain page furniture.",
+      "detail": "4879 words",
+      "story_id": "30d169899cbbb95d",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in February 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-february-2026/article_1329ba4a-f2b7-53b3-956d-506d101caa9a.html",
+      "published": "2026-12-16T08:05:02+00:00",
+      "content_status": "full",
+      "word_count": 4879,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "10 inline images",
+      "story_id": "30d169899cbbb95d",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in February 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-february-2026/article_1329ba4a-f2b7-53b3-956d-506d101caa9a.html",
+      "published": "2026-12-16T08:05:02+00:00",
+      "content_status": "full",
+      "word_count": 4879,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "oversized_body",
+      "message": "Extracted body is unusually long and may contain page furniture.",
+      "detail": "4707 words",
+      "story_id": "f40ec44182456333",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in January 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-january-2026/article_190da3d9-4c4f-5831-a181-e802670b8b56.html",
+      "published": "2026-12-16T08:00:02+00:00",
+      "content_status": "full",
+      "word_count": 4707,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "10 inline images",
+      "story_id": "f40ec44182456333",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in January 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-january-2026/article_190da3d9-4c4f-5831-a181-e802670b8b56.html",
+      "published": "2026-12-16T08:00:02+00:00",
+      "content_status": "full",
+      "word_count": 4707,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "oversized_body",
+      "message": "Extracted body is unusually long and may contain page furniture.",
+      "detail": "5036 words",
+      "story_id": "7859471be0b70561",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in March 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-march-2026/article_c51174d7-50b7-544e-ab9c-4e28d8fa83d8.html",
+      "published": "2026-12-16T08:10:02+00:00",
+      "content_status": "full",
+      "word_count": 5036,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "10 inline images",
+      "story_id": "7859471be0b70561",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in March 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-march-2026/article_c51174d7-50b7-544e-ab9c-4e28d8fa83d8.html",
+      "published": "2026-12-16T08:10:02+00:00",
+      "content_status": "full",
+      "word_count": 5036,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
@@ -2057,21 +2178,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "3052d5722da3e898",
-      "source": "Toronto Star",
-      "title": "B.C. lifts restrictions on its lawyers in court disputes with First Nations",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-lifts-restrictions-on-its-lawyers-in-court-disputes-with-first-nations/article_45340466-8fe1-5fd6-9254-9a07b82a8957.html",
-      "published": "2026-12-15T19:32:41+00:00",
-      "content_status": "full",
-      "word_count": 885,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "1fee8ed3bf279e36",
       "source": "Toronto Star",
       "title": "From B.C. wildfires to Toronto snow: Canada's wildest weather of 2026",
@@ -2079,51 +2185,6 @@
       "published": "2026-12-15T21:17:19+00:00",
       "content_status": "full",
       "word_count": 1320,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "457e1b3f76c4afa1",
-      "source": "Toronto Star",
-      "title": "Maine wants new study on veterans’ exposures to chemicals at CFB Gagetown in N.B.",
-      "url": "https://www.thestar.com/news/canada/new-brunswick/maine-wants-new-study-on-veterans-exposures-to-chemicals-at-cfb-gagetown-in-n-b/article_e1089d49-67b9-5cec-a8b4-7986a6a79adf.html",
-      "published": "2026-12-15T19:14:05+00:00",
-      "content_status": "full",
-      "word_count": 588,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "ebd7b15d89d45df3",
-      "source": "Toronto Star",
-      "title": "Ontario urged to reopen supervised consumption sites after ban ruled unconstitutional",
-      "url": "https://www.thestar.com/news/ontario/ontario-urged-to-reopen-supervised-consumption-sites-after-ban-ruled-unconstitutional/article_22e68e08-bc53-53e1-abba-1ea7e8dc351d.html",
-      "published": "2026-12-15T19:00:20+00:00",
-      "content_status": "full",
-      "word_count": 855,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "6c71982b57b97749",
-      "source": "Toronto Star",
-      "title": "Provinces, territories won't get money from $32.5B tobacco settlement this year",
-      "url": "https://www.thestar.com/news/ontario/provinces-territories-won-t-get-money-from-32-5b-tobacco-settlement-this-year/article_7ba406f2-6b4b-58ff-bb03-6cd8662a77bf.html",
-      "published": "2026-12-15T19:58:48+00:00",
-      "content_status": "full",
-      "word_count": 618,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -2186,6 +2247,51 @@
       "word_count": 75,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "30d169899cbbb95d",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in February 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-february-2026/article_1329ba4a-f2b7-53b3-956d-506d101caa9a.html",
+      "published": "2026-12-16T08:05:02+00:00",
+      "content_status": "full",
+      "word_count": 4879,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "f40ec44182456333",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in January 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-january-2026/article_190da3d9-4c4f-5831-a181-e802670b8b56.html",
+      "published": "2026-12-16T08:00:02+00:00",
+      "content_status": "full",
+      "word_count": 4707,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "7859471be0b70561",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in March 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-march-2026/article_c51174d7-50b7-544e-ab9c-4e28d8fa83d8.html",
+      "published": "2026-12-16T08:10:02+00:00",
+      "content_status": "full",
+      "word_count": 5036,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
@@ -4409,6 +4515,164 @@
       ]
     },
     {
+      "id": "8f96f6fd4a2fa3b5",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in April 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-april-2026/article_a9cc306f-c28f-510b-ab61-ed06f2ddef72.html",
+      "published": "2026-12-16T08:15:03+00:00",
+      "audit_status": "review",
+      "audit_score": 76,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 0,
+      "content_status": "full",
+      "word_count": 5098,
+      "paragraph_count": 60,
+      "inline_image_count": 10,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 35,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "oversized_body",
+          "message": "Extracted body is unusually long and may contain page furniture.",
+          "detail": "5098 words"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "10 inline images"
+        }
+      ]
+    },
+    {
+      "id": "7859471be0b70561",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in March 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-march-2026/article_c51174d7-50b7-544e-ab9c-4e28d8fa83d8.html",
+      "published": "2026-12-16T08:10:02+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 5036,
+      "paragraph_count": 63,
+      "inline_image_count": 10,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "oversized_body",
+          "message": "Extracted body is unusually long and may contain page furniture.",
+          "detail": "5036 words"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "10 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "30d169899cbbb95d",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in February 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-february-2026/article_1329ba4a-f2b7-53b3-956d-506d101caa9a.html",
+      "published": "2026-12-16T08:05:02+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 4879,
+      "paragraph_count": 60,
+      "inline_image_count": 10,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "oversized_body",
+          "message": "Extracted body is unusually long and may contain page furniture.",
+          "detail": "4879 words"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "10 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "f40ec44182456333",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in January 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-january-2026/article_190da3d9-4c4f-5831-a181-e802670b8b56.html",
+      "published": "2026-12-16T08:00:02+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 4707,
+      "paragraph_count": 62,
+      "inline_image_count": 10,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "oversized_body",
+          "message": "Extracted body is unusually long and may contain page furniture.",
+          "detail": "4707 words"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "10 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "a7a58e12808e83bf",
       "source": "Toronto Star",
       "title": "'A devastating setback': B.C. sawmill shuts down 2 weeks after restarting",
@@ -4586,122 +4850,6 @@
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "75 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "6c71982b57b97749",
-      "source": "Toronto Star",
-      "title": "Provinces, territories won't get money from $32.5B tobacco settlement this year",
-      "url": "https://www.thestar.com/news/ontario/provinces-territories-won-t-get-money-from-32-5b-tobacco-settlement-this-year/article_7ba406f2-6b4b-58ff-bb03-6cd8662a77bf.html",
-      "published": "2026-12-15T19:58:48+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 618,
-      "paragraph_count": 21,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "3052d5722da3e898",
-      "source": "Toronto Star",
-      "title": "B.C. lifts restrictions on its lawyers in court disputes with First Nations",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-lifts-restrictions-on-its-lawyers-in-court-disputes-with-first-nations/article_45340466-8fe1-5fd6-9254-9a07b82a8957.html",
-      "published": "2026-12-15T19:32:41+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 885,
-      "paragraph_count": 30,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "457e1b3f76c4afa1",
-      "source": "Toronto Star",
-      "title": "Maine wants new study on veterans’ exposures to chemicals at CFB Gagetown in N.B.",
-      "url": "https://www.thestar.com/news/canada/new-brunswick/maine-wants-new-study-on-veterans-exposures-to-chemicals-at-cfb-gagetown-in-n-b/article_e1089d49-67b9-5cec-a8b4-7986a6a79adf.html",
-      "published": "2026-12-15T19:14:05+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 588,
-      "paragraph_count": 21,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "ebd7b15d89d45df3",
-      "source": "Toronto Star",
-      "title": "Ontario urged to reopen supervised consumption sites after ban ruled unconstitutional",
-      "url": "https://www.thestar.com/news/ontario/ontario-urged-to-reopen-supervised-consumption-sites-after-ban-ruled-unconstitutional/article_22e68e08-bc53-53e1-abba-1ea7e8dc351d.html",
-      "published": "2026-12-15T19:00:20+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 855,
-      "paragraph_count": 26,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
