@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-16T23:32:03.344503+00:00",
-  "generated_at_london": "2026-12-16T18:32:03.344503-05:00",
-  "news_generated_at": "2026-12-16T23:26:43.245677+00:00",
+  "generated_at": "2026-12-16T23:44:58.661661+00:00",
+  "generated_at_london": "2026-12-16T18:44:58.661661-05:00",
+  "news_generated_at": "2026-12-16T23:42:51.130446+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 635,
+    "archive_story_count": 634,
     "source_count": 28,
     "audited_story_count": 96,
-    "pass_story_count": 89,
-    "review_story_count": 7,
+    "pass_story_count": 88,
+    "review_story_count": 8,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 10,
-    "info_issue_count": 92,
-    "healthy_source_count": 11,
-    "review_source_count": 5,
+    "warning_issue_count": 12,
+    "info_issue_count": 93,
+    "healthy_source_count": 10,
+    "review_source_count": 6,
     "error_source_count": 0,
     "waiting_source_count": 12
   },
@@ -149,6 +149,33 @@
       "found_this_run": 10,
       "tracked": 1,
       "last_scrape": "2026-12-11T01:25:28.252742+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 452,
+      "average_quality": 93,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-16T23:30:00+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-16T23:40:40.401227+00:00",
       "last_error": ""
     },
     {
@@ -623,7 +650,7 @@
       "latest_published": "2026-12-16T22:47:36+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T23:24:53.369782+00:00",
+      "last_scrape": "2026-12-16T23:40:38.740808+00:00",
       "last_error": ""
     },
     {
@@ -664,46 +691,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 444,
-      "average_quality": 95,
+      "average_words": 472,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 13,
-      "latest_published": "2026-12-16T22:00:04.228000+00:00",
+      "info_issues": 14,
+      "latest_published": "2026-12-16T23:25:57.797000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T23:09:23.456025+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 457,
-      "average_quality": 94,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "dom:star:article": 1,
-        "reader:semantic-rich-v1": 9
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-16T22:11:42+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-16T23:24:54.662274+00:00",
+      "last_scrape": "2026-12-16T23:40:36.667755+00:00",
       "last_error": ""
     },
     {
@@ -883,6 +884,36 @@
       "word_count": 360,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "b1950ea5a8a8e28e",
+      "source": "Toronto Star",
+      "title": "Widely used flu drug doesn't work for sickest patients and May make things worse: Study",
+      "url": "https://www.thestar.com/news/canada/widely-used-flu-drug-doesn-t-work-for-sickest-patients-and-may-make-things-worse-study/article_72508264-386f-4510-84fe-c1ecebc6d066.html",
+      "published": "2026-12-16T23:30:00+00:00",
+      "content_status": "full",
+      "word_count": 220,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "b1950ea5a8a8e28e",
+      "source": "Toronto Star",
+      "title": "Widely used flu drug doesn't work for sickest patients and May make things worse: Study",
+      "url": "https://www.thestar.com/news/canada/widely-used-flu-drug-doesn-t-work-for-sickest-patients-and-may-make-things-worse-study/article_72508264-386f-4510-84fe-c1ecebc6d066.html",
+      "published": "2026-12-16T23:30:00+00:00",
+      "content_status": "full",
+      "word_count": 220,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1966,21 +1997,6 @@
     },
     {
       "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "6c2d988f0d381caf",
-      "source": "The Globe and Mail",
-      "title": "Canadian population rose 0.1% in third quarter, Statscan says",
-      "url": "https://www.theglobeandmail.com/canada/article-canadian-population-third-quarter-statscan",
-      "published": "2026-12-16T16:33:55.730000+00:00",
-      "content_status": "partial",
-      "word_count": 142,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -2068,6 +2084,36 @@
       "word_count": 1351,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "932f7513767b76f9",
+      "source": "The Globe and Mail",
+      "title": "Some residents’ personal information stolen in Alberta cybersecurity breach",
+      "url": "https://www.theglobeandmail.com/canada/alberta/article-some-residents-personal-information-stolen-in-alberta-cybersecurity",
+      "published": "2026-12-16T23:25:57.797000+00:00",
+      "content_status": "full",
+      "word_count": 416,
+      "quality_score": 81,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "932f7513767b76f9",
+      "source": "The Globe and Mail",
+      "title": "Some residents’ personal information stolen in Alberta cybersecurity breach",
+      "url": "https://www.theglobeandmail.com/canada/alberta/article-some-residents-personal-information-stolen-in-alberta-cybersecurity",
+      "published": "2026-12-16T23:25:57.797000+00:00",
+      "content_status": "full",
+      "word_count": 416,
+      "quality_score": 81,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2164,21 +2210,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "19c0d8b439dfd402",
-      "source": "Toronto Star",
-      "title": "Home invasion issue localized, doesn't call for national law change, Fraser says",
-      "url": "https://www.thestar.com/news/ontario/home-invasion-issue-localized-doesn-t-call-for-national-law-change-fraser-says/article_23248403-9e7d-5897-a887-3123de784ae1.html",
-      "published": "2026-12-16T19:16:35+00:00",
-      "content_status": "full",
-      "word_count": 263,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "95442dc4e4fbe384",
       "source": "Toronto Star",
       "title": "Ontario businessman charged in U.S. case that centres on cross-border trade of meds",
@@ -2218,6 +2249,21 @@
       "word_count": 559,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "b1950ea5a8a8e28e",
+      "source": "Toronto Star",
+      "title": "Widely used flu drug doesn't work for sickest patients and May make things worse: Study",
+      "url": "https://www.thestar.com/news/canada/widely-used-flu-drug-doesn-t-work-for-sickest-patients-and-may-make-things-worse-study/article_72508264-386f-4510-84fe-c1ecebc6d066.html",
+      "published": "2026-12-16T23:30:00+00:00",
+      "content_status": "full",
+      "word_count": 220,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3867,6 +3913,41 @@
       ]
     },
     {
+      "id": "932f7513767b76f9",
+      "source": "The Globe and Mail",
+      "title": "Some residents’ personal information stolen in Alberta cybersecurity breach",
+      "url": "https://www.theglobeandmail.com/canada/alberta/article-some-residents-personal-information-stolen-in-alberta-cybersecurity",
+      "published": "2026-12-16T23:25:57.797000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 416,
+      "paragraph_count": 16,
+      "inline_image_count": 0,
+      "quality_score": 81,
+      "quality_grade": "good",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "47e6850743cfa5fc",
       "source": "The Globe and Mail",
       "title": "Scholar Leonard Conolly was an esteemed authority on the work of George Bernard Shaw",
@@ -4130,35 +4211,6 @@
       "content_status": "partial",
       "word_count": 532,
       "paragraph_count": 14,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "6c2d988f0d381caf",
-      "source": "The Globe and Mail",
-      "title": "Canadian population rose 0.1% in third quarter, Statscan says",
-      "url": "https://www.theglobeandmail.com/canada/article-canadian-population-third-quarter-statscan",
-      "published": "2026-12-16T16:33:55.730000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 142,
-      "paragraph_count": 8,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
@@ -4465,6 +4517,47 @@
       ]
     },
     {
+      "id": "b1950ea5a8a8e28e",
+      "source": "Toronto Star",
+      "title": "Widely used flu drug doesn't work for sickest patients and May make things worse: Study",
+      "url": "https://www.thestar.com/news/canada/widely-used-flu-drug-doesn-t-work-for-sickest-patients-and-may-make-things-worse-study/article_72508264-386f-4510-84fe-c1ecebc6d066.html",
+      "published": "2026-12-16T23:30:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 220,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "551bd7208a55ebbf",
       "source": "Toronto Star",
       "title": "Botched probe into CFB Edmonton fire brings call for review of military police powers",
@@ -4710,35 +4803,6 @@
       "content_status": "full",
       "word_count": 259,
       "paragraph_count": 19,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "19c0d8b439dfd402",
-      "source": "Toronto Star",
-      "title": "Home invasion issue localized, doesn't call for national law change, Fraser says",
-      "url": "https://www.thestar.com/news/ontario/home-invasion-issue-localized-doesn-t-call-for-national-law-change-fraser-says/article_23248403-9e7d-5897-a887-3123de784ae1.html",
-      "published": "2026-12-16T19:16:35+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 263,
-      "paragraph_count": 18,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
