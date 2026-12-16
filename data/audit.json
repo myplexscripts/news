@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-16T16:25:28.739381+00:00",
-  "generated_at_london": "2026-12-16T11:25:28.739381-05:00",
+  "generated_at": "2026-12-16T16:29:26.735242+00:00",
+  "generated_at_london": "2026-12-16T11:29:26.735242-05:00",
   "news_generated_at": "2026-12-16T16:23:29.071940+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 622,
+    "archive_story_count": 621,
     "source_count": 28,
     "audited_story_count": 97,
     "pass_story_count": 85,
@@ -14,7 +14,7 @@
     "fail_story_count": 1,
     "critical_issue_count": 1,
     "warning_issue_count": 15,
-    "info_issue_count": 89,
+    "info_issue_count": 90,
     "healthy_source_count": 11,
     "review_source_count": 6,
     "error_source_count": 0,
@@ -66,7 +66,7 @@
       },
       "critical_issues": 0,
       "warning_issues": 2,
-      "info_issues": 13,
+      "info_issues": 14,
       "latest_published": "2026-12-16T16:17:00.234000+00:00",
       "found_this_run": 3,
       "tracked": 30,
@@ -532,12 +532,11 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 646,
-      "average_quality": 94,
+      "average_words": 648,
+      "average_quality": 96,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:global:main:strict": 1,
-        "dom:semantic-rich-v1": 9
+        "dom:semantic-rich-v1": 10
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -1128,6 +1127,21 @@
     },
     {
       "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "b63f3c9ea8549f20",
+      "source": "CTV News Canada",
+      "title": "StatCan reports population up 0.1 per cent at 41,859,936 in third quarter",
+      "url": "https://www.ctvnews.ca/canada/article/statcan-reports-population-up-01-per-cent-at-41859936-in-third-quarter",
+      "published": "2026-12-16T16:17:00.234000+00:00",
+      "content_status": "full",
+      "word_count": 150,
+      "quality_score": 66,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
@@ -1527,9 +1541,9 @@
       "url": "https://globalnews.ca/news/12194726/canada-population-growth-q3-2023",
       "published": "2026-12-16T16:11:04+00:00",
       "content_status": "full",
-      "word_count": 387,
-      "quality_score": 78,
-      "extraction_method": "dom:global:main:strict"
+      "word_count": 406,
+      "quality_score": 96,
+      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -3324,12 +3338,12 @@
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 387,
+      "word_count": 406,
       "paragraph_count": 14,
-      "inline_image_count": 1,
-      "quality_score": 78,
+      "inline_image_count": 3,
+      "quality_score": 96,
       "quality_grade": "good",
-      "extraction_method": "dom:global:main:strict",
+      "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "global",
       "local_score": 0,
       "issues": [
@@ -3609,10 +3623,10 @@
       "url": "https://www.ctvnews.ca/canada/article/statcan-reports-population-up-01-per-cent-at-41859936-in-third-quarter",
       "published": "2026-12-16T16:17:00.234000+00:00",
       "audit_status": "pass",
-      "audit_score": 97,
+      "audit_score": 94,
       "critical_count": 0,
       "warning_count": 0,
-      "info_count": 1,
+      "info_count": 2,
       "content_status": "full",
       "word_count": 150,
       "paragraph_count": 8,
@@ -3623,6 +3637,12 @@
       "extraction_profile": "ctv",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
