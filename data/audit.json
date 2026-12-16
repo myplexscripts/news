@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-16T23:16:38.567998+00:00",
-  "generated_at_london": "2026-12-16T18:16:38.567998-05:00",
-  "news_generated_at": "2026-12-16T23:11:04.201170+00:00",
+  "generated_at": "2026-12-16T23:28:11.873998+00:00",
+  "generated_at_london": "2026-12-16T18:28:11.873998-05:00",
+  "news_generated_at": "2026-12-16T23:26:43.245677+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 634,
+    "archive_story_count": 636,
     "source_count": 28,
     "audited_story_count": 96,
-    "pass_story_count": 89,
-    "review_story_count": 7,
+    "pass_story_count": 88,
+    "review_story_count": 8,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 10,
-    "info_issue_count": 93,
+    "warning_issue_count": 12,
+    "info_issue_count": 92,
     "healthy_source_count": 10,
     "review_source_count": 6,
     "error_source_count": 0,
@@ -110,19 +110,20 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 343,
-      "average_quality": 96,
+      "average_words": 377,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 1,
       "info_issues": 10,
-      "latest_published": "2026-12-16T22:43:43+00:00",
+      "latest_published": "2026-12-16T23:15:42+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T22:53:14.497700+00:00",
+      "last_scrape": "2026-12-16T23:24:49.665059+00:00",
       "last_error": ""
     },
     {
@@ -154,28 +155,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 9,
+      "review": 1,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 468,
-      "average_quality": 96,
+      "average_words": 475,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 11,
-      "latest_published": "2026-12-16T21:42:09+00:00",
-      "found_this_run": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-16T22:11:42+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T22:06:54.139240+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-16T23:24:54.662274+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -649,7 +651,7 @@
       "latest_published": "2026-12-16T22:47:36+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T23:09:25.858265+00:00",
+      "last_scrape": "2026-12-16T23:24:53.369782+00:00",
       "last_error": ""
     },
     {
@@ -882,6 +884,36 @@
       "word_count": 360,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "551bd7208a55ebbf",
+      "source": "Toronto Star",
+      "title": "Botched probe into CFB Edmonton fire brings call for review of military police powers",
+      "url": "https://www.thestar.com/news/canada/alberta/botched-probe-into-cfb-edmonton-fire-brings-call-for-review-of-military-police-powers/article_e946cf22-ded9-5b37-90a5-4236ef5d5360.html",
+      "published": "2026-12-16T22:11:42+00:00",
+      "content_status": "full",
+      "word_count": 226,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "551bd7208a55ebbf",
+      "source": "Toronto Star",
+      "title": "Botched probe into CFB Edmonton fire brings call for review of military police powers",
+      "url": "https://www.thestar.com/news/canada/alberta/botched-probe-into-cfb-edmonton-fire-brings-call-for-review-of-military-police-powers/article_e946cf22-ded9-5b37-90a5-4236ef5d5360.html",
+      "published": "2026-12-16T22:11:42+00:00",
+      "content_status": "full",
+      "word_count": 226,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1443,21 +1475,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "e8f8d340e2c3bb83",
-      "source": "Global News Canada",
-      "title": "Bill C-39 passes through Senate with no amendments, awaits royal assent",
-      "url": "https://globalnews.ca/news/12195041/bill-c39-passes-senate-awaits-royal-assent",
-      "published": "2026-12-16T18:26:21+00:00",
-      "content_status": "full",
-      "word_count": 152,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "6dd9d9ebc1b5250f",
       "source": "Global News Canada",
       "title": "Botched CFB Edmonton arson probe prompts call for military police powers review",
@@ -1542,6 +1559,21 @@
       "word_count": 193,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "8731eb7f60145641",
+      "source": "Global News Canada",
+      "title": "Traffic deaths, injuries being monitored after Alberta ditched time changes: Premier Smith",
+      "url": "https://globalnews.ca/news/12195630/alberta-time-change-traffic-monitoring",
+      "published": "2026-12-16T23:15:42+00:00",
+      "content_status": "full",
+      "word_count": 497,
+      "quality_score": 85,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -2085,36 +2117,6 @@
     },
     {
       "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "9b39144133513f55",
-      "source": "Toronto Star",
-      "title": "A Christmas tree star sparks religious debate in Quebec",
-      "url": "https://www.thestar.com/news/canada/quebec/a-christmas-tree-star-sparks-religious-debate-in-quebec/article_5a0d402a-5cca-5620-b72a-2395303f8930.html",
-      "published": "2026-12-16T18:47:26+00:00",
-      "content_status": "full",
-      "word_count": 157,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "9b39144133513f55",
-      "source": "Toronto Star",
-      "title": "A Christmas tree star sparks religious debate in Quebec",
-      "url": "https://www.thestar.com/news/canada/quebec/a-christmas-tree-star-sparks-religious-debate-in-quebec/article_5a0d402a-5cca-5620-b72a-2395303f8930.html",
-      "published": "2026-12-16T18:47:26+00:00",
-      "content_status": "full",
-      "word_count": 157,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
@@ -2127,6 +2129,21 @@
       "word_count": 324,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "551bd7208a55ebbf",
+      "source": "Toronto Star",
+      "title": "Botched probe into CFB Edmonton fire brings call for review of military police powers",
+      "url": "https://www.thestar.com/news/canada/alberta/botched-probe-into-cfb-edmonton-fire-brings-call-for-review-of-military-police-powers/article_e946cf22-ded9-5b37-90a5-4236ef5d5360.html",
+      "published": "2026-12-16T22:11:42+00:00",
+      "content_status": "full",
+      "word_count": 226,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3259,6 +3276,35 @@
       ]
     },
     {
+      "id": "8731eb7f60145641",
+      "source": "Global News Canada",
+      "title": "Traffic deaths, injuries being monitored after Alberta ditched time changes: Premier Smith",
+      "url": "https://globalnews.ca/news/12195630/alberta-time-change-traffic-monitoring",
+      "published": "2026-12-16T23:15:42+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 497,
+      "paragraph_count": 15,
+      "inline_image_count": 1,
+      "quality_score": 85,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "6dd9d9ebc1b5250f",
       "source": "Global News Canada",
       "title": "Botched CFB Edmonton arson probe prompts call for military police powers review",
@@ -3510,35 +3556,6 @@
       "content_status": "full",
       "word_count": 405,
       "paragraph_count": 13,
-      "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "e8f8d340e2c3bb83",
-      "source": "Global News Canada",
-      "title": "Bill C-39 passes through Senate with no amendments, awaits royal assent",
-      "url": "https://globalnews.ca/news/12195041/bill-c39-passes-senate-awaits-royal-assent",
-      "published": "2026-12-16T18:26:21+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 152,
-      "paragraph_count": 6,
       "inline_image_count": 2,
       "quality_score": 96,
       "quality_grade": "good",
@@ -4479,6 +4496,47 @@
       ]
     },
     {
+      "id": "551bd7208a55ebbf",
+      "source": "Toronto Star",
+      "title": "Botched probe into CFB Edmonton fire brings call for review of military police powers",
+      "url": "https://www.thestar.com/news/canada/alberta/botched-probe-into-cfb-edmonton-fire-brings-call-for-review-of-military-police-powers/article_e946cf22-ded9-5b37-90a5-4236ef5d5360.html",
+      "published": "2026-12-16T22:11:42+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 226,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "974e9abdafac0c9b",
       "source": "Toronto Star",
       "title": "Quebec Minister says allegations she embellished her resume are a smear campaign",
@@ -4731,41 +4789,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "9b39144133513f55",
-      "source": "Toronto Star",
-      "title": "A Christmas tree star sparks religious debate in Quebec",
-      "url": "https://www.thestar.com/news/canada/quebec/a-christmas-tree-star-sparks-religious-debate-in-quebec/article_5a0d402a-5cca-5620-b72a-2395303f8930.html",
-      "published": "2026-12-16T18:47:26+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 157,
-      "paragraph_count": 11,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
