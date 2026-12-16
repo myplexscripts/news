@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-16T14:22:23.229610+00:00",
-  "generated_at_london": "2026-12-16T09:22:23.229610-05:00",
-  "news_generated_at": "2026-12-16T14:17:09.623495+00:00",
+  "generated_at": "2026-12-16T14:34:16.665054+00:00",
+  "generated_at_london": "2026-12-16T09:34:16.665054-05:00",
+  "news_generated_at": "2026-12-16T14:32:59.531214+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 622,
+    "archive_story_count": 623,
     "source_count": 28,
     "audited_story_count": 96,
     "pass_story_count": 84,
@@ -155,7 +155,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
       "pass": 6,
@@ -173,10 +173,10 @@
       "warning_issues": 4,
       "info_issues": 10,
       "latest_published": "2026-12-16T12:49:00+00:00",
-      "found_this_run": 0,
+      "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-16T13:12:33.137486+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -663,11 +663,12 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 873,
-      "average_quality": 81,
+      "average_words": 830,
+      "average_quality": 82,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "reader:semantic-rich-v1": 9,
+        "dom:postmedia:article:strict": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -675,7 +676,7 @@
       "latest_published": "2026-12-16T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T14:15:18.347313+00:00",
+      "last_scrape": "2026-12-16T14:31:25.084982+00:00",
       "last_error": ""
     },
     {
@@ -1803,21 +1804,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "b34b800b5c7fb927",
-      "source": "National Post",
-      "title": "Potential Porter pilots strike: Why you should not cancel your flight before the airlines does",
-      "url": "https://nationalpost.com/news/porter-pilots-strike-notice-updates",
-      "published": "2026-12-15T15:55:38+00:00",
-      "content_status": "full",
-      "word_count": 847,
-      "quality_score": 79,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "4362b24aa114fce6",
       "source": "National Post",
       "title": "Referendum and election build-up: 2026 in Alberta politics",
@@ -1857,6 +1843,21 @@
       "word_count": 1453,
       "quality_score": 79,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "6759a394ffdffab0",
+      "source": "National Post",
+      "title": "Two air traffic controllers fired in connection with deadly Air Canada crash at LaGuardia",
+      "url": "https://nationalpost.com/news/canada/air-traffic-controllers-laguardia-crash-air-canada",
+      "published": "2026-12-16T02:25:32+00:00",
+      "content_status": "full",
+      "word_count": 417,
+      "quality_score": 87,
+      "extraction_method": "dom:postmedia:article:strict"
     },
     {
       "severity": "info",
@@ -4241,6 +4242,35 @@
       ]
     },
     {
+      "id": "6759a394ffdffab0",
+      "source": "National Post",
+      "title": "Two air traffic controllers fired in connection with deadly Air Canada crash at LaGuardia",
+      "url": "https://nationalpost.com/news/canada/air-traffic-controllers-laguardia-crash-air-canada",
+      "published": "2026-12-16T02:25:32+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 417,
+      "paragraph_count": 10,
+      "inline_image_count": 2,
+      "quality_score": 87,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:postmedia:article:strict",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "1981f8cdba39fadc",
       "source": "National Post",
       "title": "Toronto pimp who forced girl, 15, to have sex with 50 men gets 7.5 years in prison",
@@ -4460,35 +4490,6 @@
       "inline_image_count": 1,
       "quality_score": 85,
       "quality_grade": "excellent",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "b34b800b5c7fb927",
-      "source": "National Post",
-      "title": "Potential Porter pilots strike: Why you should not cancel your flight before the airlines does",
-      "url": "https://nationalpost.com/news/porter-pilots-strike-notice-updates",
-      "published": "2026-12-15T15:55:38+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 847,
-      "paragraph_count": 28,
-      "inline_image_count": 0,
-      "quality_score": 79,
-      "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
       "local_score": 0,
