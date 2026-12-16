@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-16T09:54:09.019278+00:00",
-  "generated_at_london": "2026-12-16T04:54:09.019278-05:00",
-  "news_generated_at": "2026-12-16T09:49:29.320832+00:00",
+  "generated_at": "2026-12-16T10:08:04.642761+00:00",
+  "generated_at_london": "2026-12-16T05:08:04.642761-05:00",
+  "news_generated_at": "2026-12-16T10:06:07.311967+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 625,
+    "archive_story_count": 626,
     "source_count": 28,
     "audited_story_count": 96,
     "pass_story_count": 85,
     "review_story_count": 11,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 14,
+    "warning_issue_count": 15,
     "info_issue_count": 90,
     "healthy_source_count": 13,
     "review_source_count": 4,
@@ -102,7 +102,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
       "pass": 4,
@@ -110,20 +110,21 @@
       "fail": 0,
       "pass_rate": 40,
       "usable_body_rate": 100,
-      "average_words": 3525,
-      "average_quality": 96,
+      "average_words": 3023,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 6,
+      "warning_issues": 7,
       "info_issues": 10,
-      "latest_published": "2026-12-16T09:00:23+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-16T09:34:00+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T09:20:47.681791+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-16T10:04:01.625331+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -400,8 +401,8 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 535,
-      "average_quality": 81,
+      "average_words": 644,
+      "average_quality": 83,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 10
@@ -409,10 +410,10 @@
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 14,
-      "latest_published": "2026-12-16T02:54:49.762000+00:00",
-      "found_this_run": 5,
+      "latest_published": "2026-12-16T10:00:00+00:00",
+      "found_this_run": 6,
       "tracked": 30,
-      "last_scrape": "2026-12-16T03:04:19.298683+00:00",
+      "last_scrape": "2026-12-16T10:03:56.299526+00:00",
       "last_error": ""
     },
     {
@@ -648,7 +649,7 @@
       "latest_published": "2026-12-16T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T09:47:40.872877+00:00",
+      "last_scrape": "2026-12-16T10:03:58.431474+00:00",
       "last_error": ""
     },
     {
@@ -854,6 +855,36 @@
     },
     {
       "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "2ed3b35d69113cf4",
+      "source": "Toronto Star",
+      "title": "Doctor proposed mushrooms to Tumbler Ridge shooter, mom said. Advocates are skeptical",
+      "url": "https://www.thestar.com/news/canada/doctor-proposed-mushrooms-to-tumbler-ridge-shooter-mom-said-advocates-are-skeptical/article_1fc63ade-77f7-5f60-ad85-26bead092686.html",
+      "published": "2026-12-16T09:34:00+00:00",
+      "content_status": "full",
+      "word_count": 182,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "2ed3b35d69113cf4",
+      "source": "Toronto Star",
+      "title": "Doctor proposed mushrooms to Tumbler Ridge shooter, mom said. Advocates are skeptical",
+      "url": "https://www.thestar.com/news/canada/doctor-proposed-mushrooms-to-tumbler-ridge-shooter-mom-said-advocates-are-skeptical/article_1fc63ade-77f7-5f60-ad85-26bead092686.html",
+      "published": "2026-12-16T09:34:00+00:00",
+      "content_status": "full",
+      "word_count": 182,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
       "code": "oversized_body",
       "message": "Extracted body is unusually long and may contain page furniture.",
       "detail": "5456 words",
@@ -879,21 +910,6 @@
       "published": "2026-12-16T08:30:02+00:00",
       "content_status": "full",
       "word_count": 5084,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "warning",
-      "code": "oversized_body",
-      "message": "Extracted body is unusually long and may contain page furniture.",
-      "detail": "5200 words",
-      "story_id": "17100fcf71966aa5",
-      "source": "Toronto Star",
-      "title": "Year in review: A look at events in June 2026",
-      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-june-2026/article_9913dbfb-b92c-5347-a3de-ddc7a14d2ee8.html",
-      "published": "2026-12-16T08:25:02+00:00",
-      "content_status": "full",
-      "word_count": 5200,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -1034,6 +1050,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "7bcf914509c09de6",
+      "source": "CTV News Canada",
+      "title": "Born abroad, Canadian passport: What to expect at the U.S. border in 2027",
+      "url": "https://www.ctvnews.ca/canada/article/born-abroad-canadian-passport-what-to-expect-at-the-us-border-in-2027",
+      "published": "2026-12-16T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 1287,
+      "quality_score": 91,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1060,21 +1091,6 @@
       "content_status": "full",
       "word_count": 173,
       "quality_score": 66,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "bebb898a3a1419e8",
-      "source": "CTV News Canada",
-      "title": "President’s Choice chicken products recalled due to undeclared ingredient",
-      "url": "https://www.ctvnews.ca/canada/article/presidents-choice-chicken-products-recalled-due-to-undeclared-ingredient",
-      "published": "2026-12-14T23:55:12.035000+00:00",
-      "content_status": "full",
-      "word_count": 200,
-      "quality_score": 69,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -2102,6 +2118,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "2ed3b35d69113cf4",
+      "source": "Toronto Star",
+      "title": "Doctor proposed mushrooms to Tumbler Ridge shooter, mom said. Advocates are skeptical",
+      "url": "https://www.thestar.com/news/canada/doctor-proposed-mushrooms-to-tumbler-ridge-shooter-mom-said-advocates-are-skeptical/article_1fc63ade-77f7-5f60-ad85-26bead092686.html",
+      "published": "2026-12-16T09:34:00+00:00",
+      "content_status": "full",
+      "word_count": 182,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "3caf4de573e812ee",
       "source": "Toronto Star",
       "title": "Premier Houston warned Ottawa last year that wind tower tariff could hurt Nova Scotia",
@@ -2169,21 +2200,6 @@
       "published": "2026-12-16T08:30:02+00:00",
       "content_status": "full",
       "word_count": 5084,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "17100fcf71966aa5",
-      "source": "Toronto Star",
-      "title": "Year in review: A look at events in June 2026",
-      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-june-2026/article_9913dbfb-b92c-5347-a3de-ddc7a14d2ee8.html",
-      "published": "2026-12-16T08:25:02+00:00",
-      "content_status": "full",
-      "word_count": 5200,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3569,6 +3585,35 @@
       ]
     },
     {
+      "id": "7bcf914509c09de6",
+      "source": "CTV News Canada",
+      "title": "Born abroad, Canadian passport: What to expect at the U.S. border in 2027",
+      "url": "https://www.ctvnews.ca/canada/article/born-abroad-canadian-passport-what-to-expect-at-the-us-border-in-2027",
+      "published": "2026-12-16T10:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1287,
+      "paragraph_count": 49,
+      "inline_image_count": 4,
+      "quality_score": 91,
+      "quality_grade": "excellent",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "8f408cf9e25b165e",
       "source": "CTV News Canada",
       "title": "‘These girls do not deserve this’: Students protest alleged AI-generated nude images",
@@ -3845,35 +3890,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "bebb898a3a1419e8",
-      "source": "CTV News Canada",
-      "title": "President’s Choice chicken products recalled due to undeclared ingredient",
-      "url": "https://www.ctvnews.ca/canada/article/presidents-choice-chicken-products-recalled-due-to-undeclared-ingredient",
-      "published": "2026-12-14T23:55:12.035000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 200,
-      "paragraph_count": 9,
-      "inline_image_count": 0,
-      "quality_score": 69,
-      "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4469,6 +4485,47 @@
       ]
     },
     {
+      "id": "2ed3b35d69113cf4",
+      "source": "Toronto Star",
+      "title": "Doctor proposed mushrooms to Tumbler Ridge shooter, mom said. Advocates are skeptical",
+      "url": "https://www.thestar.com/news/canada/doctor-proposed-mushrooms-to-tumbler-ridge-shooter-mom-said-advocates-are-skeptical/article_1fc63ade-77f7-5f60-ad85-26bead092686.html",
+      "published": "2026-12-16T09:34:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 182,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "569ca8b4ee4fe9bd",
       "source": "Toronto Star",
       "title": "Youth are turning to AI for mental health support. Here's what parents need to know",
@@ -4750,41 +4807,6 @@
           "code": "oversized_body",
           "message": "Extracted body is unusually long and may contain page furniture.",
           "detail": "5084 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "17100fcf71966aa5",
-      "source": "Toronto Star",
-      "title": "Year in review: A look at events in June 2026",
-      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-june-2026/article_9913dbfb-b92c-5347-a3de-ddc7a14d2ee8.html",
-      "published": "2026-12-16T08:25:02+00:00",
-      "audit_status": "review",
-      "audit_score": 85,
-      "critical_count": 0,
-      "warning_count": 1,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 5200,
-      "paragraph_count": 63,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "oversized_body",
-          "message": "Extracted body is unusually long and may contain page furniture.",
-          "detail": "5200 words"
         },
         {
           "severity": "info",
