@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-16T02:35:07.236553+00:00",
-  "generated_at_london": "2026-12-15T21:35:07.236553-05:00",
-  "news_generated_at": "2026-12-16T02:30:32.122268+00:00",
+  "generated_at": "2026-12-16T02:46:12.462477+00:00",
+  "generated_at_london": "2026-12-15T21:46:12.462477-05:00",
+  "news_generated_at": "2026-12-16T02:45:13.109434+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 618,
+    "archive_story_count": 620,
     "source_count": 28,
     "audited_story_count": 101,
     "pass_story_count": 95,
@@ -14,7 +14,7 @@
     "fail_story_count": 0,
     "critical_issue_count": 0,
     "warning_issue_count": 9,
-    "info_issue_count": 92,
+    "info_issue_count": 91,
     "healthy_source_count": 13,
     "review_source_count": 4,
     "error_source_count": 0,
@@ -58,7 +58,7 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 276,
+      "average_words": 252,
       "average_quality": 72,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
@@ -67,10 +67,10 @@
       "critical_issues": 0,
       "warning_issues": 1,
       "info_issues": 8,
-      "latest_published": "2026-12-15T23:29:37.559000+00:00",
+      "latest_published": "2026-12-16T02:39:10.241000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-15T23:40:35.039445+00:00",
+      "last_scrape": "2026-12-16T02:42:04.662864+00:00",
       "last_error": ""
     },
     {
@@ -201,7 +201,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -217,10 +217,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 0,
+      "found_this_run": 1,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7949da5c6d20>, 'Connection to weather.gc"
+      "last_error": ""
     },
     {
       "source": "Google News London Discovery",
@@ -541,7 +541,7 @@
       "warning_issues": 0,
       "info_issues": 1,
       "latest_published": "2026-12-14T05:00:00+00:00",
-      "found_this_run": 7,
+      "found_this_run": 8,
       "tracked": 1,
       "last_scrape": "2026-12-14T16:39:18.313071+00:00",
       "last_error": ""
@@ -649,7 +649,7 @@
       "latest_published": "2026-12-15T21:02:52+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T02:28:34.419181+00:00",
+      "last_scrape": "2026-12-16T02:43:54.985233+00:00",
       "last_error": ""
     },
     {
@@ -663,20 +663,21 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 628,
+      "average_words": 659,
       "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 9,
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 8,
         "reader:semantic-rich-v1": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 14,
-      "latest_published": "2026-12-16T02:00:46.704000+00:00",
+      "info_issues": 13,
+      "latest_published": "2026-12-16T02:33:59.432000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-16T02:12:59.910337+00:00",
+      "last_scrape": "2026-12-16T02:43:53.086821+00:00",
       "last_error": ""
     },
     {
@@ -1830,6 +1831,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "0a3a52eb69d1cfa7",
+      "source": "The Globe and Mail",
+      "title": "Advocates call on Ontario government to drop appeal of supervised drug-use case",
+      "url": "https://www.theglobeandmail.com/canada/article-supervise-drug-use-case-ontario-government-appeal-advocates",
+      "published": "2026-12-16T02:33:59.432000+00:00",
+      "content_status": "full",
+      "word_count": 873,
+      "quality_score": 88,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1902,36 +1918,6 @@
       "word_count": 183,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "4260f8f3779cbb8b",
-      "source": "The Globe and Mail",
-      "title": "Ottawa investing up to $31.5-million in Algoma Steel to help weather trade war",
-      "url": "https://www.theglobeandmail.com/business/article-ottawa-investing-in-algoma-steel-production-trade-war",
-      "published": "2026-12-15T15:48:14.016000+00:00",
-      "content_status": "full",
-      "word_count": 562,
-      "quality_score": 86,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "4260f8f3779cbb8b",
-      "source": "The Globe and Mail",
-      "title": "Ottawa investing up to $31.5-million in Algoma Steel to help weather trade war",
-      "url": "https://www.theglobeandmail.com/business/article-ottawa-investing-in-algoma-steel-production-trade-war",
-      "published": "2026-12-15T15:48:14.016000+00:00",
-      "content_status": "full",
-      "word_count": 562,
-      "quality_score": 86,
-      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -2280,6 +2266,28 @@
       ]
     },
     {
+      "id": "e4ceace0f5b15325",
+      "source": "CTV News London",
+      "title": "Couple recognized for heroic actions during deadly townhouse fire in east London",
+      "url": "https://www.ctvnews.ca/london/article/couple-recognized-for-heroic-actions-during-deadly-townhouse-fire-in-east-london",
+      "published": "2026-12-16T02:39:10.241000+00:00",
+      "audit_status": "pass",
+      "audit_score": 100,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 0,
+      "content_status": "full",
+      "word_count": 295,
+      "paragraph_count": 8,
+      "inline_image_count": 1,
+      "quality_score": 75,
+      "quality_grade": "good",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 28,
+      "issues": []
+    },
+    {
       "id": "26defc782a861536",
       "source": "CTV News London",
       "title": "London native rowing across Atlantic to raise money and awareness",
@@ -2536,28 +2544,6 @@
       "extraction_method": "embedded-json:ctv",
       "extraction_profile": "ctv",
       "local_score": 54,
-      "issues": []
-    },
-    {
-      "id": "eeb720d8e4df37f7",
-      "source": "CTV News London",
-      "title": "Developer seeks use of Utrca land for drainage channel to settle OLT appeal about building in floodplain",
-      "url": "https://www.ctvnews.ca/london/article/developer-seeks-use-of-utrca-land-for-drainage-channel-to-settle-olt-appeal-about-building-in-floodplain",
-      "published": "2026-12-15T03:17:03.701000+00:00",
-      "audit_status": "pass",
-      "audit_score": 100,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 0,
-      "content_status": "full",
-      "word_count": 542,
-      "paragraph_count": 20,
-      "inline_image_count": 0,
-      "quality_score": 81,
-      "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 48,
       "issues": []
     },
     {
@@ -3944,6 +3930,35 @@
       ]
     },
     {
+      "id": "0a3a52eb69d1cfa7",
+      "source": "The Globe and Mail",
+      "title": "Advocates call on Ontario government to drop appeal of supervised drug-use case",
+      "url": "https://www.theglobeandmail.com/canada/article-supervise-drug-use-case-ontario-government-appeal-advocates",
+      "published": "2026-12-16T02:33:59.432000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 873,
+      "paragraph_count": 24,
+      "inline_image_count": 1,
+      "quality_score": 88,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "320b2964ca3c9403",
       "source": "The Globe and Mail",
       "title": "Maid deaths rose in 2025, but Health Canada says figures suggest annual number May be stabilizing",
@@ -4203,41 +4218,6 @@
       "paragraph_count": 30,
       "inline_image_count": 1,
       "quality_score": 87,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "4260f8f3779cbb8b",
-      "source": "The Globe and Mail",
-      "title": "Ottawa investing up to $31.5-million in Algoma Steel to help weather trade war",
-      "url": "https://www.theglobeandmail.com/business/article-ottawa-investing-in-algoma-steel-production-trade-war",
-      "published": "2026-12-15T15:48:14.016000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 562,
-      "paragraph_count": 14,
-      "inline_image_count": 0,
-      "quality_score": 86,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "globe",
