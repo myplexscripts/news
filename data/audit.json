@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-17T22:23:23.951244+00:00",
-  "generated_at_london": "2026-12-17T17:23:23.951244-05:00",
-  "news_generated_at": "2026-12-17T22:16:17.544178+00:00",
+  "generated_at": "2026-12-17T22:35:12.906728+00:00",
+  "generated_at_london": "2026-12-17T17:35:12.906728-05:00",
+  "news_generated_at": "2026-12-17T22:32:44.056729+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 683,
+    "archive_story_count": 684,
     "source_count": 28,
     "audited_story_count": 107,
-    "pass_story_count": 101,
-    "review_story_count": 6,
+    "pass_story_count": 100,
+    "review_story_count": 7,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 11,
+    "warning_issue_count": 13,
     "info_issue_count": 100,
-    "healthy_source_count": 14,
-    "review_source_count": 3,
+    "healthy_source_count": 13,
+    "review_source_count": 4,
     "error_source_count": 0,
     "waiting_source_count": 11
   },
@@ -77,7 +77,7 @@
     {
       "source": "The Globe and Mail",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "globe",
       "sample_size": 10,
       "pass": 9,
@@ -95,9 +95,36 @@
       "warning_issues": 1,
       "info_issues": 14,
       "latest_published": "2026-12-17T22:03:48.888000+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-17T22:14:14.190454+00:00",
+      "last_error": "HTTPSConnectionPool(host='www.theglobeandmail.com', port=443): Max retries exceeded with url: /canada/ (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)')))"
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 207,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-17T22:05:41+00:00",
+      "found_this_run": 8,
+      "tracked": 30,
+      "last_scrape": "2026-12-17T22:30:28.157417+00:00",
       "last_error": ""
     },
     {
@@ -199,7 +226,7 @@
     {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -218,7 +245,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb0lMMjB2TUdJeGRERW9"
     },
     {
       "source": "London District Catholic School Board",
@@ -400,21 +427,20 @@
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
-      "usable_body_rate": 90,
-      "average_words": 259,
-      "average_quality": 68,
+      "usable_body_rate": 100,
+      "average_words": 266,
+      "average_quality": 69,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
-        "embedded-json:ctv": 9,
-        "ctv:summary-fallback": 1
+        "embedded-json:ctv": 10
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 9,
-      "latest_published": "2026-12-17T20:04:30.306000+00:00",
+      "latest_published": "2026-12-17T22:24:18.063000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-17T20:12:02.541434+00:00",
+      "last_scrape": "2026-12-17T22:28:24.220682+00:00",
       "last_error": ""
     },
     {
@@ -651,7 +677,7 @@
       "latest_published": "2026-12-17T20:15:16+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-17T22:14:15.500589+00:00",
+      "last_scrape": "2026-12-17T22:30:26.452451+00:00",
       "last_error": ""
     },
     {
@@ -679,32 +705,6 @@
       "found_this_run": 10,
       "tracked": 6,
       "last_scrape": "2026-12-17T18:17:17.154505+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 223,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-17T20:58:08+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-17T21:10:29.547672+00:00",
       "last_error": ""
     },
     {
@@ -899,6 +899,36 @@
       "word_count": 742,
       "quality_score": 97,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "1cff9f20bcd8129e",
+      "source": "Toronto Star",
+      "title": "Quebec provincial police arrest 69 people in connection with organized crime",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-provincial-police-arrest-69-people-in-connection-with-organized-crime/article_5a68b5a8-29bc-512f-add2-f78ceb7c26a1.html",
+      "published": "2026-12-17T22:05:41+00:00",
+      "content_status": "full",
+      "word_count": 202,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "1cff9f20bcd8129e",
+      "source": "Toronto Star",
+      "title": "Quebec provincial police arrest 69 people in connection with organized crime",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-provincial-police-arrest-69-people-in-connection-with-organized-crime/article_5a68b5a8-29bc-512f-add2-f78ceb7c26a1.html",
+      "published": "2026-12-17T22:05:41+00:00",
+      "content_status": "full",
+      "word_count": 202,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1217,36 +1247,6 @@
     },
     {
       "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "6f5b562946a65f16",
-      "source": "CTV News London",
-      "title": "Lambton Shores resident dead after collision involving train in Warwick Township",
-      "url": "https://www.ctvnews.ca/london/article/lambton-shores-resident-dead-after-collision-involving-train-in-warwick-township",
-      "published": "2026-12-17T03:28:06.201000+00:00",
-      "content_status": "summary",
-      "word_count": 19,
-      "quality_score": 40,
-      "extraction_method": "ctv:summary-fallback"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 14/100",
-      "story_id": "6f5b562946a65f16",
-      "source": "CTV News London",
-      "title": "Lambton Shores resident dead after collision involving train in Warwick Township",
-      "url": "https://www.ctvnews.ca/london/article/lambton-shores-resident-dead-after-collision-involving-train-in-warwick-township",
-      "published": "2026-12-17T03:28:06.201000+00:00",
-      "content_status": "summary",
-      "word_count": 19,
-      "quality_score": 40,
-      "extraction_method": "ctv:summary-fallback"
-    },
-    {
-      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 12/100",
@@ -1288,6 +1288,36 @@
       "content_status": "full",
       "word_count": 159,
       "quality_score": 66,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "7de3e74d6fb4568a",
+      "source": "CTV News London",
+      "title": "OPP investigate collision near Lucan, suspect at large",
+      "url": "https://www.ctvnews.ca/london/article/opp-investigate-collision-near-lucan-suspect-at-large",
+      "published": "2026-12-17T22:24:18.063000+00:00",
+      "content_status": "partial",
+      "word_count": 81,
+      "quality_score": 53,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 14/100",
+      "story_id": "7de3e74d6fb4568a",
+      "source": "CTV News London",
+      "title": "OPP investigate collision near Lucan, suspect at large",
+      "url": "https://www.ctvnews.ca/london/article/opp-investigate-collision-near-lucan-suspect-at-large",
+      "published": "2026-12-17T22:24:18.063000+00:00",
+      "content_status": "partial",
+      "word_count": 81,
+      "quality_score": 53,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -2195,21 +2225,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "edcf4d4a401f4738",
-      "source": "Toronto Star",
-      "title": "Another B.C. college has certification cancelled amid investigation",
-      "url": "https://www.thestar.com/news/canada/british-columbia/another-b-c-college-has-certification-cancelled-amid-investigation/article_3fe26ef2-602b-537e-8d26-0f42a343cfda.html",
-      "published": "2026-12-17T18:38:15+00:00",
-      "content_status": "full",
-      "word_count": 362,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "a219b0400d36e72d",
       "source": "Toronto Star",
       "title": "B.C. Conservatives must pay $300 to vote on Doerkson's leadership",
@@ -2345,6 +2360,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "1cff9f20bcd8129e",
+      "source": "Toronto Star",
+      "title": "Quebec provincial police arrest 69 people in connection with organized crime",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-provincial-police-arrest-69-people-in-connection-with-organized-crime/article_5a68b5a8-29bc-512f-add2-f78ceb7c26a1.html",
+      "published": "2026-12-17T22:05:41+00:00",
+      "content_status": "full",
+      "word_count": 202,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "201af67680339a13",
       "source": "Western News",
       "title": "Expert insight: Balancing family holiday traditions in a long-term relationship",
@@ -2423,6 +2453,41 @@
       "extraction_profile": "global",
       "local_score": 83,
       "issues": []
+    },
+    {
+      "id": "7de3e74d6fb4568a",
+      "source": "CTV News London",
+      "title": "OPP investigate collision near Lucan, suspect at large",
+      "url": "https://www.ctvnews.ca/london/article/opp-investigate-collision-near-lucan-suspect-at-large",
+      "published": "2026-12-17T22:24:18.063000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "partial",
+      "word_count": 81,
+      "paragraph_count": 5,
+      "inline_image_count": 0,
+      "quality_score": 53,
+      "quality_grade": "partial",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 14,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 14/100"
+        }
+      ]
     },
     {
       "id": "601640e6e22a9587",
@@ -2667,41 +2732,6 @@
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
           "detail": "Local score 12/100"
-        }
-      ]
-    },
-    {
-      "id": "6f5b562946a65f16",
-      "source": "CTV News London",
-      "title": "Lambton Shores resident dead after collision involving train in Warwick Township",
-      "url": "https://www.ctvnews.ca/london/article/lambton-shores-resident-dead-after-collision-involving-train-in-warwick-township",
-      "published": "2026-12-17T03:28:06.201000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "summary",
-      "word_count": 19,
-      "paragraph_count": 1,
-      "inline_image_count": 0,
-      "quality_score": 40,
-      "quality_grade": "poor",
-      "extraction_method": "ctv:summary-fallback",
-      "extraction_profile": "ctv",
-      "local_score": 14,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 14/100"
         }
       ]
     },
@@ -4901,6 +4931,47 @@
       ]
     },
     {
+      "id": "1cff9f20bcd8129e",
+      "source": "Toronto Star",
+      "title": "Quebec provincial police arrest 69 people in connection with organized crime",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-provincial-police-arrest-69-people-in-connection-with-organized-crime/article_5a68b5a8-29bc-512f-add2-f78ceb7c26a1.html",
+      "published": "2026-12-17T22:05:41+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 202,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "aa7272da0d7ad38a",
       "source": "Toronto Star",
       "title": "City of Champions slogan returns to Edmonton with new sign to greet motorists",
@@ -5146,35 +5217,6 @@
       "content_status": "full",
       "word_count": 95,
       "paragraph_count": 9,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "edcf4d4a401f4738",
-      "source": "Toronto Star",
-      "title": "Another B.C. college has certification cancelled amid investigation",
-      "url": "https://www.thestar.com/news/canada/british-columbia/another-b-c-college-has-certification-cancelled-amid-investigation/article_3fe26ef2-602b-537e-8d26-0f42a343cfda.html",
-      "published": "2026-12-17T18:38:15+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 362,
-      "paragraph_count": 15,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
