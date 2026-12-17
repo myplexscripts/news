@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-17T13:44:14.479145+00:00",
-  "generated_at_london": "2026-12-17T08:44:14.479145-05:00",
-  "news_generated_at": "2026-12-17T13:38:31.637832+00:00",
+  "generated_at": "2026-12-17T13:56:53.281479+00:00",
+  "generated_at_london": "2026-12-17T08:56:53.281479-05:00",
+  "news_generated_at": "2026-12-17T13:54:52.504881+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 642,
+    "archive_story_count": 643,
     "source_count": 28,
     "audited_story_count": 96,
     "pass_story_count": 88,
@@ -130,7 +130,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -148,10 +148,10 @@
       "warning_issues": 0,
       "info_issues": 9,
       "latest_published": "2026-12-17T11:00:00+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-17T13:21:11.017292+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -558,19 +558,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 808,
-      "average_quality": 96,
+      "average_words": 768,
+      "average_quality": 92,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 9,
-      "latest_published": "2026-12-17T13:22:04+00:00",
+      "latest_published": "2026-12-17T13:38:51+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-17T13:36:31.525582+00:00",
+      "last_scrape": "2026-12-17T13:52:38.859082+00:00",
       "last_error": ""
     },
     {
@@ -675,7 +676,7 @@
       "latest_published": "2026-12-17T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-17T13:36:34.535217+00:00",
+      "last_scrape": "2026-12-17T13:52:43.333152+00:00",
       "last_error": ""
     },
     {
@@ -1518,6 +1519,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "9c0740f534fcf660",
+      "source": "Global News Canada",
+      "title": "Man dead in Highway 401 crash after wheel detaches from SUV, hits car",
+      "url": "https://globalnews.ca/news/12196252/highway-401-dixon-road-etobicoke-crash",
+      "published": "2026-12-17T13:38:51+00:00",
+      "content_status": "full",
+      "word_count": 103,
+      "quality_score": 61,
+      "extraction_method": "dom:global:main:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "7627c5d8e62816d6",
       "source": "Global News Canada",
       "title": "N.S. women desperate for solutions to ‘painful’ and lengthy wait for gynecology care",
@@ -1570,21 +1586,6 @@
       "published": "2026-12-17T11:00:56+00:00",
       "content_status": "full",
       "word_count": 1085,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "8731eb7f60145641",
-      "source": "Global News Canada",
-      "title": "Traffic deaths, injuries being monitored after Alberta ditched time changes: Premier Smith",
-      "url": "https://globalnews.ca/news/12195630/alberta-time-change-traffic-monitoring",
-      "published": "2026-12-16T23:15:42+00:00",
-      "content_status": "full",
-      "word_count": 497,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -3263,6 +3264,35 @@
       ]
     },
     {
+      "id": "9c0740f534fcf660",
+      "source": "Global News Canada",
+      "title": "Man dead in Highway 401 crash after wheel detaches from SUV, hits car",
+      "url": "https://globalnews.ca/news/12196252/highway-401-dixon-road-etobicoke-crash",
+      "published": "2026-12-17T13:38:51+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 103,
+      "paragraph_count": 7,
+      "inline_image_count": 1,
+      "quality_score": 61,
+      "quality_grade": "partial",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "cd1ce7758234cca2",
       "source": "Global News Canada",
       "title": "Police faced major allegations in 2026. One expert says it’s the ‘tip of the iceberg’",
@@ -3502,35 +3532,6 @@
       "word_count": 224,
       "paragraph_count": 7,
       "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "8731eb7f60145641",
-      "source": "Global News Canada",
-      "title": "Traffic deaths, injuries being monitored after Alberta ditched time changes: Premier Smith",
-      "url": "https://globalnews.ca/news/12195630/alberta-time-change-traffic-monitoring",
-      "published": "2026-12-16T23:15:42+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 497,
-      "paragraph_count": 15,
-      "inline_image_count": 3,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
