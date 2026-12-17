@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-17T15:50:54.987803+00:00",
-  "generated_at_london": "2026-12-17T10:50:54.987803-05:00",
-  "news_generated_at": "2026-12-17T15:44:42.849918+00:00",
+  "generated_at": "2026-12-17T16:01:34.681780+00:00",
+  "generated_at_london": "2026-12-17T11:01:34.681780-05:00",
+  "news_generated_at": "2026-12-17T15:59:39.091486+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 643,
+    "archive_story_count": 645,
     "source_count": 28,
     "audited_story_count": 100,
-    "pass_story_count": 91,
-    "review_story_count": 7,
-    "fail_story_count": 2,
-    "critical_issue_count": 2,
-    "warning_issue_count": 12,
+    "pass_story_count": 90,
+    "review_story_count": 9,
+    "fail_story_count": 1,
+    "critical_issue_count": 1,
+    "warning_issue_count": 16,
     "info_issue_count": 92,
     "healthy_source_count": 11,
     "review_source_count": 5,
@@ -130,28 +130,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
-      "fail": 2,
-      "pass_rate": 80,
+      "pass": 7,
+      "review": 2,
+      "fail": 1,
+      "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 874,
-      "average_quality": 96,
+      "average_words": 826,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
       },
-      "critical_issues": 2,
-      "warning_issues": 0,
+      "critical_issues": 1,
+      "warning_issues": 4,
       "info_issues": 9,
-      "latest_published": "2026-12-17T11:00:00+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-17T15:38:47+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-17T13:21:11.017292+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-17T15:57:20.195145+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -675,7 +676,7 @@
       "latest_published": "2026-12-17T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-17T15:42:21.524256+00:00",
+      "last_scrape": "2026-12-17T15:57:17.557121+00:00",
       "last_error": ""
     },
     {
@@ -733,21 +734,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "75 words",
-      "story_id": "551bd7208a55ebbf",
-      "source": "Toronto Star",
-      "title": "Botched probe into CFB Edmonton fire brings call for review of military police powers",
-      "url": "https://www.thestar.com/news/canada/alberta/botched-probe-into-cfb-edmonton-fire-brings-call-for-review-of-military-police-powers/article_e946cf22-ded9-5b37-90a5-4236ef5d5360.html",
-      "published": "2026-12-16T22:11:42+00:00",
-      "content_status": "full",
-      "word_count": 75,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
     {
       "severity": "critical",
       "code": "status_mismatch",
@@ -942,6 +928,66 @@
       "word_count": 4047,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "5cc51c83ad145439",
+      "source": "Toronto Star",
+      "title": "Fact File: Exaggerated claims spread online about halal meat sold in Canada",
+      "url": "https://www.thestar.com/news/canada/fact-file-exaggerated-claims-spread-online-about-halal-meat-sold-in-canada/article_17a89abc-db11-5d2d-b58d-df90d6298789.html",
+      "published": "2026-12-17T15:30:57+00:00",
+      "content_status": "full",
+      "word_count": 232,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "5cc51c83ad145439",
+      "source": "Toronto Star",
+      "title": "Fact File: Exaggerated claims spread online about halal meat sold in Canada",
+      "url": "https://www.thestar.com/news/canada/fact-file-exaggerated-claims-spread-online-about-halal-meat-sold-in-canada/article_17a89abc-db11-5d2d-b58d-df90d6298789.html",
+      "published": "2026-12-17T15:30:57+00:00",
+      "content_status": "full",
+      "word_count": 232,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "3b327fb370b1ab27",
+      "source": "Toronto Star",
+      "title": "Man dies after wheel detaches from SUV on Highway 401 and hits his car",
+      "url": "https://www.thestar.com/news/ontario/man-dies-after-wheel-detaches-from-suv-on-highway-401-and-hits-his-car/article_88971ed4-7c09-50a4-8ca9-349ddae236b3.html",
+      "published": "2026-12-17T15:38:47+00:00",
+      "content_status": "full",
+      "word_count": 198,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "3b327fb370b1ab27",
+      "source": "Toronto Star",
+      "title": "Man dies after wheel detaches from SUV on Highway 401 and hits his car",
+      "url": "https://www.thestar.com/news/ontario/man-dies-after-wheel-detaches-from-suv-on-highway-401-and-hits-his-car/article_88971ed4-7c09-50a4-8ca9-349ddae236b3.html",
+      "published": "2026-12-17T15:38:47+00:00",
+      "content_status": "full",
+      "word_count": 198,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2163,21 +2209,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "551bd7208a55ebbf",
-      "source": "Toronto Star",
-      "title": "Botched probe into CFB Edmonton fire brings call for review of military police powers",
-      "url": "https://www.thestar.com/news/canada/alberta/botched-probe-into-cfb-edmonton-fire-brings-call-for-review-of-military-police-powers/article_e946cf22-ded9-5b37-90a5-4236ef5d5360.html",
-      "published": "2026-12-16T22:11:42+00:00",
-      "content_status": "full",
-      "word_count": 75,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "d27787839b239beb",
       "source": "Toronto Star",
       "title": "CP NewsAlert: Porter pilots reach deal with airline, averting strike",
@@ -2202,6 +2233,36 @@
       "word_count": 1077,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "5cc51c83ad145439",
+      "source": "Toronto Star",
+      "title": "Fact File: Exaggerated claims spread online about halal meat sold in Canada",
+      "url": "https://www.thestar.com/news/canada/fact-file-exaggerated-claims-spread-online-about-halal-meat-sold-in-canada/article_17a89abc-db11-5d2d-b58d-df90d6298789.html",
+      "published": "2026-12-17T15:30:57+00:00",
+      "content_status": "full",
+      "word_count": 232,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "3b327fb370b1ab27",
+      "source": "Toronto Star",
+      "title": "Man dies after wheel detaches from SUV on Highway 401 and hits his car",
+      "url": "https://www.thestar.com/news/ontario/man-dies-after-wheel-detaches-from-suv-on-highway-401-and-hits-his-car/article_88971ed4-7c09-50a4-8ca9-349ddae236b3.html",
+      "published": "2026-12-17T15:38:47+00:00",
+      "content_status": "full",
+      "word_count": 198,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2260,21 +2321,6 @@
       "published": "2026-12-17T09:00:11+00:00",
       "content_status": "full",
       "word_count": 35,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "b1950ea5a8a8e28e",
-      "source": "Toronto Star",
-      "title": "Widely used flu drug doesn't work for sickest patients and May make things worse: Study",
-      "url": "https://www.thestar.com/news/canada/widely-used-flu-drug-doesn-t-work-for-sickest-patients-and-may-make-things-worse-study/article_72508264-386f-4510-84fe-c1ecebc6d066.html",
-      "published": "2026-12-16T23:30:00+00:00",
-      "content_status": "full",
-      "word_count": 836,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -4632,6 +4678,88 @@
       ]
     },
     {
+      "id": "3b327fb370b1ab27",
+      "source": "Toronto Star",
+      "title": "Man dies after wheel detaches from SUV on Highway 401 and hits his car",
+      "url": "https://www.thestar.com/news/ontario/man-dies-after-wheel-detaches-from-suv-on-highway-401-and-hits-his-car/article_88971ed4-7c09-50a4-8ca9-349ddae236b3.html",
+      "published": "2026-12-17T15:38:47+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 198,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "5cc51c83ad145439",
+      "source": "Toronto Star",
+      "title": "Fact File: Exaggerated claims spread online about halal meat sold in Canada",
+      "url": "https://www.thestar.com/news/canada/fact-file-exaggerated-claims-spread-online-about-halal-meat-sold-in-canada/article_17a89abc-db11-5d2d-b58d-df90d6298789.html",
+      "published": "2026-12-17T15:30:57+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 232,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "401f1bca1adc6a35",
       "source": "Toronto Star",
       "title": "Alexander Bilecki embracing life as a Toronto Maple Leafs prospect",
@@ -4854,70 +4982,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "b1950ea5a8a8e28e",
-      "source": "Toronto Star",
-      "title": "Widely used flu drug doesn't work for sickest patients and May make things worse: Study",
-      "url": "https://www.thestar.com/news/canada/widely-used-flu-drug-doesn-t-work-for-sickest-patients-and-may-make-things-worse-study/article_72508264-386f-4510-84fe-c1ecebc6d066.html",
-      "published": "2026-12-16T23:30:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 836,
-      "paragraph_count": 19,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "551bd7208a55ebbf",
-      "source": "Toronto Star",
-      "title": "Botched probe into CFB Edmonton fire brings call for review of military police powers",
-      "url": "https://www.thestar.com/news/canada/alberta/botched-probe-into-cfb-edmonton-fire-brings-call-for-review-of-military-police-powers/article_e946cf22-ded9-5b37-90a5-4236ef5d5360.html",
-      "published": "2026-12-16T22:11:42+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 75,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "75 words"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
