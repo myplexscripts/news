@@ -1,8 +1,8 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-17T16:48:04.220829+00:00",
-  "generated_at_london": "2026-12-17T11:48:04.220829-05:00",
+  "generated_at": "2026-12-17T16:52:37.267774+00:00",
+  "generated_at_london": "2026-12-17T11:52:37.267774-05:00",
   "news_generated_at": "2026-12-17T16:46:22.986138+00:00",
   "sample_per_source": 10,
   "overview": {
@@ -14,7 +14,7 @@
     "fail_story_count": 1,
     "critical_issue_count": 1,
     "warning_issue_count": 12,
-    "info_issue_count": 92,
+    "info_issue_count": 93,
     "healthy_source_count": 10,
     "review_source_count": 6,
     "error_source_count": 0,
@@ -487,7 +487,7 @@
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 12,
+      "info_issues": 13,
       "latest_published": "2026-12-17T16:38:41.014000+00:00",
       "found_this_run": 3,
       "tracked": 30,
@@ -640,9 +640,8 @@
       "average_quality": 72,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:police:main": 1,
-        "reader:semantic-rich-v1": 2,
-        "dom:semantic-rich-v1": 3
+        "dom:semantic-rich-v1": 4,
+        "reader:semantic-rich-v1": 2
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -663,13 +662,12 @@
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
-      "usable_body_rate": 90,
-      "average_words": 805,
-      "average_quality": 76,
+      "usable_body_rate": 100,
+      "average_words": 834,
+      "average_quality": 80,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "dom:postmedia:article:strict": 1,
-        "reader:semantic-rich-v1": 9
+        "reader:semantic-rich-v1": 10
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -974,6 +972,21 @@
       "word_count": 752,
       "quality_score": 76,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "91d9219a5e0c8a55",
+      "source": "CTV News Canada",
+      "title": "At this P.E.I. toy shop, some Christmas gifts come with a lifetime guarantee",
+      "url": "https://www.ctvnews.ca/canada/article/at-this-pei-toy-shop-some-christmas-gifts-come-with-a-lifetime-guarantee",
+      "published": "2026-12-17T16:38:41.014000+00:00",
+      "content_status": "full",
+      "word_count": 518,
+      "quality_score": 86,
+      "extraction_method": "embedded-json:ctv"
     },
     {
       "severity": "info",
@@ -1690,10 +1703,10 @@
       "title": "10/3 Podcast: Pwhl owner facing investigations. What does it mean for the league?",
       "url": "https://nationalpost.com/news/canada/10-3-podcast-pwhl-owner-facing-investigations-what-does-it-mean-for-the-league",
       "published": "2026-12-17T16:41:26+00:00",
-      "content_status": "summary",
-      "word_count": 35,
-      "quality_score": 32,
-      "extraction_method": "dom:postmedia:article:strict"
+      "content_status": "partial",
+      "word_count": 323,
+      "quality_score": 75,
+      "extraction_method": "reader:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -2355,7 +2368,7 @@
       "content_status": "full",
       "word_count": 91,
       "paragraph_count": 7,
-      "inline_image_count": 0,
+      "inline_image_count": 1,
       "quality_score": 57,
       "quality_grade": "partial",
       "extraction_method": "embedded-json:ctv",
@@ -2716,10 +2729,10 @@
       "content_status": "full",
       "word_count": 292,
       "paragraph_count": 10,
-      "inline_image_count": 1,
+      "inline_image_count": 0,
       "quality_score": 76,
       "quality_grade": "good",
-      "extraction_method": "dom:police:main",
+      "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "police",
       "local_score": 100,
       "issues": []
@@ -3737,10 +3750,10 @@
       "url": "https://www.ctvnews.ca/canada/article/at-this-pei-toy-shop-some-christmas-gifts-come-with-a-lifetime-guarantee",
       "published": "2026-12-17T16:38:41.014000+00:00",
       "audit_status": "pass",
-      "audit_score": 97,
+      "audit_score": 94,
       "critical_count": 0,
       "warning_count": 0,
-      "info_count": 1,
+      "info_count": 2,
       "content_status": "full",
       "word_count": 518,
       "paragraph_count": 16,
@@ -3751,6 +3764,12 @@
       "extraction_profile": "ctv",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4361,13 +4380,13 @@
       "critical_count": 0,
       "warning_count": 0,
       "info_count": 1,
-      "content_status": "summary",
-      "word_count": 35,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 32,
-      "quality_grade": "poor",
-      "extraction_method": "dom:postmedia:article:strict",
+      "content_status": "partial",
+      "word_count": 323,
+      "paragraph_count": 16,
+      "inline_image_count": 1,
+      "quality_score": 75,
+      "quality_grade": "good",
+      "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
       "local_score": 0,
       "issues": [
