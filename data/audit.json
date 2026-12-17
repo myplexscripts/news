@@ -1,24 +1,24 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-17T17:37:37.673329+00:00",
-  "generated_at_london": "2026-12-17T12:37:37.673329-05:00",
-  "news_generated_at": "2026-12-17T17:32:24.394781+00:00",
+  "generated_at": "2026-12-17T17:51:14.418983+00:00",
+  "generated_at_london": "2026-12-17T12:51:14.418983-05:00",
+  "news_generated_at": "2026-12-17T17:49:16.486641+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 657,
+    "archive_story_count": 660,
     "source_count": 28,
-    "audited_story_count": 101,
+    "audited_story_count": 100,
     "pass_story_count": 92,
-    "review_story_count": 8,
+    "review_story_count": 7,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 13,
-    "info_issue_count": 94,
+    "warning_issue_count": 11,
+    "info_issue_count": 92,
     "healthy_source_count": 10,
-    "review_source_count": 6,
+    "review_source_count": 5,
     "error_source_count": 0,
-    "waiting_source_count": 12
+    "waiting_source_count": 13
   },
   "source_reports": [
     {
@@ -102,32 +102,6 @@
       "last_error": "403 Client Error: Forbidden for url: https://london.ca/newsroom"
     },
     {
-      "source": "Global News London",
-      "status": "review",
-      "collector_status": "healthy",
-      "profile": "global",
-      "sample_size": 1,
-      "pass": 0,
-      "review": 1,
-      "fail": 0,
-      "pass_rate": 0,
-      "usable_body_rate": 100,
-      "average_words": 360,
-      "average_quality": 96,
-      "primary_method": "dom:semantic-rich-v1",
-      "method_counts": {
-        "dom:semantic-rich-v1": 1
-      },
-      "critical_issues": 0,
-      "warning_issues": 1,
-      "info_issues": 0,
-      "latest_published": "2026-12-10T17:39:01+00:00",
-      "found_this_run": 10,
-      "tracked": 1,
-      "last_scrape": "2026-12-11T01:25:28.252742+00:00",
-      "last_error": ""
-    },
-    {
       "source": "The Globe and Mail",
       "status": "review",
       "collector_status": "healthy",
@@ -138,26 +112,28 @@
       "fail": 0,
       "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 987,
-      "average_quality": 94,
+      "average_words": 707,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 9,
-        "reader:semantic-rich-v1": 1
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 7,
+        "reader:semantic-rich-v1": 1,
+        "dom:globe:main": 1
       },
       "critical_issues": 0,
-      "warning_issues": 3,
-      "info_issues": 13,
-      "latest_published": "2026-12-17T17:10:56.891000+00:00",
+      "warning_issues": 2,
+      "info_issues": 12,
+      "latest_published": "2026-12-17T17:28:14.383000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-17T17:15:56.838741+00:00",
+      "last_scrape": "2026-12-17T17:47:04.370375+00:00",
       "last_error": ""
     },
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -175,10 +151,10 @@
       "warning_issues": 0,
       "info_issues": 9,
       "latest_published": "2026-12-17T17:14:16+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-17T17:30:55.303148+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -277,6 +253,30 @@
       "last_error": ""
     },
     {
+      "source": "Global News London",
+      "status": "waiting",
+      "collector_status": "waiting",
+      "profile": "global",
+      "sample_size": 0,
+      "pass": 0,
+      "review": 0,
+      "fail": 0,
+      "pass_rate": 0,
+      "usable_body_rate": 0,
+      "average_words": 0,
+      "average_quality": 0,
+      "primary_method": "unknown",
+      "method_counts": {},
+      "critical_issues": 0,
+      "warning_issues": 0,
+      "info_issues": 0,
+      "latest_published": "",
+      "found_this_run": 10,
+      "tracked": 0,
+      "last_scrape": "",
+      "last_error": ""
+    },
+    {
       "source": "Google News London Discovery",
       "status": "waiting",
       "collector_status": "waiting",
@@ -351,7 +351,7 @@
     {
       "source": "London Transit Commission",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -367,10 +367,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 0,
+      "found_this_run": 3,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "500 Server Error: Internal Server Error for url: https://www.londontransit.ca/"
+      "last_error": ""
     },
     {
       "source": "Middlesex County",
@@ -479,19 +479,19 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 623,
-      "average_quality": 79,
+      "average_words": 658,
+      "average_quality": 81,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 10
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 14,
-      "latest_published": "2026-12-17T17:23:48.970000+00:00",
+      "info_issues": 13,
+      "latest_published": "2026-12-17T17:35:35.688000+00:00",
       "found_this_run": 3,
       "tracked": 30,
-      "last_scrape": "2026-12-17T17:30:53.004918+00:00",
+      "last_scrape": "2026-12-17T17:46:59.267115+00:00",
       "last_error": ""
     },
     {
@@ -663,19 +663,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 795,
-      "average_quality": 80,
+      "average_words": 758,
+      "average_quality": 77,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "trafilatura:postmedia-last-resort": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-17T17:11:44+00:00",
+      "latest_published": "2026-12-17T17:44:23+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-17T17:30:54.409053+00:00",
+      "last_scrape": "2026-12-17T17:47:08.951581+00:00",
       "last_error": ""
     },
     {
@@ -885,48 +886,18 @@
     },
     {
       "severity": "warning",
-      "code": "image_gallery_leak",
-      "message": "Several images appear consecutively with no article text between them.",
-      "detail": "3 consecutive images",
-      "story_id": "ba0c5a8c4bafa811",
-      "source": "Global News London",
-      "title": "Five people hurt after vehicle crashes into hospital lobby in London, Ont.",
-      "url": "https://globalnews.ca/news/12187441/univeristy-hospital-london-crash",
-      "published": "2026-12-10T17:39:01+00:00",
-      "content_status": "full",
-      "word_count": 360,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "warning",
       "code": "too_many_images",
       "message": "Article contains an unusually large number of inline images.",
-      "detail": "11 inline images",
-      "story_id": "1d8c6684e737a176",
+      "detail": "9 inline images",
+      "story_id": "872d093ec12b2028",
       "source": "The Globe and Mail",
-      "title": "How oversight gaps in Ontario have created an overseas marketplace for private schools",
-      "url": "https://www.theglobeandmail.com/canada/article-how-oversight-gaps-in-ontario-have-created-an-overseas-marketplace-for",
-      "published": "2026-12-17T11:00:00+00:00",
-      "content_status": "partial",
-      "word_count": 4047,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "warning",
-      "code": "image_gallery_leak",
-      "message": "Several images appear consecutively with no article text between them.",
-      "detail": "3 consecutive images",
-      "story_id": "1d8c6684e737a176",
-      "source": "The Globe and Mail",
-      "title": "How oversight gaps in Ontario have created an overseas marketplace for private schools",
-      "url": "https://www.theglobeandmail.com/canada/article-how-oversight-gaps-in-ontario-have-created-an-overseas-marketplace-for",
-      "published": "2026-12-17T11:00:00+00:00",
-      "content_status": "partial",
-      "word_count": 4047,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "title": "These artisans make dinnerware for Canada’s top restaurants",
+      "url": "https://www.theglobeandmail.com/life/style/food-and-drink/article-these-artisans-make-dinnerware-for-canadas-top-restaurants",
+      "published": "2026-12-17T12:00:00+00:00",
+      "content_status": "full",
+      "word_count": 1801,
+      "quality_score": 97,
+      "extraction_method": "dom:globe:main"
     },
     {
       "severity": "warning",
@@ -1083,6 +1054,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "c85c54c95dce5608",
+      "source": "CTV News Canada",
+      "title": "Meet the couple making Christmas gifts to last generations",
+      "url": "https://www.ctvnews.ca/canada/article/meet-the-couple-making-christmas-gifts-to-last-generations",
+      "published": "2026-12-17T17:35:35.688000+00:00",
+      "content_status": "full",
+      "word_count": 518,
+      "quality_score": 86,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "170275e45f05108a",
       "source": "CTV News Canada",
       "title": "Military honours review panel finds no new evidence to merit awarding Victoria Cross",
@@ -1151,36 +1137,6 @@
       "content_status": "full",
       "word_count": 1698,
       "quality_score": 86,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "2dd2b7ded30a6bc8",
-      "source": "CTV News Canada",
-      "title": "Prime Minister Carney to address reporters in year-end news conference",
-      "url": "https://www.ctvnews.ca/canada/article/prime-minister-carney-to-address-reporters-in-year-end-news-conference",
-      "published": "2026-12-16T19:43:09.537000+00:00",
-      "content_status": "full",
-      "word_count": 173,
-      "quality_score": 66,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "2dd2b7ded30a6bc8",
-      "source": "CTV News Canada",
-      "title": "Prime Minister Carney to address reporters in year-end news conference",
-      "url": "https://www.ctvnews.ca/canada/article/prime-minister-carney-to-address-reporters-in-year-end-news-conference",
-      "published": "2026-12-16T19:43:09.537000+00:00",
-      "content_status": "full",
-      "word_count": 173,
-      "quality_score": 66,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -1818,15 +1774,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "0450af1d7fcf732a",
+      "story_id": "1f5dc4554ce43174",
       "source": "National Post",
-      "title": "Prime Minister Carney to hold year-end press conference",
-      "url": "https://nationalpost.com/news/canadian-politics/prime-minister-mark-carney-year-end-press-conference",
-      "published": "2026-12-16T18:36:19+00:00",
+      "title": "Pete Hoekstra’s cheeky donation to a Canadian government auction: a basket of U.S. liquor",
+      "url": "https://nationalpost.com/news/canada/pete-hoekstras-cheeky-donation-canadian-government-auction-u-s-alcohol",
+      "published": "2026-12-17T17:44:23+00:00",
       "content_status": "partial",
-      "word_count": 419,
-      "quality_score": 78,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 50,
+      "quality_score": 48,
+      "extraction_method": "trafilatura:postmedia-last-resort"
     },
     {
       "severity": "info",
@@ -1980,6 +1936,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "fbaa98c44605527f",
+      "source": "The Globe and Mail",
+      "title": "Canadian dollar edges off 21-month low as oil and stocks rally",
+      "url": "https://www.theglobeandmail.com/investing/article-canadian-dollar-edges-off-21-month-low-as-oil-and-stocks-rally",
+      "published": "2026-12-17T17:28:14.383000+00:00",
+      "content_status": "full",
+      "word_count": 349,
+      "quality_score": 76,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -2006,21 +1977,6 @@
       "content_status": "partial",
       "word_count": 137,
       "quality_score": 94,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "1d8c6684e737a176",
-      "source": "The Globe and Mail",
-      "title": "How oversight gaps in Ontario have created an overseas marketplace for private schools",
-      "url": "https://www.theglobeandmail.com/canada/article-how-oversight-gaps-in-ontario-have-created-an-overseas-marketplace-for",
-      "published": "2026-12-17T11:00:00+00:00",
-      "content_status": "partial",
-      "word_count": 4047,
-      "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
@@ -2100,33 +2056,18 @@
     },
     {
       "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "608eeb166a6c7886",
-      "source": "The Globe and Mail",
-      "title": "There are good cases for privatization. Big, growing airports aren’t among them",
-      "url": "https://www.theglobeandmail.com/business/commentary/article-good-cases-for-privatization-growing-airports-arent-among-them",
-      "published": "2026-12-17T11:00:00+00:00",
-      "content_status": "partial",
-      "word_count": 900,
-      "quality_score": 89,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "608eeb166a6c7886",
+      "story_id": "872d093ec12b2028",
       "source": "The Globe and Mail",
-      "title": "There are good cases for privatization. Big, growing airports aren’t among them",
-      "url": "https://www.theglobeandmail.com/business/commentary/article-good-cases-for-privatization-growing-airports-arent-among-them",
-      "published": "2026-12-17T11:00:00+00:00",
-      "content_status": "partial",
-      "word_count": 900,
-      "quality_score": 89,
-      "extraction_method": "dom:semantic-rich-v1"
+      "title": "These artisans make dinnerware for Canada’s top restaurants",
+      "url": "https://www.theglobeandmail.com/life/style/food-and-drink/article-these-artisans-make-dinnerware-for-canadas-top-restaurants",
+      "published": "2026-12-17T12:00:00+00:00",
+      "content_status": "full",
+      "word_count": 1801,
+      "quality_score": 97,
+      "extraction_method": "dom:globe:main"
     },
     {
       "severity": "info",
@@ -2355,35 +2296,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "ba0c5a8c4bafa811",
-      "source": "Global News London",
-      "title": "Five people hurt after vehicle crashes into hospital lobby in London, Ont.",
-      "url": "https://globalnews.ca/news/12187441/univeristy-hospital-london-crash",
-      "published": "2026-12-10T17:39:01+00:00",
-      "audit_status": "review",
-      "audit_score": 88,
-      "critical_count": 0,
-      "warning_count": 1,
-      "info_count": 0,
-      "content_status": "full",
-      "word_count": 360,
-      "paragraph_count": 17,
-      "inline_image_count": 5,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 100,
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "image_gallery_leak",
-          "message": "Several images appear consecutively with no article text between them.",
-          "detail": "3 consecutive images"
-        }
-      ]
-    },
     {
       "id": "0e8430251b5e8bd8",
       "source": "CTV News London",
@@ -3774,6 +3686,35 @@
       ]
     },
     {
+      "id": "c85c54c95dce5608",
+      "source": "CTV News Canada",
+      "title": "Meet the couple making Christmas gifts to last generations",
+      "url": "https://www.ctvnews.ca/canada/article/meet-the-couple-making-christmas-gifts-to-last-generations",
+      "published": "2026-12-17T17:35:35.688000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 518,
+      "paragraph_count": 16,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "df372ae5681a1ce9",
       "source": "CTV News Canada",
       "title": "Ex-bank employee who viewed PM Carney's data sentenced to six months in jail",
@@ -4051,32 +3992,26 @@
       ]
     },
     {
-      "id": "2dd2b7ded30a6bc8",
-      "source": "CTV News Canada",
-      "title": "Prime Minister Carney to address reporters in year-end news conference",
-      "url": "https://www.ctvnews.ca/canada/article/prime-minister-carney-to-address-reporters-in-year-end-news-conference",
-      "published": "2026-12-16T19:43:09.537000+00:00",
+      "id": "fbaa98c44605527f",
+      "source": "The Globe and Mail",
+      "title": "Canadian dollar edges off 21-month low as oil and stocks rally",
+      "url": "https://www.theglobeandmail.com/investing/article-canadian-dollar-edges-off-21-month-low-as-oil-and-stocks-rally",
+      "published": "2026-12-17T17:28:14.383000+00:00",
       "audit_status": "pass",
-      "audit_score": 94,
+      "audit_score": 97,
       "critical_count": 0,
       "warning_count": 0,
-      "info_count": 2,
+      "info_count": 1,
       "content_status": "full",
-      "word_count": 173,
-      "paragraph_count": 7,
-      "inline_image_count": 1,
-      "quality_score": 66,
+      "word_count": 349,
+      "paragraph_count": 11,
+      "inline_image_count": 0,
+      "quality_score": 76,
       "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4278,6 +4213,41 @@
       ]
     },
     {
+      "id": "872d093ec12b2028",
+      "source": "The Globe and Mail",
+      "title": "These artisans make dinnerware for Canada’s top restaurants",
+      "url": "https://www.theglobeandmail.com/life/style/food-and-drink/article-these-artisans-make-dinnerware-for-canadas-top-restaurants",
+      "published": "2026-12-17T12:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 85,
+      "critical_count": 0,
+      "warning_count": 1,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1801,
+      "paragraph_count": 50,
+      "inline_image_count": 9,
+      "quality_score": 97,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:main",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "9 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "645c10574c71f55c",
       "source": "The Globe and Mail",
       "title": "Singapore’s Prime Minister to take part in ‘fireside chat’ with Carney",
@@ -4336,73 +4306,26 @@
       ]
     },
     {
-      "id": "1d8c6684e737a176",
-      "source": "The Globe and Mail",
-      "title": "How oversight gaps in Ontario have created an overseas marketplace for private schools",
-      "url": "https://www.theglobeandmail.com/canada/article-how-oversight-gaps-in-ontario-have-created-an-overseas-marketplace-for",
-      "published": "2026-12-17T11:00:00+00:00",
-      "audit_status": "review",
-      "audit_score": 73,
-      "critical_count": 0,
-      "warning_count": 2,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 4047,
-      "paragraph_count": 135,
-      "inline_image_count": 11,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "too_many_images",
-          "message": "Article contains an unusually large number of inline images.",
-          "detail": "11 inline images"
-        },
-        {
-          "severity": "warning",
-          "code": "image_gallery_leak",
-          "message": "Several images appear consecutively with no article text between them.",
-          "detail": "3 consecutive images"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "608eeb166a6c7886",
-      "source": "The Globe and Mail",
-      "title": "There are good cases for privatization. Big, growing airports aren’t among them",
-      "url": "https://www.theglobeandmail.com/business/commentary/article-good-cases-for-privatization-growing-airports-arent-among-them",
-      "published": "2026-12-17T11:00:00+00:00",
+      "id": "1f5dc4554ce43174",
+      "source": "National Post",
+      "title": "Pete Hoekstra’s cheeky donation to a Canadian government auction: a basket of U.S. liquor",
+      "url": "https://nationalpost.com/news/canada/pete-hoekstras-cheeky-donation-canadian-government-auction-u-s-alcohol",
+      "published": "2026-12-17T17:44:23+00:00",
       "audit_status": "pass",
-      "audit_score": 94,
+      "audit_score": 97,
       "critical_count": 0,
       "warning_count": 0,
-      "info_count": 2,
+      "info_count": 1,
       "content_status": "partial",
-      "word_count": 900,
-      "paragraph_count": 18,
-      "inline_image_count": 1,
-      "quality_score": 89,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
+      "word_count": 50,
+      "paragraph_count": 3,
+      "inline_image_count": 0,
+      "quality_score": 48,
+      "quality_grade": "partial",
+      "extraction_method": "trafilatura:postmedia-last-resort",
+      "extraction_profile": "postmedia",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4659,35 +4582,6 @@
       "paragraph_count": 34,
       "inline_image_count": 0,
       "quality_score": 79,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "0450af1d7fcf732a",
-      "source": "National Post",
-      "title": "Prime Minister Carney to hold year-end press conference",
-      "url": "https://nationalpost.com/news/canadian-politics/prime-minister-mark-carney-year-end-press-conference",
-      "published": "2026-12-16T18:36:19+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 419,
-      "paragraph_count": 18,
-      "inline_image_count": 0,
-      "quality_score": 78,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
