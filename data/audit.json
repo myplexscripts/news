@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-17T17:55:48.724030+00:00",
-  "generated_at_london": "2026-12-17T12:55:48.724030-05:00",
-  "news_generated_at": "2026-12-17T17:49:16.486641+00:00",
+  "generated_at": "2026-12-17T18:07:24.692066+00:00",
+  "generated_at_london": "2026-12-17T13:07:24.692066-05:00",
+  "news_generated_at": "2026-12-17T18:05:22.317401+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 660,
+    "archive_story_count": 663,
     "source_count": 28,
     "audited_story_count": 100,
-    "pass_story_count": 92,
-    "review_story_count": 7,
-    "fail_story_count": 1,
-    "critical_issue_count": 1,
-    "warning_issue_count": 11,
-    "info_issue_count": 93,
+    "pass_story_count": 91,
+    "review_story_count": 9,
+    "fail_story_count": 0,
+    "critical_issue_count": 0,
+    "warning_issue_count": 15,
+    "info_issue_count": 92,
     "healthy_source_count": 10,
     "review_source_count": 5,
     "error_source_count": 0,
@@ -58,7 +58,7 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 90,
-      "average_words": 256,
+      "average_words": 266,
       "average_quality": 68,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
@@ -67,11 +67,11 @@
       },
       "critical_issues": 0,
       "warning_issues": 1,
-      "info_issues": 9,
-      "latest_published": "2026-12-17T16:51:36.315000+00:00",
+      "info_issues": 8,
+      "latest_published": "2026-12-17T17:51:19.684000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-17T17:06:52.866753+00:00",
+      "last_scrape": "2026-12-17T18:00:51.889291+00:00",
       "last_error": ""
     },
     {
@@ -131,28 +131,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 9,
-      "review": 0,
-      "fail": 1,
-      "pass_rate": 90,
+      "pass": 8,
+      "review": 2,
+      "fail": 0,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 721,
-      "average_quality": 96,
+      "average_words": 606,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
       },
-      "critical_issues": 1,
-      "warning_issues": 0,
+      "critical_issues": 0,
+      "warning_issues": 4,
       "info_issues": 9,
-      "latest_published": "2026-12-17T17:14:16+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-17T17:37:47+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-17T17:30:55.303148+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-17T18:03:02.284610+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -489,7 +490,7 @@
       "latest_published": "2026-12-17T17:35:35.688000+00:00",
       "found_this_run": 3,
       "tracked": 30,
-      "last_scrape": "2026-12-17T17:46:59.267115+00:00",
+      "last_scrape": "2026-12-17T17:52:20.683378+00:00",
       "last_error": ""
     },
     {
@@ -673,7 +674,7 @@
       "latest_published": "2026-12-17T17:44:23+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-17T17:47:08.951581+00:00",
+      "last_scrape": "2026-12-17T18:02:59.364906+00:00",
       "last_error": ""
     },
     {
@@ -731,21 +732,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "70 words",
-      "story_id": "be864b2e20decf5d",
-      "source": "Toronto Star",
-      "title": "Singapore's PM to host 'fireside chat' with Carney today during official visit",
-      "url": "https://www.thestar.com/news/canada/singapore-s-pm-to-host-fireside-chat-with-carney-today-during-official-visit/article_e8b741c8-f6ae-51d2-b21b-f69a51386953.html",
-      "published": "2026-12-17T09:00:11+00:00",
-      "content_status": "full",
-      "word_count": 70,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
     {
       "severity": "warning",
       "code": "too_many_images",
@@ -910,6 +896,66 @@
       "word_count": 742,
       "quality_score": 97,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "cf18ca347f235f54",
+      "source": "Toronto Star",
+      "title": "Audit finds Manitoba auto insurance provider mismanaged $168M tech project",
+      "url": "https://www.thestar.com/news/canada/manitoba/audit-finds-manitoba-auto-insurance-provider-mismanaged-168m-tech-project/article_fac7c512-5573-5059-9fe4-87a86909f9ff.html",
+      "published": "2026-12-17T17:20:23+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "cf18ca347f235f54",
+      "source": "Toronto Star",
+      "title": "Audit finds Manitoba auto insurance provider mismanaged $168M tech project",
+      "url": "https://www.thestar.com/news/canada/manitoba/audit-finds-manitoba-auto-insurance-provider-mismanaged-168m-tech-project/article_fac7c512-5573-5059-9fe4-87a86909f9ff.html",
+      "published": "2026-12-17T17:20:23+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "c07a2f45057be75f",
+      "source": "Toronto Star",
+      "title": "Ottawa, Alberta reach another one-year extension to child care fee agreement",
+      "url": "https://www.thestar.com/news/canada/alberta/ottawa-alberta-reach-another-one-year-extension-to-child-care-fee-agreement/article_d1b9bae7-6502-5476-a111-80d1d85cbead.html",
+      "published": "2026-12-17T17:37:47+00:00",
+      "content_status": "full",
+      "word_count": 206,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "c07a2f45057be75f",
+      "source": "Toronto Star",
+      "title": "Ottawa, Alberta reach another one-year extension to child care fee agreement",
+      "url": "https://www.thestar.com/news/canada/alberta/ottawa-alberta-reach-another-one-year-extension-to-child-care-fee-agreement/article_d1b9bae7-6502-5476-a111-80d1d85cbead.html",
+      "published": "2026-12-17T17:37:47+00:00",
+      "content_status": "full",
+      "word_count": 206,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1284,21 +1330,6 @@
       "content_status": "full",
       "word_count": 437,
       "quality_score": 83,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "fc67b58bd48e6478",
-      "source": "CTV News London",
-      "title": "‘It’s life changing’: George Bray Hockey Association positively impacting families with intellectual disabilities",
-      "url": "https://www.ctvnews.ca/london/article/its-life-changing-george-bray-hockey-association-positively-impacting-families-with-intellectual-disabilities",
-      "published": "2026-12-16T21:48:44.703000+00:00",
-      "content_status": "full",
-      "word_count": 430,
-      "quality_score": 86,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -2146,6 +2177,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "cf18ca347f235f54",
+      "source": "Toronto Star",
+      "title": "Audit finds Manitoba auto insurance provider mismanaged $168M tech project",
+      "url": "https://www.thestar.com/news/canada/manitoba/audit-finds-manitoba-auto-insurance-provider-mismanaged-168m-tech-project/article_fac7c512-5573-5059-9fe4-87a86909f9ff.html",
+      "published": "2026-12-17T17:20:23+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "6858ca6555698b01",
       "source": "Toronto Star",
       "title": "Canada's payment systems at risk from cyberattacks, but banks under no imminent threat, experts say",
@@ -2191,21 +2237,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "1e8981ac72b951c5",
-      "source": "Toronto Star",
-      "title": "N.S. women desperate for solutions to 'painful' and lengthy wait for gynecology care",
-      "url": "https://www.thestar.com/news/canada/nova-scotia/n-s-women-desperate-for-solutions-to-painful-and-lengthy-wait-for-gynecology-care/article_cfd1b040-5ec7-5139-8b97-ade85856aed2.html",
-      "published": "2026-12-17T09:00:07+00:00",
-      "content_status": "full",
-      "word_count": 1496,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "b7b7793ff3c24c36",
       "source": "Toronto Star",
       "title": "Nova Scotia's improving economy reduces deficit projection to $1.34 billion",
@@ -2236,6 +2267,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "c07a2f45057be75f",
+      "source": "Toronto Star",
+      "title": "Ottawa, Alberta reach another one-year extension to child care fee agreement",
+      "url": "https://www.thestar.com/news/canada/alberta/ottawa-alberta-reach-another-one-year-extension-to-child-care-fee-agreement/article_d1b9bae7-6502-5476-a111-80d1d85cbead.html",
+      "published": "2026-12-17T17:37:47+00:00",
+      "content_status": "full",
+      "word_count": 206,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "1437b2ea78f6a94d",
       "source": "Toronto Star",
       "title": "She won ‘MasterChef Canada’ after learning to cook in a Haida Gwaii town with one grocery store",
@@ -2243,21 +2289,6 @@
       "published": "2026-12-17T10:00:00+00:00",
       "content_status": "full",
       "word_count": 1130,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "be864b2e20decf5d",
-      "source": "Toronto Star",
-      "title": "Singapore's PM to host 'fireside chat' with Carney today during official visit",
-      "url": "https://www.thestar.com/news/canada/singapore-s-pm-to-host-fireside-chat-with-carney-today-during-official-visit/article_e8b741c8-f6ae-51d2-b21b-f69a51386953.html",
-      "published": "2026-12-17T09:00:11+00:00",
-      "content_status": "full",
-      "word_count": 70,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -2308,6 +2339,28 @@
     }
   ],
   "stories": [
+    {
+      "id": "8cc26bd2abde9468",
+      "source": "CTV News London",
+      "title": "‘One Last Geeky Christmas’ for Über Cool Stuff as downtown novelty shop closes for good",
+      "url": "https://www.ctvnews.ca/london/article/one-last-geeky-christmas-for-uber-cool-stuff-as-downtown-novelty-shop-closes-for-good",
+      "published": "2026-12-17T17:51:19.684000+00:00",
+      "audit_status": "pass",
+      "audit_score": 100,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 0,
+      "content_status": "full",
+      "word_count": 522,
+      "paragraph_count": 16,
+      "inline_image_count": 1,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 22,
+      "issues": []
+    },
     {
       "id": "0e8430251b5e8bd8",
       "source": "CTV News London",
@@ -2564,35 +2617,6 @@
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
           "detail": "Local score 12/100"
-        }
-      ]
-    },
-    {
-      "id": "fc67b58bd48e6478",
-      "source": "CTV News London",
-      "title": "‘It’s life changing’: George Bray Hockey Association positively impacting families with intellectual disabilities",
-      "url": "https://www.ctvnews.ca/london/article/its-life-changing-george-bray-hockey-association-positively-impacting-families-with-intellectual-disabilities",
-      "published": "2026-12-16T21:48:44.703000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 430,
-      "paragraph_count": 21,
-      "inline_image_count": 4,
-      "quality_score": 86,
-      "quality_grade": "excellent",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
         }
       ]
     },
@@ -4614,6 +4638,88 @@
       ]
     },
     {
+      "id": "c07a2f45057be75f",
+      "source": "Toronto Star",
+      "title": "Ottawa, Alberta reach another one-year extension to child care fee agreement",
+      "url": "https://www.thestar.com/news/canada/alberta/ottawa-alberta-reach-another-one-year-extension-to-child-care-fee-agreement/article_d1b9bae7-6502-5476-a111-80d1d85cbead.html",
+      "published": "2026-12-17T17:37:47+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 206,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "cf18ca347f235f54",
+      "source": "Toronto Star",
+      "title": "Audit finds Manitoba auto insurance provider mismanaged $168M tech project",
+      "url": "https://www.thestar.com/news/canada/manitoba/audit-finds-manitoba-auto-insurance-provider-mismanaged-168m-tech-project/article_fac7c512-5573-5059-9fe4-87a86909f9ff.html",
+      "published": "2026-12-17T17:20:23+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 212,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "1434199c66a21dc2",
       "source": "Toronto Star",
       "title": "Opposition calls for suspension of Quebec minister pending review of her credentials",
@@ -4823,70 +4929,6 @@
       "content_status": "full",
       "word_count": 1077,
       "paragraph_count": 39,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "be864b2e20decf5d",
-      "source": "Toronto Star",
-      "title": "Singapore's PM to host 'fireside chat' with Carney today during official visit",
-      "url": "https://www.thestar.com/news/canada/singapore-s-pm-to-host-fireside-chat-with-carney-today-during-official-visit/article_e8b741c8-f6ae-51d2-b21b-f69a51386953.html",
-      "published": "2026-12-17T09:00:11+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 70,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "70 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "1e8981ac72b951c5",
-      "source": "Toronto Star",
-      "title": "N.S. women desperate for solutions to 'painful' and lengthy wait for gynecology care",
-      "url": "https://www.thestar.com/news/canada/nova-scotia/n-s-women-desperate-for-solutions-to-painful-and-lengthy-wait-for-gynecology-care/article_cfd1b040-5ec7-5139-8b97-ade85856aed2.html",
-      "published": "2026-12-17T09:00:07+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1496,
-      "paragraph_count": 49,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
