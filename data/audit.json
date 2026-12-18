@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-18T13:04:54.292320+00:00",
-  "generated_at_london": "2026-12-18T08:04:54.292320-05:00",
-  "news_generated_at": "2026-12-18T12:59:07.802347+00:00",
+  "generated_at": "2026-12-18T13:17:16.980435+00:00",
+  "generated_at_london": "2026-12-18T08:17:16.980435-05:00",
+  "news_generated_at": "2026-12-18T13:15:29.625981+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 665,
+    "archive_story_count": 664,
     "source_count": 28,
-    "audited_story_count": 104,
-    "pass_story_count": 95,
+    "audited_story_count": 105,
+    "pass_story_count": 96,
     "review_story_count": 6,
     "fail_story_count": 3,
     "critical_issue_count": 3,
     "warning_issue_count": 11,
-    "info_issue_count": 98,
+    "info_issue_count": 99,
     "healthy_source_count": 13,
     "review_source_count": 4,
     "error_source_count": 0,
@@ -104,7 +104,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 7,
@@ -122,10 +122,10 @@
       "warning_issues": 0,
       "info_issues": 13,
       "latest_published": "2026-12-18T09:00:07+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-18T09:52:48.634939+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -197,7 +197,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10001 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "Environment Canada London Alerts",
@@ -553,25 +553,26 @@
       "status": "healthy",
       "collector_status": "healthy",
       "profile": "generic",
-      "sample_size": 1,
-      "pass": 1,
+      "sample_size": 2,
+      "pass": 2,
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 144,
-      "average_quality": 75,
-      "primary_method": "reader:semantic-rich-v1",
+      "average_words": 324,
+      "average_quality": 74,
+      "primary_method": "dom:generic:main",
       "method_counts": {
+        "dom:generic:main": 1,
         "reader:semantic-rich-v1": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 0,
-      "latest_published": "2026-12-14T05:00:00+00:00",
+      "info_issues": 1,
+      "latest_published": "2026-12-18T05:00:00+00:00",
       "found_this_run": 10,
-      "tracked": 1,
-      "last_scrape": "2026-12-14T14:02:42.146910+00:00",
+      "tracked": 2,
+      "last_scrape": "2026-12-18T13:12:26.148959+00:00",
       "last_error": ""
     },
     {
@@ -650,7 +651,7 @@
       "latest_published": "2026-12-18T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-18T12:57:30.797473+00:00",
+      "last_scrape": "2026-12-18T13:13:38.078100+00:00",
       "last_error": ""
     },
     {
@@ -1648,6 +1649,21 @@
       "word_count": 86,
       "quality_score": 81,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "ddf7248cbabbc986",
+      "source": "London Health Sciences Centre",
+      "title": "Accessing care during the holidays: LHSC's holiday health care checklist",
+      "url": "https://www.lhsc.on.ca/news/accessing-care-during-the-holidays-lhscs-holiday-health-care-checklist",
+      "published": "2026-12-18T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 504,
+      "quality_score": 74,
+      "extraction_method": "dom:generic:main"
     },
     {
       "severity": "info",
@@ -3090,6 +3106,35 @@
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
           "detail": "Local score 10/100"
+        }
+      ]
+    },
+    {
+      "id": "ddf7248cbabbc986",
+      "source": "London Health Sciences Centre",
+      "title": "Accessing care during the holidays: LHSC's holiday health care checklist",
+      "url": "https://www.lhsc.on.ca/news/accessing-care-during-the-holidays-lhscs-holiday-health-care-checklist",
+      "published": "2026-12-18T05:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 504,
+      "paragraph_count": 5,
+      "inline_image_count": 0,
+      "quality_score": 74,
+      "quality_grade": "good",
+      "extraction_method": "dom:generic:main",
+      "extraction_profile": "generic",
+      "local_score": 38,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
         }
       ]
     },
