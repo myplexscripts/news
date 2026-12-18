@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-18T11:01:28.249246+00:00",
-  "generated_at_london": "2026-12-18T06:01:28.249246-05:00",
-  "news_generated_at": "2026-12-18T10:54:33.541708+00:00",
+  "generated_at": "2026-12-18T11:10:01.852975+00:00",
+  "generated_at_london": "2026-12-18T06:10:01.852975-05:00",
+  "news_generated_at": "2026-12-18T11:08:28.839389+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 666,
@@ -14,7 +14,7 @@
     "fail_story_count": 3,
     "critical_issue_count": 3,
     "warning_issue_count": 10,
-    "info_issue_count": 100,
+    "info_issue_count": 101,
     "healthy_source_count": 14,
     "review_source_count": 3,
     "error_source_count": 0,
@@ -175,7 +175,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -191,10 +191,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 0,
+      "found_this_run": 1,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7fde38050b60>, 'Connection to weather.gc"
+      "last_error": ""
     },
     {
       "source": "Google News London Discovery",
@@ -271,7 +271,7 @@
     {
       "source": "London Transit Commission",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -287,10 +287,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 3,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "500 Server Error: Internal Server Error for url: https://www.londontransit.ca/"
     },
     {
       "source": "Middlesex-London Health Unit",
@@ -401,8 +401,8 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 90,
-      "average_words": 351,
-      "average_quality": 73,
+      "average_words": 353,
+      "average_quality": 72,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 9,
@@ -410,11 +410,11 @@
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 9,
-      "latest_published": "2026-12-18T03:22:58.225000+00:00",
+      "info_issues": 10,
+      "latest_published": "2026-12-18T11:00:01+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-18T03:34:19.583642+00:00",
+      "last_scrape": "2026-12-18T11:05:10.551316+00:00",
       "last_error": ""
     },
     {
@@ -481,19 +481,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 497,
-      "average_quality": 96,
+      "average_words": 622,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 3,
+        "dom:semantic-rich-v1": 7
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-18T00:46:30+00:00",
+      "latest_published": "2026-12-18T11:00:55+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-18T00:51:32.338208+00:00",
+      "last_scrape": "2026-12-18T11:06:49.773595+00:00",
       "last_error": ""
     },
     {
@@ -543,7 +544,7 @@
       "warning_issues": 0,
       "info_issues": 1,
       "latest_published": "2026-12-14T05:00:00+00:00",
-      "found_this_run": 7,
+      "found_this_run": 8,
       "tracked": 1,
       "last_scrape": "2026-12-14T16:39:18.313071+00:00",
       "last_error": ""
@@ -650,7 +651,7 @@
       "latest_published": "2026-12-18T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-18T10:51:39.734585+00:00",
+      "last_scrape": "2026-12-18T11:06:53.685949+00:00",
       "last_error": ""
     },
     {
@@ -1231,21 +1232,6 @@
     },
     {
       "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 12/100",
-      "story_id": "0e8430251b5e8bd8",
-      "source": "CTV News London",
-      "title": "London man charged in connection with two sexual assaults, police say there May be more victims",
-      "url": "https://www.ctvnews.ca/london/article/london-man-charged-in-connection-with-two-sexual-assaults-police-say-there-may-be-more-victims",
-      "published": "2026-12-17T16:51:36.315000+00:00",
-      "content_status": "full",
-      "word_count": 169,
-      "quality_score": 63,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1332,6 +1318,36 @@
       "content_status": "full",
       "word_count": 632,
       "quality_score": 86,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "b17054bb5453b5bc",
+      "source": "CTV News London",
+      "title": "Snow squalls could bring 15 centimetres to parts of region",
+      "url": "https://www.ctvnews.ca/london/article/snow-squalls-could-bring-15-centimetres-to-parts-of-region",
+      "published": "2026-12-18T11:00:01+00:00",
+      "content_status": "full",
+      "word_count": 193,
+      "quality_score": 61,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 17/100",
+      "story_id": "b17054bb5453b5bc",
+      "source": "CTV News London",
+      "title": "Snow squalls could bring 15 centimetres to parts of region",
+      "url": "https://www.ctvnews.ca/london/article/snow-squalls-could-bring-15-centimetres-to-parts-of-region",
+      "published": "2026-12-18T11:00:01+00:00",
+      "content_status": "full",
+      "word_count": 193,
+      "quality_score": 61,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -1504,6 +1520,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "283ca640976fab7e",
+      "source": "Global News Canada",
+      "title": "1 in 10 Quebec ER patients leave without seeing a doctor, study finds",
+      "url": "https://globalnews.ca/news/12197757/quebec-emergency-rooms-patients-leave-without-seeing-doctor",
+      "published": "2026-12-18T11:00:55+00:00",
+      "content_status": "full",
+      "word_count": 421,
+      "quality_score": 85,
+      "extraction_method": "dom:global:main:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "de2a914f0b20d111",
       "source": "Global News Canada",
       "title": "Advocates warn Nova Scotia’s new tenancy rules could put boarders at risk",
@@ -1511,21 +1542,6 @@
       "published": "2026-12-17T21:35:15+00:00",
       "content_status": "full",
       "word_count": 478,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "4d21cfa431fcbbf4",
-      "source": "Global News Canada",
-      "title": "Air Transat reports $358M loss for 2026 amid jet fuel concerns",
-      "url": "https://globalnews.ca/news/12196830/air-transat-earnings-jet-fuel-costs",
-      "published": "2026-12-17T19:31:55+00:00",
-      "content_status": "full",
-      "word_count": 482,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -1564,30 +1580,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "25e605d51db1a0cd",
+      "story_id": "0803c90a2bdfcaca",
       "source": "Global News Canada",
-      "title": "Man dies after police use stun guns during arrest in Ajax, watchdog investigating",
-      "url": "https://globalnews.ca/news/12196874/durham-ajax-shooting-siu",
-      "published": "2026-12-17T19:08:17+00:00",
+      "title": "Chinese embassy courted NAC executives before they dropped Shen Yun, emails show",
+      "url": "https://globalnews.ca/news/12196855/chinese-embassy-courted-national-arts-centre-executives-before-shen-yun-was-dropped-emails-show",
+      "published": "2026-12-18T11:00:31+00:00",
       "content_status": "full",
-      "word_count": 93,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "b88b6297ead42233",
-      "source": "Global News Canada",
-      "title": "Nova Scotia says alleged ransomware group behind cyberattack has made contact",
-      "url": "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack",
-      "published": "2026-12-17T19:36:54+00:00",
-      "content_status": "full",
-      "word_count": 792,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 1351,
+      "quality_score": 91,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -1633,6 +1634,21 @@
       "word_count": 488,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "bea7e30ce978f9b1",
+      "source": "Global News Canada",
+      "title": "Winnipeg urban forest likely holds remains of roughly 2,000 children: research",
+      "url": "https://globalnews.ca/news/12196547/lemay-forest-children-remains-winnipeg",
+      "published": "2026-12-18T11:00:13+00:00",
+      "content_status": "full",
+      "word_count": 853,
+      "quality_score": 90,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -2454,6 +2470,41 @@
       "issues": []
     },
     {
+      "id": "b17054bb5453b5bc",
+      "source": "CTV News London",
+      "title": "Snow squalls could bring 15 centimetres to parts of region",
+      "url": "https://www.ctvnews.ca/london/article/snow-squalls-could-bring-15-centimetres-to-parts-of-region",
+      "published": "2026-12-18T11:00:01+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 193,
+      "paragraph_count": 6,
+      "inline_image_count": 0,
+      "quality_score": 61,
+      "quality_grade": "partial",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 17,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 17/100"
+        }
+      ]
+    },
+    {
       "id": "a8d2d411f56662b9",
       "source": "CTV News London",
       "title": "Family of girl sexually assaulted and murdered braces for battle as killer comes up for parole",
@@ -2703,35 +2754,6 @@
       "extraction_profile": "ctv",
       "local_score": 22,
       "issues": []
-    },
-    {
-      "id": "0e8430251b5e8bd8",
-      "source": "CTV News London",
-      "title": "London man charged in connection with two sexual assaults, police say there May be more victims",
-      "url": "https://www.ctvnews.ca/london/article/london-man-charged-in-connection-with-two-sexual-assaults-police-say-there-may-be-more-victims",
-      "published": "2026-12-17T16:51:36.315000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 169,
-      "paragraph_count": 9,
-      "inline_image_count": 1,
-      "quality_score": 63,
-      "quality_grade": "partial",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 12,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 12/100"
-        }
-      ]
     },
     {
       "id": "b2e5d7204c15eded",
@@ -3631,6 +3653,93 @@
       "issues": []
     },
     {
+      "id": "283ca640976fab7e",
+      "source": "Global News Canada",
+      "title": "1 in 10 Quebec ER patients leave without seeing a doctor, study finds",
+      "url": "https://globalnews.ca/news/12197757/quebec-emergency-rooms-patients-leave-without-seeing-doctor",
+      "published": "2026-12-18T11:00:55+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 421,
+      "paragraph_count": 18,
+      "inline_image_count": 1,
+      "quality_score": 85,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "0803c90a2bdfcaca",
+      "source": "Global News Canada",
+      "title": "Chinese embassy courted NAC executives before they dropped Shen Yun, emails show",
+      "url": "https://globalnews.ca/news/12196855/chinese-embassy-courted-national-arts-centre-executives-before-shen-yun-was-dropped-emails-show",
+      "published": "2026-12-18T11:00:31+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1351,
+      "paragraph_count": 36,
+      "inline_image_count": 4,
+      "quality_score": 91,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "bea7e30ce978f9b1",
+      "source": "Global News Canada",
+      "title": "Winnipeg urban forest likely holds remains of roughly 2,000 children: research",
+      "url": "https://globalnews.ca/news/12196547/lemay-forest-children-remains-winnipeg",
+      "published": "2026-12-18T11:00:13+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 853,
+      "paragraph_count": 32,
+      "inline_image_count": 1,
+      "quality_score": 90,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "5634462bf87f1f3e",
       "source": "Global News Canada",
       "title": "Peachland explores using treated water from Brenda mine to bolster supply",
@@ -3819,93 +3928,6 @@
       "word_count": 488,
       "paragraph_count": 19,
       "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "b88b6297ead42233",
-      "source": "Global News Canada",
-      "title": "Nova Scotia says alleged ransomware group behind cyberattack has made contact",
-      "url": "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack",
-      "published": "2026-12-17T19:36:54+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 792,
-      "paragraph_count": 29,
-      "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "4d21cfa431fcbbf4",
-      "source": "Global News Canada",
-      "title": "Air Transat reports $358M loss for 2026 amid jet fuel concerns",
-      "url": "https://globalnews.ca/news/12196830/air-transat-earnings-jet-fuel-costs",
-      "published": "2026-12-17T19:31:55+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 482,
-      "paragraph_count": 19,
-      "inline_image_count": 3,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "25e605d51db1a0cd",
-      "source": "Global News Canada",
-      "title": "Man dies after police use stun guns during arrest in Ajax, watchdog investigating",
-      "url": "https://globalnews.ca/news/12196874/durham-ajax-shooting-siu",
-      "published": "2026-12-17T19:08:17+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 93,
-      "paragraph_count": 6,
-      "inline_image_count": 2,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
