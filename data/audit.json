@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-18T09:41:33.528056+00:00",
-  "generated_at_london": "2026-12-18T04:41:33.528056-05:00",
-  "news_generated_at": "2026-12-18T09:34:58.265761+00:00",
+  "generated_at": "2026-12-18T09:51:57.012399+00:00",
+  "generated_at_london": "2026-12-18T04:51:57.012399-05:00",
+  "news_generated_at": "2026-12-18T09:50:16.735265+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 665,
+    "archive_story_count": 669,
     "source_count": 28,
     "audited_story_count": 104,
-    "pass_story_count": 97,
+    "pass_story_count": 96,
     "review_story_count": 5,
-    "fail_story_count": 2,
-    "critical_issue_count": 2,
+    "fail_story_count": 3,
+    "critical_issue_count": 3,
     "warning_issue_count": 10,
-    "info_issue_count": 101,
+    "info_issue_count": 100,
     "healthy_source_count": 14,
     "review_source_count": 3,
     "error_source_count": 0,
@@ -77,28 +77,30 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
+      "pass": 7,
       "review": 0,
-      "fail": 2,
-      "pass_rate": 80,
-      "usable_body_rate": 100,
-      "average_words": 375,
-      "average_quality": 96,
+      "fail": 3,
+      "pass_rate": 70,
+      "usable_body_rate": 90,
+      "average_words": 287,
+      "average_quality": 86,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "trafilatura:fallback": 1,
+        "reader:semantic-rich-v1": 8
       },
-      "critical_issues": 2,
+      "critical_issues": 3,
       "warning_issues": 0,
       "info_issues": 13,
-      "latest_published": "2026-12-18T01:21:14+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-18T09:00:07+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-17T23:17:29.641301+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-18T09:48:32.280310+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -170,7 +172,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10001 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "Environment Canada London Alerts",
@@ -651,7 +653,7 @@
       "latest_published": "2026-12-18T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-18T09:33:08.191283+00:00",
+      "last_scrape": "2026-12-18T09:48:29.651969+00:00",
       "last_error": ""
     },
     {
@@ -692,19 +694,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 785,
-      "average_quality": 94,
+      "average_words": 768,
+      "average_quality": 92,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 2,
+        "dom:semantic-rich-v1": 8
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 14,
-      "latest_published": "2026-12-18T02:16:29.055000+00:00",
+      "info_issues": 13,
+      "latest_published": "2026-12-18T09:30:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-18T02:42:11.490484+00:00",
+      "last_scrape": "2026-12-18T09:48:28.061105+00:00",
       "last_error": ""
     },
     {
@@ -735,6 +738,21 @@
     }
   ],
   "issues": [
+    {
+      "severity": "critical",
+      "code": "status_mismatch",
+      "message": "Story is marked full but the extracted body is extremely short.",
+      "detail": "58 words",
+      "story_id": "cff36597031bcf6f",
+      "source": "Toronto Star",
+      "title": "'Same as a burned book': Alberta libraries gearing up to meet demands of new rules",
+      "url": "https://www.thestar.com/news/canada/alberta/same-as-a-burned-book-alberta-libraries-gearing-up-to-meet-demands-of-new-rules/article_5990f1fe-d2fe-5858-8fd4-cf71b38868a0.html",
+      "published": "2026-12-18T09:00:07+00:00",
+      "content_status": "full",
+      "word_count": 58,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
+    },
     {
       "severity": "critical",
       "code": "status_mismatch",
@@ -1967,33 +1985,18 @@
     },
     {
       "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "458def130fd252a6",
-      "source": "The Globe and Mail",
-      "title": "Criminal group accessed personal data of ‘thousands and thousands’ of Albertans, government says",
-      "url": "https://www.theglobeandmail.com/canada/alberta/article-alberta-personal-information-data-breach-december-17",
-      "published": "2026-12-17T21:04:37.730000+00:00",
-      "content_status": "full",
-      "word_count": 1089,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "458def130fd252a6",
+      "story_id": "84e27aeb890e60af",
       "source": "The Globe and Mail",
-      "title": "Criminal group accessed personal data of ‘thousands and thousands’ of Albertans, government says",
-      "url": "https://www.theglobeandmail.com/canada/alberta/article-alberta-personal-information-data-breach-december-17",
-      "published": "2026-12-17T21:04:37.730000+00:00",
+      "title": "B.C. government scraps plans for $8.5-billion Massey tunnel replacement",
+      "url": "https://www.theglobeandmail.com/politics/article-bc-government-scraps-george-massey-tunnel-replacement",
+      "published": "2026-12-18T00:29:24.177000+00:00",
       "content_status": "full",
-      "word_count": 1089,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 841,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2038,21 +2041,6 @@
       "content_status": "full",
       "word_count": 659,
       "quality_score": 89,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "4da9e66fbd85b774",
-      "source": "The Globe and Mail",
-      "title": "Gifted Toronto designer James Ireland inspired the look of Canadian magazines",
-      "url": "https://www.theglobeandmail.com/canada/article-james-ireland-gifted-canadian-magazines-designer-obituary",
-      "published": "2026-12-17T21:09:41.546000+00:00",
-      "content_status": "full",
-      "word_count": 1254,
-      "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
@@ -2165,6 +2153,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "ed248b8225f17c21",
+      "source": "The Globe and Mail",
+      "title": "Veterans ordered to take malaria drug say they continue to suffer from its effects",
+      "url": "https://www.theglobeandmail.com/canada/article-veterans-ordered-to-take-malaria-drug-during-overseas-deployments-say",
+      "published": "2026-12-18T09:30:00+00:00",
+      "content_status": "full",
+      "word_count": 1332,
+      "quality_score": 91,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "3b64dc365c081119",
       "source": "The Globe and Mail",
       "title": "‘Chinese Warren Buffett’ sentenced to 5 months in jail for breaching trading ban",
@@ -2180,6 +2183,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "cff36597031bcf6f",
+      "source": "Toronto Star",
+      "title": "'Same as a burned book': Alberta libraries gearing up to meet demands of new rules",
+      "url": "https://www.thestar.com/news/canada/alberta/same-as-a-burned-book-alberta-libraries-gearing-up-to-meet-demands-of-new-rules/article_5990f1fe-d2fe-5858-8fd4-cf71b38868a0.html",
+      "published": "2026-12-18T09:00:07+00:00",
+      "content_status": "full",
+      "word_count": 58,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "30b918c0de88d3cd",
       "source": "Toronto Star",
       "title": "Activist to premier: Some facts on B.C.'s David Eby, who is leaving elected politics",
@@ -2187,21 +2205,6 @@
       "published": "2026-12-17T22:51:23+00:00",
       "content_status": "full",
       "word_count": 349,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "a219b0400d36e72d",
-      "source": "Toronto Star",
-      "title": "B.C. Conservatives must pay $300 to vote on Doerkson's leadership",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-conservatives-must-pay-300-to-vote-on-doerkson-s-leadership/article_b39975bc-3c5b-5c52-b38f-b86c1a9ff7f4.html",
-      "published": "2026-12-17T19:52:20+00:00",
-      "content_status": "full",
-      "word_count": 668,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -2247,21 +2250,6 @@
       "published": "2026-12-17T20:40:01+00:00",
       "content_status": "full",
       "word_count": 871,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "4626cf05936233d9",
-      "source": "Toronto Star",
-      "title": "CP NewsAlert: Challenge of Saskatchewan pronoun law no longer going to Supreme Court",
-      "url": "https://www.thestar.com/news/canada/saskatchewan/cp-newsalert-challenge-of-saskatchewan-pronoun-law-no-longer-going-to-supreme-court/article_8c8dc20f-a073-5999-8751-15c27789f4ed.html",
-      "published": "2026-12-17T20:15:01+00:00",
-      "content_status": "full",
-      "word_count": 559,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -2354,6 +2342,21 @@
       "word_count": 189,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "68b156aaa0da0c68",
+      "source": "Toronto Star",
+      "title": "Supreme Court of Canada set to rule on traffic stops and racial profiling",
+      "url": "https://www.thestar.com/news/canada/supreme-court-of-canada-set-to-rule-on-traffic-stops-and-racial-profiling/article_231c7bfc-e27e-57df-8c0c-b163e75b2e31.html",
+      "published": "2026-12-18T09:00:06+00:00",
+      "content_status": "summary",
+      "word_count": 0,
+      "quality_score": 30,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
@@ -4240,6 +4243,35 @@
       "issues": []
     },
     {
+      "id": "ed248b8225f17c21",
+      "source": "The Globe and Mail",
+      "title": "Veterans ordered to take malaria drug say they continue to suffer from its effects",
+      "url": "https://www.theglobeandmail.com/canada/article-veterans-ordered-to-take-malaria-drug-during-overseas-deployments-say",
+      "published": "2026-12-18T09:30:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1332,
+      "paragraph_count": 35,
+      "inline_image_count": 3,
+      "quality_score": 91,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "ff129c3786481966",
       "source": "The Globe and Mail",
       "title": "Student nurses at private B.C. colleges should be exempt from loan freeze, association says",
@@ -4257,6 +4289,35 @@
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "84e27aeb890e60af",
+      "source": "The Globe and Mail",
+      "title": "B.C. government scraps plans for $8.5-billion Massey tunnel replacement",
+      "url": "https://www.theglobeandmail.com/politics/article-bc-government-scraps-george-massey-tunnel-replacement",
+      "published": "2026-12-18T00:29:24.177000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 841,
+      "paragraph_count": 27,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
@@ -4481,70 +4542,6 @@
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "4da9e66fbd85b774",
-      "source": "The Globe and Mail",
-      "title": "Gifted Toronto designer James Ireland inspired the look of Canadian magazines",
-      "url": "https://www.theglobeandmail.com/canada/article-james-ireland-gifted-canadian-magazines-designer-obituary",
-      "published": "2026-12-17T21:09:41.546000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1254,
-      "paragraph_count": 26,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "458def130fd252a6",
-      "source": "The Globe and Mail",
-      "title": "Criminal group accessed personal data of ‘thousands and thousands’ of Albertans, government says",
-      "url": "https://www.theglobeandmail.com/canada/alberta/article-alberta-personal-information-data-breach-december-17",
-      "published": "2026-12-17T21:04:37.730000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 1089,
-      "paragraph_count": 39,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4844,6 +4841,70 @@
       ]
     },
     {
+      "id": "cff36597031bcf6f",
+      "source": "Toronto Star",
+      "title": "'Same as a burned book': Alberta libraries gearing up to meet demands of new rules",
+      "url": "https://www.thestar.com/news/canada/alberta/same-as-a-burned-book-alberta-libraries-gearing-up-to-meet-demands-of-new-rules/article_5990f1fe-d2fe-5858-8fd4-cf71b38868a0.html",
+      "published": "2026-12-18T09:00:07+00:00",
+      "audit_status": "fail",
+      "audit_score": 62,
+      "critical_count": 1,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 58,
+      "paragraph_count": 2,
+      "inline_image_count": 5,
+      "quality_score": 62,
+      "quality_grade": "partial",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "status_mismatch",
+          "message": "Story is marked full but the extracted body is extremely short.",
+          "detail": "58 words"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "68b156aaa0da0c68",
+      "source": "Toronto Star",
+      "title": "Supreme Court of Canada set to rule on traffic stops and racial profiling",
+      "url": "https://www.thestar.com/news/canada/supreme-court-of-canada-set-to-rule-on-traffic-stops-and-racial-profiling/article_231c7bfc-e27e-57df-8c0c-b163e75b2e31.html",
+      "published": "2026-12-18T09:00:06+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 0,
+      "paragraph_count": 0,
+      "inline_image_count": 0,
+      "quality_score": 30,
+      "quality_grade": "poor",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "f3566f3f32d826f0",
       "source": "Toronto Star",
       "title": "Three Mexicans sentenced for role in group smuggling migrants into U.S. from Canada",
@@ -5097,64 +5158,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "4626cf05936233d9",
-      "source": "Toronto Star",
-      "title": "CP NewsAlert: Challenge of Saskatchewan pronoun law no longer going to Supreme Court",
-      "url": "https://www.thestar.com/news/canada/saskatchewan/cp-newsalert-challenge-of-saskatchewan-pronoun-law-no-longer-going-to-supreme-court/article_8c8dc20f-a073-5999-8751-15c27789f4ed.html",
-      "published": "2026-12-17T20:15:01+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 559,
-      "paragraph_count": 23,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "a219b0400d36e72d",
-      "source": "Toronto Star",
-      "title": "B.C. Conservatives must pay $300 to vote on Doerkson's leadership",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-conservatives-must-pay-300-to-vote-on-doerkson-s-leadership/article_b39975bc-3c5b-5c52-b38f-b86c1a9ff7f4.html",
-      "published": "2026-12-17T19:52:20+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 668,
-      "paragraph_count": 21,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
