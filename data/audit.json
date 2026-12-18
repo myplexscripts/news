@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-18T10:12:05.081728+00:00",
-  "generated_at_london": "2026-12-18T05:12:05.081728-05:00",
-  "news_generated_at": "2026-12-18T10:06:23.254183+00:00",
+  "generated_at": "2026-12-18T10:24:13.152964+00:00",
+  "generated_at_london": "2026-12-18T05:24:13.152964-05:00",
+  "news_generated_at": "2026-12-18T10:22:22.936725+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 665,
+    "archive_story_count": 666,
     "source_count": 28,
     "audited_story_count": 104,
     "pass_story_count": 96,
@@ -77,7 +77,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 7,
@@ -95,10 +95,10 @@
       "warning_issues": 0,
       "info_issues": 13,
       "latest_published": "2026-12-18T09:00:07+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-18T09:52:48.634939+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -385,7 +385,7 @@
       "warning_issues": 0,
       "info_issues": 15,
       "latest_published": "2026-12-18T01:38:19.382000+00:00",
-      "found_this_run": 2,
+      "found_this_run": 1,
       "tracked": 30,
       "last_scrape": "2026-12-18T01:58:56.850658+00:00",
       "last_error": ""
@@ -651,7 +651,7 @@
       "latest_published": "2026-12-18T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-18T10:04:37.958029+00:00",
+      "last_scrape": "2026-12-18T10:20:14.511748+00:00",
       "last_error": ""
     },
     {
@@ -692,19 +692,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 765,
+      "average_words": 806,
       "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 13,
-      "latest_published": "2026-12-18T09:30:00+00:00",
+      "latest_published": "2026-12-18T10:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-18T09:48:28.061105+00:00",
+      "last_scrape": "2026-12-18T10:20:12.887965+00:00",
       "last_error": ""
     },
     {
@@ -2030,21 +2031,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "52c7fec3230b189b",
-      "source": "The Globe and Mail",
-      "title": "Fredericton company tapped for hundreds of training drones as military tests Canadian solution",
-      "url": "https://www.theglobeandmail.com/business/economy/article-aerial-vehicle-safety-solutions-training-drones-military-testing",
-      "published": "2026-12-17T21:13:37.574000+00:00",
-      "content_status": "full",
-      "word_count": 659,
-      "quality_score": 89,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "80277e0c82711223",
       "source": "The Globe and Mail",
       "title": "How some Canadians are preparing for a digital disruption",
@@ -2144,6 +2130,21 @@
       "word_count": 781,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "399f11e2649a26bd",
+      "source": "The Globe and Mail",
+      "title": "Trouble at Stellantis is self-inflicted. Cutting costs can’t replace building cars drivers want",
+      "url": "https://www.theglobeandmail.com/drive/culture/article-trouble-at-stellantis-is-self-inflicted-cutting-costs-cant-replace",
+      "published": "2026-12-18T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 1069,
+      "quality_score": 90,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -4240,6 +4241,35 @@
       "issues": []
     },
     {
+      "id": "399f11e2649a26bd",
+      "source": "The Globe and Mail",
+      "title": "Trouble at Stellantis is self-inflicted. Cutting costs can’t replace building cars drivers want",
+      "url": "https://www.theglobeandmail.com/drive/culture/article-trouble-at-stellantis-is-self-inflicted-cutting-costs-cant-replace",
+      "published": "2026-12-18T10:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1069,
+      "paragraph_count": 23,
+      "inline_image_count": 2,
+      "quality_score": 90,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "ed248b8225f17c21",
       "source": "The Globe and Mail",
       "title": "Veterans ordered to take malaria drug say they continue to suffer from its effects",
@@ -4510,35 +4540,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "52c7fec3230b189b",
-      "source": "The Globe and Mail",
-      "title": "Fredericton company tapped for hundreds of training drones as military tests Canadian solution",
-      "url": "https://www.theglobeandmail.com/business/economy/article-aerial-vehicle-safety-solutions-training-drones-military-testing",
-      "published": "2026-12-17T21:13:37.574000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 659,
-      "paragraph_count": 17,
-      "inline_image_count": 1,
-      "quality_score": 89,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
