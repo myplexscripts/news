@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-18T11:26:35.060039+00:00",
-  "generated_at_london": "2026-12-18T06:26:35.060039-05:00",
+  "generated_at": "2026-12-18T11:30:40.290009+00:00",
+  "generated_at_london": "2026-12-18T06:30:40.290009-05:00",
   "news_generated_at": "2026-12-18T11:24:51.203846+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 670,
     "source_count": 28,
     "audited_story_count": 104,
-    "pass_story_count": 96,
-    "review_story_count": 5,
+    "pass_story_count": 95,
+    "review_story_count": 6,
     "fail_story_count": 3,
     "critical_issue_count": 3,
-    "warning_issue_count": 10,
+    "warning_issue_count": 11,
     "info_issue_count": 99,
-    "healthy_source_count": 14,
-    "review_source_count": 3,
+    "healthy_source_count": 13,
+    "review_source_count": 4,
     "error_source_count": 0,
     "waiting_source_count": 11
   },
@@ -45,6 +45,33 @@
       "found_this_run": 18,
       "tracked": 2,
       "last_scrape": "2026-12-17T21:24:58.934507+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "CTV News London",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "ctv",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 90,
+      "average_words": 307,
+      "average_quality": 70,
+      "primary_method": "embedded-json:ctv",
+      "method_counts": {
+        "embedded-json:ctv": 9,
+        "ctv:summary-fallback": 1
+      },
+      "critical_issues": 0,
+      "warning_issues": 1,
+      "info_issues": 8,
+      "latest_published": "2026-12-18T11:15:10.253000+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-18T11:20:53.571152+00:00",
       "last_error": ""
     },
     {
@@ -391,33 +418,6 @@
       "last_error": ""
     },
     {
-      "source": "CTV News London",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "ctv",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 90,
-      "average_words": 307,
-      "average_quality": 70,
-      "primary_method": "embedded-json:ctv",
-      "method_counts": {
-        "embedded-json:ctv": 9,
-        "ctv:summary-fallback": 1
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 8,
-      "latest_published": "2026-12-18T11:15:10.253000+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-18T11:20:53.571152+00:00",
-      "last_error": ""
-    },
-    {
       "source": "CityNews Canada",
       "status": "healthy",
       "collector_status": "healthy",
@@ -692,11 +692,10 @@
       "pass_rate": 100,
       "usable_body_rate": 100,
       "average_words": 966,
-      "average_quality": 93,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:globe:article#content-gate": 2,
-        "dom:semantic-rich-v1": 8
+        "dom:semantic-rich-v1": 10
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -929,6 +928,21 @@
       "word_count": 636,
       "quality_score": 76,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "image_gallery_leak",
+      "message": "Several images appear consecutively with no article text between them.",
+      "detail": "3 consecutive images",
+      "story_id": "461a728228f99364",
+      "source": "CTV News London",
+      "title": "London police investigating machete attack in Old East Village",
+      "url": "https://www.ctvnews.ca/london/article/london-police-investigating-machete-attack-in-old-east-village",
+      "published": "2026-12-18T11:11:52.004000+00:00",
+      "content_status": "full",
+      "word_count": 158,
+      "quality_score": 71,
+      "extraction_method": "embedded-json:ctv"
     },
     {
       "severity": "info",
@@ -2020,10 +2034,10 @@
       "title": "Is there a worse job in B.C. than health minister?",
       "url": "https://www.theglobeandmail.com/opinion/article-is-there-a-worse-job-in-canada-than-health-minister",
       "published": "2026-12-18T11:00:00+00:00",
-      "content_status": "full",
-      "word_count": 818,
-      "quality_score": 86,
-      "extraction_method": "dom:globe:article#content-gate"
+      "content_status": "partial",
+      "word_count": 794,
+      "quality_score": 96,
+      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -2035,10 +2049,10 @@
       "title": "Is there a worse job in B.C. than health minister?",
       "url": "https://www.theglobeandmail.com/opinion/article-is-there-a-worse-job-in-canada-than-health-minister",
       "published": "2026-12-18T11:00:00+00:00",
-      "content_status": "full",
-      "word_count": 818,
-      "quality_score": 86,
-      "extraction_method": "dom:globe:article#content-gate"
+      "content_status": "partial",
+      "word_count": 794,
+      "quality_score": 96,
+      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -2141,9 +2155,9 @@
       "url": "https://www.theglobeandmail.com/canada/article-when-does-christmas-season-start-data-team-seven-charts-songs-stores",
       "published": "2026-12-18T11:00:00+00:00",
       "content_status": "full",
-      "word_count": 2355,
+      "word_count": 2385,
       "quality_score": 92,
-      "extraction_method": "dom:globe:article#content-gate"
+      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -2453,7 +2467,7 @@
       "content_status": "full",
       "word_count": 533,
       "paragraph_count": 25,
-      "inline_image_count": 0,
+      "inline_image_count": 1,
       "quality_score": 81,
       "quality_grade": "good",
       "extraction_method": "embedded-json:ctv",
@@ -2467,21 +2481,28 @@
       "title": "London police investigating machete attack in Old East Village",
       "url": "https://www.ctvnews.ca/london/article/london-police-investigating-machete-attack-in-old-east-village",
       "published": "2026-12-18T11:11:52.004000+00:00",
-      "audit_status": "pass",
-      "audit_score": 100,
+      "audit_status": "review",
+      "audit_score": 88,
       "critical_count": 0,
-      "warning_count": 0,
+      "warning_count": 1,
       "info_count": 0,
       "content_status": "full",
       "word_count": 158,
       "paragraph_count": 8,
-      "inline_image_count": 4,
+      "inline_image_count": 5,
       "quality_score": 71,
       "quality_grade": "good",
       "extraction_method": "embedded-json:ctv",
       "extraction_profile": "ctv",
       "local_score": 48,
-      "issues": []
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "image_gallery_leak",
+          "message": "Several images appear consecutively with no article text between them.",
+          "detail": "3 consecutive images"
+        }
+      ]
     },
     {
       "id": "b17054bb5453b5bc",
@@ -4229,12 +4250,12 @@
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 2355,
-      "paragraph_count": 55,
-      "inline_image_count": 0,
+      "word_count": 2385,
+      "paragraph_count": 56,
+      "inline_image_count": 1,
       "quality_score": 92,
-      "quality_grade": "excellent",
-      "extraction_method": "dom:globe:article#content-gate",
+      "quality_grade": "good",
+      "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
@@ -4257,13 +4278,13 @@
       "critical_count": 0,
       "warning_count": 0,
       "info_count": 2,
-      "content_status": "full",
-      "word_count": 818,
-      "paragraph_count": 19,
-      "inline_image_count": 0,
-      "quality_score": 86,
-      "quality_grade": "excellent",
-      "extraction_method": "dom:globe:article#content-gate",
+      "content_status": "partial",
+      "word_count": 794,
+      "paragraph_count": 17,
+      "inline_image_count": 1,
+      "quality_score": 96,
+      "quality_grade": "good",
+      "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
