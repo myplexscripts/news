@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-18T11:30:40.290009+00:00",
-  "generated_at_london": "2026-12-18T06:30:40.290009-05:00",
-  "news_generated_at": "2026-12-18T11:24:51.203846+00:00",
+  "generated_at": "2026-12-18T11:44:45.900674+00:00",
+  "generated_at_london": "2026-12-18T06:44:45.900674-05:00",
+  "news_generated_at": "2026-12-18T11:42:14.750585+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 670,
@@ -71,7 +71,7 @@
       "latest_published": "2026-12-18T11:15:10.253000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-18T11:20:53.571152+00:00",
+      "last_scrape": "2026-12-18T11:27:42.216403+00:00",
       "last_error": ""
     },
     {
@@ -104,7 +104,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 7,
@@ -122,10 +122,10 @@
       "warning_issues": 0,
       "info_issues": 13,
       "latest_published": "2026-12-18T09:00:07+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-18T09:52:48.634939+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -314,7 +314,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 3,
+      "found_this_run": 2,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -650,7 +650,7 @@
       "latest_published": "2026-12-18T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-18T11:22:54.350348+00:00",
+      "last_scrape": "2026-12-18T11:39:45.313010+00:00",
       "last_error": ""
     },
     {
@@ -691,11 +691,12 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 966,
-      "average_quality": 94,
+      "average_words": 964,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:semantic-rich-v1": 9,
+        "dom:globe:article#content-gate": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -703,7 +704,7 @@
       "latest_published": "2026-12-18T11:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-18T11:22:52.248674+00:00",
+      "last_scrape": "2026-12-18T11:39:43.816828+00:00",
       "last_error": ""
     },
     {
@@ -2104,15 +2105,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "62568790443ff1a3",
+      "story_id": "514ca20ee9e3fe9c",
       "source": "The Globe and Mail",
-      "title": "Taylor Swift wore a Canadian label to her birthday party. To some, it looked very familiar",
-      "url": "https://www.theglobeandmail.com/life/style/fashion-and-beauty/article-taylor-swift-wore-canadian-label-sentaler-to-her-birthday-party",
-      "published": "2026-12-17T22:31:10.527000+00:00",
+      "title": "This is a column in defence of the Stellantis subsidies. Hear me out",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-this-is-a-column-in-defence-of-the-stellantis-subsidies-hear-me-out",
+      "published": "2026-12-18T11:00:00+00:00",
       "content_status": "full",
-      "word_count": 781,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 754,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -4303,6 +4304,35 @@
       ]
     },
     {
+      "id": "514ca20ee9e3fe9c",
+      "source": "The Globe and Mail",
+      "title": "This is a column in defence of the Stellantis subsidies. Hear me out",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-this-is-a-column-in-defence-of-the-stellantis-subsidies-hear-me-out",
+      "published": "2026-12-18T11:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 754,
+      "paragraph_count": 23,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "399f11e2649a26bd",
       "source": "The Globe and Mail",
       "title": "Trouble at Stellantis is self-inflicted. Cutting costs can’t replace building cars drivers want",
@@ -4504,35 +4534,6 @@
       "paragraph_count": 15,
       "inline_image_count": 0,
       "quality_score": 86,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "62568790443ff1a3",
-      "source": "The Globe and Mail",
-      "title": "Taylor Swift wore a Canadian label to her birthday party. To some, it looked very familiar",
-      "url": "https://www.theglobeandmail.com/life/style/fashion-and-beauty/article-taylor-swift-wore-canadian-label-sentaler-to-her-birthday-party",
-      "published": "2026-12-17T22:31:10.527000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 781,
-      "paragraph_count": 17,
-      "inline_image_count": 2,
-      "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "globe",
