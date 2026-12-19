@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-19T14:40:09.034493+00:00",
-  "generated_at_london": "2026-12-19T09:40:09.034493-05:00",
-  "news_generated_at": "2026-12-19T14:35:02.644603+00:00",
+  "generated_at": "2026-12-19T14:51:08.028909+00:00",
+  "generated_at_london": "2026-12-19T09:51:08.028909-05:00",
+  "news_generated_at": "2026-12-19T14:49:45.101027+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 675,
+    "archive_story_count": 676,
     "source_count": 28,
     "audited_story_count": 107,
     "pass_story_count": 99,
@@ -103,7 +103,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -121,10 +121,10 @@
       "warning_issues": 0,
       "info_issues": 11,
       "latest_published": "2026-12-19T11:00:04+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-19T01:31:23.543814+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -201,7 +201,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -217,10 +217,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 0,
+      "found_this_run": 1,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7fa0bd2d6b70>, 'Connection to weather.gc"
+      "last_error": ""
     },
     {
       "source": "Google News London Discovery",
@@ -569,7 +569,7 @@
       "warning_issues": 0,
       "info_issues": 1,
       "latest_published": "2026-12-14T05:00:00+00:00",
-      "found_this_run": 7,
+      "found_this_run": 8,
       "tracked": 1,
       "last_scrape": "2026-12-14T16:39:18.313071+00:00",
       "last_error": ""
@@ -664,20 +664,21 @@
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 878,
-      "average_quality": 80,
+      "usable_body_rate": 90,
+      "average_words": 831,
+      "average_quality": 75,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:postmedia:article:strict": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-19T11:00:00+00:00",
-      "found_this_run": 10,
+      "latest_published": "2026-12-19T14:42:43+00:00",
+      "found_this_run": 9,
       "tracked": 30,
-      "last_scrape": "2026-12-19T14:32:50.202737+00:00",
+      "last_scrape": "2026-12-19T14:48:18.269688+00:00",
       "last_error": ""
     },
     {
@@ -1880,15 +1881,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "c55f37433b631068",
+      "story_id": "08474dd81811aa40",
       "source": "National Post",
-      "title": "‘Unsupervised’ cartwheels banned as unsafe by Ottawa school board",
-      "url": "https://nationalpost.com/news/canada/unsupervised-cartwheels-banned-as-unsafe-by-ottawa-school-board",
-      "published": "2026-12-17T20:15:16+00:00",
-      "content_status": "partial",
-      "word_count": 505,
-      "quality_score": 80,
-      "extraction_method": "reader:semantic-rich-v1"
+      "title": "Three experts on cybersecurity say the key is to prepare, not panic",
+      "url": "https://nationalpost.com/news/canada/three-experts-on-cybersecurity-say-the-key-is-to-prepare-not-panic",
+      "published": "2026-12-19T14:42:43+00:00",
+      "content_status": "summary",
+      "word_count": 36,
+      "quality_score": 32,
+      "extraction_method": "dom:postmedia:article:strict"
     },
     {
       "severity": "info",
@@ -4708,6 +4709,35 @@
       ]
     },
     {
+      "id": "08474dd81811aa40",
+      "source": "National Post",
+      "title": "Three experts on cybersecurity say the key is to prepare, not panic",
+      "url": "https://nationalpost.com/news/canada/three-experts-on-cybersecurity-say-the-key-is-to-prepare-not-panic",
+      "published": "2026-12-19T14:42:43+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 36,
+      "paragraph_count": 2,
+      "inline_image_count": 0,
+      "quality_score": 32,
+      "quality_grade": "poor",
+      "extraction_method": "dom:postmedia:article:strict",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "ab0b709dd9ee4d25",
       "source": "National Post",
       "title": "How the Liberals became the party of big business",
@@ -4955,35 +4985,6 @@
       "paragraph_count": 25,
       "inline_image_count": 0,
       "quality_score": 78,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c55f37433b631068",
-      "source": "National Post",
-      "title": "‘Unsupervised’ cartwheels banned as unsafe by Ottawa school board",
-      "url": "https://nationalpost.com/news/canada/unsupervised-cartwheels-banned-as-unsafe-by-ottawa-school-board",
-      "published": "2026-12-17T20:15:16+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 505,
-      "paragraph_count": 20,
-      "inline_image_count": 1,
-      "quality_score": 80,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
