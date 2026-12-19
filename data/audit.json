@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-19T10:31:02.198404+00:00",
-  "generated_at_london": "2026-12-19T05:31:02.198404-05:00",
-  "news_generated_at": "2026-12-19T10:25:02.280816+00:00",
+  "generated_at": "2026-12-19T10:43:39.786178+00:00",
+  "generated_at_london": "2026-12-19T05:43:39.786178-05:00",
+  "news_generated_at": "2026-12-19T10:41:11.233456+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 679,
+    "archive_story_count": 678,
     "source_count": 28,
     "audited_story_count": 107,
     "pass_story_count": 100,
@@ -14,7 +14,7 @@
     "fail_story_count": 1,
     "critical_issue_count": 1,
     "warning_issue_count": 12,
-    "info_issue_count": 106,
+    "info_issue_count": 107,
     "healthy_source_count": 14,
     "review_source_count": 3,
     "error_source_count": 0,
@@ -77,7 +77,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -95,10 +95,10 @@
       "warning_issues": 0,
       "info_issues": 11,
       "latest_published": "2026-12-19T01:16:46+00:00",
-      "found_this_run": 0,
+      "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-19T01:31:23.543814+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -651,7 +651,7 @@
       "latest_published": "2026-12-18T21:29:41+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-19T10:23:05.761294+00:00",
+      "last_scrape": "2026-12-19T10:38:45.830249+00:00",
       "last_error": ""
     },
     {
@@ -692,19 +692,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 664,
+      "average_words": 724,
       "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 18,
-      "latest_published": "2026-12-19T10:00:00+00:00",
+      "info_issues": 19,
+      "latest_published": "2026-12-19T10:15:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-19T10:23:04.213439+00:00",
+      "last_scrape": "2026-12-19T10:38:44.524627+00:00",
       "last_error": ""
     },
     {
@@ -2177,18 +2178,33 @@
     },
     {
       "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "d9f1cb9987d398c6",
+      "source": "The Globe and Mail",
+      "title": "Can Build Canada Homes actually deliver 200,000 homes over the next decade?",
+      "url": "https://www.theglobeandmail.com/canada/article-what-is-build-canada-homes-really-building",
+      "published": "2026-12-19T10:15:00+00:00",
+      "content_status": "full",
+      "word_count": 971,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "910ee603ad9b54f7",
+      "story_id": "d9f1cb9987d398c6",
       "source": "The Globe and Mail",
-      "title": "Former DRI Healthcare Trust CEO agrees to pay $1.2-million to settle OSC allegations",
-      "url": "https://www.theglobeandmail.com/business/article-dri-healthcare-trust-behzad-khosrowshahi-securities-commission",
-      "published": "2026-12-18T21:22:46.620000+00:00",
+      "title": "Can Build Canada Homes actually deliver 200,000 homes over the next decade?",
+      "url": "https://www.theglobeandmail.com/canada/article-what-is-build-canada-homes-really-building",
+      "published": "2026-12-19T10:15:00+00:00",
       "content_status": "full",
-      "word_count": 379,
+      "word_count": 971,
       "quality_score": 86,
-      "extraction_method": "dom:semantic-rich-v1"
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -4433,6 +4449,41 @@
       ]
     },
     {
+      "id": "d9f1cb9987d398c6",
+      "source": "The Globe and Mail",
+      "title": "Can Build Canada Homes actually deliver 200,000 homes over the next decade?",
+      "url": "https://www.theglobeandmail.com/canada/article-what-is-build-canada-homes-really-building",
+      "published": "2026-12-19T10:15:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 971,
+      "paragraph_count": 31,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "b6c842d9df1a7266",
       "source": "The Globe and Mail",
       "title": "University of Toronto to pilot new medical curriculum on menopause care",
@@ -4728,35 +4779,6 @@
       "paragraph_count": 19,
       "inline_image_count": 0,
       "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "910ee603ad9b54f7",
-      "source": "The Globe and Mail",
-      "title": "Former DRI Healthcare Trust CEO agrees to pay $1.2-million to settle OSC allegations",
-      "url": "https://www.theglobeandmail.com/business/article-dri-healthcare-trust-behzad-khosrowshahi-securities-commission",
-      "published": "2026-12-18T21:22:46.620000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 379,
-      "paragraph_count": 10,
-      "inline_image_count": 0,
-      "quality_score": 86,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "globe",
