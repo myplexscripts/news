@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-19T01:06:12.084351+00:00",
-  "generated_at_london": "2026-12-18T20:06:12.084351-05:00",
-  "news_generated_at": "2026-12-19T01:01:07.456931+00:00",
+  "generated_at": "2026-12-19T01:20:03.285381+00:00",
+  "generated_at_london": "2026-12-18T20:20:03.285381-05:00",
+  "news_generated_at": "2026-12-19T01:18:25.030278+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 673,
+    "archive_story_count": 674,
     "source_count": 28,
     "audited_story_count": 107,
     "pass_story_count": 100,
@@ -175,7 +175,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -191,10 +191,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 1,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7ff4b985bb90>, 'Connection to weather.gc"
     },
     {
       "source": "Google News London Discovery",
@@ -401,19 +401,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 823,
-      "average_quality": 92,
+      "average_words": 778,
+      "average_quality": 89,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:citynews:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-18T16:26:46+00:00",
+      "latest_published": "2026-12-19T00:04:02+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-18T17:43:05.195349+00:00",
+      "last_scrape": "2026-12-19T01:16:08.140369+00:00",
       "last_error": ""
     },
     {
@@ -516,7 +517,7 @@
       "warning_issues": 0,
       "info_issues": 1,
       "latest_published": "2026-12-14T05:00:00+00:00",
-      "found_this_run": 8,
+      "found_this_run": 7,
       "tracked": 1,
       "last_scrape": "2026-12-14T16:39:18.313071+00:00",
       "last_error": ""
@@ -624,7 +625,7 @@
       "latest_published": "2026-12-18T21:29:41+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-19T00:59:32.856568+00:00",
+      "last_scrape": "2026-12-19T01:16:05.656745+00:00",
       "last_error": ""
     },
     {
@@ -1399,21 +1400,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "1a4e6cccbefc00aa",
-      "source": "CityNews Canada",
-      "title": "Former B.C. premier David Eby to leave elected office after NDP leadership race",
-      "url": "https://toronto.citynews.ca/2026/12/17/former-b-c-premier-david-eby-to-leave-elected-office-after-ndp-leadership-race",
-      "published": "2026-12-17T22:30:08+00:00",
-      "content_status": "full",
-      "word_count": 613,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "e4ea0dc1115d27d2",
       "source": "CityNews Canada",
       "title": "In Denis Villeneuve and Tanya Lapointe’s vast ‘Dune’ universe is a story close to home in Quebec",
@@ -1483,6 +1469,21 @@
       "word_count": 207,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "8e9dd3dd0d832002",
+      "source": "CityNews Canada",
+      "title": "TheraTears Lubricant Eye Drops recalled over infection risk",
+      "url": "https://toronto.citynews.ca/2026/12/18/theratears-lubricant-eye-drops-recalled-over-infection-risk",
+      "published": "2026-12-19T00:04:02+00:00",
+      "content_status": "full",
+      "word_count": 161,
+      "quality_score": 69,
+      "extraction_method": "dom:citynews:article"
     },
     {
       "severity": "info",
@@ -5342,6 +5343,35 @@
       ]
     },
     {
+      "id": "8e9dd3dd0d832002",
+      "source": "CityNews Canada",
+      "title": "TheraTears Lubricant Eye Drops recalled over infection risk",
+      "url": "https://toronto.citynews.ca/2026/12/18/theratears-lubricant-eye-drops-recalled-over-infection-risk",
+      "published": "2026-12-19T00:04:02+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 161,
+      "paragraph_count": 11,
+      "inline_image_count": 0,
+      "quality_score": 69,
+      "quality_grade": "good",
+      "extraction_method": "dom:citynews:article",
+      "extraction_profile": "citynews",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "e4ef04c56d00df8d",
       "source": "CityNews Canada",
       "title": "Tilray buying Carlsberg’s Canadian business for $100 million",
@@ -5589,35 +5619,6 @@
       "paragraph_count": 27,
       "inline_image_count": 0,
       "quality_score": 86,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "citynews",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "1a4e6cccbefc00aa",
-      "source": "CityNews Canada",
-      "title": "Former B.C. premier David Eby to leave elected office after NDP leadership race",
-      "url": "https://toronto.citynews.ca/2026/12/17/former-b-c-premier-david-eby-to-leave-elected-office-after-ndp-leadership-race",
-      "published": "2026-12-17T22:30:08+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 613,
-      "paragraph_count": 24,
-      "inline_image_count": 0,
-      "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "citynews",
