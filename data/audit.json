@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-20T12:19:40.411373+00:00",
-  "generated_at_london": "2026-12-20T07:19:40.411373-05:00",
-  "news_generated_at": "2026-12-20T12:14:43.922202+00:00",
+  "generated_at": "2026-12-20T12:32:01.807076+00:00",
+  "generated_at_london": "2026-12-20T07:32:01.807076-05:00",
+  "news_generated_at": "2026-12-20T12:30:30.012606+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 681,
+    "archive_story_count": 683,
     "source_count": 28,
     "audited_story_count": 108,
-    "pass_story_count": 99,
-    "review_story_count": 7,
+    "pass_story_count": 97,
+    "review_story_count": 9,
     "fail_story_count": 2,
     "critical_issue_count": 2,
-    "warning_issue_count": 13,
+    "warning_issue_count": 17,
     "info_issue_count": 98,
     "healthy_source_count": 13,
     "review_source_count": 4,
@@ -103,28 +103,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
+      "pass": 6,
+      "review": 2,
       "fail": 2,
-      "pass_rate": 80,
+      "pass_rate": 60,
       "usable_body_rate": 100,
-      "average_words": 552,
-      "average_quality": 96,
+      "average_words": 497,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "reader:semantic-rich-v1": 8,
+        "dom:star:article": 2
       },
       "critical_issues": 2,
-      "warning_issues": 0,
+      "warning_issues": 4,
       "info_issues": 10,
       "latest_published": "2026-12-20T11:00:05+00:00",
-      "found_this_run": 0,
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-20T11:25:56.199982+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-20T12:28:56.636640+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -678,7 +679,7 @@
       "latest_published": "2026-12-19T17:48:31+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-20T12:13:09.698626+00:00",
+      "last_scrape": "2026-12-20T12:28:54.073475+00:00",
       "last_error": ""
     },
     {
@@ -960,6 +961,66 @@
       "word_count": 1286,
       "quality_score": 97,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "947f07ed9d90aaf0",
+      "source": "Toronto Star",
+      "title": "How a $250,000 crypto transfer at a Yonge Street shop allegedly connects to an ex-Olympian’s drug empire",
+      "url": "https://www.thestar.com/news/canada/how-a-250-000-crypto-transfer-at-a-yonge-street-shop-allegedly-connects-to-an-ex-olympian-s-drug-empire/article_92618eb8-b724-4e05-b7b0-7621d735e5ca.html",
+      "published": "2026-12-20T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 175,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "947f07ed9d90aaf0",
+      "source": "Toronto Star",
+      "title": "How a $250,000 crypto transfer at a Yonge Street shop allegedly connects to an ex-Olympian’s drug empire",
+      "url": "https://www.thestar.com/news/canada/how-a-250-000-crypto-transfer-at-a-yonge-street-shop-allegedly-connects-to-an-ex-olympian-s-drug-empire/article_92618eb8-b724-4e05-b7b0-7621d735e5ca.html",
+      "published": "2026-12-20T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 175,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "25b4b036db3528fe",
+      "source": "Toronto Star",
+      "title": "Led by Alberta, Canada’s data centre boom is set to be the dirtiest in the world: report",
+      "url": "https://www.thestar.com/news/canada/led-by-alberta-canada-s-data-centre-boom-is-set-to-be-the-dirtiest-in-the-world-report/article_427a7e05-34d5-45b1-99e9-1184b4f05cb0.html",
+      "published": "2026-12-20T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 159,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "11 inline images",
+      "story_id": "25b4b036db3528fe",
+      "source": "Toronto Star",
+      "title": "Led by Alberta, Canada’s data centre boom is set to be the dirtiest in the world: report",
+      "url": "https://www.thestar.com/news/canada/led-by-alberta-canada-s-data-centre-boom-is-set-to-be-the-dirtiest-in-the-world-report/article_427a7e05-34d5-45b1-99e9-1184b4f05cb0.html",
+      "published": "2026-12-20T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 159,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2241,15 +2302,30 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "9597eb84c60e3606",
+      "story_id": "947f07ed9d90aaf0",
       "source": "Toronto Star",
-      "title": "Dutch villages to light candles on Christmas Eve for thousands of Canada's war dead",
-      "url": "https://www.thestar.com/news/canada/nova-scotia/dutch-villages-to-light-candles-on-christmas-eve-for-thousands-of-canada-s-war-dead/article_baadd103-b177-5f14-a297-17044b8b6c5d.html",
-      "published": "2026-12-19T11:00:04+00:00",
+      "title": "How a $250,000 crypto transfer at a Yonge Street shop allegedly connects to an ex-Olympian’s drug empire",
+      "url": "https://www.thestar.com/news/canada/how-a-250-000-crypto-transfer-at-a-yonge-street-shop-allegedly-connects-to-an-ex-olympian-s-drug-empire/article_92618eb8-b724-4e05-b7b0-7621d735e5ca.html",
+      "published": "2026-12-20T05:00:00+00:00",
       "content_status": "full",
-      "word_count": 748,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 175,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "25b4b036db3528fe",
+      "source": "Toronto Star",
+      "title": "Led by Alberta, Canada’s data centre boom is set to be the dirtiest in the world: report",
+      "url": "https://www.thestar.com/news/canada/led-by-alberta-canada-s-data-centre-boom-is-set-to-be-the-dirtiest-in-the-world-report/article_427a7e05-34d5-45b1-99e9-1184b4f05cb0.html",
+      "published": "2026-12-20T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 159,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2338,21 +2414,6 @@
       "published": "2026-12-20T03:24:30+00:00",
       "content_status": "full",
       "word_count": 127,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 10/100",
-      "story_id": "64b9df0f1123aef9",
-      "source": "Toronto Star",
-      "title": "Two women struck by gunfire in downtown Toronto: police",
-      "url": "https://www.thestar.com/news/ontario/two-women-struck-by-gunfire-in-downtown-toronto-police/article_aa0cfa8f-d04f-5d6e-b18b-955109704bf7.html",
-      "published": "2026-12-19T16:47:52+00:00",
-      "content_status": "full",
-      "word_count": 140,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -5047,6 +5108,88 @@
       ]
     },
     {
+      "id": "25b4b036db3528fe",
+      "source": "Toronto Star",
+      "title": "Led by Alberta, Canada’s data centre boom is set to be the dirtiest in the world: report",
+      "url": "https://www.thestar.com/news/canada/led-by-alberta-canada-s-data-centre-boom-is-set-to-be-the-dirtiest-in-the-world-report/article_427a7e05-34d5-45b1-99e9-1184b4f05cb0.html",
+      "published": "2026-12-20T05:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 159,
+      "paragraph_count": 2,
+      "inline_image_count": 11,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "11 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "947f07ed9d90aaf0",
+      "source": "Toronto Star",
+      "title": "How a $250,000 crypto transfer at a Yonge Street shop allegedly connects to an ex-Olympian’s drug empire",
+      "url": "https://www.thestar.com/news/canada/how-a-250-000-crypto-transfer-at-a-yonge-street-shop-allegedly-connects-to-an-ex-olympian-s-drug-empire/article_92618eb8-b724-4e05-b7b0-7621d735e5ca.html",
+      "published": "2026-12-20T05:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 175,
+      "paragraph_count": 3,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "70ab2d4b980c8632",
       "source": "Toronto Star",
       "title": "Trigon reaches deal with striking workers at Prince Rupert, B.C., export terminal",
@@ -5195,64 +5338,6 @@
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "56 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "64b9df0f1123aef9",
-      "source": "Toronto Star",
-      "title": "Two women struck by gunfire in downtown Toronto: police",
-      "url": "https://www.thestar.com/news/ontario/two-women-struck-by-gunfire-in-downtown-toronto-police/article_aa0cfa8f-d04f-5d6e-b18b-955109704bf7.html",
-      "published": "2026-12-19T16:47:52+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 140,
-      "paragraph_count": 9,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 10,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 10/100"
-        }
-      ]
-    },
-    {
-      "id": "9597eb84c60e3606",
-      "source": "Toronto Star",
-      "title": "Dutch villages to light candles on Christmas Eve for thousands of Canada's war dead",
-      "url": "https://www.thestar.com/news/canada/nova-scotia/dutch-villages-to-light-candles-on-christmas-eve-for-thousands-of-canada-s-war-dead/article_baadd103-b177-5f14-a297-17044b8b6c5d.html",
-      "published": "2026-12-19T11:00:04+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 748,
-      "paragraph_count": 24,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
