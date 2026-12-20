@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-20T14:27:32.387559+00:00",
-  "generated_at_london": "2026-12-20T09:27:32.387559-05:00",
-  "news_generated_at": "2026-12-20T14:21:26.145348+00:00",
+  "generated_at": "2026-12-20T14:39:22.759217+00:00",
+  "generated_at_london": "2026-12-20T09:39:22.759217-05:00",
+  "news_generated_at": "2026-12-20T14:37:49.273068+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 684,
+    "archive_story_count": 685,
     "source_count": 28,
     "audited_story_count": 108,
     "pass_story_count": 99,
@@ -14,7 +14,7 @@
     "fail_story_count": 2,
     "critical_issue_count": 2,
     "warning_issue_count": 13,
-    "info_issue_count": 98,
+    "info_issue_count": 97,
     "healthy_source_count": 13,
     "review_source_count": 4,
     "error_source_count": 0,
@@ -103,7 +103,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
@@ -121,10 +121,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-20T11:00:05+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-20T12:28:56.636640+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -201,7 +201,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -217,10 +217,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 1,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7f5ac65e8470>, 'Connection to weather.gc"
     },
     {
       "source": "Google News London Discovery",
@@ -427,7 +427,7 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 90,
-      "average_words": 309,
+      "average_words": 308,
       "average_quality": 73,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
@@ -436,11 +436,11 @@
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 9,
-      "latest_published": "2026-12-19T19:06:01.464000+00:00",
+      "info_issues": 8,
+      "latest_published": "2026-12-20T14:27:00.664000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-19T19:21:52.991344+00:00",
+      "last_scrape": "2026-12-20T14:33:33.476918+00:00",
       "last_error": ""
     },
     {
@@ -569,7 +569,7 @@
       "warning_issues": 0,
       "info_issues": 1,
       "latest_published": "2026-12-14T05:00:00+00:00",
-      "found_this_run": 8,
+      "found_this_run": 7,
       "tracked": 1,
       "last_scrape": "2026-12-14T16:39:18.313071+00:00",
       "last_error": ""
@@ -678,7 +678,7 @@
       "latest_published": "2026-12-20T14:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-20T14:19:40.243747+00:00",
+      "last_scrape": "2026-12-20T14:35:39.982494+00:00",
       "last_error": ""
     },
     {
@@ -1244,21 +1244,6 @@
       "content_status": "full",
       "word_count": 399,
       "quality_score": 81,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "599149db0afaa01d",
-      "source": "CTV News London",
-      "title": "Four residential break-ins in London prompt police warning to homeowners",
-      "url": "https://www.ctvnews.ca/london/article/four-residential-break-ins-in-london-prompt-police-warning-to-homeowners",
-      "published": "2026-12-18T17:55:26.714000+00:00",
-      "content_status": "full",
-      "word_count": 203,
-      "quality_score": 66,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -2456,6 +2441,28 @@
       "issues": []
     },
     {
+      "id": "7d52460060c4f8f5",
+      "source": "CTV News London",
+      "title": "London Knights drop second straight as they head to holiday break",
+      "url": "https://www.ctvnews.ca/london/article/london-knights-drop-second-straight-as-they-head-to-holiday-break",
+      "published": "2026-12-20T14:27:00.664000+00:00",
+      "audit_status": "pass",
+      "audit_score": 100,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 0,
+      "content_status": "full",
+      "word_count": 197,
+      "paragraph_count": 6,
+      "inline_image_count": 1,
+      "quality_score": 68,
+      "quality_grade": "good",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 36,
+      "issues": []
+    },
+    {
       "id": "c995eed422adf91d",
       "source": "CTV News London",
       "title": "13 Going On 30: London actor stars in Mirvish production",
@@ -2700,35 +2707,6 @@
       "extraction_method": "embedded-json:ctv",
       "extraction_profile": "ctv",
       "local_score": 35,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        }
-      ]
-    },
-    {
-      "id": "599149db0afaa01d",
-      "source": "CTV News London",
-      "title": "Four residential break-ins in London prompt police warning to homeowners",
-      "url": "https://www.ctvnews.ca/london/article/four-residential-break-ins-in-london-prompt-police-warning-to-homeowners",
-      "published": "2026-12-18T17:55:26.714000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 203,
-      "paragraph_count": 9,
-      "inline_image_count": 0,
-      "quality_score": 66,
-      "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 28,
       "issues": [
         {
           "severity": "info",
