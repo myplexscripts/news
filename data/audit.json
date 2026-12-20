@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-20T16:00:12.404412+00:00",
-  "generated_at_london": "2026-12-20T11:00:12.404412-05:00",
-  "news_generated_at": "2026-12-20T15:55:33.340357+00:00",
+  "generated_at": "2026-12-20T16:12:43.648674+00:00",
+  "generated_at_london": "2026-12-20T11:12:43.648674-05:00",
+  "news_generated_at": "2026-12-20T16:11:05.670731+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 683,
+    "archive_story_count": 686,
     "source_count": 28,
     "audited_story_count": 108,
-    "pass_story_count": 99,
-    "review_story_count": 7,
-    "fail_story_count": 2,
-    "critical_issue_count": 2,
-    "warning_issue_count": 13,
+    "pass_story_count": 98,
+    "review_story_count": 9,
+    "fail_story_count": 1,
+    "critical_issue_count": 1,
+    "warning_issue_count": 17,
     "info_issue_count": 97,
     "healthy_source_count": 13,
     "review_source_count": 4,
@@ -103,28 +103,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
-      "fail": 2,
-      "pass_rate": 80,
+      "pass": 7,
+      "review": 2,
+      "fail": 1,
+      "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 766,
-      "average_quality": 96,
+      "average_words": 720,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
       },
-      "critical_issues": 2,
-      "warning_issues": 0,
+      "critical_issues": 1,
+      "warning_issues": 4,
       "info_issues": 10,
-      "latest_published": "2026-12-20T11:00:05+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-20T15:49:17+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-20T12:28:56.636640+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-20T16:09:22.117528+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -507,19 +508,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 515,
-      "average_quality": 96,
+      "average_words": 497,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-20T14:19:08+00:00",
+      "latest_published": "2026-12-20T16:05:39+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-20T14:19:38.408664+00:00",
+      "last_scrape": "2026-12-20T16:09:17.407283+00:00",
       "last_error": ""
     },
     {
@@ -678,7 +680,7 @@
       "latest_published": "2026-12-20T14:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-20T15:53:36.096487+00:00",
+      "last_scrape": "2026-12-20T16:09:19.538735+00:00",
       "last_error": ""
     },
     {
@@ -748,21 +750,6 @@
       "published": "2026-12-19T21:00:50+00:00",
       "content_status": "full",
       "word_count": 62,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "56 words",
-      "story_id": "76d7ee3b51065f86",
-      "source": "Toronto Star",
-      "title": "Traffic slowly resumes, but still affected across British Columbia after snowfall",
-      "url": "https://www.thestar.com/news/canada/british-columbia/traffic-slowly-resumes-but-still-affected-across-british-columbia-after-snowfall/article_a865a998-a097-5dbd-ba06-d6ef97aa5f5a.html",
-      "published": "2026-12-19T17:59:14+00:00",
-      "content_status": "full",
-      "word_count": 56,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -960,6 +947,66 @@
       "word_count": 1286,
       "quality_score": 97,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "f54334194f92f3a4",
+      "source": "Toronto Star",
+      "title": "High winds, blowing snow expected as another storm hits Newfoundland and Labrador",
+      "url": "https://www.thestar.com/news/canada/newfoundland-and-labrador/high-winds-blowing-snow-expected-as-another-storm-hits-newfoundland-and-labrador/article_a508b8d6-ac59-54e2-908b-76226f781ab9.html",
+      "published": "2026-12-20T15:49:17+00:00",
+      "content_status": "full",
+      "word_count": 204,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "f54334194f92f3a4",
+      "source": "Toronto Star",
+      "title": "High winds, blowing snow expected as another storm hits Newfoundland and Labrador",
+      "url": "https://www.thestar.com/news/canada/newfoundland-and-labrador/high-winds-blowing-snow-expected-as-another-storm-hits-newfoundland-and-labrador/article_a508b8d6-ac59-54e2-908b-76226f781ab9.html",
+      "published": "2026-12-20T15:49:17+00:00",
+      "content_status": "full",
+      "word_count": 204,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "baea339c8e73b83f",
+      "source": "Toronto Star",
+      "title": "Missing Ontario air ambulance suffered an electrical problem: TSB",
+      "url": "https://www.thestar.com/news/ontario/missing-ontario-air-ambulance-suffered-an-electrical-problem-tsb/article_4e7bdbe7-13e3-5740-94bf-a7467c435b41.html",
+      "published": "2026-12-20T15:40:52+00:00",
+      "content_status": "full",
+      "word_count": 196,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "baea339c8e73b83f",
+      "source": "Toronto Star",
+      "title": "Missing Ontario air ambulance suffered an electrical problem: TSB",
+      "url": "https://www.thestar.com/news/ontario/missing-ontario-air-ambulance-suffered-an-electrical-problem-tsb/article_4e7bdbe7-13e3-5740-94bf-a7467c435b41.html",
+      "published": "2026-12-20T15:40:52+00:00",
+      "content_status": "full",
+      "word_count": 196,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1506,6 +1553,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "4071a6a71d85ad37",
+      "source": "Global News Canada",
+      "title": "BC Ferries disables booking functions of mobile app after security issue",
+      "url": "https://globalnews.ca/news/12200184/bc-ferries-mobile-app-security-vulnerability",
+      "published": "2026-12-20T16:05:39+00:00",
+      "content_status": "full",
+      "word_count": 166,
+      "quality_score": 72,
+      "extraction_method": "dom:global:main:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "642c439aa723b65e",
       "source": "Global News Canada",
       "title": "Canada’s military spent 2026 in ‘construction mode’: defence chief",
@@ -1618,21 +1680,6 @@
       "published": "2026-12-19T18:07:46+00:00",
       "content_status": "full",
       "word_count": 274,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "d72061486f360ab4",
-      "source": "Global News Canada",
-      "title": "White Rock woman leads class action over alleged illegal cellphone fees",
-      "url": "https://globalnews.ca/news/12199038/white-rock-woman-leads-class-action-alleged-illegal-cellphone-fees",
-      "published": "2026-12-18T23:02:35+00:00",
-      "content_status": "full",
-      "word_count": 346,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -2226,6 +2273,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "f54334194f92f3a4",
+      "source": "Toronto Star",
+      "title": "High winds, blowing snow expected as another storm hits Newfoundland and Labrador",
+      "url": "https://www.thestar.com/news/canada/newfoundland-and-labrador/high-winds-blowing-snow-expected-as-another-storm-hits-newfoundland-and-labrador/article_a508b8d6-ac59-54e2-908b-76226f781ab9.html",
+      "published": "2026-12-20T15:49:17+00:00",
+      "content_status": "full",
+      "word_count": 204,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "947f07ed9d90aaf0",
       "source": "Toronto Star",
       "title": "How a $250,000 crypto transfer at a Yonge Street shop allegedly connects to an ex-Olympian’s drug empire",
@@ -2265,6 +2327,21 @@
       "word_count": 364,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "baea339c8e73b83f",
+      "source": "Toronto Star",
+      "title": "Missing Ontario air ambulance suffered an electrical problem: TSB",
+      "url": "https://www.thestar.com/news/ontario/missing-ontario-air-ambulance-suffered-an-electrical-problem-tsb/article_4e7bdbe7-13e3-5740-94bf-a7467c435b41.html",
+      "published": "2026-12-20T15:40:52+00:00",
+      "content_status": "full",
+      "word_count": 196,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2316,21 +2393,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "76d7ee3b51065f86",
-      "source": "Toronto Star",
-      "title": "Traffic slowly resumes, but still affected across British Columbia after snowfall",
-      "url": "https://www.thestar.com/news/canada/british-columbia/traffic-slowly-resumes-but-still-affected-across-british-columbia-after-snowfall/article_a865a998-a097-5dbd-ba06-d6ef97aa5f5a.html",
-      "published": "2026-12-19T17:59:14+00:00",
-      "content_status": "full",
-      "word_count": 56,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "70ab2d4b980c8632",
       "source": "Toronto Star",
       "title": "Trigon reaches deal with striking workers at Prince Rupert, B.C., export terminal",
@@ -2338,21 +2400,6 @@
       "published": "2026-12-20T03:24:30+00:00",
       "content_status": "full",
       "word_count": 127,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "ff99002f86174d65",
-      "source": "Toronto Star",
-      "title": "Vancouver Whitecaps will hold a parade in downtown Vancouver to celebrate MLS Cup win",
-      "url": "https://www.thestar.com/sports/soccer/vancouver-whitecaps-will-hold-a-parade-in-downtown-vancouver-to-celebrate-mls-cup-win/article_5e810016-d514-5c0d-a3e8-5a6ba7b02cf0.html",
-      "published": "2026-12-19T19:20:32+00:00",
-      "content_status": "full",
-      "word_count": 812,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3736,6 +3783,35 @@
       "issues": []
     },
     {
+      "id": "4071a6a71d85ad37",
+      "source": "Global News Canada",
+      "title": "BC Ferries disables booking functions of mobile app after security issue",
+      "url": "https://globalnews.ca/news/12200184/bc-ferries-mobile-app-security-vulnerability",
+      "published": "2026-12-20T16:05:39+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 166,
+      "paragraph_count": 7,
+      "inline_image_count": 2,
+      "quality_score": 72,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "c3ac47c178b79905",
       "source": "Global News Canada",
       "title": "Canada’s non-U.S. exports rise as work continues to diversify global trade",
@@ -3982,35 +4058,6 @@
       "word_count": 428,
       "paragraph_count": 19,
       "inline_image_count": 4,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "d72061486f360ab4",
-      "source": "Global News Canada",
-      "title": "White Rock woman leads class action over alleged illegal cellphone fees",
-      "url": "https://globalnews.ca/news/12199038/white-rock-woman-leads-class-action-alleged-illegal-cellphone-fees",
-      "published": "2026-12-18T23:02:35+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 346,
-      "paragraph_count": 13,
-      "inline_image_count": 3,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4938,6 +4985,88 @@
       ]
     },
     {
+      "id": "f54334194f92f3a4",
+      "source": "Toronto Star",
+      "title": "High winds, blowing snow expected as another storm hits Newfoundland and Labrador",
+      "url": "https://www.thestar.com/news/canada/newfoundland-and-labrador/high-winds-blowing-snow-expected-as-another-storm-hits-newfoundland-and-labrador/article_a508b8d6-ac59-54e2-908b-76226f781ab9.html",
+      "published": "2026-12-20T15:49:17+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 204,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "baea339c8e73b83f",
+      "source": "Toronto Star",
+      "title": "Missing Ontario air ambulance suffered an electrical problem: TSB",
+      "url": "https://www.thestar.com/news/ontario/missing-ontario-air-ambulance-suffered-an-electrical-problem-tsb/article_4e7bdbe7-13e3-5740-94bf-a7467c435b41.html",
+      "published": "2026-12-20T15:40:52+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 196,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "30d075533a4ed497",
       "source": "Toronto Star",
       "title": "Non-U.S. exports soar as Canada works to diversify its global trade tries",
@@ -5166,70 +5295,6 @@
           "code": "status_mismatch",
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "62 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "ff99002f86174d65",
-      "source": "Toronto Star",
-      "title": "Vancouver Whitecaps will hold a parade in downtown Vancouver to celebrate MLS Cup win",
-      "url": "https://www.thestar.com/sports/soccer/vancouver-whitecaps-will-hold-a-parade-in-downtown-vancouver-to-celebrate-mls-cup-win/article_5e810016-d514-5c0d-a3e8-5a6ba7b02cf0.html",
-      "published": "2026-12-19T19:20:32+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 812,
-      "paragraph_count": 26,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "76d7ee3b51065f86",
-      "source": "Toronto Star",
-      "title": "Traffic slowly resumes, but still affected across British Columbia after snowfall",
-      "url": "https://www.thestar.com/news/canada/british-columbia/traffic-slowly-resumes-but-still-affected-across-british-columbia-after-snowfall/article_a865a998-a097-5dbd-ba06-d6ef97aa5f5a.html",
-      "published": "2026-12-19T17:59:14+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 56,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "56 words"
         },
         {
           "severity": "info",
