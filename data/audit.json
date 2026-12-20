@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-20T19:55:34.184536+00:00",
-  "generated_at_london": "2026-12-20T14:55:34.184536-05:00",
-  "news_generated_at": "2026-12-20T19:50:04.082717+00:00",
+  "generated_at": "2026-12-20T20:08:42.900055+00:00",
+  "generated_at_london": "2026-12-20T15:08:42.900055-05:00",
+  "news_generated_at": "2026-12-20T20:06:31.148021+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 687,
+    "archive_story_count": 686,
     "source_count": 28,
     "audited_story_count": 108,
     "pass_story_count": 100,
@@ -103,7 +103,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -122,10 +122,10 @@
       "warning_issues": 0,
       "info_issues": 9,
       "latest_published": "2026-12-20T17:35:59+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-20T17:59:00.776702+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -667,20 +667,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1072,
+      "average_words": 1032,
       "average_quality": 80,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 9,
-        "trafilatura:postmedia-last-resort": 1
+        "trafilatura:postmedia-last-resort": 2,
+        "reader:semantic-rich-v1": 8
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-20T18:16:05+00:00",
+      "latest_published": "2026-12-20T19:42:22+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-20T19:48:29.995873+00:00",
+      "last_scrape": "2026-12-20T20:04:19.866964+00:00",
       "last_error": ""
     },
     {
@@ -1748,21 +1748,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "f42e37bd18c6b831",
-      "source": "National Post",
-      "title": "Canadian man pleads for return of wife detained in China",
-      "url": "https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china",
-      "published": "2026-12-18T19:44:22+00:00",
-      "content_status": "full",
-      "word_count": 826,
-      "quality_score": 77,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "8d531dd89e96a640",
       "source": "National Post",
       "title": "Christianity is in decline in Canada as ‘cultural Christians’ are on the March",
@@ -1862,6 +1847,21 @@
       "word_count": 1315,
       "quality_score": 79,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "90b590c931bdf202",
+      "source": "National Post",
+      "title": "Second teen charged with Toronto musician’s second-degree murder during home invasion",
+      "url": "https://nationalpost.com/news/crime-justice/second-teen-charged-second-degree-murder-musician-toronto-home-invasion",
+      "published": "2026-12-20T19:42:22+00:00",
+      "content_status": "full",
+      "word_count": 422,
+      "quality_score": 76,
+      "extraction_method": "trafilatura:postmedia-last-resort"
     },
     {
       "severity": "info",
@@ -4640,6 +4640,35 @@
       ]
     },
     {
+      "id": "90b590c931bdf202",
+      "source": "National Post",
+      "title": "Second teen charged with Toronto musician’s second-degree murder during home invasion",
+      "url": "https://nationalpost.com/news/crime-justice/second-teen-charged-second-degree-murder-musician-toronto-home-invasion",
+      "published": "2026-12-20T19:42:22+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 422,
+      "paragraph_count": 16,
+      "inline_image_count": 0,
+      "quality_score": 76,
+      "quality_grade": "good",
+      "extraction_method": "trafilatura:postmedia-last-resort",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "ad4856856b55a9f5",
       "source": "National Post",
       "title": "Woman who stood through sunroof during suspected Toronto drunk-driving crash dies: police",
@@ -4885,35 +4914,6 @@
       "content_status": "full",
       "word_count": 905,
       "paragraph_count": 26,
-      "inline_image_count": 0,
-      "quality_score": 77,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "f42e37bd18c6b831",
-      "source": "National Post",
-      "title": "Canadian man pleads for return of wife detained in China",
-      "url": "https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china",
-      "published": "2026-12-18T19:44:22+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 826,
-      "paragraph_count": 28,
       "inline_image_count": 0,
       "quality_score": 77,
       "quality_grade": "good",
