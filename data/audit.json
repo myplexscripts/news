@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-21T17:38:26.850459+00:00",
-  "generated_at_london": "2026-12-21T12:38:26.850459-05:00",
-  "news_generated_at": "2026-12-21T17:33:08.426328+00:00",
+  "generated_at": "2026-12-21T17:49:24.518281+00:00",
+  "generated_at_london": "2026-12-21T12:49:24.518281-05:00",
+  "news_generated_at": "2026-12-21T17:47:49.468363+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 660,
@@ -176,7 +176,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -192,10 +192,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 0,
+      "found_this_run": 1,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7f60e492c860>, 'Connection to weather.gc"
+      "last_error": ""
     },
     {
       "source": "Google News London Discovery",
@@ -240,7 +240,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 7,
+      "found_this_run": 8,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -638,21 +638,22 @@
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 1050,
-      "average_quality": 80,
+      "usable_body_rate": 90,
+      "average_words": 922,
+      "average_quality": 75,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
+        "dom:postmedia:article:strict": 1,
         "trafilatura:postmedia-last-resort": 2,
-        "reader:semantic-rich-v1": 8
+        "reader:semantic-rich-v1": 7
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-21T17:13:14+00:00",
+      "latest_published": "2026-12-21T17:35:17+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T17:31:05.395646+00:00",
+      "last_scrape": "2026-12-21T17:46:09.751435+00:00",
       "last_error": ""
     },
     {
@@ -1670,6 +1671,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "5d5e8dbf3d9e4a84",
+      "source": "National Post",
+      "title": "Israel’s foreign minister says he’ll meet Anita Anand in Jerusalem ‘soon’",
+      "url": "https://nationalpost.com/news/canadian-politics/israels-foreign-minister-says-anita-anand-meeting-jerusalem",
+      "published": "2026-12-21T17:35:17+00:00",
+      "content_status": "summary",
+      "word_count": 33,
+      "quality_score": 32,
+      "extraction_method": "dom:postmedia:article:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "6045360d65591fd0",
       "source": "National Post",
       "title": "Ivison: Is Carney coming down the mountain in 2027?",
@@ -1707,21 +1723,6 @@
       "published": "2026-12-20T16:45:17+00:00",
       "content_status": "full",
       "word_count": 940,
-      "quality_score": 79,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "7a20d2cdb726181f",
-      "source": "National Post",
-      "title": "Russia to the east, America to the west",
-      "url": "https://nationalpost.com/news/canada/russia-to-the-east-america-to-the-west",
-      "published": "2026-12-20T14:00:00+00:00",
-      "content_status": "full",
-      "word_count": 1315,
       "quality_score": 79,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -4270,6 +4271,35 @@
       ]
     },
     {
+      "id": "5d5e8dbf3d9e4a84",
+      "source": "National Post",
+      "title": "Israel’s foreign minister says he’ll meet Anita Anand in Jerusalem ‘soon’",
+      "url": "https://nationalpost.com/news/canadian-politics/israels-foreign-minister-says-anita-anand-meeting-jerusalem",
+      "published": "2026-12-21T17:35:17+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 33,
+      "paragraph_count": 2,
+      "inline_image_count": 0,
+      "quality_score": 32,
+      "quality_grade": "poor",
+      "extraction_method": "dom:postmedia:article:strict",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "d8a6d0268b5f5a3a",
       "source": "National Post",
       "title": "Trump sued for renaming Lake Ontario to Lake America by local New York governments: ‘Petty and unlawful’",
@@ -4515,35 +4545,6 @@
       "content_status": "full",
       "word_count": 1673,
       "paragraph_count": 45,
-      "inline_image_count": 0,
-      "quality_score": 79,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "7a20d2cdb726181f",
-      "source": "National Post",
-      "title": "Russia to the east, America to the west",
-      "url": "https://nationalpost.com/news/canada/russia-to-the-east-america-to-the-west",
-      "published": "2026-12-20T14:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1315,
-      "paragraph_count": 31,
       "inline_image_count": 0,
       "quality_score": 79,
       "quality_grade": "good",
