@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-21T18:25:50.545550+00:00",
-  "generated_at_london": "2026-12-21T13:25:50.545550-05:00",
-  "news_generated_at": "2026-12-21T18:20:02.255431+00:00",
+  "generated_at": "2026-12-21T18:37:29.789741+00:00",
+  "generated_at_london": "2026-12-21T13:37:29.789741-05:00",
+  "news_generated_at": "2026-12-21T18:35:31.633162+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 662,
     "source_count": 28,
     "audited_story_count": 102,
-    "pass_story_count": 97,
-    "review_story_count": 5,
+    "pass_story_count": 96,
+    "review_story_count": 6,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 10,
+    "warning_issue_count": 12,
     "info_issue_count": 90,
-    "healthy_source_count": 14,
-    "review_source_count": 2,
+    "healthy_source_count": 13,
+    "review_source_count": 3,
     "error_source_count": 0,
     "waiting_source_count": 12
   },
@@ -73,6 +73,33 @@
       "tracked": 2,
       "last_scrape": "2026-12-17T15:40:28.911562+00:00",
       "last_error": "403 Client Error: Forbidden for url: https://london.ca/newsroom"
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 545,
+      "average_quality": 93,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-21T18:21:08+00:00",
+      "found_this_run": 9,
+      "tracked": 30,
+      "last_scrape": "2026-12-21T18:33:33.791791+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -245,7 +272,7 @@
     {
       "source": "London Free Press",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "postmedia",
       "sample_size": 0,
       "pass": 0,
@@ -264,7 +291,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='lfpress.com', port=443): Max retries exceeded with url: /feed (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='lfpress.com', port=443): Read timed out. (read timeout=8)\"))"
     },
     {
       "source": "London Transit Commission",
@@ -623,7 +650,7 @@
       "latest_published": "2026-12-21T17:35:17+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T18:17:58.226799+00:00",
+      "last_scrape": "2026-12-21T18:33:30.997986+00:00",
       "last_error": ""
     },
     {
@@ -663,46 +690,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1051,
-      "average_quality": 95,
+      "average_words": 1017,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 13,
-      "latest_published": "2026-12-21T16:18:31.852000+00:00",
+      "latest_published": "2026-12-21T18:07:55.751000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T16:27:59.240822+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 534,
-      "average_quality": 94,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "dom:star:article": 1,
-        "reader:semantic-rich-v1": 9
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-21T18:11:23+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-21T18:18:01.190931+00:00",
+      "last_scrape": "2026-12-21T18:33:30.115047+00:00",
       "last_error": ""
     },
     {
@@ -882,6 +883,36 @@
       "word_count": 636,
       "quality_score": 76,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "90f2bb45f6420da6",
+      "source": "Toronto Star",
+      "title": "Quebec children's welfare commissioner urges parents to put down their phones",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-children-s-welfare-commissioner-urges-parents-to-put-down-their-phones/article_9657d7a1-6d4e-5a6a-8bfc-878a683a947c.html",
+      "published": "2026-12-21T18:21:08+00:00",
+      "content_status": "full",
+      "word_count": 213,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "90f2bb45f6420da6",
+      "source": "Toronto Star",
+      "title": "Quebec children's welfare commissioner urges parents to put down their phones",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-children-s-welfare-commissioner-urges-parents-to-put-down-their-phones/article_9657d7a1-6d4e-5a6a-8bfc-878a683a947c.html",
+      "published": "2026-12-21T18:21:08+00:00",
+      "content_status": "full",
+      "word_count": 213,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1830,21 +1861,6 @@
     },
     {
       "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "f0f9f6c1c09f95a6",
-      "source": "The Globe and Mail",
-      "title": "Carney defends major projects bill despite criticism from First Nations, union leaders",
-      "url": "https://www.theglobeandmail.com/canada/article-carney-defends-major-projects-bill-despite-criticism",
-      "published": "2026-12-20T23:47:42.498000+00:00",
-      "content_status": "full",
-      "word_count": 835,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1980,6 +1996,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "8c071be651bc8130",
+      "source": "The Globe and Mail",
+      "title": "State funeral set for former prime minister Paul Martin on Jan. 30",
+      "url": "https://www.theglobeandmail.com/politics/article-state-funeral-set-for-former-prime-minister-paul-martin",
+      "published": "2026-12-21T18:07:55.751000+00:00",
+      "content_status": "full",
+      "word_count": 492,
+      "quality_score": 81,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -2022,21 +2053,6 @@
       "word_count": 1506,
       "quality_score": 86,
       "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "93a148ca5cace46b",
-      "source": "Toronto Star",
-      "title": "BC Ferries disables app features after identifying 'security vulnerability'",
-      "url": "https://www.thestar.com/news/canada/british-columbia/bc-ferries-disables-app-features-after-identifying-security-vulnerability/article_f202f5f7-fc1e-5e4b-a1e3-01498bc36a88.html",
-      "published": "2026-12-20T23:37:00+00:00",
-      "content_status": "full",
-      "word_count": 105,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -2172,6 +2188,21 @@
       "word_count": 1283,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "90f2bb45f6420da6",
+      "source": "Toronto Star",
+      "title": "Quebec children's welfare commissioner urges parents to put down their phones",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-children-s-welfare-commissioner-urges-parents-to-put-down-their-phones/article_9657d7a1-6d4e-5a6a-8bfc-878a683a947c.html",
+      "published": "2026-12-21T18:21:08+00:00",
+      "content_status": "full",
+      "word_count": 213,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3989,6 +4020,35 @@
       ]
     },
     {
+      "id": "8c071be651bc8130",
+      "source": "The Globe and Mail",
+      "title": "State funeral set for former prime minister Paul Martin on Jan. 30",
+      "url": "https://www.theglobeandmail.com/politics/article-state-funeral-set-for-former-prime-minister-paul-martin",
+      "published": "2026-12-21T18:07:55.751000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 492,
+      "paragraph_count": 25,
+      "inline_image_count": 0,
+      "quality_score": 81,
+      "quality_grade": "good",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "d8707f34dc9bb59d",
       "source": "The Globe and Mail",
       "title": "Highways across B.C.’s southern Interior report winter driving conditions, more snow on the way",
@@ -4259,35 +4319,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "f0f9f6c1c09f95a6",
-      "source": "The Globe and Mail",
-      "title": "Carney defends major projects bill despite criticism from First Nations, union leaders",
-      "url": "https://www.theglobeandmail.com/canada/article-carney-defends-major-projects-bill-despite-criticism",
-      "published": "2026-12-20T23:47:42.498000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 835,
-      "paragraph_count": 23,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4587,6 +4618,47 @@
       ]
     },
     {
+      "id": "90f2bb45f6420da6",
+      "source": "Toronto Star",
+      "title": "Quebec children's welfare commissioner urges parents to put down their phones",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-children-s-welfare-commissioner-urges-parents-to-put-down-their-phones/article_9657d7a1-6d4e-5a6a-8bfc-878a683a947c.html",
+      "published": "2026-12-21T18:21:08+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 213,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "f2a9ea27f2103d51",
       "source": "Toronto Star",
       "title": "Local governments in New York sue Trump over Lake Ontario name",
@@ -4832,35 +4904,6 @@
       "content_status": "full",
       "word_count": 226,
       "paragraph_count": 13,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "93a148ca5cace46b",
-      "source": "Toronto Star",
-      "title": "BC Ferries disables app features after identifying 'security vulnerability'",
-      "url": "https://www.thestar.com/news/canada/british-columbia/bc-ferries-disables-app-features-after-identifying-security-vulnerability/article_f202f5f7-fc1e-5e4b-a1e3-01498bc36a88.html",
-      "published": "2026-12-20T23:37:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 105,
-      "paragraph_count": 8,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
