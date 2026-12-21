@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-21T15:17:06.737792+00:00",
-  "generated_at_london": "2026-12-21T10:17:06.737792-05:00",
-  "news_generated_at": "2026-12-21T15:11:20.240590+00:00",
+  "generated_at": "2026-12-21T15:28:31.007459+00:00",
+  "generated_at_london": "2026-12-21T10:28:31.007459-05:00",
+  "news_generated_at": "2026-12-21T15:26:47.795739+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 665,
+    "archive_story_count": 666,
     "source_count": 28,
     "audited_story_count": 102,
     "pass_story_count": 94,
-    "review_story_count": 5,
-    "fail_story_count": 3,
-    "critical_issue_count": 3,
-    "warning_issue_count": 10,
+    "review_story_count": 6,
+    "fail_story_count": 2,
+    "critical_issue_count": 2,
+    "warning_issue_count": 12,
     "info_issue_count": 89,
     "healthy_source_count": 13,
     "review_source_count": 3,
@@ -81,24 +81,24 @@
       "profile": "star",
       "sample_size": 10,
       "pass": 7,
-      "review": 0,
-      "fail": 3,
+      "review": 1,
+      "fail": 2,
       "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 558,
-      "average_quality": 94,
+      "average_words": 572,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 9,
-        "dom:star:article": 1
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
       },
-      "critical_issues": 3,
-      "warning_issues": 0,
+      "critical_issues": 2,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-21T10:00:05+00:00",
-      "found_this_run": 10,
+      "latest_published": "2026-12-21T15:02:01+00:00",
+      "found_this_run": 9,
       "tracked": 30,
-      "last_scrape": "2026-12-21T11:14:06.733347+00:00",
+      "last_scrape": "2026-12-21T15:25:02.854404+00:00",
       "last_error": ""
     },
     {
@@ -200,7 +200,7 @@
     {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -219,7 +219,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb"
+      "last_error": ""
     },
     {
       "source": "Government of Canada News",
@@ -652,7 +652,7 @@
       "latest_published": "2026-12-21T11:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T15:09:40.039344+00:00",
+      "last_scrape": "2026-12-21T15:25:01.308452+00:00",
       "last_error": ""
     },
     {
@@ -735,21 +735,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "60 words",
-      "story_id": "f54334194f92f3a4",
-      "source": "Toronto Star",
-      "title": "High winds, blowing snow expected as another storm hits Newfoundland and Labrador",
-      "url": "https://www.thestar.com/news/canada/newfoundland-and-labrador/high-winds-blowing-snow-expected-as-another-storm-hits-newfoundland-and-labrador/article_a508b8d6-ac59-54e2-908b-76226f781ab9.html",
-      "published": "2026-12-20T15:49:17+00:00",
-      "content_status": "full",
-      "word_count": 60,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
     {
       "severity": "critical",
       "code": "status_mismatch",
@@ -929,6 +914,36 @@
       "word_count": 636,
       "quality_score": 76,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "30123c527b81f412",
+      "source": "Toronto Star",
+      "title": "Carney chosen by more than half of editors for CP’s Newsmaker of 2026",
+      "url": "https://www.thestar.com/news/canada/carney-chosen-by-more-than-half-of-editors-for-cp-s-newsmaker-of-2026/article_f05da73e-e5ad-5df9-afd3-3b4945f88807.html",
+      "published": "2026-12-21T15:02:01+00:00",
+      "content_status": "full",
+      "word_count": 195,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "30123c527b81f412",
+      "source": "Toronto Star",
+      "title": "Carney chosen by more than half of editors for CP’s Newsmaker of 2026",
+      "url": "https://www.thestar.com/news/canada/carney-chosen-by-more-than-half-of-editors-for-cp-s-newsmaker-of-2026/article_f05da73e-e5ad-5df9-afd3-3b4945f88807.html",
+      "published": "2026-12-21T15:02:01+00:00",
+      "content_status": "full",
+      "word_count": 195,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2120,15 +2135,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "f54334194f92f3a4",
+      "story_id": "30123c527b81f412",
       "source": "Toronto Star",
-      "title": "High winds, blowing snow expected as another storm hits Newfoundland and Labrador",
-      "url": "https://www.thestar.com/news/canada/newfoundland-and-labrador/high-winds-blowing-snow-expected-as-another-storm-hits-newfoundland-and-labrador/article_a508b8d6-ac59-54e2-908b-76226f781ab9.html",
-      "published": "2026-12-20T15:49:17+00:00",
+      "title": "Carney chosen by more than half of editors for CP’s Newsmaker of 2026",
+      "url": "https://www.thestar.com/news/canada/carney-chosen-by-more-than-half-of-editors-for-cp-s-newsmaker-of-2026/article_f05da73e-e5ad-5df9-afd3-3b4945f88807.html",
+      "published": "2026-12-21T15:02:01+00:00",
       "content_status": "full",
-      "word_count": 60,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 195,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4612,6 +4627,47 @@
       ]
     },
     {
+      "id": "30123c527b81f412",
+      "source": "Toronto Star",
+      "title": "Carney chosen by more than half of editors for CP’s Newsmaker of 2026",
+      "url": "https://www.thestar.com/news/canada/carney-chosen-by-more-than-half-of-editors-for-cp-s-newsmaker-of-2026/article_f05da73e-e5ad-5df9-afd3-3b4945f88807.html",
+      "published": "2026-12-21T15:02:01+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 195,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "94640f369b77d58e",
       "source": "Toronto Star",
       "title": "Bots battle with blades, forks and rubber chickens in B.C. robot combat league",
@@ -4875,41 +4931,6 @@
           "code": "status_mismatch",
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "70 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "f54334194f92f3a4",
-      "source": "Toronto Star",
-      "title": "High winds, blowing snow expected as another storm hits Newfoundland and Labrador",
-      "url": "https://www.thestar.com/news/canada/newfoundland-and-labrador/high-winds-blowing-snow-expected-as-another-storm-hits-newfoundland-and-labrador/article_a508b8d6-ac59-54e2-908b-76226f781ab9.html",
-      "published": "2026-12-20T15:49:17+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 60,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "60 words"
         },
         {
           "severity": "info",
