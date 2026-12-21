@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-21T21:17:29.777815+00:00",
-  "generated_at_london": "2026-12-21T16:17:29.777815-05:00",
-  "news_generated_at": "2026-12-21T21:11:54.046067+00:00",
+  "generated_at": "2026-12-21T21:29:15.395309+00:00",
+  "generated_at_london": "2026-12-21T16:29:15.395309-05:00",
+  "news_generated_at": "2026-12-21T21:27:23.887402+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 658,
     "source_count": 28,
     "audited_story_count": 101,
-    "pass_story_count": 96,
-    "review_story_count": 5,
+    "pass_story_count": 95,
+    "review_story_count": 6,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 10,
+    "warning_issue_count": 12,
     "info_issue_count": 92,
     "healthy_source_count": 13,
     "review_source_count": 3,
@@ -77,28 +77,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 9,
+      "review": 1,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 441,
-      "average_quality": 96,
+      "average_words": 352,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-21T20:27:12+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-21T21:15:14+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T20:38:19.816283+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-21T21:25:30.807004+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -649,7 +650,7 @@
       "latest_published": "2026-12-21T19:39:57+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T21:09:58.252459+00:00",
+      "last_scrape": "2026-12-21T21:25:28.257428+00:00",
       "last_error": ""
     },
     {
@@ -881,6 +882,36 @@
       "word_count": 636,
       "quality_score": 76,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "26e864a275564efa",
+      "source": "Toronto Star",
+      "title": "Whiteside rejects 'false dichotomy' of activism versus moderation in B.C. NDP rebuild",
+      "url": "https://www.thestar.com/news/canada/british-columbia/whiteside-rejects-false-dichotomy-of-activism-versus-moderation-in-b-c-ndp-rebuild/article_3de9d157-0eef-502d-bb5e-42c0f18b4921.html",
+      "published": "2026-12-21T21:15:14+00:00",
+      "content_status": "full",
+      "word_count": 224,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "26e864a275564efa",
+      "source": "Toronto Star",
+      "title": "Whiteside rejects 'false dichotomy' of activism versus moderation in B.C. NDP rebuild",
+      "url": "https://www.thestar.com/news/canada/british-columbia/whiteside-rejects-false-dichotomy-of-activism-versus-moderation-in-b-c-ndp-rebuild/article_3de9d157-0eef-502d-bb5e-42c0f18b4921.html",
+      "published": "2026-12-21T21:15:14+00:00",
+      "content_status": "full",
+      "word_count": 224,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2057,21 +2088,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "94640f369b77d58e",
-      "source": "Toronto Star",
-      "title": "Bots battle with blades, forks and rubber chickens in B.C. robot combat league",
-      "url": "https://www.thestar.com/news/canada/british-columbia/bots-battle-with-blades-forks-and-rubber-chickens-in-b-c-robot-combat-league/article_539a84c9-7a66-5aa4-863c-e522cbd814a0.html",
-      "published": "2026-12-21T10:00:05+00:00",
-      "content_status": "full",
-      "word_count": 1109,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "30123c527b81f412",
       "source": "Toronto Star",
       "title": "Carney chosen by more than half of editors for CP’s Newsmaker of 2026",
@@ -2201,6 +2217,21 @@
       "word_count": 264,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "26e864a275564efa",
+      "source": "Toronto Star",
+      "title": "Whiteside rejects 'false dichotomy' of activism versus moderation in B.C. NDP rebuild",
+      "url": "https://www.thestar.com/news/canada/british-columbia/whiteside-rejects-false-dichotomy-of-activism-versus-moderation-in-b-c-ndp-rebuild/article_3de9d157-0eef-502d-bb5e-42c0f18b4921.html",
+      "published": "2026-12-21T21:15:14+00:00",
+      "content_status": "full",
+      "word_count": 224,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4607,6 +4638,47 @@
       ]
     },
     {
+      "id": "26e864a275564efa",
+      "source": "Toronto Star",
+      "title": "Whiteside rejects 'false dichotomy' of activism versus moderation in B.C. NDP rebuild",
+      "url": "https://www.thestar.com/news/canada/british-columbia/whiteside-rejects-false-dichotomy-of-activism-versus-moderation-in-b-c-ndp-rebuild/article_3de9d157-0eef-502d-bb5e-42c0f18b4921.html",
+      "published": "2026-12-21T21:15:14+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 224,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "2579b1a550ad2ed7",
       "source": "Toronto Star",
       "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
@@ -4853,35 +4925,6 @@
       "word_count": 213,
       "paragraph_count": 23,
       "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "94640f369b77d58e",
-      "source": "Toronto Star",
-      "title": "Bots battle with blades, forks and rubber chickens in B.C. robot combat league",
-      "url": "https://www.thestar.com/news/canada/british-columbia/bots-battle-with-blades-forks-and-rubber-chickens-in-b-c-robot-combat-league/article_539a84c9-7a66-5aa4-863c-e522cbd814a0.html",
-      "published": "2026-12-21T10:00:05+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1109,
-      "paragraph_count": 42,
-      "inline_image_count": 2,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
