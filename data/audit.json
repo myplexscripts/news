@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-21T22:49:16.117908+00:00",
-  "generated_at_london": "2026-12-21T17:49:16.117908-05:00",
-  "news_generated_at": "2026-12-21T22:45:00.987907+00:00",
+  "generated_at": "2026-12-21T23:02:43.844957+00:00",
+  "generated_at_london": "2026-12-21T18:02:43.844957-05:00",
+  "news_generated_at": "2026-12-21T23:01:21.717587+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 654,
+    "archive_story_count": 656,
     "source_count": 28,
     "audited_story_count": 101,
     "pass_story_count": 95,
@@ -124,7 +124,7 @@
       "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-21T21:25:30.807004+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_error": "HTTPSConnectionPool(host='www.thestar.com', port=443): Max retries exceeded with url: /news/canada/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.thestar.com', port=443) at 0x7fa990d17920>, 'Connection to www.thestar.com timed o"
     },
     {
       "source": "106.9 The X",
@@ -201,7 +201,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -217,10 +217,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 1,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7fa9911912b0>, 'Connection to weather.gc"
     },
     {
       "source": "Google News London Discovery",
@@ -265,7 +265,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 8,
+      "found_this_run": 7,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -451,7 +451,7 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 90,
-      "average_words": 254,
+      "average_words": 264,
       "average_quality": 66,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
@@ -461,10 +461,10 @@
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-21T20:37:29.772000+00:00",
+      "latest_published": "2026-12-21T22:50:45.288000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T20:42:35.782366+00:00",
+      "last_scrape": "2026-12-21T22:57:24.179246+00:00",
       "last_error": ""
     },
     {
@@ -649,7 +649,7 @@
       "latest_published": "2026-12-21T19:39:57+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T22:43:34.150861+00:00",
+      "last_scrape": "2026-12-21T22:59:21.686070+00:00",
       "last_error": ""
     },
     {
@@ -689,19 +689,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 945,
-      "average_quality": 95,
+      "average_words": 1033,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 14,
-      "latest_published": "2026-12-21T22:07:15.120000+00:00",
+      "latest_published": "2026-12-21T22:45:55.067000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T22:27:57.528574+00:00",
+      "last_scrape": "2026-12-21T22:59:20.217214+00:00",
       "last_error": ""
     },
     {
@@ -1214,6 +1215,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 18/100",
+      "story_id": "47efc220d8924bde",
+      "source": "CTV News London",
+      "title": "Historical call volume, St. Thomas firefighters average more than 10 calls per day in 2026",
+      "url": "https://www.ctvnews.ca/london/article/historical-call-volume-st-thomas-firefighters-average-more-than-10-calls-per-day-in-2026",
+      "published": "2026-12-21T22:50:45.288000+00:00",
+      "content_status": "full",
+      "word_count": 529,
+      "quality_score": 80,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1255,21 +1271,6 @@
       "content_status": "full",
       "word_count": 284,
       "quality_score": 73,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "f47c77b53691e343",
-      "source": "CTV News London",
-      "title": "‘It’s like a fantasy land’: Christmas Tree Spectacular raising money for shuttered Elgin County Railway Museum",
-      "url": "https://www.ctvnews.ca/london/article/its-like-a-fantasy-land-christmas-tree-spectacular-raising-money-for-shuttered-elgin-county-railway-museum",
-      "published": "2026-12-19T18:23:00.638000+00:00",
-      "content_status": "full",
-      "word_count": 429,
-      "quality_score": 86,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -1889,6 +1890,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "324874f0bed227f3",
+      "source": "The Globe and Mail",
+      "title": "B.C. environment minister George Heyman ushered in a bold climate action plan",
+      "url": "https://www.theglobeandmail.com/canada/article-obituary-bc-environment-minister-george-heyman-climate-action-plan",
+      "published": "2026-12-21T22:45:55.067000+00:00",
+      "content_status": "full",
+      "word_count": 1860,
+      "quality_score": 90,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1959,21 +1975,6 @@
       "published": "2026-12-21T16:18:31.852000+00:00",
       "content_status": "partial",
       "word_count": 259,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "4d9dd5cf9990be7f",
-      "source": "The Globe and Mail",
-      "title": "How a young immigrant and a homeless panhandler formed an unlikely friendship",
-      "url": "https://www.theglobeandmail.com/canada/article-lightweight-boxing-champion-michel-lalonde-young-immigrant",
-      "published": "2026-12-21T10:07:00.948000+00:00",
-      "content_status": "full",
-      "word_count": 987,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -2332,6 +2333,35 @@
       "issues": []
     },
     {
+      "id": "47efc220d8924bde",
+      "source": "CTV News London",
+      "title": "Historical call volume, St. Thomas firefighters average more than 10 calls per day in 2026",
+      "url": "https://www.ctvnews.ca/london/article/historical-call-volume-st-thomas-firefighters-average-more-than-10-calls-per-day-in-2026",
+      "published": "2026-12-21T22:50:45.288000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 529,
+      "paragraph_count": 16,
+      "inline_image_count": 2,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 18,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 18/100"
+        }
+      ]
+    },
+    {
       "id": "246ee636ed108064",
       "source": "CTV News London",
       "title": "London police chief raises concerns ahead of Thomas Hurst parole hearing",
@@ -2587,35 +2617,6 @@
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
           "detail": "Local score 12/100"
-        }
-      ]
-    },
-    {
-      "id": "f47c77b53691e343",
-      "source": "CTV News London",
-      "title": "‘It’s like a fantasy land’: Christmas Tree Spectacular raising money for shuttered Elgin County Railway Museum",
-      "url": "https://www.ctvnews.ca/london/article/its-like-a-fantasy-land-christmas-tree-spectacular-raising-money-for-shuttered-elgin-county-railway-museum",
-      "published": "2026-12-19T18:23:00.638000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 429,
-      "paragraph_count": 18,
-      "inline_image_count": 3,
-      "quality_score": 86,
-      "quality_grade": "excellent",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
         }
       ]
     },
@@ -4066,6 +4067,35 @@
       ]
     },
     {
+      "id": "324874f0bed227f3",
+      "source": "The Globe and Mail",
+      "title": "B.C. environment minister George Heyman ushered in a bold climate action plan",
+      "url": "https://www.theglobeandmail.com/canada/article-obituary-bc-environment-minister-george-heyman-climate-action-plan",
+      "published": "2026-12-21T22:45:55.067000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1860,
+      "paragraph_count": 34,
+      "inline_image_count": 2,
+      "quality_score": 90,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "cf79cae69674cf35",
       "source": "The Globe and Mail",
       "title": "Manitoba Chiefs ask Wab Kinew to explore all options before ending landfill search",
@@ -4337,35 +4367,6 @@
       "paragraph_count": 32,
       "inline_image_count": 0,
       "quality_score": 86,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "4d9dd5cf9990be7f",
-      "source": "The Globe and Mail",
-      "title": "How a young immigrant and a homeless panhandler formed an unlikely friendship",
-      "url": "https://www.theglobeandmail.com/canada/article-lightweight-boxing-champion-michel-lalonde-young-immigrant",
-      "published": "2026-12-21T10:07:00.948000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 987,
-      "paragraph_count": 25,
-      "inline_image_count": 4,
-      "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "globe",
