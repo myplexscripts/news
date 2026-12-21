@@ -1,26 +1,53 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-21T10:02:51.944735+00:00",
-  "generated_at_london": "2026-12-21T05:02:51.944735-05:00",
-  "news_generated_at": "2026-12-21T09:57:36.421181+00:00",
+  "generated_at": "2026-12-21T10:14:11.806019+00:00",
+  "generated_at_london": "2026-12-21T05:14:11.806019-05:00",
+  "news_generated_at": "2026-12-21T10:12:50.113336+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 666,
+    "archive_story_count": 670,
     "source_count": 28,
     "audited_story_count": 103,
-    "pass_story_count": 93,
-    "review_story_count": 6,
+    "pass_story_count": 91,
+    "review_story_count": 8,
     "fail_story_count": 4,
     "critical_issue_count": 4,
-    "warning_issue_count": 12,
-    "info_issue_count": 93,
+    "warning_issue_count": 16,
+    "info_issue_count": 92,
     "healthy_source_count": 13,
-    "review_source_count": 3,
-    "error_source_count": 0,
+    "review_source_count": 2,
+    "error_source_count": 1,
     "waiting_source_count": 12
   },
   "source_reports": [
+    {
+      "source": "Toronto Star",
+      "status": "error",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 4,
+      "review": 2,
+      "fail": 4,
+      "pass_rate": 40,
+      "usable_body_rate": 100,
+      "average_words": 228,
+      "average_quality": 91,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 3,
+        "reader:semantic-rich-v1": 7
+      },
+      "critical_issues": 4,
+      "warning_issues": 4,
+      "info_issues": 10,
+      "latest_published": "2026-12-21T10:00:05+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-21T10:11:24.395641+00:00",
+      "last_error": ""
+    },
     {
       "source": "104.7 Heart FM",
       "status": "review",
@@ -73,33 +100,6 @@
       "tracked": 2,
       "last_scrape": "2026-12-17T15:40:28.911562+00:00",
       "last_error": "403 Client Error: Forbidden for url: https://london.ca/newsroom"
-    },
-    {
-      "source": "Toronto Star",
-      "status": "review",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 6,
-      "review": 0,
-      "fail": 4,
-      "pass_rate": 60,
-      "usable_body_rate": 100,
-      "average_words": 308,
-      "average_quality": 94,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 9,
-        "dom:star:article": 1
-      },
-      "critical_issues": 4,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-20T23:37:00+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-21T00:24:15.394603+00:00",
-      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -651,7 +651,7 @@
       "latest_published": "2026-12-20T19:42:22+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T09:55:54.824982+00:00",
+      "last_scrape": "2026-12-21T10:11:21.785694+00:00",
       "last_error": ""
     },
     {
@@ -691,19 +691,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 682,
-      "average_quality": 95,
+      "average_words": 803,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 2,
+        "dom:semantic-rich-v1": 8
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 14,
-      "latest_published": "2026-12-21T09:00:00+00:00",
+      "info_issues": 13,
+      "latest_published": "2026-12-21T10:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T09:24:10.052247+00:00",
+      "last_scrape": "2026-12-21T10:11:20.225408+00:00",
       "last_error": ""
     },
     {
@@ -973,6 +974,66 @@
       "word_count": 636,
       "quality_score": 76,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "94640f369b77d58e",
+      "source": "Toronto Star",
+      "title": "Bots battle with blades, forks and rubber chickens in B.C. robot combat league",
+      "url": "https://www.thestar.com/news/canada/british-columbia/bots-battle-with-blades-forks-and-rubber-chickens-in-b-c-robot-combat-league/article_539a84c9-7a66-5aa4-863c-e522cbd814a0.html",
+      "published": "2026-12-21T10:00:05+00:00",
+      "content_status": "full",
+      "word_count": 202,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "94640f369b77d58e",
+      "source": "Toronto Star",
+      "title": "Bots battle with blades, forks and rubber chickens in B.C. robot combat league",
+      "url": "https://www.thestar.com/news/canada/british-columbia/bots-battle-with-blades-forks-and-rubber-chickens-in-b-c-robot-combat-league/article_539a84c9-7a66-5aa4-863c-e522cbd814a0.html",
+      "published": "2026-12-21T10:00:05+00:00",
+      "content_status": "full",
+      "word_count": 202,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "96c17c576ca7acab",
+      "source": "Toronto Star",
+      "title": "Ontario psychiatric hospital ordered to explain why this man still has to be locked up alone after more than 20 years",
+      "url": "https://www.thestar.com/news/ontario/ontario-psychiatric-hospital-ordered-to-explain-why-this-man-has-been-be-locked-up-alone-for-more-than-20-years/article_11706c7b-acb5-40c0-8fd8-bb2113ce642f.html",
+      "published": "2026-12-21T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 223,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "96c17c576ca7acab",
+      "source": "Toronto Star",
+      "title": "Ontario psychiatric hospital ordered to explain why this man still has to be locked up alone after more than 20 years",
+      "url": "https://www.thestar.com/news/ontario/ontario-psychiatric-hospital-ordered-to-explain-why-this-man-has-been-be-locked-up-alone-for-more-than-20-years/article_11706c7b-acb5-40c0-8fd8-bb2113ce642f.html",
+      "published": "2026-12-21T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 223,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1954,21 +2015,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "c224c7dafd50122a",
-      "source": "The Globe and Mail",
-      "title": "Alberta data breach could affect 350,000 people, provincial government says",
-      "url": "https://www.theglobeandmail.com/canada/article-alberta-data-breach-personal-info-people-affected",
-      "published": "2026-12-19T20:32:35.223000+00:00",
-      "content_status": "full",
-      "word_count": 425,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "f0f9f6c1c09f95a6",
       "source": "The Globe and Mail",
       "title": "Carney defends major projects bill despite criticism from First Nations, union leaders",
@@ -1976,36 +2022,6 @@
       "published": "2026-12-20T23:47:42.498000+00:00",
       "content_status": "full",
       "word_count": 835,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "e00a76ef8367cf72",
-      "source": "The Globe and Mail",
-      "title": "First Nations file Natural Resources Transfer Acts lawsuit against Canada, Alberta",
-      "url": "https://www.theglobeandmail.com/canada/article-first-nations-natural-resources-transfer-acts-lawsuit",
-      "published": "2026-12-19T15:41:29.234000+00:00",
-      "content_status": "full",
-      "word_count": 643,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "e00a76ef8367cf72",
-      "source": "The Globe and Mail",
-      "title": "First Nations file Natural Resources Transfer Acts lawsuit against Canada, Alberta",
-      "url": "https://www.theglobeandmail.com/canada/article-first-nations-natural-resources-transfer-acts-lawsuit",
-      "published": "2026-12-19T15:41:29.234000+00:00",
-      "content_status": "full",
-      "word_count": 643,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -2053,6 +2069,21 @@
       "word_count": 237,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "be9c8219a6c148ec",
+      "source": "The Globe and Mail",
+      "title": "Ontario says an unreleased report that found growing levels of program gambling had flawed methodology",
+      "url": "https://www.theglobeandmail.com/canada/article-ontario-unreleased-report-growing-levels-of-program-gambling-flawed",
+      "published": "2026-12-21T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 1121,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2113,6 +2144,21 @@
       "word_count": 762,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "c8290b0b132d6287",
+      "source": "The Globe and Mail",
+      "title": "Search for Ashlee Shingoose’s remains at Winnipeg landfill could end by January, says Wab Kinew",
+      "url": "https://www.theglobeandmail.com/canada/article-search-for-ashlee-shingooses-remains-winnipeg-landfill-could-end",
+      "published": "2026-12-21T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 1160,
+      "quality_score": 88,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2194,6 +2240,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "94640f369b77d58e",
+      "source": "Toronto Star",
+      "title": "Bots battle with blades, forks and rubber chickens in B.C. robot combat league",
+      "url": "https://www.thestar.com/news/canada/british-columbia/bots-battle-with-blades-forks-and-rubber-chickens-in-b-c-robot-combat-league/article_539a84c9-7a66-5aa4-863c-e522cbd814a0.html",
+      "published": "2026-12-21T10:00:05+00:00",
+      "content_status": "full",
+      "word_count": 202,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "a0ff4612e089ac2d",
       "source": "Toronto Star",
       "title": "Canadians ambivalent as Ottawa warns of cyber threats to daily life",
@@ -2224,21 +2285,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "4769632da8a66f50",
-      "source": "Toronto Star",
-      "title": "Lotto Max jackpot climbs to $80 million for Tuesday's draw",
-      "url": "https://www.thestar.com/news/gta/lotto-max-jackpot-climbs-to-80-million-for-tuesday-s-draw/article_23cb7e62-b275-4b06-b041-4d0218e0d9ba.html",
-      "published": "2026-12-20T10:00:00+00:00",
-      "content_status": "full",
-      "word_count": 364,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "baea339c8e73b83f",
       "source": "Toronto Star",
       "title": "Missing Ontario air ambulance suffered an electrical problem: TSB",
@@ -2254,15 +2300,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "30d075533a4ed497",
+      "story_id": "96c17c576ca7acab",
       "source": "Toronto Star",
-      "title": "Non-U.S. exports soar as Canada works to diversify its global trade tries",
-      "url": "https://www.thestar.com/news/canada/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_7c852677-65db-56d5-8cd5-aa13f614be0a.html",
-      "published": "2026-12-20T11:00:05+00:00",
+      "title": "Ontario psychiatric hospital ordered to explain why this man still has to be locked up alone after more than 20 years",
+      "url": "https://www.thestar.com/news/ontario/ontario-psychiatric-hospital-ordered-to-explain-why-this-man-has-been-be-locked-up-alone-for-more-than-20-years/article_11706c7b-acb5-40c0-8fd8-bb2113ce642f.html",
+      "published": "2026-12-21T10:00:00+00:00",
       "content_status": "full",
-      "word_count": 858,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 223,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4171,6 +4217,64 @@
       ]
     },
     {
+      "id": "be9c8219a6c148ec",
+      "source": "The Globe and Mail",
+      "title": "Ontario says an unreleased report that found growing levels of program gambling had flawed methodology",
+      "url": "https://www.theglobeandmail.com/canada/article-ontario-unreleased-report-growing-levels-of-program-gambling-flawed",
+      "published": "2026-12-21T10:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1121,
+      "paragraph_count": 33,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "c8290b0b132d6287",
+      "source": "The Globe and Mail",
+      "title": "Search for Ashlee Shingoose’s remains at Winnipeg landfill could end by January, says Wab Kinew",
+      "url": "https://www.theglobeandmail.com/canada/article-search-for-ashlee-shingooses-remains-winnipeg-landfill-could-end",
+      "published": "2026-12-21T10:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1160,
+      "paragraph_count": 29,
+      "inline_image_count": 1,
+      "quality_score": 88,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "0aea2380921d6839",
       "source": "The Globe and Mail",
       "title": "Pille Hess gave her children a childhood full of fairy tales and delight",
@@ -4412,70 +4516,6 @@
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c224c7dafd50122a",
-      "source": "The Globe and Mail",
-      "title": "Alberta data breach could affect 350,000 people, provincial government says",
-      "url": "https://www.theglobeandmail.com/canada/article-alberta-data-breach-personal-info-people-affected",
-      "published": "2026-12-19T20:32:35.223000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 425,
-      "paragraph_count": 18,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "e00a76ef8367cf72",
-      "source": "The Globe and Mail",
-      "title": "First Nations file Natural Resources Transfer Acts lawsuit against Canada, Alberta",
-      "url": "https://www.theglobeandmail.com/canada/article-first-nations-natural-resources-transfer-acts-lawsuit",
-      "published": "2026-12-19T15:41:29.234000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 643,
-      "paragraph_count": 21,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4775,6 +4815,88 @@
       ]
     },
     {
+      "id": "94640f369b77d58e",
+      "source": "Toronto Star",
+      "title": "Bots battle with blades, forks and rubber chickens in B.C. robot combat league",
+      "url": "https://www.thestar.com/news/canada/british-columbia/bots-battle-with-blades-forks-and-rubber-chickens-in-b-c-robot-combat-league/article_539a84c9-7a66-5aa4-863c-e522cbd814a0.html",
+      "published": "2026-12-21T10:00:05+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 202,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "96c17c576ca7acab",
+      "source": "Toronto Star",
+      "title": "Ontario psychiatric hospital ordered to explain why this man still has to be locked up alone after more than 20 years",
+      "url": "https://www.thestar.com/news/ontario/ontario-psychiatric-hospital-ordered-to-explain-why-this-man-has-been-be-locked-up-alone-for-more-than-20-years/article_11706c7b-acb5-40c0-8fd8-bb2113ce642f.html",
+      "published": "2026-12-21T10:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 223,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "93a148ca5cace46b",
       "source": "Toronto Star",
       "title": "BC Ferries disables app features after identifying 'security vulnerability'",
@@ -5022,64 +5144,6 @@
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "62 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "30d075533a4ed497",
-      "source": "Toronto Star",
-      "title": "Non-U.S. exports soar as Canada works to diversify its global trade tries",
-      "url": "https://www.thestar.com/news/canada/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_7c852677-65db-56d5-8cd5-aa13f614be0a.html",
-      "published": "2026-12-20T11:00:05+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 858,
-      "paragraph_count": 38,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "4769632da8a66f50",
-      "source": "Toronto Star",
-      "title": "Lotto Max jackpot climbs to $80 million for Tuesday's draw",
-      "url": "https://www.thestar.com/news/gta/lotto-max-jackpot-climbs-to-80-million-for-tuesday-s-draw/article_23cb7e62-b275-4b06-b041-4d0218e0d9ba.html",
-      "published": "2026-12-20T10:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 364,
-      "paragraph_count": 22,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
