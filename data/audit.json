@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-21T23:22:44.482512+00:00",
-  "generated_at_london": "2026-12-21T18:22:44.482512-05:00",
-  "news_generated_at": "2026-12-21T23:16:54.851417+00:00",
+  "generated_at": "2026-12-21T23:33:16.495144+00:00",
+  "generated_at_london": "2026-12-21T18:33:16.495144-05:00",
+  "news_generated_at": "2026-12-21T23:31:50.766863+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 656,
+    "archive_story_count": 655,
     "source_count": 28,
     "audited_story_count": 101,
-    "pass_story_count": 95,
-    "review_story_count": 5,
+    "pass_story_count": 93,
+    "review_story_count": 7,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 12,
-    "info_issue_count": 92,
+    "warning_issue_count": 16,
+    "info_issue_count": 93,
     "healthy_source_count": 12,
     "review_source_count": 4,
     "error_source_count": 0,
@@ -103,28 +103,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 8,
+      "review": 2,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 355,
-      "average_quality": 96,
+      "average_words": 349,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
       },
       "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-21T21:15:14+00:00",
-      "found_this_run": 0,
+      "warning_issues": 4,
+      "info_issues": 11,
+      "latest_published": "2026-12-21T22:07:05+00:00",
+      "found_this_run": 8,
       "tracked": 30,
-      "last_scrape": "2026-12-21T21:25:30.807004+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-21T23:30:30.642043+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -649,7 +650,7 @@
       "latest_published": "2026-12-21T19:39:57+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T23:15:03.324104+00:00",
+      "last_scrape": "2026-12-21T23:30:27.946964+00:00",
       "last_error": ""
     },
     {
@@ -926,6 +927,66 @@
       "word_count": 57,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "a6426ada693887d2",
+      "source": "Toronto Star",
+      "title": "B.C. parents guilty of manslaughter in malnutrition death of girl",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-parents-guilty-of-manslaughter-in-malnutrition-death-of-girl/article_ccaae375-cb65-5cd5-a8c7-a143ff7f9142.html",
+      "published": "2026-12-21T22:07:05+00:00",
+      "content_status": "full",
+      "word_count": 207,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "a6426ada693887d2",
+      "source": "Toronto Star",
+      "title": "B.C. parents guilty of manslaughter in malnutrition death of girl",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-parents-guilty-of-manslaughter-in-malnutrition-death-of-girl/article_ccaae375-cb65-5cd5-a8c7-a143ff7f9142.html",
+      "published": "2026-12-21T22:07:05+00:00",
+      "content_status": "full",
+      "word_count": 207,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "19739a155734d350",
+      "source": "Toronto Star",
+      "title": "Why news editors picked Carney as Newsmaker of the Year for 2026",
+      "url": "https://www.thestar.com/news/canada/why-news-editors-picked-carney-as-newsmaker-of-the-year-for-2026/article_8a1d6d28-8e5b-577b-8c9e-c9d79937bd43.html",
+      "published": "2026-12-21T21:54:43+00:00",
+      "content_status": "full",
+      "word_count": 197,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "19739a155734d350",
+      "source": "Toronto Star",
+      "title": "Why news editors picked Carney as Newsmaker of the Year for 2026",
+      "url": "https://www.thestar.com/news/canada/why-news-editors-picked-carney-as-newsmaker-of-the-year-for-2026/article_8a1d6d28-8e5b-577b-8c9e-c9d79937bd43.html",
+      "published": "2026-12-21T21:54:43+00:00",
+      "content_status": "full",
+      "word_count": 197,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2102,15 +2163,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "30123c527b81f412",
+      "story_id": "a6426ada693887d2",
       "source": "Toronto Star",
-      "title": "Carney chosen by more than half of editors for CP’s Newsmaker of 2026",
-      "url": "https://www.thestar.com/news/canada/carney-chosen-by-more-than-half-of-editors-for-cp-s-newsmaker-of-2026/article_f05da73e-e5ad-5df9-afd3-3b4945f88807.html",
-      "published": "2026-12-21T15:02:01+00:00",
+      "title": "B.C. parents guilty of manslaughter in malnutrition death of girl",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-parents-guilty-of-manslaughter-in-malnutrition-death-of-girl/article_ccaae375-cb65-5cd5-a8c7-a143ff7f9142.html",
+      "published": "2026-12-21T22:07:05+00:00",
       "content_status": "full",
-      "word_count": 213,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 207,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2174,16 +2235,16 @@
     },
     {
       "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "1fe1d198c6b4eeda",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "0e03800dec3b2c86",
       "source": "Toronto Star",
-      "title": "Nova Scotia says mining and resource development still allowed on protected land",
-      "url": "https://www.thestar.com/news/canada/nova-scotia/nova-scotia-says-mining-and-resource-development-still-allowed-on-protected-land/article_7269ae66-ca8f-5ea5-a3fd-49d611d3a02e.html",
-      "published": "2026-12-21T15:30:35+00:00",
+      "title": "Police investigates suspicious death of a young child in Quebec",
+      "url": "https://www.thestar.com/news/canada/quebec/police-investigates-suspicious-death-of-a-young-child-in-quebec/article_11823069-eb26-54ec-a6e4-c77104fda3bc.html",
+      "published": "2026-12-21T18:31:34+00:00",
       "content_status": "full",
-      "word_count": 257,
+      "word_count": 131,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -2246,6 +2307,21 @@
       "word_count": 254,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "19739a155734d350",
+      "source": "Toronto Star",
+      "title": "Why news editors picked Carney as Newsmaker of the Year for 2026",
+      "url": "https://www.thestar.com/news/canada/why-news-editors-picked-carney-as-newsmaker-of-the-year-for-2026/article_8a1d6d28-8e5b-577b-8c9e-c9d79937bd43.html",
+      "published": "2026-12-21T21:54:43+00:00",
+      "content_status": "full",
+      "word_count": 197,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4670,6 +4746,88 @@
       ]
     },
     {
+      "id": "a6426ada693887d2",
+      "source": "Toronto Star",
+      "title": "B.C. parents guilty of manslaughter in malnutrition death of girl",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-parents-guilty-of-manslaughter-in-malnutrition-death-of-girl/article_ccaae375-cb65-5cd5-a8c7-a143ff7f9142.html",
+      "published": "2026-12-21T22:07:05+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 207,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "19739a155734d350",
+      "source": "Toronto Star",
+      "title": "Why news editors picked Carney as Newsmaker of the Year for 2026",
+      "url": "https://www.thestar.com/news/canada/why-news-editors-picked-carney-as-newsmaker-of-the-year-for-2026/article_8a1d6d28-8e5b-577b-8c9e-c9d79937bd43.html",
+      "published": "2026-12-21T21:54:43+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 197,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "26e864a275564efa",
       "source": "Toronto Star",
       "title": "Whiteside rejects 'false dichotomy' of activism versus moderation in B.C. NDP rebuild",
@@ -4763,10 +4921,10 @@
       "url": "https://www.thestar.com/news/canada/quebec/police-investigates-suspicious-death-of-a-young-child-in-quebec/article_11823069-eb26-54ec-a6e4-c77104fda3bc.html",
       "published": "2026-12-21T18:31:34+00:00",
       "audit_status": "pass",
-      "audit_score": 97,
+      "audit_score": 94,
       "critical_count": 0,
       "warning_count": 0,
-      "info_count": 1,
+      "info_count": 2,
       "content_status": "full",
       "word_count": 131,
       "paragraph_count": 11,
@@ -4777,6 +4935,12 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4886,64 +5050,6 @@
       "content_status": "full",
       "word_count": 694,
       "paragraph_count": 29,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "1fe1d198c6b4eeda",
-      "source": "Toronto Star",
-      "title": "Nova Scotia says mining and resource development still allowed on protected land",
-      "url": "https://www.thestar.com/news/canada/nova-scotia/nova-scotia-says-mining-and-resource-development-still-allowed-on-protected-land/article_7269ae66-ca8f-5ea5-a3fd-49d611d3a02e.html",
-      "published": "2026-12-21T15:30:35+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 257,
-      "paragraph_count": 19,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "30123c527b81f412",
-      "source": "Toronto Star",
-      "title": "Carney chosen by more than half of editors for CP’s Newsmaker of 2026",
-      "url": "https://www.thestar.com/news/canada/carney-chosen-by-more-than-half-of-editors-for-cp-s-newsmaker-of-2026/article_f05da73e-e5ad-5df9-afd3-3b4945f88807.html",
-      "published": "2026-12-21T15:02:01+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 213,
-      "paragraph_count": 23,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
