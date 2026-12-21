@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-21T18:09:39.436105+00:00",
-  "generated_at_london": "2026-12-21T13:09:39.436105-05:00",
-  "news_generated_at": "2026-12-21T18:03:15.001675+00:00",
+  "generated_at": "2026-12-21T18:22:05.405134+00:00",
+  "generated_at_london": "2026-12-21T13:22:05.405134-05:00",
+  "news_generated_at": "2026-12-21T18:20:02.255431+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 664,
+    "archive_story_count": 662,
     "source_count": 28,
     "audited_story_count": 102,
-    "pass_story_count": 97,
-    "review_story_count": 5,
+    "pass_story_count": 96,
+    "review_story_count": 6,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 10,
+    "warning_issue_count": 12,
     "info_issue_count": 90,
-    "healthy_source_count": 14,
-    "review_source_count": 2,
+    "healthy_source_count": 13,
+    "review_source_count": 3,
     "error_source_count": 0,
     "waiting_source_count": 12
   },
@@ -73,6 +73,33 @@
       "tracked": 2,
       "last_scrape": "2026-12-17T15:40:28.911562+00:00",
       "last_error": "403 Client Error: Forbidden for url: https://london.ca/newsroom"
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 575,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-21T18:11:23+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-21T18:18:01.190931+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -385,7 +412,7 @@
       "latest_published": "2026-12-21T17:55:51.089000+00:00",
       "found_this_run": 4,
       "tracked": 30,
-      "last_scrape": "2026-12-21T18:01:44.136927+00:00",
+      "last_scrape": "2026-12-21T18:05:36.450064+00:00",
       "last_error": ""
     },
     {
@@ -412,7 +439,7 @@
       "latest_published": "2026-12-21T17:57:45.749000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T17:59:51.210755+00:00",
+      "last_scrape": "2026-12-21T18:05:36.208176+00:00",
       "last_error": ""
     },
     {
@@ -623,7 +650,7 @@
       "latest_published": "2026-12-21T17:35:17+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T18:01:45.743816+00:00",
+      "last_scrape": "2026-12-21T18:17:58.226799+00:00",
       "last_error": ""
     },
     {
@@ -676,32 +703,6 @@
       "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-21T16:27:59.240822+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 571,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-21T17:05:34+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-21T18:01:48.043824+00:00",
       "last_error": ""
     },
     {
@@ -881,6 +882,36 @@
       "word_count": 636,
       "quality_score": 76,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "f2a9ea27f2103d51",
+      "source": "Toronto Star",
+      "title": "Local governments in New York sue Trump over Lake Ontario name",
+      "url": "https://www.thestar.com/news/ontario/local-governments-in-new-york-sue-trump-over-lake-ontario-name/article_fb0a1d8b-27a3-517f-b053-a7c75fb245ad.html",
+      "published": "2026-12-21T18:11:23+00:00",
+      "content_status": "full",
+      "word_count": 210,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "f2a9ea27f2103d51",
+      "source": "Toronto Star",
+      "title": "Local governments in New York sue Trump over Lake Ontario name",
+      "url": "https://www.thestar.com/news/ontario/local-governments-in-new-york-sue-trump-over-lake-ontario-name/article_fb0a1d8b-27a3-517f-b053-a7c75fb245ad.html",
+      "published": "2026-12-21T18:11:23+00:00",
+      "content_status": "full",
+      "word_count": 210,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2117,6 +2148,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "f2a9ea27f2103d51",
+      "source": "Toronto Star",
+      "title": "Local governments in New York sue Trump over Lake Ontario name",
+      "url": "https://www.thestar.com/news/ontario/local-governments-in-new-york-sue-trump-over-lake-ontario-name/article_fb0a1d8b-27a3-517f-b053-a7c75fb245ad.html",
+      "published": "2026-12-21T18:11:23+00:00",
+      "content_status": "full",
+      "word_count": 210,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "1fe1d198c6b4eeda",
       "source": "Toronto Star",
       "title": "Nova Scotia says mining and resource development still allowed on protected land",
@@ -2154,21 +2200,6 @@
       "published": "2026-12-21T05:00:00+00:00",
       "content_status": "full",
       "word_count": 1283,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "81eae8425cdd83b8",
-      "source": "Toronto Star",
-      "title": "RCMP say a 14-year-old Calgary boy is dead following an avalanche in Golden, B.C.",
-      "url": "https://www.thestar.com/news/canada/british-columbia/rcmp-say-a-14-year-old-calgary-boy-is-dead-following-an-avalanche-in-golden-b-c/article_b51d96b6-fa7f-5c27-9888-d813e814aeb5.html",
-      "published": "2026-12-20T22:13:15+00:00",
-      "content_status": "full",
-      "word_count": 167,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -4586,6 +4617,47 @@
       ]
     },
     {
+      "id": "f2a9ea27f2103d51",
+      "source": "Toronto Star",
+      "title": "Local governments in New York sue Trump over Lake Ontario name",
+      "url": "https://www.thestar.com/news/ontario/local-governments-in-new-york-sue-trump-over-lake-ontario-name/article_fb0a1d8b-27a3-517f-b053-a7c75fb245ad.html",
+      "published": "2026-12-21T18:11:23+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 210,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "4a3be7fc4670db9d",
       "source": "Toronto Star",
       "title": "Cuban Canadians urge Ottawa to do more to tackle suffering in Caribbean nation",
@@ -4831,35 +4903,6 @@
       "content_status": "full",
       "word_count": 105,
       "paragraph_count": 8,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "81eae8425cdd83b8",
-      "source": "Toronto Star",
-      "title": "RCMP say a 14-year-old Calgary boy is dead following an avalanche in Golden, B.C.",
-      "url": "https://www.thestar.com/news/canada/british-columbia/rcmp-say-a-14-year-old-calgary-boy-is-dead-following-an-avalanche-in-golden-b-c/article_b51d96b6-fa7f-5c27-9888-d813e814aeb5.html",
-      "published": "2026-12-20T22:13:15+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 167,
-      "paragraph_count": 9,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
