@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-21T20:30:37.940097+00:00",
-  "generated_at_london": "2026-12-21T15:30:37.940097-05:00",
-  "news_generated_at": "2026-12-21T20:25:00.701776+00:00",
+  "generated_at": "2026-12-21T20:41:20.935027+00:00",
+  "generated_at_london": "2026-12-21T15:41:20.935027-05:00",
+  "news_generated_at": "2026-12-21T20:39:53.815549+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 656,
+    "archive_story_count": 658,
     "source_count": 28,
     "audited_story_count": 101,
-    "pass_story_count": 96,
-    "review_story_count": 5,
+    "pass_story_count": 95,
+    "review_story_count": 6,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 10,
-    "info_issue_count": 90,
+    "warning_issue_count": 12,
+    "info_issue_count": 91,
     "healthy_source_count": 13,
     "review_source_count": 3,
     "error_source_count": 0,
@@ -77,28 +77,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 9,
+      "review": 1,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 491,
-      "average_quality": 96,
+      "average_words": 436,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-21T18:51:32+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-21T20:27:12+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T19:36:06.494378+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-21T20:38:19.816283+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -409,9 +410,9 @@
       "warning_issues": 0,
       "info_issues": 11,
       "latest_published": "2026-12-21T20:11:07.503000+00:00",
-      "found_this_run": 4,
+      "found_this_run": 5,
       "tracked": 30,
-      "last_scrape": "2026-12-21T20:23:01.268095+00:00",
+      "last_scrape": "2026-12-21T20:28:13.949661+00:00",
       "last_error": ""
     },
     {
@@ -424,21 +425,21 @@
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
-      "usable_body_rate": 80,
-      "average_words": 240,
-      "average_quality": 64,
+      "usable_body_rate": 90,
+      "average_words": 254,
+      "average_quality": 66,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
-        "embedded-json:ctv": 8,
-        "ctv:summary-fallback": 2
+        "embedded-json:ctv": 9,
+        "ctv:summary-fallback": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 9,
-      "latest_published": "2026-12-21T20:14:37.535000+00:00",
+      "info_issues": 10,
+      "latest_published": "2026-12-21T20:37:29.772000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T20:20:57.834230+00:00",
+      "last_scrape": "2026-12-21T20:28:14.328598+00:00",
       "last_error": ""
     },
     {
@@ -650,7 +651,7 @@
       "latest_published": "2026-12-21T19:39:57+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T20:23:06.097053+00:00",
+      "last_scrape": "2026-12-21T20:38:17.839491+00:00",
       "last_error": ""
     },
     {
@@ -882,6 +883,36 @@
       "word_count": 636,
       "quality_score": 76,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "2579b1a550ad2ed7",
+      "source": "Toronto Star",
+      "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
+      "url": "https://www.thestar.com/news/canada/u-s-approves-sale-of-16-black-hawk-helicopters-to-canada-in-1-8-billion-package/article_449da4c0-1c99-58b9-89df-e8b6636aabf5.html",
+      "published": "2026-12-21T20:27:12+00:00",
+      "content_status": "full",
+      "word_count": 213,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "2579b1a550ad2ed7",
+      "source": "Toronto Star",
+      "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
+      "url": "https://www.thestar.com/news/canada/u-s-approves-sale-of-16-black-hawk-helicopters-to-canada-in-1-8-billion-package/article_449da4c0-1c99-58b9-89df-e8b6636aabf5.html",
+      "published": "2026-12-21T20:27:12+00:00",
+      "content_status": "full",
+      "word_count": 213,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1166,6 +1197,21 @@
       "content_status": "full",
       "word_count": 132,
       "quality_score": 53,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "246ee636ed108064",
+      "source": "CTV News London",
+      "title": "London police chief raises concerns ahead of Thomas Hurst parole hearing",
+      "url": "https://www.ctvnews.ca/london/article/london-police-chief-raises-concerns-ahead-of-thomas-hurst-parole-hearing",
+      "published": "2026-12-21T20:37:29.772000+00:00",
+      "content_status": "full",
+      "word_count": 160,
+      "quality_score": 66,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -2133,21 +2179,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "96c17c576ca7acab",
-      "source": "Toronto Star",
-      "title": "Ontario psychiatric hospital ordered to explain why this man still has to be locked up alone after more than 20 years",
-      "url": "https://www.thestar.com/news/ontario/ontario-psychiatric-hospital-ordered-to-explain-why-this-man-has-been-be-locked-up-alone-for-more-than-20-years/article_11706c7b-acb5-40c0-8fd8-bb2113ce642f.html",
-      "published": "2026-12-21T10:00:00+00:00",
-      "content_status": "full",
-      "word_count": 766,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "0e03800dec3b2c86",
       "source": "Toronto Star",
       "title": "Police investigates suspicious death of a young child in Quebec",
@@ -2172,6 +2203,21 @@
       "word_count": 827,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "2579b1a550ad2ed7",
+      "source": "Toronto Star",
+      "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
+      "url": "https://www.thestar.com/news/canada/u-s-approves-sale-of-16-black-hawk-helicopters-to-canada-in-1-8-billion-package/article_449da4c0-1c99-58b9-89df-e8b6636aabf5.html",
+      "published": "2026-12-21T20:27:12+00:00",
+      "content_status": "full",
+      "word_count": 213,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2256,6 +2302,35 @@
       "extraction_profile": "global",
       "local_score": 83,
       "issues": []
+    },
+    {
+      "id": "246ee636ed108064",
+      "source": "CTV News London",
+      "title": "London police chief raises concerns ahead of Thomas Hurst parole hearing",
+      "url": "https://www.ctvnews.ca/london/article/london-police-chief-raises-concerns-ahead-of-thomas-hurst-parole-hearing",
+      "published": "2026-12-21T20:37:29.772000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 160,
+      "paragraph_count": 6,
+      "inline_image_count": 0,
+      "quality_score": 66,
+      "quality_grade": "good",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 28,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        }
+      ]
     },
     {
       "id": "063468ab3dd009d4",
@@ -2515,28 +2590,6 @@
           "detail": "Local score 0/100"
         }
       ]
-    },
-    {
-      "id": "1b203fa8cde65646",
-      "source": "CTV News London",
-      "title": "Knights fall 1-0 against Greyhounds",
-      "url": "https://www.ctvnews.ca/london/article/knights-fall-1-0-against-greyhounds",
-      "published": "2026-12-19T03:45:15.175000+00:00",
-      "audit_status": "pass",
-      "audit_score": 100,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 0,
-      "content_status": "summary",
-      "word_count": 18,
-      "paragraph_count": 1,
-      "inline_image_count": 0,
-      "quality_score": 40,
-      "quality_grade": "poor",
-      "extraction_method": "ctv:summary-fallback",
-      "extraction_profile": "ctv",
-      "local_score": 36,
-      "issues": []
     },
     {
       "id": "b2e5d7204c15eded",
@@ -4565,6 +4618,47 @@
       ]
     },
     {
+      "id": "2579b1a550ad2ed7",
+      "source": "Toronto Star",
+      "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
+      "url": "https://www.thestar.com/news/canada/u-s-approves-sale-of-16-black-hawk-helicopters-to-canada-in-1-8-billion-package/article_449da4c0-1c99-58b9-89df-e8b6636aabf5.html",
+      "published": "2026-12-21T20:27:12+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 213,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "ec1eaea379375ae7",
       "source": "Toronto Star",
       "title": "Justice minister orders new trial for man in 1988 manslaughter conviction in Ontario",
@@ -4810,35 +4904,6 @@
       "content_status": "full",
       "word_count": 1109,
       "paragraph_count": 42,
-      "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "96c17c576ca7acab",
-      "source": "Toronto Star",
-      "title": "Ontario psychiatric hospital ordered to explain why this man still has to be locked up alone after more than 20 years",
-      "url": "https://www.thestar.com/news/ontario/ontario-psychiatric-hospital-ordered-to-explain-why-this-man-has-been-be-locked-up-alone-for-more-than-20-years/article_11706c7b-acb5-40c0-8fd8-bb2113ce642f.html",
-      "published": "2026-12-21T10:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 766,
-      "paragraph_count": 19,
       "inline_image_count": 2,
       "quality_score": 96,
       "quality_grade": "good",
