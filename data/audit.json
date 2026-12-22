@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-22T14:02:15.046904+00:00",
-  "generated_at_london": "2026-12-22T09:02:15.046904-05:00",
-  "news_generated_at": "2026-12-22T13:56:32.369308+00:00",
+  "generated_at": "2026-12-22T14:13:33.609702+00:00",
+  "generated_at_london": "2026-12-22T09:13:33.609702-05:00",
+  "news_generated_at": "2026-12-22T14:12:01.524020+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 664,
@@ -14,7 +14,7 @@
     "fail_story_count": 3,
     "critical_issue_count": 3,
     "warning_issue_count": 13,
-    "info_issue_count": 90,
+    "info_issue_count": 91,
     "healthy_source_count": 12,
     "review_source_count": 4,
     "error_source_count": 1,
@@ -129,7 +129,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
@@ -147,10 +147,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-22T10:00:04+00:00",
-      "found_this_run": 0,
+      "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-22T10:14:36.199423+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -427,20 +427,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 80,
-      "average_words": 268,
-      "average_quality": 64,
+      "average_words": 264,
+      "average_quality": 63,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
-        "ctv:summary-fallback": 2,
-        "embedded-json:ctv": 8
+        "embedded-json:ctv": 8,
+        "ctv:summary-fallback": 2
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 11,
-      "latest_published": "2026-12-22T04:41:50.680000+00:00",
+      "info_issues": 12,
+      "latest_published": "2026-12-22T14:01:06.649000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-22T04:43:15.096818+00:00",
+      "last_scrape": "2026-12-22T14:08:27.770370+00:00",
       "last_error": ""
     },
     {
@@ -653,7 +653,7 @@
       "latest_published": "2026-12-22T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-22T13:54:43.866681+00:00",
+      "last_scrape": "2026-12-22T14:10:17.255798+00:00",
       "last_error": ""
     },
     {
@@ -1244,6 +1244,21 @@
       "content_status": "full",
       "word_count": 529,
       "quality_score": 80,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "5f9895d1a68f8394",
+      "source": "CTV News London",
+      "title": "Listowel driver faces impaired driving, failure to stop charges: OPP",
+      "url": "https://www.ctvnews.ca/london/article/listowel-driver-faces-impaired-driving-failure-to-stop-charges-opp",
+      "published": "2026-12-22T14:01:06.649000+00:00",
+      "content_status": "full",
+      "word_count": 104,
+      "quality_score": 53,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -2351,6 +2366,35 @@
       "issues": []
     },
     {
+      "id": "5f9895d1a68f8394",
+      "source": "CTV News London",
+      "title": "Listowel driver faces impaired driving, failure to stop charges: OPP",
+      "url": "https://www.ctvnews.ca/london/article/listowel-driver-faces-impaired-driving-failure-to-stop-charges-opp",
+      "published": "2026-12-22T14:01:06.649000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 104,
+      "paragraph_count": 4,
+      "inline_image_count": 0,
+      "quality_score": 53,
+      "quality_grade": "partial",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "542925f062a1c33a",
       "source": "CTV News London",
       "title": "Longtime Perth County MP dies at 83",
@@ -2622,28 +2666,6 @@
           "detail": "Local score 18/100"
         }
       ]
-    },
-    {
-      "id": "a511522d411da8d8",
-      "source": "CTV News London",
-      "title": "Truck flips onto roof, hydro pole severed on Hamilton Road",
-      "url": "https://www.ctvnews.ca/london/article/truck-flips-onto-roof-hydro-pole-severed-on-hamilton-road",
-      "published": "2026-12-20T16:58:30.446000+00:00",
-      "audit_status": "pass",
-      "audit_score": 100,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 0,
-      "content_status": "full",
-      "word_count": 147,
-      "paragraph_count": 7,
-      "inline_image_count": 2,
-      "quality_score": 59,
-      "quality_grade": "partial",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 40,
-      "issues": []
     },
     {
       "id": "b2e5d7204c15eded",
