@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-22T22:27:09.149058+00:00",
-  "generated_at_london": "2026-12-22T17:27:09.149058-05:00",
-  "news_generated_at": "2026-12-22T22:21:56.571356+00:00",
+  "generated_at": "2026-12-22T22:40:45.653101+00:00",
+  "generated_at_london": "2026-12-22T17:40:45.653101-05:00",
+  "news_generated_at": "2026-12-22T22:38:54.360591+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 648,
+    "archive_story_count": 650,
     "source_count": 28,
     "audited_story_count": 99,
-    "pass_story_count": 89,
-    "review_story_count": 9,
+    "pass_story_count": 87,
+    "review_story_count": 11,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 13,
+    "warning_issue_count": 17,
     "info_issue_count": 87,
     "healthy_source_count": 11,
     "review_source_count": 5,
@@ -156,28 +156,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 8,
+      "review": 2,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 396,
-      "average_quality": 96,
+      "average_words": 372,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
       },
       "critical_issues": 0,
-      "warning_issues": 0,
+      "warning_issues": 4,
       "info_issues": 11,
-      "latest_published": "2026-12-22T21:16:00+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-22T22:26:11+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-22T21:48:57.976788+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-22T22:36:44.699824+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -652,7 +653,7 @@
       "latest_published": "2026-12-22T21:27:02+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-22T22:20:21.212922+00:00",
+      "last_scrape": "2026-12-22T22:36:40.731700+00:00",
       "last_error": ""
     },
     {
@@ -944,6 +945,66 @@
       "word_count": 569,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "983f3f80c768a9ac",
+      "source": "Toronto Star",
+      "title": "Defence agency's new powers are a 'massive deal,' says procurement chief Stephen Fuhr",
+      "url": "https://www.thestar.com/news/canada/defence-agency-s-new-powers-are-a-massive-deal-says-procurement-chief-stephen-fuhr/article_5dff78af-03f4-5528-84ce-9b7f4ad336e0.html",
+      "published": "2026-12-22T22:25:49+00:00",
+      "content_status": "full",
+      "word_count": 239,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "983f3f80c768a9ac",
+      "source": "Toronto Star",
+      "title": "Defence agency's new powers are a 'massive deal,' says procurement chief Stephen Fuhr",
+      "url": "https://www.thestar.com/news/canada/defence-agency-s-new-powers-are-a-massive-deal-says-procurement-chief-stephen-fuhr/article_5dff78af-03f4-5528-84ce-9b7f4ad336e0.html",
+      "published": "2026-12-22T22:25:49+00:00",
+      "content_status": "full",
+      "word_count": 239,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "1ab04697284578d1",
+      "source": "Toronto Star",
+      "title": "Edmonton Oilers' star Connor McDavid to become a first-time father",
+      "url": "https://www.thestar.com/news/canada/alberta/edmonton-oilers-star-connor-mcdavid-to-become-a-first-time-father/article_a79d0edf-0346-5f12-b565-89348dfbf6f9.html",
+      "published": "2026-12-22T22:26:11+00:00",
+      "content_status": "full",
+      "word_count": 209,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "1ab04697284578d1",
+      "source": "Toronto Star",
+      "title": "Edmonton Oilers' star Connor McDavid to become a first-time father",
+      "url": "https://www.thestar.com/news/canada/alberta/edmonton-oilers-star-connor-mcdavid-to-become-a-first-time-father/article_a79d0edf-0346-5f12-b565-89348dfbf6f9.html",
+      "published": "2026-12-22T22:26:11+00:00",
+      "content_status": "full",
+      "word_count": 209,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2060,21 +2121,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "42beca47b71fc005",
-      "source": "Toronto Star",
-      "title": "BC Ferries warns of pre-Christmas disruptions as gale and storm warnings cover coast",
-      "url": "https://www.thestar.com/news/canada/bc-ferries-warns-of-pre-christmas-disruptions-as-gale-and-storm-warnings-cover-coast/article_db22762e-cd5f-5987-83f6-104b462e51ca.html",
-      "published": "2026-12-22T18:01:04+00:00",
-      "content_status": "full",
-      "word_count": 429,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "deec126bff31bb27",
       "source": "Toronto Star",
       "title": "Canada seeing snow and springtime temperatures from coast to coast to coast",
@@ -2135,6 +2181,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "983f3f80c768a9ac",
+      "source": "Toronto Star",
+      "title": "Defence agency's new powers are a 'massive deal,' says procurement chief Stephen Fuhr",
+      "url": "https://www.thestar.com/news/canada/defence-agency-s-new-powers-are-a-massive-deal-says-procurement-chief-stephen-fuhr/article_5dff78af-03f4-5528-84ce-9b7f4ad336e0.html",
+      "published": "2026-12-22T22:25:49+00:00",
+      "content_status": "full",
+      "word_count": 239,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "1656c4693f4be4fb",
       "source": "Toronto Star",
       "title": "Driver in deadly crash gets additional sentence for collision involving Doug Ford",
@@ -2150,15 +2211,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "c0366774325a18f3",
+      "story_id": "1ab04697284578d1",
       "source": "Toronto Star",
-      "title": "Military helicopter suffered serious damage in Vancouver emergency landing",
-      "url": "https://www.thestar.com/news/canada/british-columbia/military-helicopter-suffered-serious-damage-in-vancouver-emergency-landing/article_e5b4bf13-2abc-5bc3-bfd7-532ee1a59237.html",
-      "published": "2026-12-22T18:14:00+00:00",
+      "title": "Edmonton Oilers' star Connor McDavid to become a first-time father",
+      "url": "https://www.thestar.com/news/canada/alberta/edmonton-oilers-star-connor-mcdavid-to-become-a-first-time-father/article_a79d0edf-0346-5f12-b565-89348dfbf6f9.html",
+      "published": "2026-12-22T22:26:11+00:00",
       "content_status": "full",
-      "word_count": 261,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 209,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4537,6 +4598,88 @@
       ]
     },
     {
+      "id": "1ab04697284578d1",
+      "source": "Toronto Star",
+      "title": "Edmonton Oilers' star Connor McDavid to become a first-time father",
+      "url": "https://www.thestar.com/news/canada/alberta/edmonton-oilers-star-connor-mcdavid-to-become-a-first-time-father/article_a79d0edf-0346-5f12-b565-89348dfbf6f9.html",
+      "published": "2026-12-22T22:26:11+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 209,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "983f3f80c768a9ac",
+      "source": "Toronto Star",
+      "title": "Defence agency's new powers are a 'massive deal,' says procurement chief Stephen Fuhr",
+      "url": "https://www.thestar.com/news/canada/defence-agency-s-new-powers-are-a-massive-deal-says-procurement-chief-stephen-fuhr/article_5dff78af-03f4-5528-84ce-9b7f4ad336e0.html",
+      "published": "2026-12-22T22:25:49+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 239,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "deec126bff31bb27",
       "source": "Toronto Star",
       "title": "Canada seeing snow and springtime temperatures from coast to coast to coast",
@@ -4766,64 +4909,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c0366774325a18f3",
-      "source": "Toronto Star",
-      "title": "Military helicopter suffered serious damage in Vancouver emergency landing",
-      "url": "https://www.thestar.com/news/canada/british-columbia/military-helicopter-suffered-serious-damage-in-vancouver-emergency-landing/article_e5b4bf13-2abc-5bc3-bfd7-532ee1a59237.html",
-      "published": "2026-12-22T18:14:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 261,
-      "paragraph_count": 20,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "42beca47b71fc005",
-      "source": "Toronto Star",
-      "title": "BC Ferries warns of pre-Christmas disruptions as gale and storm warnings cover coast",
-      "url": "https://www.thestar.com/news/canada/bc-ferries-warns-of-pre-christmas-disruptions-as-gale-and-storm-warnings-cover-coast/article_db22762e-cd5f-5987-83f6-104b462e51ca.html",
-      "published": "2026-12-22T18:01:04+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 429,
-      "paragraph_count": 23,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
