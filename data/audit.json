@@ -1,8 +1,8 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-22T04:16:23.339454+00:00",
-  "generated_at_london": "2026-12-21T23:16:23.339454-05:00",
+  "generated_at": "2026-12-22T04:20:41.802846+00:00",
+  "generated_at_london": "2026-12-21T23:20:41.802846-05:00",
   "news_generated_at": "2026-12-22T04:14:49.475247+00:00",
   "sample_per_source": 10,
   "overview": {
@@ -12,7 +12,7 @@
     "pass_story_count": 95,
     "review_story_count": 5,
     "fail_story_count": 2,
-    "critical_issue_count": 3,
+    "critical_issue_count": 2,
     "warning_issue_count": 10,
     "info_issue_count": 92,
     "healthy_source_count": 13,
@@ -31,14 +31,14 @@
       "review": 0,
       "fail": 1,
       "pass_rate": 0,
-      "usable_body_rate": 0,
-      "average_words": 0,
-      "average_quality": 0,
-      "primary_method": "failed:request",
+      "usable_body_rate": 100,
+      "average_words": 429,
+      "average_quality": 78,
+      "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "failed:request": 1
+        "dom:semantic-rich-v1": 1
       },
-      "critical_issues": 2,
+      "critical_issues": 1,
       "warning_issues": 0,
       "info_issues": 1,
       "latest_published": "2026-12-19T09:57:56+00:00",
@@ -454,7 +454,7 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 792,
+      "average_words": 750,
       "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
@@ -741,28 +741,13 @@
       "detail": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /warnings/report_e.html (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
       "story_id": "e42e283969be3b16",
       "source": "Environment Canada London Alerts",
-      "title": "No alerts in effect, London - Parkhill - Eastern Middlesex County",
+      "title": "Weather Alerts - Environment Canada",
       "url": "https://weather.gc.ca/warnings/report_e.html",
       "published": "2026-12-19T09:57:56+00:00",
-      "content_status": "failed",
-      "word_count": 0,
-      "quality_score": 0,
-      "extraction_method": "failed:request"
-    },
-    {
-      "severity": "critical",
-      "code": "failed_body",
-      "message": "Article extraction failed.",
-      "detail": "",
-      "story_id": "e42e283969be3b16",
-      "source": "Environment Canada London Alerts",
-      "title": "No alerts in effect, London - Parkhill - Eastern Middlesex County",
-      "url": "https://weather.gc.ca/warnings/report_e.html",
-      "published": "2026-12-19T09:57:56+00:00",
-      "content_status": "failed",
-      "word_count": 0,
-      "quality_score": 0,
-      "extraction_method": "failed:request"
+      "content_status": "full",
+      "word_count": 429,
+      "quality_score": 78,
+      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "critical",
@@ -1375,7 +1360,7 @@
       "url": "https://toronto.citynews.ca/2026/12/21/ottawa-advises-canadians-to-keep-cash-reserve-to-cover-72-hours-worth-of-essentials",
       "published": "2026-12-21T19:24:29+00:00",
       "content_status": "full",
-      "word_count": 885,
+      "word_count": 470,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -1441,18 +1426,18 @@
     },
     {
       "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "e42e283969be3b16",
       "source": "Environment Canada London Alerts",
-      "title": "No alerts in effect, London - Parkhill - Eastern Middlesex County",
+      "title": "Weather Alerts - Environment Canada",
       "url": "https://weather.gc.ca/warnings/report_e.html",
       "published": "2026-12-19T09:57:56+00:00",
-      "content_status": "failed",
-      "word_count": 0,
-      "quality_score": 0,
-      "extraction_method": "failed:request"
+      "content_status": "full",
+      "word_count": 429,
+      "quality_score": 78,
+      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -3466,23 +3451,23 @@
     {
       "id": "e42e283969be3b16",
       "source": "Environment Canada London Alerts",
-      "title": "No alerts in effect, London - Parkhill - Eastern Middlesex County",
+      "title": "Weather Alerts - Environment Canada",
       "url": "https://weather.gc.ca/warnings/report_e.html",
       "published": "2026-12-19T09:57:56+00:00",
       "audit_status": "fail",
-      "audit_score": 27,
-      "critical_count": 2,
+      "audit_score": 62,
+      "critical_count": 1,
       "warning_count": 0,
       "info_count": 1,
-      "content_status": "failed",
-      "word_count": 0,
-      "paragraph_count": 0,
-      "inline_image_count": 0,
-      "quality_score": 0,
-      "quality_grade": "poor",
-      "extraction_method": "failed:request",
-      "extraction_profile": "unknown",
-      "local_score": 48,
+      "content_status": "full",
+      "word_count": 429,
+      "paragraph_count": 8,
+      "inline_image_count": 1,
+      "quality_score": 78,
+      "quality_grade": "good",
+      "extraction_method": "dom:semantic-rich-v1",
+      "extraction_profile": "generic",
+      "local_score": 0,
       "issues": [
         {
           "severity": "critical",
@@ -3491,16 +3476,10 @@
           "detail": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /warnings/report_e.html (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
         },
         {
-          "severity": "critical",
-          "code": "failed_body",
-          "message": "Article extraction failed.",
-          "detail": ""
-        },
-        {
           "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
         }
       ]
     },
@@ -5025,8 +5004,8 @@
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 885,
-      "paragraph_count": 32,
+      "word_count": 470,
+      "paragraph_count": 19,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
