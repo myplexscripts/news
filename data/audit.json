@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-22T18:00:48.670753+00:00",
-  "generated_at_london": "2026-12-22T13:00:48.670753-05:00",
-  "news_generated_at": "2026-12-22T17:54:23.693365+00:00",
+  "generated_at": "2026-12-22T18:11:44.506419+00:00",
+  "generated_at_london": "2026-12-22T13:11:44.506419-05:00",
+  "news_generated_at": "2026-12-22T18:09:50.054576+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 651,
+    "archive_story_count": 650,
     "source_count": 28,
     "audited_story_count": 99,
-    "pass_story_count": 90,
-    "review_story_count": 8,
+    "pass_story_count": 89,
+    "review_story_count": 9,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 12,
+    "warning_issue_count": 14,
     "info_issue_count": 85,
     "healthy_source_count": 12,
     "review_source_count": 4,
@@ -96,7 +96,7 @@
       "latest_published": "2026-12-22T17:39:35.925000+00:00",
       "found_this_run": 4,
       "tracked": 30,
-      "last_scrape": "2026-12-22T17:52:10.938097+00:00",
+      "last_scrape": "2026-12-22T17:57:31.485076+00:00",
       "last_error": ""
     },
     {
@@ -129,28 +129,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 9,
+      "review": 1,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 456,
-      "average_quality": 96,
+      "average_words": 356,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 9,
-      "latest_published": "2026-12-22T16:50:36+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-22T17:09:16+00:00",
+      "found_this_run": 9,
       "tracked": 30,
-      "last_scrape": "2026-12-22T17:04:38.669978+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-22T18:07:49.371875+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -507,19 +508,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 431,
-      "average_quality": 96,
+      "average_words": 471,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-22T16:23:15+00:00",
+      "latest_published": "2026-12-22T17:54:26+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-22T16:32:53.955342+00:00",
+      "last_scrape": "2026-12-22T18:07:44.527976+00:00",
       "last_error": ""
     },
     {
@@ -652,7 +654,7 @@
       "latest_published": "2026-12-22T17:41:32+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-22T17:52:16.663302+00:00",
+      "last_scrape": "2026-12-22T18:07:47.118802+00:00",
       "last_error": ""
     },
     {
@@ -929,6 +931,36 @@
       "word_count": 805,
       "quality_score": 86,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "d07e82a3060a5147",
+      "source": "Toronto Star",
+      "title": "Minors charged for allegedly robbing liquor stores in 'Ghostface' mask",
+      "url": "https://www.thestar.com/news/canada/alberta/minors-charged-for-allegedly-robbing-liquor-stores-in-ghostface-mask/article_479e774a-3afe-5d40-bded-09d271fe2aff.html",
+      "published": "2026-12-22T17:09:16+00:00",
+      "content_status": "full",
+      "word_count": 217,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "d07e82a3060a5147",
+      "source": "Toronto Star",
+      "title": "Minors charged for allegedly robbing liquor stores in 'Ghostface' mask",
+      "url": "https://www.thestar.com/news/canada/alberta/minors-charged-for-allegedly-robbing-liquor-stores-in-ghostface-mask/article_479e774a-3afe-5d40-bded-09d271fe2aff.html",
+      "published": "2026-12-22T17:09:16+00:00",
+      "content_status": "full",
+      "word_count": 217,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1505,15 +1537,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "843b22c2a2bb298a",
+      "story_id": "989534c0a42d3c73",
       "source": "Global News Canada",
-      "title": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
-      "url": "https://globalnews.ca/news/12201753/us-black-hawk-helicopter-sale-canada-approval",
-      "published": "2026-12-21T20:52:14+00:00",
+      "title": "WestJet Encore flight attendants approve strike mandate",
+      "url": "https://globalnews.ca/news/12202770/westjet-encore-flight-attendant-strike-vote",
+      "published": "2026-12-22T17:54:26+00:00",
       "content_status": "full",
-      "word_count": 185,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 588,
+      "quality_score": 85,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -2060,15 +2092,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "9f58b59d2c1f27fa",
+      "story_id": "d07e82a3060a5147",
       "source": "Toronto Star",
-      "title": "Mental health, climate change, measles on the mind of Canada's top doctor",
-      "url": "https://www.thestar.com/news/canada/mental-health-climate-change-measles-on-the-mind-of-canada-s-top-doctor/article_7d1327f5-d9ab-5fc6-80bf-9f533f7b4b66.html",
-      "published": "2026-12-22T09:00:08+00:00",
+      "title": "Minors charged for allegedly robbing liquor stores in 'Ghostface' mask",
+      "url": "https://www.thestar.com/news/canada/alberta/minors-charged-for-allegedly-robbing-liquor-stores-in-ghostface-mask/article_479e774a-3afe-5d40-bded-09d271fe2aff.html",
+      "published": "2026-12-22T17:09:16+00:00",
       "content_status": "full",
-      "word_count": 1216,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 217,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3291,6 +3323,35 @@
       ]
     },
     {
+      "id": "989534c0a42d3c73",
+      "source": "Global News Canada",
+      "title": "WestJet Encore flight attendants approve strike mandate",
+      "url": "https://globalnews.ca/news/12202770/westjet-encore-flight-attendant-strike-vote",
+      "published": "2026-12-22T17:54:26+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 588,
+      "paragraph_count": 22,
+      "inline_image_count": 2,
+      "quality_score": 85,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "dae9b93458519f8a",
       "source": "Global News Canada",
       "title": "Around 1 in 5 Canadians experienced discrimination in 2025: StatCan",
@@ -3537,35 +3598,6 @@
       "word_count": 361,
       "paragraph_count": 15,
       "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "843b22c2a2bb298a",
-      "source": "Global News Canada",
-      "title": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
-      "url": "https://globalnews.ca/news/12201753/us-black-hawk-helicopter-sale-canada-approval",
-      "published": "2026-12-21T20:52:14+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 185,
-      "paragraph_count": 6,
-      "inline_image_count": 3,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4487,6 +4519,47 @@
       ]
     },
     {
+      "id": "d07e82a3060a5147",
+      "source": "Toronto Star",
+      "title": "Minors charged for allegedly robbing liquor stores in 'Ghostface' mask",
+      "url": "https://www.thestar.com/news/canada/alberta/minors-charged-for-allegedly-robbing-liquor-stores-in-ghostface-mask/article_479e774a-3afe-5d40-bded-09d271fe2aff.html",
+      "published": "2026-12-22T17:09:16+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 217,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "73aad11f36765411",
       "source": "Toronto Star",
       "title": "NWT Power Corporation plans outage to install new transformer in Aklavik",
@@ -4725,35 +4798,6 @@
       "content_status": "full",
       "word_count": 770,
       "paragraph_count": 27,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "9f58b59d2c1f27fa",
-      "source": "Toronto Star",
-      "title": "Mental health, climate change, measles on the mind of Canada's top doctor",
-      "url": "https://www.thestar.com/news/canada/mental-health-climate-change-measles-on-the-mind-of-canada-s-top-doctor/article_7d1327f5-d9ab-5fc6-80bf-9f533f7b4b66.html",
-      "published": "2026-12-22T09:00:08+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1216,
-      "paragraph_count": 34,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
