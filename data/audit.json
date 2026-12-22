@@ -1,26 +1,52 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-22T04:04:34.658613+00:00",
-  "generated_at_london": "2026-12-21T23:04:34.658613-05:00",
-  "news_generated_at": "2026-12-22T03:58:52.667443+00:00",
+  "generated_at": "2026-12-22T04:16:23.339454+00:00",
+  "generated_at_london": "2026-12-21T23:16:23.339454-05:00",
+  "news_generated_at": "2026-12-22T04:14:49.475247+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 655,
+    "archive_story_count": 656,
     "source_count": 28,
-    "audited_story_count": 101,
+    "audited_story_count": 102,
     "pass_story_count": 95,
     "review_story_count": 5,
-    "fail_story_count": 1,
-    "critical_issue_count": 1,
+    "fail_story_count": 2,
+    "critical_issue_count": 3,
     "warning_issue_count": 10,
-    "info_issue_count": 91,
+    "info_issue_count": 92,
     "healthy_source_count": 13,
     "review_source_count": 3,
-    "error_source_count": 0,
-    "waiting_source_count": 12
+    "error_source_count": 1,
+    "waiting_source_count": 11
   },
   "source_reports": [
+    {
+      "source": "Environment Canada London Alerts",
+      "status": "error",
+      "collector_status": "degraded",
+      "profile": "generic",
+      "sample_size": 1,
+      "pass": 0,
+      "review": 0,
+      "fail": 1,
+      "pass_rate": 0,
+      "usable_body_rate": 0,
+      "average_words": 0,
+      "average_quality": 0,
+      "primary_method": "failed:request",
+      "method_counts": {
+        "failed:request": 1
+      },
+      "critical_issues": 2,
+      "warning_issues": 0,
+      "info_issues": 1,
+      "latest_published": "2026-12-19T09:57:56+00:00",
+      "found_this_run": 1,
+      "tracked": 1,
+      "last_scrape": "2026-12-22T04:12:59.876550+00:00",
+      "last_error": ""
+    },
     {
       "source": "104.7 Heart FM",
       "status": "review",
@@ -77,7 +103,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -95,10 +121,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-21T23:20:36+00:00",
-      "found_this_run": 0,
+      "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-22T00:33:23.390546+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -173,33 +199,9 @@
       "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
-      "source": "Environment Canada London Alerts",
-      "status": "waiting",
-      "collector_status": "waiting",
-      "profile": "generic",
-      "sample_size": 0,
-      "pass": 0,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 0,
-      "usable_body_rate": 0,
-      "average_words": 0,
-      "average_quality": 0,
-      "primary_method": "unknown",
-      "method_counts": {},
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 0,
-      "latest_published": "",
-      "found_this_run": 1,
-      "tracked": 0,
-      "last_scrape": "",
-      "last_error": ""
-    },
-    {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -218,7 +220,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb"
     },
     {
       "source": "Government of Canada News",
@@ -649,7 +651,7 @@
       "latest_published": "2026-12-21T19:39:57+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-22T03:57:20.956871+00:00",
+      "last_scrape": "2026-12-22T04:13:23.130483+00:00",
       "last_error": ""
     },
     {
@@ -732,6 +734,36 @@
     }
   ],
   "issues": [
+    {
+      "severity": "critical",
+      "code": "scrape_error",
+      "message": "Scoop recorded a scraping error.",
+      "detail": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /warnings/report_e.html (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+      "story_id": "e42e283969be3b16",
+      "source": "Environment Canada London Alerts",
+      "title": "No alerts in effect, London - Parkhill - Eastern Middlesex County",
+      "url": "https://weather.gc.ca/warnings/report_e.html",
+      "published": "2026-12-19T09:57:56+00:00",
+      "content_status": "failed",
+      "word_count": 0,
+      "quality_score": 0,
+      "extraction_method": "failed:request"
+    },
+    {
+      "severity": "critical",
+      "code": "failed_body",
+      "message": "Article extraction failed.",
+      "detail": "",
+      "story_id": "e42e283969be3b16",
+      "source": "Environment Canada London Alerts",
+      "title": "No alerts in effect, London - Parkhill - Eastern Middlesex County",
+      "url": "https://weather.gc.ca/warnings/report_e.html",
+      "published": "2026-12-19T09:57:56+00:00",
+      "content_status": "failed",
+      "word_count": 0,
+      "quality_score": 0,
+      "extraction_method": "failed:request"
+    },
     {
       "severity": "critical",
       "code": "status_mismatch",
@@ -1406,6 +1438,21 @@
       "word_count": 1345,
       "quality_score": 86,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "e42e283969be3b16",
+      "source": "Environment Canada London Alerts",
+      "title": "No alerts in effect, London - Parkhill - Eastern Middlesex County",
+      "url": "https://weather.gc.ca/warnings/report_e.html",
+      "published": "2026-12-19T09:57:56+00:00",
+      "content_status": "failed",
+      "word_count": 0,
+      "quality_score": 0,
+      "extraction_method": "failed:request"
     },
     {
       "severity": "info",
@@ -3415,6 +3462,47 @@
       "extraction_profile": "generic",
       "local_score": 22,
       "issues": []
+    },
+    {
+      "id": "e42e283969be3b16",
+      "source": "Environment Canada London Alerts",
+      "title": "No alerts in effect, London - Parkhill - Eastern Middlesex County",
+      "url": "https://weather.gc.ca/warnings/report_e.html",
+      "published": "2026-12-19T09:57:56+00:00",
+      "audit_status": "fail",
+      "audit_score": 27,
+      "critical_count": 2,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "failed",
+      "word_count": 0,
+      "paragraph_count": 0,
+      "inline_image_count": 0,
+      "quality_score": 0,
+      "quality_grade": "poor",
+      "extraction_method": "failed:request",
+      "extraction_profile": "unknown",
+      "local_score": 48,
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "scrape_error",
+          "message": "Scoop recorded a scraping error.",
+          "detail": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /warnings/report_e.html (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+        },
+        {
+          "severity": "critical",
+          "code": "failed_body",
+          "message": "Article extraction failed.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        }
+      ]
     },
     {
       "id": "6a0c8ea456e4f3a0",
