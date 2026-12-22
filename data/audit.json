@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-22T00:41:44.903465+00:00",
-  "generated_at_london": "2026-12-21T19:41:44.903465-05:00",
-  "news_generated_at": "2026-12-22T00:35:12.013239+00:00",
+  "generated_at": "2026-12-22T00:52:54.083912+00:00",
+  "generated_at_london": "2026-12-21T19:52:54.083912-05:00",
+  "news_generated_at": "2026-12-22T00:51:05.820718+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 659,
+    "archive_story_count": 660,
     "source_count": 28,
     "audited_story_count": 101,
-    "pass_story_count": 95,
+    "pass_story_count": 96,
     "review_story_count": 5,
-    "fail_story_count": 1,
-    "critical_issue_count": 1,
-    "warning_issue_count": 12,
+    "fail_story_count": 0,
+    "critical_issue_count": 0,
+    "warning_issue_count": 10,
     "info_issue_count": 92,
-    "healthy_source_count": 13,
-    "review_source_count": 3,
+    "healthy_source_count": 14,
+    "review_source_count": 2,
     "error_source_count": 0,
     "waiting_source_count": 12
   },
@@ -73,32 +73,6 @@
       "tracked": 2,
       "last_scrape": "2026-12-17T15:40:28.911562+00:00",
       "last_error": "403 Client Error: Forbidden for url: https://london.ca/newsroom"
-    },
-    {
-      "source": "Global News Canada",
-      "status": "review",
-      "collector_status": "healthy",
-      "profile": "global",
-      "sample_size": 10,
-      "pass": 9,
-      "review": 0,
-      "fail": 1,
-      "pass_rate": 90,
-      "usable_body_rate": 100,
-      "average_words": 459,
-      "average_quality": 96,
-      "primary_method": "dom:semantic-rich-v1",
-      "method_counts": {
-        "dom:semantic-rich-v1": 10
-      },
-      "critical_issues": 1,
-      "warning_issues": 2,
-      "info_issues": 10,
-      "latest_published": "2026-12-21T21:36:49+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-21T21:55:56.798733+00:00",
-      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -199,7 +173,7 @@
     {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -218,7 +192,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb0lMMjB2TUdJeGRERW9"
+      "last_error": ""
     },
     {
       "source": "Government of Canada News",
@@ -496,6 +470,33 @@
       "last_error": ""
     },
     {
+      "source": "Global News Canada",
+      "status": "healthy",
+      "collector_status": "healthy",
+      "profile": "global",
+      "sample_size": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0,
+      "pass_rate": 100,
+      "usable_body_rate": 100,
+      "average_words": 486,
+      "average_quality": 94,
+      "primary_method": "dom:semantic-rich-v1",
+      "method_counts": {
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 0,
+      "info_issues": 10,
+      "latest_published": "2026-12-22T00:35:18+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-22T00:49:12.108743+00:00",
+      "last_error": ""
+    },
+    {
       "source": "Global News London",
       "status": "healthy",
       "collector_status": "healthy",
@@ -623,7 +624,7 @@
       "latest_published": "2026-12-21T19:39:57+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-22T00:33:20.530000+00:00",
+      "last_scrape": "2026-12-22T00:49:14.543165+00:00",
       "last_error": ""
     },
     {
@@ -732,21 +733,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "57 words",
-      "story_id": "dafdabe89f085f4d",
-      "source": "Global News Canada",
-      "title": "Global Okanagan’s Adopt A Pet",
-      "url": "https://globalnews.ca/news/10267159/global-okanagan-adopt-a-pet",
-      "published": "2026-12-21T16:00:44+00:00",
-      "content_status": "full",
-      "word_count": 57,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
     {
       "severity": "warning",
       "code": "too_many_images",
@@ -895,36 +881,6 @@
       "content_status": "full",
       "word_count": 636,
       "quality_score": 76,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "warning",
-      "code": "too_many_images",
-      "message": "Article contains an unusually large number of inline images.",
-      "detail": "35 inline images",
-      "story_id": "dafdabe89f085f4d",
-      "source": "Global News Canada",
-      "title": "Global Okanagan’s Adopt A Pet",
-      "url": "https://globalnews.ca/news/10267159/global-okanagan-adopt-a-pet",
-      "published": "2026-12-21T16:00:44+00:00",
-      "content_status": "full",
-      "word_count": 57,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "warning",
-      "code": "image_gallery_leak",
-      "message": "Several images appear consecutively with no article text between them.",
-      "detail": "33 consecutive images",
-      "story_id": "dafdabe89f085f4d",
-      "source": "Global News Canada",
-      "title": "Global Okanagan’s Adopt A Pet",
-      "url": "https://globalnews.ca/news/10267159/global-okanagan-adopt-a-pet",
-      "published": "2026-12-21T16:00:44+00:00",
-      "content_status": "full",
-      "word_count": 57,
-      "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
@@ -1457,21 +1413,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "dafdabe89f085f4d",
-      "source": "Global News Canada",
-      "title": "Global Okanagan’s Adopt A Pet",
-      "url": "https://globalnews.ca/news/10267159/global-okanagan-adopt-a-pet",
-      "published": "2026-12-21T16:00:44+00:00",
-      "content_status": "full",
-      "word_count": 57,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "f2606cd0d61e0093",
       "source": "Global News Canada",
       "title": "Halifax Transit fare hike takes effect alongside tap-to-pay rollout",
@@ -1571,6 +1512,21 @@
       "word_count": 185,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "6a0c8ea456e4f3a0",
+      "source": "Global News Canada",
+      "title": "Winter activities starting to ramp up, but businesses remain impacted by slower start",
+      "url": "https://globalnews.ca/news/12201817/winter-activities-starting-to-ramp-up-but-businesses-remain-impacted-by-slower-start",
+      "published": "2026-12-22T00:35:18+00:00",
+      "content_status": "full",
+      "word_count": 331,
+      "quality_score": 78,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -3462,6 +3418,35 @@
       "issues": []
     },
     {
+      "id": "6a0c8ea456e4f3a0",
+      "source": "Global News Canada",
+      "title": "Winter activities starting to ramp up, but businesses remain impacted by slower start",
+      "url": "https://globalnews.ca/news/12201817/winter-activities-starting-to-ramp-up-but-businesses-remain-impacted-by-slower-start",
+      "published": "2026-12-22T00:35:18+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 331,
+      "paragraph_count": 14,
+      "inline_image_count": 1,
+      "quality_score": 78,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "642a39feeafc326a",
       "source": "Global News Canada",
       "title": "Manitoba Premier Kinew reflects on health care, upcoming projects as 2026 wraps",
@@ -3714,53 +3699,6 @@
       "extraction_profile": "global",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "dafdabe89f085f4d",
-      "source": "Global News Canada",
-      "title": "Global Okanagan’s Adopt A Pet",
-      "url": "https://globalnews.ca/news/10267159/global-okanagan-adopt-a-pet",
-      "published": "2026-12-21T16:00:44+00:00",
-      "audit_status": "fail",
-      "audit_score": 38,
-      "critical_count": 1,
-      "warning_count": 2,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 57,
-      "paragraph_count": 3,
-      "inline_image_count": 35,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "57 words"
-        },
-        {
-          "severity": "warning",
-          "code": "too_many_images",
-          "message": "Article contains an unusually large number of inline images.",
-          "detail": "35 inline images"
-        },
-        {
-          "severity": "warning",
-          "code": "image_gallery_leak",
-          "message": "Several images appear consecutively with no article text between them.",
-          "detail": "33 consecutive images"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
