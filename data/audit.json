@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-22T00:07:29.731553+00:00",
-  "generated_at_london": "2026-12-21T19:07:29.731553-05:00",
-  "news_generated_at": "2026-12-22T00:03:14.664833+00:00",
+  "generated_at": "2026-12-22T00:21:17.383075+00:00",
+  "generated_at_london": "2026-12-21T19:21:17.383075-05:00",
+  "news_generated_at": "2026-12-22T00:19:25.931994+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 654,
+    "archive_story_count": 656,
     "source_count": 28,
     "audited_story_count": 101,
-    "pass_story_count": 95,
-    "review_story_count": 5,
+    "pass_story_count": 94,
+    "review_story_count": 6,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 12,
+    "warning_issue_count": 14,
     "info_issue_count": 93,
     "healthy_source_count": 12,
     "review_source_count": 4,
@@ -103,28 +103,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 9,
+      "review": 1,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 442,
-      "average_quality": 96,
+      "average_words": 394,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 11,
-      "latest_published": "2026-12-21T22:07:05+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-21T22:11:52+00:00",
+      "found_this_run": 8,
       "tracked": 30,
-      "last_scrape": "2026-12-21T23:30:30.642043+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-22T00:17:34.013061+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -464,7 +465,7 @@
       "latest_published": "2026-12-21T23:56:43.997000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T23:59:52.425674+00:00",
+      "last_scrape": "2026-12-22T00:05:35.666133+00:00",
       "last_error": ""
     },
     {
@@ -649,7 +650,7 @@
       "latest_published": "2026-12-21T19:39:57+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-22T00:01:39.299124+00:00",
+      "last_scrape": "2026-12-22T00:17:31.818155+00:00",
       "last_error": ""
     },
     {
@@ -689,19 +690,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1034,
-      "average_quality": 95,
+      "average_words": 911,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 14,
-      "latest_published": "2026-12-21T22:45:55.067000+00:00",
+      "latest_published": "2026-12-22T00:02:39.376000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-21T22:59:20.217214+00:00",
+      "last_scrape": "2026-12-22T00:17:31.016852+00:00",
       "last_error": ""
     },
     {
@@ -926,6 +928,36 @@
       "word_count": 57,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "b34ecb27ead38e9e",
+      "source": "Toronto Star",
+      "title": "Alberta town with break to significant water pipe no longer on alert",
+      "url": "https://www.thestar.com/news/canada/alberta/alberta-town-with-break-to-significant-water-pipe-no-longer-on-alert/article_f9771f9c-c191-5be4-89c4-0149105b3c67.html",
+      "published": "2026-12-21T22:11:52+00:00",
+      "content_status": "full",
+      "word_count": 210,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "b34ecb27ead38e9e",
+      "source": "Toronto Star",
+      "title": "Alberta town with break to significant water pipe no longer on alert",
+      "url": "https://www.thestar.com/news/canada/alberta/alberta-town-with-break-to-significant-water-pipe-no-longer-on-alert/article_f9771f9c-c191-5be4-89c4-0149105b3c67.html",
+      "published": "2026-12-21T22:11:52+00:00",
+      "content_status": "full",
+      "word_count": 210,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2087,15 +2119,30 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "c0dd96683e0e60eb",
+      "story_id": "a2821d3bf98fb08e",
       "source": "The Globe and Mail",
-      "title": "Wsib employees allege internal AI tool is generating errors, complicating work",
-      "url": "https://www.theglobeandmail.com/business/technology/article-wsib-employees-allege-internal-ai-tool-generating-errors-complicating",
-      "published": "2026-12-21T11:00:00+00:00",
+      "title": "U.S. approves sale of Black Hawk helicopters to Canada as part of $1.8-billion equipment package",
+      "url": "https://www.theglobeandmail.com/canada/article-us-canada-black-hawk-helicopters-sale",
+      "published": "2026-12-22T00:02:39.376000+00:00",
       "content_status": "full",
-      "word_count": 1506,
-      "quality_score": 86,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 285,
+      "quality_score": 73,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "b34ecb27ead38e9e",
+      "source": "Toronto Star",
+      "title": "Alberta town with break to significant water pipe no longer on alert",
+      "url": "https://www.thestar.com/news/canada/alberta/alberta-town-with-break-to-significant-water-pipe-no-longer-on-alert/article_f9771f9c-c191-5be4-89c4-0149105b3c67.html",
+      "published": "2026-12-21T22:11:52+00:00",
+      "content_status": "full",
+      "word_count": 210,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2124,21 +2171,6 @@
       "published": "2026-12-21T17:05:34+00:00",
       "content_status": "full",
       "word_count": 263,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "790d332cdd38cc17",
-      "source": "Toronto Star",
-      "title": "Fact File: Was St. Nick's tomb found in Turkey? Here's what we know",
-      "url": "https://www.thestar.com/news/canada/fact-file-was-st-nick-s-tomb-found-in-turkey-here-s-what-we-know/article_a43a77c2-785a-5892-928e-dd02634519ae.html",
-      "published": "2026-12-21T16:37:23+00:00",
-      "content_status": "full",
-      "word_count": 694,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -4081,6 +4113,35 @@
       ]
     },
     {
+      "id": "a2821d3bf98fb08e",
+      "source": "The Globe and Mail",
+      "title": "U.S. approves sale of Black Hawk helicopters to Canada as part of $1.8-billion equipment package",
+      "url": "https://www.theglobeandmail.com/canada/article-us-canada-black-hawk-helicopters-sale",
+      "published": "2026-12-22T00:02:39.376000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 285,
+      "paragraph_count": 9,
+      "inline_image_count": 0,
+      "quality_score": 73,
+      "quality_grade": "good",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "324874f0bed227f3",
       "source": "The Globe and Mail",
       "title": "B.C. environment minister George Heyman ushered in a bold climate action plan",
@@ -4357,35 +4418,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c0dd96683e0e60eb",
-      "source": "The Globe and Mail",
-      "title": "Wsib employees allege internal AI tool is generating errors, complicating work",
-      "url": "https://www.theglobeandmail.com/business/technology/article-wsib-employees-allege-internal-ai-tool-generating-errors-complicating",
-      "published": "2026-12-21T11:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1506,
-      "paragraph_count": 32,
-      "inline_image_count": 0,
-      "quality_score": 86,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4685,6 +4717,47 @@
       ]
     },
     {
+      "id": "b34ecb27ead38e9e",
+      "source": "Toronto Star",
+      "title": "Alberta town with break to significant water pipe no longer on alert",
+      "url": "https://www.thestar.com/news/canada/alberta/alberta-town-with-break-to-significant-water-pipe-no-longer-on-alert/article_f9771f9c-c191-5be4-89c4-0149105b3c67.html",
+      "published": "2026-12-21T22:11:52+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 210,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "a6426ada693887d2",
       "source": "Toronto Star",
       "title": "B.C. parents guilty of manslaughter in malnutrition death of girl",
@@ -4936,35 +5009,6 @@
       "content_status": "full",
       "word_count": 263,
       "paragraph_count": 19,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "790d332cdd38cc17",
-      "source": "Toronto Star",
-      "title": "Fact File: Was St. Nick's tomb found in Turkey? Here's what we know",
-      "url": "https://www.thestar.com/news/canada/fact-file-was-st-nick-s-tomb-found-in-turkey-here-s-what-we-know/article_a43a77c2-785a-5892-928e-dd02634519ae.html",
-      "published": "2026-12-21T16:37:23+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 694,
-      "paragraph_count": 29,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
