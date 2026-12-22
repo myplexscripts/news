@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-22T15:06:02.386750+00:00",
-  "generated_at_london": "2026-12-22T10:06:02.386750-05:00",
-  "news_generated_at": "2026-12-22T14:59:32.003984+00:00",
+  "generated_at": "2026-12-22T15:17:23.236166+00:00",
+  "generated_at_london": "2026-12-22T10:17:23.236166-05:00",
+  "news_generated_at": "2026-12-22T15:15:29.287546+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 658,
@@ -129,7 +129,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
@@ -148,10 +148,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-22T14:48:27+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-22T14:57:29.989924+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -640,19 +640,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 887,
+      "average_words": 928,
       "average_quality": 80,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "trafilatura:postmedia-last-resort": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-22T12:00:00+00:00",
+      "latest_published": "2026-12-22T14:56:29+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-22T14:57:27.603189+00:00",
+      "last_scrape": "2026-12-22T15:13:32.792476+00:00",
       "last_error": ""
     },
     {
@@ -1880,15 +1881,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "ad4856856b55a9f5",
+      "story_id": "f6bc7d2cadeebeb9",
       "source": "National Post",
-      "title": "Woman who stood through sunroof during suspected Toronto drunk-driving crash dies: police",
-      "url": "https://nationalpost.com/news/crime-justice/toronto-collision-sunroof-death",
-      "published": "2026-12-20T18:16:05+00:00",
-      "content_status": "partial",
-      "word_count": 587,
-      "quality_score": 78,
-      "extraction_method": "reader:semantic-rich-v1"
+      "title": "U.S. Ambassador Pete Hoekstra’s year-end message to Canadians is about being a ‘good neighbour’",
+      "url": "https://nationalpost.com/news/canada/u-s-ambassador-pete-hoekstra-canada-year-end-message",
+      "published": "2026-12-22T14:56:29+00:00",
+      "content_status": "full",
+      "word_count": 998,
+      "quality_score": 81,
+      "extraction_method": "trafilatura:postmedia-last-resort"
     },
     {
       "severity": "info",
@@ -4415,6 +4416,35 @@
       ]
     },
     {
+      "id": "f6bc7d2cadeebeb9",
+      "source": "National Post",
+      "title": "U.S. Ambassador Pete Hoekstra’s year-end message to Canadians is about being a ‘good neighbour’",
+      "url": "https://nationalpost.com/news/canada/u-s-ambassador-pete-hoekstra-canada-year-end-message",
+      "published": "2026-12-22T14:56:29+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 998,
+      "paragraph_count": 31,
+      "inline_image_count": 0,
+      "quality_score": 81,
+      "quality_grade": "good",
+      "extraction_method": "trafilatura:postmedia-last-resort",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "3ef2925e02c18371",
       "source": "National Post",
       "title": "How some letter writers are getting (illegal) mileage out of stamps and sticking it to Canada Post",
@@ -4662,35 +4692,6 @@
       "paragraph_count": 25,
       "inline_image_count": 0,
       "quality_score": 83,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "ad4856856b55a9f5",
-      "source": "National Post",
-      "title": "Woman who stood through sunroof during suspected Toronto drunk-driving crash dies: police",
-      "url": "https://nationalpost.com/news/crime-justice/toronto-collision-sunroof-death",
-      "published": "2026-12-20T18:16:05+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 587,
-      "paragraph_count": 22,
-      "inline_image_count": 0,
-      "quality_score": 78,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
