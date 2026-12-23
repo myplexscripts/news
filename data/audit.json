@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-23T20:28:45.107272+00:00",
-  "generated_at_london": "2026-12-23T15:28:45.107272-05:00",
-  "news_generated_at": "2026-12-23T20:23:45.687964+00:00",
+  "generated_at": "2026-12-23T20:41:30.258816+00:00",
+  "generated_at_london": "2026-12-23T15:41:30.258816-05:00",
+  "news_generated_at": "2026-12-23T20:40:07.027435+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 609,
+    "archive_story_count": 612,
     "source_count": 28,
     "audited_story_count": 96,
-    "pass_story_count": 85,
-    "review_story_count": 9,
+    "pass_story_count": 84,
+    "review_story_count": 10,
     "fail_story_count": 2,
     "critical_issue_count": 2,
-    "warning_issue_count": 13,
-    "info_issue_count": 84,
-    "healthy_source_count": 11,
-    "review_source_count": 4,
+    "warning_issue_count": 15,
+    "info_issue_count": 88,
+    "healthy_source_count": 10,
+    "review_source_count": 5,
     "error_source_count": 2,
     "waiting_source_count": 11
   },
@@ -163,19 +163,47 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 697,
-      "average_quality": 93,
+      "average_words": 575,
+      "average_quality": 87,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:semantic-rich-v1": 7,
+        "dom:globe:article#content-gate": 3
       },
       "critical_issues": 0,
       "warning_issues": 1,
-      "info_issues": 13,
+      "info_issues": 15,
       "latest_published": "2026-12-23T20:07:32.317000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T20:22:07.474954+00:00",
+      "last_scrape": "2026-12-23T20:38:21.231839+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 328,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-23T20:22:35+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-23T20:38:23.948163+00:00",
       "last_error": ""
     },
     {
@@ -453,8 +481,8 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 90,
-      "average_words": 303,
-      "average_quality": 70,
+      "average_words": 316,
+      "average_quality": 71,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 9,
@@ -462,11 +490,11 @@
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 8,
-      "latest_published": "2026-12-23T17:42:12.631000+00:00",
+      "info_issues": 10,
+      "latest_published": "2026-12-23T20:39:35.258000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T20:10:01.394128+00:00",
+      "last_scrape": "2026-12-23T20:26:24.760900+00:00",
       "last_error": ""
     },
     {
@@ -650,7 +678,7 @@
       "latest_published": "2026-12-23T17:08:18+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T20:22:08.883099+00:00",
+      "last_scrape": "2026-12-23T20:38:22.145071+00:00",
       "last_error": ""
     },
     {
@@ -677,32 +705,6 @@
       "found_this_run": 10,
       "tracked": 5,
       "last_scrape": "2026-12-21T05:14:00.057427+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 322,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-23T19:55:44+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-23T20:06:09.290740+00:00",
       "last_error": ""
     },
     {
@@ -959,6 +961,36 @@
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "3159520ec2aa52c1",
+      "source": "Toronto Star",
+      "title": "Officials say Albertans affected by massive cyberattack to be contacted soon",
+      "url": "https://www.thestar.com/news/canada/alberta/officials-say-albertans-affected-by-massive-cyberattack-to-be-contacted-soon/article_fea3dced-b014-5657-a792-bd525b11baf5.html",
+      "published": "2026-12-23T20:22:35+00:00",
+      "content_status": "full",
+      "word_count": 215,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "3159520ec2aa52c1",
+      "source": "Toronto Star",
+      "title": "Officials say Albertans affected by massive cyberattack to be contacted soon",
+      "url": "https://www.thestar.com/news/canada/alberta/officials-say-albertans-affected-by-massive-cyberattack-to-be-contacted-soon/article_fea3dced-b014-5657-a792-bd525b11baf5.html",
+      "published": "2026-12-23T20:22:35+00:00",
+      "content_status": "full",
+      "word_count": 215,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
       "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
@@ -1151,6 +1183,36 @@
       "content_status": "full",
       "word_count": 631,
       "quality_score": 81,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "786876dac073e99e",
+      "source": "CTV News London",
+      "title": "Dealing with ‘seasonal depression’ during the holiday season",
+      "url": "https://www.ctvnews.ca/london/article/dealing-with-seasonal-depression-during-the-holiday-season",
+      "published": "2026-12-23T20:39:35.258000+00:00",
+      "content_status": "full",
+      "word_count": 331,
+      "quality_score": 76,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 12/100",
+      "story_id": "786876dac073e99e",
+      "source": "CTV News London",
+      "title": "Dealing with ‘seasonal depression’ during the holiday season",
+      "url": "https://www.ctvnews.ca/london/article/dealing-with-seasonal-depression-during-the-holiday-season",
+      "published": "2026-12-23T20:39:35.258000+00:00",
+      "content_status": "full",
+      "word_count": 331,
+      "quality_score": 76,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -1848,6 +1910,36 @@
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
+      "story_id": "ca5645e0f332077a",
+      "source": "The Globe and Mail",
+      "title": "B.C.’s top court rejects revival of ‘faint hope’ parole for first-degree murder",
+      "url": "https://www.theglobeandmail.com/canada/article-bc-court-of-appeal-rejects-faint-hope-parole-first-degree-murder",
+      "published": "2026-12-23T17:54:28.952000+00:00",
+      "content_status": "full",
+      "word_count": 648,
+      "quality_score": 81,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "ca5645e0f332077a",
+      "source": "The Globe and Mail",
+      "title": "B.C.’s top court rejects revival of ‘faint hope’ parole for first-degree murder",
+      "url": "https://www.theglobeandmail.com/canada/article-bc-court-of-appeal-rejects-faint-hope-parole-first-degree-murder",
+      "published": "2026-12-23T17:54:28.952000+00:00",
+      "content_status": "full",
+      "word_count": 648,
+      "quality_score": 81,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
       "story_id": "2f9ad3d1f45fa4f2",
       "source": "The Globe and Mail",
       "title": "Canadian dollar weakens as GDP data supports bets on rate-hike pause",
@@ -1920,33 +2012,33 @@
     },
     {
       "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "2905b067a4b97e61",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "e07fb1fb4c09479b",
       "source": "The Globe and Mail",
-      "title": "Morning Update: Ontario’s diploma integrity",
-      "url": "https://www.theglobeandmail.com/canada/article-morning-update-ontarios-diploma-integrity",
-      "published": "2026-12-23T11:13:08.011000+00:00",
-      "content_status": "partial",
-      "word_count": 833,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "title": "Ottawa allows B.C. open-net salmon farms to continue until 2034",
+      "url": "https://www.theglobeandmail.com/canada/british-columbia/article-ottawa-allows-bc-open-net-salmon-farms-to-continue",
+      "published": "2026-12-23T18:45:16.814000+00:00",
+      "content_status": "full",
+      "word_count": 243,
+      "quality_score": 69,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "dd634ded0a31a8c0",
+      "story_id": "e07fb1fb4c09479b",
       "source": "The Globe and Mail",
-      "title": "Ontario Education Minister vows to hold private schools accountable after foreign-ownership revelations",
-      "url": "https://www.theglobeandmail.com/canada/article-ontario-education-minister-calandra-private-schools-foreign-ownership",
-      "published": "2026-12-23T11:00:00+00:00",
+      "title": "Ottawa allows B.C. open-net salmon farms to continue until 2034",
+      "url": "https://www.theglobeandmail.com/canada/british-columbia/article-ottawa-allows-bc-open-net-salmon-farms-to-continue",
+      "published": "2026-12-23T18:45:16.814000+00:00",
       "content_status": "full",
-      "word_count": 1036,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 243,
+      "quality_score": 69,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2028,15 +2120,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "94821bfa1f7fdf8e",
+      "story_id": "1c8df2d118893273",
       "source": "The Globe and Mail",
-      "title": "Winter storms across Canada threaten holiday travel",
-      "url": "https://www.theglobeandmail.com/canada/article-weather-winter-storms-holiday-travel",
-      "published": "2026-12-23T11:19:27.130000+00:00",
+      "title": "U.S. excludes Canadian military from two exercises, report says",
+      "url": "https://www.theglobeandmail.com/world/article-us-excludes-canadian-military-from-exercises",
+      "published": "2026-12-23T17:27:46.899000+00:00",
       "content_status": "full",
-      "word_count": 536,
-      "quality_score": 94,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 297,
+      "quality_score": 76,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2148,15 +2240,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "37bf3854237bdd18",
+      "story_id": "3159520ec2aa52c1",
       "source": "Toronto Star",
-      "title": "Russian drones damage Canadian diplomatic building in Kyiv but no staff injured",
-      "url": "https://www.thestar.com/news/canada/cp-newsalert-russian-drones-damage-canadian-diplomatic-building-in-kyiv/article_c67a5669-eb50-5996-b298-21cf31b1c952.html",
-      "published": "2026-12-23T16:20:00+00:00",
+      "title": "Officials say Albertans affected by massive cyberattack to be contacted soon",
+      "url": "https://www.thestar.com/news/canada/alberta/officials-say-albertans-affected-by-massive-cyberattack-to-be-contacted-soon/article_fea3dced-b014-5657-a792-bd525b11baf5.html",
+      "published": "2026-12-23T20:22:35+00:00",
       "content_status": "full",
-      "word_count": 154,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 215,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2241,6 +2333,41 @@
       "extraction_profile": "global",
       "local_score": 83,
       "issues": []
+    },
+    {
+      "id": "786876dac073e99e",
+      "source": "CTV News London",
+      "title": "Dealing with ‘seasonal depression’ during the holiday season",
+      "url": "https://www.ctvnews.ca/london/article/dealing-with-seasonal-depression-during-the-holiday-season",
+      "published": "2026-12-23T20:39:35.258000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 331,
+      "paragraph_count": 14,
+      "inline_image_count": 0,
+      "quality_score": 76,
+      "quality_grade": "good",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 12,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 12/100"
+        }
+      ]
     },
     {
       "id": "7ecdcf708b5b42bb",
@@ -2494,28 +2621,6 @@
       "extraction_method": "embedded-json:ctv",
       "extraction_profile": "ctv",
       "local_score": 35,
-      "issues": []
-    },
-    {
-      "id": "ed93998f4f5fcc08",
-      "source": "CTV News London",
-      "title": "GoodLife Fitness moving into former Hudson’s Bay at Masonville Place",
-      "url": "https://www.ctvnews.ca/london/article/goodlife-fitness-moving-into-former-hudsons-bay-at-masonville-place",
-      "published": "2026-12-22T18:17:35.642000+00:00",
-      "audit_status": "pass",
-      "audit_score": 100,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 0,
-      "content_status": "full",
-      "word_count": 200,
-      "paragraph_count": 5,
-      "inline_image_count": 1,
-      "quality_score": 62,
-      "quality_grade": "partial",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 32,
       "issues": []
     },
     {
@@ -3863,6 +3968,105 @@
       ]
     },
     {
+      "id": "e07fb1fb4c09479b",
+      "source": "The Globe and Mail",
+      "title": "Ottawa allows B.C. open-net salmon farms to continue until 2034",
+      "url": "https://www.theglobeandmail.com/canada/british-columbia/article-ottawa-allows-bc-open-net-salmon-farms-to-continue",
+      "published": "2026-12-23T18:45:16.814000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 243,
+      "paragraph_count": 10,
+      "inline_image_count": 0,
+      "quality_score": 69,
+      "quality_grade": "good",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "ca5645e0f332077a",
+      "source": "The Globe and Mail",
+      "title": "B.C.’s top court rejects revival of ‘faint hope’ parole for first-degree murder",
+      "url": "https://www.theglobeandmail.com/canada/article-bc-court-of-appeal-rejects-faint-hope-parole-first-degree-murder",
+      "published": "2026-12-23T17:54:28.952000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 648,
+      "paragraph_count": 20,
+      "inline_image_count": 0,
+      "quality_score": 81,
+      "quality_grade": "good",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "1c8df2d118893273",
+      "source": "The Globe and Mail",
+      "title": "U.S. excludes Canadian military from two exercises, report says",
+      "url": "https://www.theglobeandmail.com/world/article-us-excludes-canadian-military-from-exercises",
+      "published": "2026-12-23T17:27:46.899000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 297,
+      "paragraph_count": 13,
+      "inline_image_count": 0,
+      "quality_score": 76,
+      "quality_grade": "good",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "2f9ad3d1f45fa4f2",
       "source": "The Globe and Mail",
       "title": "Canadian dollar weakens as GDP data supports bets on rate-hike pause",
@@ -4046,93 +4250,6 @@
       "word_count": 850,
       "paragraph_count": 23,
       "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "94821bfa1f7fdf8e",
-      "source": "The Globe and Mail",
-      "title": "Winter storms across Canada threaten holiday travel",
-      "url": "https://www.theglobeandmail.com/canada/article-weather-winter-storms-holiday-travel",
-      "published": "2026-12-23T11:19:27.130000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 536,
-      "paragraph_count": 20,
-      "inline_image_count": 0,
-      "quality_score": 94,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "2905b067a4b97e61",
-      "source": "The Globe and Mail",
-      "title": "Morning Update: Ontario’s diploma integrity",
-      "url": "https://www.theglobeandmail.com/canada/article-morning-update-ontarios-diploma-integrity",
-      "published": "2026-12-23T11:13:08.011000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 833,
-      "paragraph_count": 25,
-      "inline_image_count": 5,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "dd634ded0a31a8c0",
-      "source": "The Globe and Mail",
-      "title": "Ontario Education Minister vows to hold private schools accountable after foreign-ownership revelations",
-      "url": "https://www.theglobeandmail.com/canada/article-ontario-education-minister-calandra-private-schools-foreign-ownership",
-      "published": "2026-12-23T11:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1036,
-      "paragraph_count": 23,
-      "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4431,6 +4548,47 @@
       ]
     },
     {
+      "id": "3159520ec2aa52c1",
+      "source": "Toronto Star",
+      "title": "Officials say Albertans affected by massive cyberattack to be contacted soon",
+      "url": "https://www.thestar.com/news/canada/alberta/officials-say-albertans-affected-by-massive-cyberattack-to-be-contacted-soon/article_fea3dced-b014-5657-a792-bd525b11baf5.html",
+      "published": "2026-12-23T20:22:35+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 215,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "2ec316912b05d92f",
       "source": "Toronto Star",
       "title": "B.C. Court of Appeal rules against 'faint hope' parole for first-degree murderers",
@@ -4676,35 +4834,6 @@
       "content_status": "full",
       "word_count": 775,
       "paragraph_count": 34,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "37bf3854237bdd18",
-      "source": "Toronto Star",
-      "title": "Russian drones damage Canadian diplomatic building in Kyiv but no staff injured",
-      "url": "https://www.thestar.com/news/canada/cp-newsalert-russian-drones-damage-canadian-diplomatic-building-in-kyiv/article_c67a5669-eb50-5996-b298-21cf31b1c952.html",
-      "published": "2026-12-23T16:20:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 154,
-      "paragraph_count": 11,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
