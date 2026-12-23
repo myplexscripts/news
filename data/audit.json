@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-23T09:14:09.939873+00:00",
-  "generated_at_london": "2026-12-23T04:14:09.939873-05:00",
-  "news_generated_at": "2026-12-23T09:08:32.135922+00:00",
+  "generated_at": "2026-12-23T09:25:20.717287+00:00",
+  "generated_at_london": "2026-12-23T04:25:20.717287-05:00",
+  "news_generated_at": "2026-12-23T09:24:09.395685+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 622,
+    "archive_story_count": 624,
     "source_count": 28,
     "audited_story_count": 96,
-    "pass_story_count": 83,
-    "review_story_count": 9,
+    "pass_story_count": 82,
+    "review_story_count": 10,
     "fail_story_count": 4,
     "critical_issue_count": 4,
-    "warning_issue_count": 13,
+    "warning_issue_count": 14,
     "info_issue_count": 83,
     "healthy_source_count": 10,
     "review_source_count": 5,
@@ -184,24 +184,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
+      "pass": 7,
+      "review": 1,
       "fail": 2,
-      "pass_rate": 80,
+      "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 352,
-      "average_quality": 96,
+      "average_words": 426,
+      "average_quality": 95,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "trafilatura:fallback": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 2,
-      "warning_issues": 0,
+      "warning_issues": 1,
       "info_issues": 10,
-      "latest_published": "2026-12-23T00:12:55+00:00",
+      "latest_published": "2026-12-23T09:00:14+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T00:27:05.220233+00:00",
+      "last_scrape": "2026-12-23T09:22:39.666577+00:00",
       "last_error": ""
     },
     {
@@ -279,7 +280,7 @@
     {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -298,7 +299,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb0lMMjB2TUdJeGRERW9"
+      "last_error": ""
     },
     {
       "source": "Government of Canada News",
@@ -568,7 +569,7 @@
       "warning_issues": 0,
       "info_issues": 1,
       "latest_published": "2026-12-18T05:00:00+00:00",
-      "found_this_run": 9,
+      "found_this_run": 10,
       "tracked": 1,
       "last_scrape": "2026-12-18T13:12:26.148959+00:00",
       "last_error": ""
@@ -649,7 +650,7 @@
       "latest_published": "2026-12-22T23:02:12+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T09:06:32.763454+00:00",
+      "last_scrape": "2026-12-23T09:22:37.361324+00:00",
       "last_error": ""
     },
     {
@@ -689,19 +690,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 700,
-      "average_quality": 95,
+      "average_words": 554,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 13,
-      "latest_published": "2026-12-23T02:27:02.008000+00:00",
+      "latest_published": "2026-12-23T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T03:35:31.059078+00:00",
+      "last_scrape": "2026-12-23T09:22:35.762014+00:00",
       "last_error": ""
     },
     {
@@ -986,6 +988,21 @@
       "word_count": 569,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "10 inline images",
+      "story_id": "3a134269f8c6316c",
+      "source": "Toronto Star",
+      "title": "'Going to miss it': Last call at 24-hour B.C. eatery closing for first and final time",
+      "url": "https://www.thestar.com/news/canada/british-columbia/going-to-miss-it-last-call-at-24-hour-b-c-eatery-closing-for-first-and-final-time/article_23fc385c-74e0-576c-99a7-f31e6c612968.html",
+      "published": "2026-12-23T09:00:14+00:00",
+      "content_status": "full",
+      "word_count": 976,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
@@ -1952,15 +1969,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "1466478310a9c836",
+      "story_id": "a1d300f10ca1379f",
       "source": "The Globe and Mail",
-      "title": "Eight Globe investigations that made the biggest impact in 2026",
-      "url": "https://www.theglobeandmail.com/canada/article-eight-globe-investigations-that-made-the-biggest-impact-in-2026",
-      "published": "2026-12-22T12:00:00+00:00",
+      "title": "Lawyer and MPP David Cooke had a healthy skepticism of power, prestige and self-importance",
+      "url": "https://www.theglobeandmail.com/life/article-lawyer-and-mpp-david-cooke",
+      "published": "2026-12-23T09:00:00+00:00",
       "content_status": "full",
-      "word_count": 2197,
-      "quality_score": 97,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 743,
+      "quality_score": 88,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2051,6 +2068,21 @@
       "word_count": 338,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "3a134269f8c6316c",
+      "source": "Toronto Star",
+      "title": "'Going to miss it': Last call at 24-hour B.C. eatery closing for first and final time",
+      "url": "https://www.thestar.com/news/canada/british-columbia/going-to-miss-it-last-call-at-24-hour-b-c-eatery-closing-for-first-and-final-time/article_23fc385c-74e0-576c-99a7-f31e6c612968.html",
+      "published": "2026-12-23T09:00:14+00:00",
+      "content_status": "full",
+      "word_count": 976,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
@@ -2154,21 +2186,6 @@
       "published": "2026-12-22T23:46:36+00:00",
       "content_status": "full",
       "word_count": 210,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "6201f65919fb3747",
-      "source": "Toronto Star",
-      "title": "Police search for man who allegedly punched officer, stole cruiser",
-      "url": "https://www.thestar.com/news/ontario/police-search-for-man-who-allegedly-punched-officer-stole-cruiser/article_eca7aa8a-3883-5be5-be47-b2f3e82317ec.html",
-      "published": "2026-12-22T20:31:53+00:00",
-      "content_status": "full",
-      "word_count": 238,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3848,6 +3865,35 @@
       ]
     },
     {
+      "id": "a1d300f10ca1379f",
+      "source": "The Globe and Mail",
+      "title": "Lawyer and MPP David Cooke had a healthy skepticism of power, prestige and self-importance",
+      "url": "https://www.theglobeandmail.com/life/article-lawyer-and-mpp-david-cooke",
+      "published": "2026-12-23T09:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 743,
+      "paragraph_count": 22,
+      "inline_image_count": 1,
+      "quality_score": 88,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "0bd9a0b2b23871ec",
       "source": "The Globe and Mail",
       "title": "Doctor at centre of licensing controversy denies allegations at sex-assault trial",
@@ -4118,35 +4164,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "1466478310a9c836",
-      "source": "The Globe and Mail",
-      "title": "Eight Globe investigations that made the biggest impact in 2026",
-      "url": "https://www.theglobeandmail.com/canada/article-eight-globe-investigations-that-made-the-biggest-impact-in-2026",
-      "published": "2026-12-22T12:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 2197,
-      "paragraph_count": 53,
-      "inline_image_count": 8,
-      "quality_score": 97,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -4439,6 +4456,41 @@
       ]
     },
     {
+      "id": "3a134269f8c6316c",
+      "source": "Toronto Star",
+      "title": "'Going to miss it': Last call at 24-hour B.C. eatery closing for first and final time",
+      "url": "https://www.thestar.com/news/canada/british-columbia/going-to-miss-it-last-call-at-24-hour-b-c-eatery-closing-for-first-and-final-time/article_23fc385c-74e0-576c-99a7-f31e6c612968.html",
+      "published": "2026-12-23T09:00:14+00:00",
+      "audit_status": "review",
+      "audit_score": 85,
+      "critical_count": 0,
+      "warning_count": 1,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 976,
+      "paragraph_count": 37,
+      "inline_image_count": 10,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "10 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "f449548c54537fc8",
       "source": "Toronto Star",
       "title": "B.C. says massive KSM mine is substantially started, after court-ordered reassessment",
@@ -4703,35 +4755,6 @@
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "75 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "6201f65919fb3747",
-      "source": "Toronto Star",
-      "title": "Police search for man who allegedly punched officer, stole cruiser",
-      "url": "https://www.thestar.com/news/ontario/police-search-for-man-who-allegedly-punched-officer-stole-cruiser/article_eca7aa8a-3883-5be5-be47-b2f3e82317ec.html",
-      "published": "2026-12-22T20:31:53+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 238,
-      "paragraph_count": 20,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
