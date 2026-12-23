@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-23T16:16:24.965990+00:00",
-  "generated_at_london": "2026-12-23T11:16:24.965990-05:00",
-  "news_generated_at": "2026-12-23T16:12:05.900750+00:00",
+  "generated_at": "2026-12-23T16:28:36.110152+00:00",
+  "generated_at_london": "2026-12-23T11:28:36.110152-05:00",
+  "news_generated_at": "2026-12-23T16:27:14.606424+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 624,
@@ -14,7 +14,7 @@
     "fail_story_count": 3,
     "critical_issue_count": 3,
     "warning_issue_count": 15,
-    "info_issue_count": 81,
+    "info_issue_count": 82,
     "healthy_source_count": 10,
     "review_source_count": 5,
     "error_source_count": 2,
@@ -182,7 +182,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -200,10 +200,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-23T14:49:09+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-23T15:23:39.503353+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -480,19 +480,19 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 274,
-      "average_quality": 68,
+      "average_words": 276,
+      "average_quality": 69,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 10
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 7,
-      "latest_published": "2026-12-23T15:37:05.348000+00:00",
+      "info_issues": 8,
+      "latest_published": "2026-12-23T16:14:22.945000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T15:57:41.572548+00:00",
+      "last_scrape": "2026-12-23T16:23:47.042877+00:00",
       "last_error": ""
     },
     {
@@ -532,19 +532,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 672,
-      "average_quality": 96,
+      "average_words": 673,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-23T15:56:20+00:00",
+      "latest_published": "2026-12-23T16:20:19+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T16:10:13.074252+00:00",
+      "last_scrape": "2026-12-23T16:25:39.219027+00:00",
       "last_error": ""
     },
     {
@@ -676,7 +677,7 @@
       "latest_published": "2026-12-23T11:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T16:10:17.570199+00:00",
+      "last_scrape": "2026-12-23T16:25:42.136259+00:00",
       "last_error": ""
     },
     {
@@ -1260,17 +1261,32 @@
     },
     {
       "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "48ee68376527e35f",
+      "source": "CTV News London",
+      "title": "Snow squall, special weather statement in effect",
+      "url": "https://www.ctvnews.ca/london/article/snow-squall-special-weather-statement-in-effect",
+      "published": "2026-12-23T16:14:22.945000+00:00",
+      "content_status": "full",
+      "word_count": 232,
+      "quality_score": 69,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "75e03e1471e55aaf",
+      "story_id": "48ee68376527e35f",
       "source": "CTV News London",
-      "title": "OPP urge to be mindful when putting garbage at the curb this holiday season",
-      "url": "https://www.ctvnews.ca/london/article/opp-urge-to-be-mindful-when-putting-garbage-at-the-curb-this-holiday-season",
-      "published": "2026-12-22T14:11:40.127000+00:00",
+      "title": "Snow squall, special weather statement in effect",
+      "url": "https://www.ctvnews.ca/london/article/snow-squall-special-weather-statement-in-effect",
+      "published": "2026-12-23T16:14:22.945000+00:00",
       "content_status": "full",
-      "word_count": 217,
-      "quality_score": 58,
+      "word_count": 232,
+      "quality_score": 69,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -1533,21 +1549,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "da8e1fa0d2219763",
-      "source": "Global News Canada",
-      "title": "Halifax Transit reducing Alderney ferry service next month due to repairs, inspection",
-      "url": "https://globalnews.ca/news/12203129/alderney-ferry-reduced-service-repairs",
-      "published": "2026-12-22T19:43:24+00:00",
-      "content_status": "full",
-      "word_count": 357,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "b9ca5e7baa114039",
       "source": "Global News Canada",
       "title": "Jeffrey Rath says U.S. lenders suing him for $112 million actually owe him money",
@@ -1587,6 +1588,21 @@
       "word_count": 272,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "8ac8e40e5f5e76b2",
+      "source": "Global News Canada",
+      "title": "Saskatoon family rebuilding after devastating house fire",
+      "url": "https://globalnews.ca/news/12202033/saskatoon-family-rebuilding-after-devastating-house-fire",
+      "published": "2026-12-23T16:20:19+00:00",
+      "content_status": "full",
+      "word_count": 367,
+      "quality_score": 78,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -2243,6 +2259,41 @@
       "issues": []
     },
     {
+      "id": "48ee68376527e35f",
+      "source": "CTV News London",
+      "title": "Snow squall, special weather statement in effect",
+      "url": "https://www.ctvnews.ca/london/article/snow-squall-special-weather-statement-in-effect",
+      "published": "2026-12-23T16:14:22.945000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 232,
+      "paragraph_count": 11,
+      "inline_image_count": 0,
+      "quality_score": 69,
+      "quality_grade": "good",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "dd5b77e670ccd923",
       "source": "CTV News London",
       "title": "Transport truck driver charged after U-turn on Highway 401",
@@ -2479,35 +2530,6 @@
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
           "detail": "Local score 16/100"
-        }
-      ]
-    },
-    {
-      "id": "75e03e1471e55aaf",
-      "source": "CTV News London",
-      "title": "OPP urge to be mindful when putting garbage at the curb this holiday season",
-      "url": "https://www.ctvnews.ca/london/article/opp-urge-to-be-mindful-when-putting-garbage-at-the-curb-this-holiday-season",
-      "published": "2026-12-22T14:11:40.127000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 217,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 58,
-      "quality_grade": "partial",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
         }
       ]
     },
@@ -3217,6 +3239,35 @@
       ]
     },
     {
+      "id": "8ac8e40e5f5e76b2",
+      "source": "Global News Canada",
+      "title": "Saskatoon family rebuilding after devastating house fire",
+      "url": "https://globalnews.ca/news/12202033/saskatoon-family-rebuilding-after-devastating-house-fire",
+      "published": "2026-12-23T16:20:19+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 367,
+      "paragraph_count": 14,
+      "inline_image_count": 1,
+      "quality_score": 78,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "169995df1fa164a9",
       "source": "Global News Canada",
       "title": "Can Christmas dinner kits at some retailers get consumers to spend more?",
@@ -3462,35 +3513,6 @@
       "content_status": "full",
       "word_count": 780,
       "paragraph_count": 22,
-      "inline_image_count": 3,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "da8e1fa0d2219763",
-      "source": "Global News Canada",
-      "title": "Halifax Transit reducing Alderney ferry service next month due to repairs, inspection",
-      "url": "https://globalnews.ca/news/12203129/alderney-ferry-reduced-service-repairs",
-      "published": "2026-12-22T19:43:24+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 357,
-      "paragraph_count": 15,
       "inline_image_count": 3,
       "quality_score": 96,
       "quality_grade": "good",
