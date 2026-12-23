@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-23T11:51:43.076689+00:00",
-  "generated_at_london": "2026-12-23T06:51:43.076689-05:00",
-  "news_generated_at": "2026-12-23T11:46:07.980751+00:00",
+  "generated_at": "2026-12-23T12:04:45.794340+00:00",
+  "generated_at_london": "2026-12-23T07:04:45.794340-05:00",
+  "news_generated_at": "2026-12-23T12:03:00.216362+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 627,
+    "archive_story_count": 628,
     "source_count": 28,
     "audited_story_count": 96,
-    "pass_story_count": 83,
-    "review_story_count": 10,
+    "pass_story_count": 82,
+    "review_story_count": 11,
     "fail_story_count": 3,
     "critical_issue_count": 3,
-    "warning_issue_count": 15,
+    "warning_issue_count": 17,
     "info_issue_count": 81,
     "healthy_source_count": 9,
     "review_source_count": 6,
@@ -42,10 +42,10 @@
       "warning_issues": 0,
       "info_issues": 1,
       "latest_published": "2026-12-19T09:57:56+00:00",
-      "found_this_run": 1,
+      "found_this_run": 0,
       "tracked": 1,
       "last_scrape": "2026-12-22T04:17:10.208732+00:00",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7ff87f6ea720>, 'Connection to weather.gc"
     },
     {
       "source": "Fanshawe College Newsroom",
@@ -211,24 +211,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 9,
-      "review": 0,
+      "pass": 8,
+      "review": 1,
       "fail": 1,
-      "pass_rate": 90,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 431,
-      "average_quality": 96,
+      "average_words": 441,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "reader:semantic-rich-v1": 9,
+        "dom:star:article": 1
       },
       "critical_issues": 1,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
       "latest_published": "2026-12-23T10:48:19+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T10:57:40.754376+00:00",
+      "last_scrape": "2026-12-23T12:00:39.841301+00:00",
       "last_error": ""
     },
     {
@@ -346,7 +347,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 8,
+      "found_this_run": 7,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -677,7 +678,7 @@
       "latest_published": "2026-12-23T11:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T11:44:27.022383+00:00",
+      "last_scrape": "2026-12-23T12:00:37.409089+00:00",
       "last_error": ""
     },
     {
@@ -1003,6 +1004,36 @@
       "word_count": 2904,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "83d4656c2f9eaa27",
+      "source": "Toronto Star",
+      "title": "Is an AI data centre coming to former Stelco lands? New flyer explains 'full scope' of plans",
+      "url": "https://www.thestar.com/news/ontario/hamilton-steelport-former-stelco-ai-data-centre/article_d9a27cc8-d627-5ba3-b357-ff17c1ddd727.html",
+      "published": "2026-12-23T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 195,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "83d4656c2f9eaa27",
+      "source": "Toronto Star",
+      "title": "Is an AI data centre coming to former Stelco lands? New flyer explains 'full scope' of plans",
+      "url": "https://www.thestar.com/news/ontario/hamilton-steelport-former-stelco-ai-data-centre/article_d9a27cc8-d627-5ba3-b357-ff17c1ddd727.html",
+      "published": "2026-12-23T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 195,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2089,21 +2120,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "e0f5ee6d3f0b37d9",
-      "source": "Toronto Star",
-      "title": "Cowichan want to limit private sales in land claim area to the Crown during appeal",
-      "url": "https://www.thestar.com/news/canada/british-columbia/cowichan-want-to-limit-private-sales-in-land-claim-area-to-the-crown-during-appeal/article_aebdb2df-f75b-5801-886c-6d9d01ca6799.html",
-      "published": "2026-12-22T20:59:17+00:00",
-      "content_status": "full",
-      "word_count": 92,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "983f3f80c768a9ac",
       "source": "Toronto Star",
       "title": "Defence agency's new powers are a 'massive deal,' says procurement chief Stephen Fuhr",
@@ -2143,6 +2159,21 @@
       "word_count": 331,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "83d4656c2f9eaa27",
+      "source": "Toronto Star",
+      "title": "Is an AI data centre coming to former Stelco lands? New flyer explains 'full scope' of plans",
+      "url": "https://www.thestar.com/news/ontario/hamilton-steelport-former-stelco-ai-data-centre/article_d9a27cc8-d627-5ba3-b357-ff17c1ddd727.html",
+      "published": "2026-12-23T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 195,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4455,6 +4486,47 @@
       ]
     },
     {
+      "id": "83d4656c2f9eaa27",
+      "source": "Toronto Star",
+      "title": "Is an AI data centre coming to former Stelco lands? New flyer explains 'full scope' of plans",
+      "url": "https://www.thestar.com/news/ontario/hamilton-steelport-former-stelco-ai-data-centre/article_d9a27cc8-d627-5ba3-b357-ff17c1ddd727.html",
+      "published": "2026-12-23T10:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 195,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "3a134269f8c6316c",
       "source": "Toronto Star",
       "title": "'Going to miss it': Last call at 24-hour B.C. eatery closing for first and final time",
@@ -4676,35 +4748,6 @@
       "info_count": 1,
       "content_status": "full",
       "word_count": 82,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "e0f5ee6d3f0b37d9",
-      "source": "Toronto Star",
-      "title": "Cowichan want to limit private sales in land claim area to the Crown during appeal",
-      "url": "https://www.thestar.com/news/canada/british-columbia/cowichan-want-to-limit-private-sales-in-land-claim-area-to-the-crown-during-appeal/article_aebdb2df-f75b-5801-886c-6d9d01ca6799.html",
-      "published": "2026-12-22T20:59:17+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 92,
       "paragraph_count": 2,
       "inline_image_count": 0,
       "quality_score": 96,
