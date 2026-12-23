@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-23T19:10:31.631012+00:00",
-  "generated_at_london": "2026-12-23T14:10:31.631012-05:00",
-  "news_generated_at": "2026-12-23T19:04:45.373541+00:00",
+  "generated_at": "2026-12-23T19:22:43.625725+00:00",
+  "generated_at_london": "2026-12-23T14:22:43.625725-05:00",
+  "news_generated_at": "2026-12-23T19:20:59.555192+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 612,
     "source_count": 28,
     "audited_story_count": 96,
-    "pass_story_count": 84,
-    "review_story_count": 10,
+    "pass_story_count": 82,
+    "review_story_count": 12,
     "fail_story_count": 2,
     "critical_issue_count": 2,
-    "warning_issue_count": 15,
+    "warning_issue_count": 19,
     "info_issue_count": 84,
     "healthy_source_count": 10,
     "review_source_count": 5,
@@ -182,28 +182,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 8,
+      "review": 2,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 474,
-      "average_quality": 96,
+      "average_words": 410,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
       },
       "critical_issues": 0,
-      "warning_issues": 0,
+      "warning_issues": 4,
       "info_issues": 10,
-      "latest_published": "2026-12-23T18:00:03+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-23T18:58:00+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T18:15:38.017097+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-23T19:18:58.944191+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -493,7 +494,7 @@
       "latest_published": "2026-12-23T17:42:12.631000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T18:51:57.774703+00:00",
+      "last_scrape": "2026-12-23T19:07:11.559912+00:00",
       "last_error": ""
     },
     {
@@ -677,7 +678,7 @@
       "latest_published": "2026-12-23T17:08:18+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T19:02:57.906232+00:00",
+      "last_scrape": "2026-12-23T19:18:55.297025+00:00",
       "last_error": ""
     },
     {
@@ -988,6 +989,66 @@
       "word_count": 763,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "ec4f8477ef8c25f8",
+      "source": "Toronto Star",
+      "title": "590 kilograms of cannabis destined for the U.K. was intercepted in Halifax",
+      "url": "https://www.thestar.com/news/canada/nova-scotia/590-kilograms-of-cannabis-destined-for-the-u-k-was-intercepted-in-halifax/article_104a784f-0baa-51af-80ce-706871200b85.html",
+      "published": "2026-12-23T18:58:00+00:00",
+      "content_status": "full",
+      "word_count": 207,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "ec4f8477ef8c25f8",
+      "source": "Toronto Star",
+      "title": "590 kilograms of cannabis destined for the U.K. was intercepted in Halifax",
+      "url": "https://www.thestar.com/news/canada/nova-scotia/590-kilograms-of-cannabis-destined-for-the-u-k-was-intercepted-in-halifax/article_104a784f-0baa-51af-80ce-706871200b85.html",
+      "published": "2026-12-23T18:58:00+00:00",
+      "content_status": "full",
+      "word_count": 207,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "0a9b75cc8ed9451f",
+      "source": "Toronto Star",
+      "title": "B.C. First Nation digs in against huge mine after 'substantial start' designation",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-first-nation-digs-in-against-huge-mine-after-substantial-start-designation/article_8f64c551-781a-5235-8aae-ae66d1b2af8e.html",
+      "published": "2026-12-23T18:54:50+00:00",
+      "content_status": "full",
+      "word_count": 226,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "0a9b75cc8ed9451f",
+      "source": "Toronto Star",
+      "title": "B.C. First Nation digs in against huge mine after 'substantial start' designation",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-first-nation-digs-in-against-huge-mine-after-substantial-start-designation/article_8f64c551-781a-5235-8aae-ae66d1b2af8e.html",
+      "published": "2026-12-23T18:54:50+00:00",
+      "content_status": "full",
+      "word_count": 226,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2074,15 +2135,30 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "285ca7894ebc03a4",
+      "story_id": "ec4f8477ef8c25f8",
       "source": "Toronto Star",
-      "title": "As Supreme Court denounces racial profiling, Ontario experts say ruling and its language 'long overdue'",
-      "url": "https://www.thestar.com/news/canada/as-supreme-court-denounces-racial-profiling-ontario-experts-say-ruling-and-its-language-long-overdue/article_fe185291-2835-43b9-b3cf-0d9339012f0c.html",
-      "published": "2026-12-23T14:43:00+00:00",
+      "title": "590 kilograms of cannabis destined for the U.K. was intercepted in Halifax",
+      "url": "https://www.thestar.com/news/canada/nova-scotia/590-kilograms-of-cannabis-destined-for-the-u-k-was-intercepted-in-halifax/article_104a784f-0baa-51af-80ce-706871200b85.html",
+      "published": "2026-12-23T18:58:00+00:00",
       "content_status": "full",
-      "word_count": 917,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 207,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "0a9b75cc8ed9451f",
+      "source": "Toronto Star",
+      "title": "B.C. First Nation digs in against huge mine after 'substantial start' designation",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-first-nation-digs-in-against-huge-mine-after-substantial-start-designation/article_8f64c551-781a-5235-8aae-ae66d1b2af8e.html",
+      "published": "2026-12-23T18:54:50+00:00",
+      "content_status": "full",
+      "word_count": 226,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2111,21 +2187,6 @@
       "published": "2026-12-23T14:49:09+00:00",
       "content_status": "full",
       "word_count": 1014,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "1220f1e0c02abbdd",
-      "source": "Toronto Star",
-      "title": "Erratic e-bike rider who allegedly punched officer, crashed stolen cruiser arrested",
-      "url": "https://www.thestar.com/news/ontario/erratic-e-bike-rider-who-allegedly-punched-officer-crashed-stolen-cruiser-arrested/article_b30142cd-cf82-5d7e-ac13-3acf2edf8284.html",
-      "published": "2026-12-23T14:20:08+00:00",
-      "content_status": "full",
-      "word_count": 156,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -4474,6 +4535,88 @@
       ]
     },
     {
+      "id": "ec4f8477ef8c25f8",
+      "source": "Toronto Star",
+      "title": "590 kilograms of cannabis destined for the U.K. was intercepted in Halifax",
+      "url": "https://www.thestar.com/news/canada/nova-scotia/590-kilograms-of-cannabis-destined-for-the-u-k-was-intercepted-in-halifax/article_104a784f-0baa-51af-80ce-706871200b85.html",
+      "published": "2026-12-23T18:58:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 207,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "0a9b75cc8ed9451f",
+      "source": "Toronto Star",
+      "title": "B.C. First Nation digs in against huge mine after 'substantial start' designation",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-first-nation-digs-in-against-huge-mine-after-substantial-start-designation/article_8f64c551-781a-5235-8aae-ae66d1b2af8e.html",
+      "published": "2026-12-23T18:54:50+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 226,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "c3f71cc7193523a8",
       "source": "Toronto Star",
       "title": "CP NewsAlert: Feds delay salmon net farm ban in B.C., lift 'closed containment' rule",
@@ -4690,64 +4833,6 @@
       "content_status": "full",
       "word_count": 1014,
       "paragraph_count": 45,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "285ca7894ebc03a4",
-      "source": "Toronto Star",
-      "title": "As Supreme Court denounces racial profiling, Ontario experts say ruling and its language 'long overdue'",
-      "url": "https://www.thestar.com/news/canada/as-supreme-court-denounces-racial-profiling-ontario-experts-say-ruling-and-its-language-long-overdue/article_fe185291-2835-43b9-b3cf-0d9339012f0c.html",
-      "published": "2026-12-23T14:43:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 917,
-      "paragraph_count": 39,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "1220f1e0c02abbdd",
-      "source": "Toronto Star",
-      "title": "Erratic e-bike rider who allegedly punched officer, crashed stolen cruiser arrested",
-      "url": "https://www.thestar.com/news/ontario/erratic-e-bike-rider-who-allegedly-punched-officer-crashed-stolen-cruiser-arrested/article_b30142cd-cf82-5d7e-ac13-3acf2edf8284.html",
-      "published": "2026-12-23T14:20:08+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 156,
-      "paragraph_count": 10,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
