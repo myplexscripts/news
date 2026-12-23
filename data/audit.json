@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-23T21:46:13.453619+00:00",
-  "generated_at_london": "2026-12-23T16:46:13.453619-05:00",
-  "news_generated_at": "2026-12-23T21:41:21.743641+00:00",
+  "generated_at": "2026-12-23T21:59:42.395995+00:00",
+  "generated_at_london": "2026-12-23T16:59:42.395995-05:00",
+  "news_generated_at": "2026-12-23T21:57:59.047905+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 603,
+    "archive_story_count": 600,
     "source_count": 28,
-    "audited_story_count": 97,
-    "pass_story_count": 86,
-    "review_story_count": 9,
+    "audited_story_count": 96,
+    "pass_story_count": 84,
+    "review_story_count": 10,
     "fail_story_count": 2,
     "critical_issue_count": 2,
-    "warning_issue_count": 13,
+    "warning_issue_count": 15,
     "info_issue_count": 89,
     "healthy_source_count": 10,
     "review_source_count": 5,
@@ -181,28 +181,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 9,
+      "review": 1,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 326,
-      "average_quality": 96,
+      "average_words": 270,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-23T20:22:35+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-23T21:35:42+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T20:38:23.948163+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-23T21:56:03.736878+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -492,7 +493,7 @@
       "latest_published": "2026-12-23T21:03:38.985000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T21:29:35.566793+00:00",
+      "last_scrape": "2026-12-23T21:43:21.580385+00:00",
       "last_error": ""
     },
     {
@@ -676,7 +677,7 @@
       "latest_published": "2026-12-23T17:08:18+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T21:40:04.319741+00:00",
+      "last_scrape": "2026-12-23T21:56:01.637200+00:00",
       "last_error": ""
     },
     {
@@ -710,24 +711,24 @@
       "status": "healthy",
       "collector_status": "healthy",
       "profile": "western",
-      "sample_size": 5,
-      "pass": 5,
+      "sample_size": 4,
+      "pass": 4,
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1396,
-      "average_quality": 88,
+      "average_words": 1460,
+      "average_quality": 86,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 5
+        "reader:semantic-rich-v1": 4
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 2,
       "latest_published": "2026-12-19T22:46:45+00:00",
       "found_this_run": 10,
-      "tracked": 5,
+      "tracked": 4,
       "last_scrape": "2026-12-19T22:53:08.089319+00:00",
       "last_error": ""
     }
@@ -957,6 +958,36 @@
       "word_count": 763,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "4fbbe300ed3febb3",
+      "source": "Toronto Star",
+      "title": "Four men died in collision involving two transport trucks on Highway 11: OPP",
+      "url": "https://www.thestar.com/news/ontario/four-men-died-in-collision-involving-two-transport-trucks-on-highway-11-opp/article_b3073dd2-88a8-5cc6-be06-adcadb86e38e.html",
+      "published": "2026-12-23T21:35:42+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "11 inline images",
+      "story_id": "4fbbe300ed3febb3",
+      "source": "Toronto Star",
+      "title": "Four men died in collision involving two transport trucks on Highway 11: OPP",
+      "url": "https://www.thestar.com/news/ontario/four-men-died-in-collision-involving-two-transport-trucks-on-highway-11-opp/article_b3073dd2-88a8-5cc6-be06-adcadb86e38e.html",
+      "published": "2026-12-23T21:35:42+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2178,15 +2209,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "5d8629c578d07477",
+      "story_id": "4fbbe300ed3febb3",
       "source": "Toronto Star",
-      "title": "Jamie Boyle, Town of Newmarket's chief positivity officer, dies at 53",
-      "url": "https://www.thestar.com/news/canada/jamie-boyle-town-of-newmarket-s-chief-positivity-officer-dies-at-53/article_e503a437-2dc0-57f2-a3c8-7a6f73d46741.html",
-      "published": "2026-12-23T16:28:07+00:00",
+      "title": "Four men died in collision involving two transport trucks on Highway 11: OPP",
+      "url": "https://www.thestar.com/news/ontario/four-men-died-in-collision-involving-two-transport-trucks-on-highway-11-opp/article_b3073dd2-88a8-5cc6-be06-adcadb86e38e.html",
+      "published": "2026-12-23T21:35:42+00:00",
       "content_status": "full",
-      "word_count": 775,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3071,28 +3102,6 @@
           "detail": "Local score 0/100"
         }
       ]
-    },
-    {
-      "id": "76da6bc56b7f8d00",
-      "source": "Western News",
-      "title": "Western News looks back: Celebrating 2026",
-      "url": "https://news.westernu.ca/2026/12/celebrating-2026",
-      "published": "2026-12-16T21:46:39+00:00",
-      "audit_status": "pass",
-      "audit_score": 100,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 0,
-      "content_status": "full",
-      "word_count": 1140,
-      "paragraph_count": 36,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "western",
-      "local_score": 26,
-      "issues": []
     },
     {
       "id": "e30af6bebfd3157a",
@@ -4560,6 +4569,47 @@
       ]
     },
     {
+      "id": "4fbbe300ed3febb3",
+      "source": "Toronto Star",
+      "title": "Four men died in collision involving two transport trucks on Highway 11: OPP",
+      "url": "https://www.thestar.com/news/ontario/four-men-died-in-collision-involving-two-transport-trucks-on-highway-11-opp/article_b3073dd2-88a8-5cc6-be06-adcadb86e38e.html",
+      "published": "2026-12-23T21:35:42+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 212,
+      "paragraph_count": 2,
+      "inline_image_count": 11,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "11 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "3159520ec2aa52c1",
       "source": "Toronto Star",
       "title": "Officials say Albertans affected by massive cyberattack to be contacted soon",
@@ -4805,35 +4855,6 @@
       "content_status": "full",
       "word_count": 287,
       "paragraph_count": 13,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "5d8629c578d07477",
-      "source": "Toronto Star",
-      "title": "Jamie Boyle, Town of Newmarket's chief positivity officer, dies at 53",
-      "url": "https://www.thestar.com/news/canada/jamie-boyle-town-of-newmarket-s-chief-positivity-officer-dies-at-53/article_e503a437-2dc0-57f2-a3c8-7a6f73d46741.html",
-      "published": "2026-12-23T16:28:07+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 775,
-      "paragraph_count": 34,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
