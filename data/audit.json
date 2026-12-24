@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-24T17:57:09.704118+00:00",
-  "generated_at_london": "2026-12-24T12:57:09.704118-05:00",
-  "news_generated_at": "2026-12-24T17:52:19.139703+00:00",
+  "generated_at": "2026-12-24T18:09:48.144778+00:00",
+  "generated_at_london": "2026-12-24T13:09:48.144778-05:00",
+  "news_generated_at": "2026-12-24T18:08:31.514282+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 567,
     "source_count": 28,
     "audited_story_count": 88,
     "pass_story_count": 77,
-    "review_story_count": 7,
-    "fail_story_count": 4,
-    "critical_issue_count": 4,
-    "warning_issue_count": 10,
+    "review_story_count": 9,
+    "fail_story_count": 2,
+    "critical_issue_count": 2,
+    "warning_issue_count": 14,
     "info_issue_count": 83,
     "healthy_source_count": 11,
     "review_source_count": 3,
@@ -133,23 +133,24 @@
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
-      "review": 0,
-      "fail": 2,
+      "review": 2,
+      "fail": 0,
       "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 236,
-      "average_quality": 96,
+      "average_words": 266,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
       },
-      "critical_issues": 2,
-      "warning_issues": 0,
+      "critical_issues": 0,
+      "warning_issues": 4,
       "info_issues": 10,
-      "latest_published": "2026-12-24T17:32:35+00:00",
+      "latest_published": "2026-12-24T17:58:02+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T17:50:44.550832+00:00",
+      "last_scrape": "2026-12-24T18:07:11.883126+00:00",
       "last_error": ""
     },
     {
@@ -222,7 +223,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10003 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "City of London Newsroom",
@@ -464,7 +465,7 @@
       "latest_published": "2026-12-24T15:04:50.629000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T17:39:02.847040+00:00",
+      "last_scrape": "2026-12-24T17:54:47.646761+00:00",
       "last_error": ""
     },
     {
@@ -648,7 +649,7 @@
       "latest_published": "2026-12-24T16:43:34+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T17:50:43.293490+00:00",
+      "last_scrape": "2026-12-24T18:07:09.945493+00:00",
       "last_error": ""
     },
     {
@@ -760,36 +761,6 @@
       "word_count": 0,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "76 words",
-      "story_id": "26e07a69b46b9311",
-      "source": "Toronto Star",
-      "title": "B.C. settles class-action lawsuit over 'birth alerts' for $66 million",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-settles-class-action-lawsuit-over-birth-alerts-for-66-million/article_115f4705-b217-50e2-bae8-4e4063f467fd.html",
-      "published": "2026-12-24T00:01:26+00:00",
-      "content_status": "full",
-      "word_count": 76,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "59 words",
-      "story_id": "2fa516b338d93fee",
-      "source": "Toronto Star",
-      "title": "Canadian astronaut Joshua Kutryk scheduled to conduct another spacewalk",
-      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-scheduled-to-conduct-another-spacewalk/article_3fb1efe2-2e3a-5de9-b915-35e047b08e88.html",
-      "published": "2026-12-24T09:00:09+00:00",
-      "content_status": "full",
-      "word_count": 59,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
     },
     {
       "severity": "warning",
@@ -940,6 +911,66 @@
       "word_count": 805,
       "quality_score": 86,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "7a5646b01bc978f7",
+      "source": "Toronto Star",
+      "title": "Drugs, cellphones valued at $680,000 seized at Alberta's Drumheller prison",
+      "url": "https://www.thestar.com/news/canada/alberta/drugs-cellphones-valued-at-680-000-seized-at-alberta-s-drumheller-prison/article_5d095c0c-fd93-54ab-9a25-950119fcee02.html",
+      "published": "2026-12-24T17:44:33+00:00",
+      "content_status": "full",
+      "word_count": 216,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "7a5646b01bc978f7",
+      "source": "Toronto Star",
+      "title": "Drugs, cellphones valued at $680,000 seized at Alberta's Drumheller prison",
+      "url": "https://www.thestar.com/news/canada/alberta/drugs-cellphones-valued-at-680-000-seized-at-alberta-s-drumheller-prison/article_5d095c0c-fd93-54ab-9a25-950119fcee02.html",
+      "published": "2026-12-24T17:44:33+00:00",
+      "content_status": "full",
+      "word_count": 216,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "c900589bba87289b",
+      "source": "Toronto Star",
+      "title": "Hamilton driver charged after collision with woman walking dog",
+      "url": "https://www.thestar.com/news/ontario/hamilton-driver-charged-after-collision-with-woman-walking-dog/article_e1290d5d-a565-596e-85d2-4700b6f27e72.html",
+      "published": "2026-12-24T17:58:02+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "c900589bba87289b",
+      "source": "Toronto Star",
+      "title": "Hamilton driver charged after collision with woman walking dog",
+      "url": "https://www.thestar.com/news/ontario/hamilton-driver-charged-after-collision-with-woman-walking-dog/article_e1290d5d-a565-596e-85d2-4700b6f27e72.html",
+      "published": "2026-12-24T17:58:02+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2056,36 +2087,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "26e07a69b46b9311",
-      "source": "Toronto Star",
-      "title": "B.C. settles class-action lawsuit over 'birth alerts' for $66 million",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-settles-class-action-lawsuit-over-birth-alerts-for-66-million/article_115f4705-b217-50e2-bae8-4e4063f467fd.html",
-      "published": "2026-12-24T00:01:26+00:00",
-      "content_status": "full",
-      "word_count": 76,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "2fa516b338d93fee",
-      "source": "Toronto Star",
-      "title": "Canadian astronaut Joshua Kutryk scheduled to conduct another spacewalk",
-      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-scheduled-to-conduct-another-spacewalk/article_3fb1efe2-2e3a-5de9-b915-35e047b08e88.html",
-      "published": "2026-12-24T09:00:09+00:00",
-      "content_status": "full",
-      "word_count": 59,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "4bec296463907b10",
       "source": "Toronto Star",
       "title": "Canadians are 'stronger together,' Carney says in Christmas message",
@@ -2110,6 +2111,36 @@
       "word_count": 880,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "7a5646b01bc978f7",
+      "source": "Toronto Star",
+      "title": "Drugs, cellphones valued at $680,000 seized at Alberta's Drumheller prison",
+      "url": "https://www.thestar.com/news/canada/alberta/drugs-cellphones-valued-at-680-000-seized-at-alberta-s-drumheller-prison/article_5d095c0c-fd93-54ab-9a25-950119fcee02.html",
+      "published": "2026-12-24T17:44:33+00:00",
+      "content_status": "full",
+      "word_count": 216,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "c900589bba87289b",
+      "source": "Toronto Star",
+      "title": "Hamilton driver charged after collision with woman walking dog",
+      "url": "https://www.thestar.com/news/ontario/hamilton-driver-charged-after-collision-with-woman-walking-dog/article_e1290d5d-a565-596e-85d2-4700b6f27e72.html",
+      "published": "2026-12-24T17:58:02+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4196,6 +4227,88 @@
       ]
     },
     {
+      "id": "c900589bba87289b",
+      "source": "Toronto Star",
+      "title": "Hamilton driver charged after collision with woman walking dog",
+      "url": "https://www.thestar.com/news/ontario/hamilton-driver-charged-after-collision-with-woman-walking-dog/article_e1290d5d-a565-596e-85d2-4700b6f27e72.html",
+      "published": "2026-12-24T17:58:02+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 212,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "7a5646b01bc978f7",
+      "source": "Toronto Star",
+      "title": "Drugs, cellphones valued at $680,000 seized at Alberta's Drumheller prison",
+      "url": "https://www.thestar.com/news/canada/alberta/drugs-cellphones-valued-at-680-000-seized-at-alberta-s-drumheller-prison/article_5d095c0c-fd93-54ab-9a25-950119fcee02.html",
+      "published": "2026-12-24T17:44:33+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 216,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "4bec296463907b10",
       "source": "Toronto Star",
       "title": "Canadians are 'stronger together,' Carney says in Christmas message",
@@ -4419,76 +4532,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "2fa516b338d93fee",
-      "source": "Toronto Star",
-      "title": "Canadian astronaut Joshua Kutryk scheduled to conduct another spacewalk",
-      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-scheduled-to-conduct-another-spacewalk/article_3fb1efe2-2e3a-5de9-b915-35e047b08e88.html",
-      "published": "2026-12-24T09:00:09+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 59,
-      "paragraph_count": 4,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "59 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "26e07a69b46b9311",
-      "source": "Toronto Star",
-      "title": "B.C. settles class-action lawsuit over 'birth alerts' for $66 million",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-settles-class-action-lawsuit-over-birth-alerts-for-66-million/article_115f4705-b217-50e2-bae8-4e4063f467fd.html",
-      "published": "2026-12-24T00:01:26+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 76,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "76 words"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
