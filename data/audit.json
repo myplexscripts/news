@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-23T23:50:35.562803+00:00",
-  "generated_at_london": "2026-12-23T18:50:35.562803-05:00",
-  "news_generated_at": "2026-12-23T23:46:24.709490+00:00",
+  "generated_at": "2026-12-24T00:04:47.780229+00:00",
+  "generated_at_london": "2026-12-23T19:04:47.780229-05:00",
+  "news_generated_at": "2026-12-24T00:03:36.363011+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 599,
+    "archive_story_count": 601,
     "source_count": 28,
     "audited_story_count": 96,
-    "pass_story_count": 85,
-    "review_story_count": 9,
+    "pass_story_count": 84,
+    "review_story_count": 10,
     "fail_story_count": 2,
     "critical_issue_count": 2,
-    "warning_issue_count": 13,
+    "warning_issue_count": 15,
     "info_issue_count": 92,
     "healthy_source_count": 10,
     "review_source_count": 5,
@@ -42,10 +42,10 @@
       "warning_issues": 0,
       "info_issues": 1,
       "latest_published": "2026-12-19T09:57:56+00:00",
-      "found_this_run": 1,
+      "found_this_run": 0,
       "tracked": 1,
       "last_scrape": "2026-12-22T04:17:10.208732+00:00",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7f4d50f87350>, 'Connection to weather.gc"
     },
     {
       "source": "Fanshawe College Newsroom",
@@ -181,28 +181,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 9,
+      "review": 1,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 240,
-      "average_quality": 96,
+      "average_words": 202,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 13,
-      "latest_published": "2026-12-23T22:29:29+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-23T23:40:01+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T22:58:19.400822+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-24T00:01:40.067211+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -319,7 +320,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 8,
+      "found_this_run": 7,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -492,7 +493,7 @@
       "latest_published": "2026-12-23T22:36:53.526000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T23:34:08.602410+00:00",
+      "last_scrape": "2026-12-23T23:48:24.510966+00:00",
       "last_error": ""
     },
     {
@@ -532,19 +533,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 325,
-      "average_quality": 96,
+      "average_words": 288,
+      "average_quality": 92,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-23T22:51:13+00:00",
+      "latest_published": "2026-12-23T23:57:14+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T22:58:15.493952+00:00",
+      "last_scrape": "2026-12-24T00:01:35.616777+00:00",
       "last_error": ""
     },
     {
@@ -676,7 +678,7 @@
       "latest_published": "2026-12-23T22:34:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T23:45:06.979292+00:00",
+      "last_scrape": "2026-12-24T00:01:37.939007+00:00",
       "last_error": ""
     },
     {
@@ -957,6 +959,36 @@
       "word_count": 755,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "a18adb83d5e1f9a2",
+      "source": "Toronto Star",
+      "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
+      "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-b-c-post-secondary-audit-found-60-institutions-where-loans-soared/article_26997c19-4192-534f-a975-3670e6e81e8b.html",
+      "published": "2026-12-23T23:40:01+00:00",
+      "content_status": "full",
+      "word_count": 221,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "a18adb83d5e1f9a2",
+      "source": "Toronto Star",
+      "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
+      "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-b-c-post-secondary-audit-found-60-institutions-where-loans-soared/article_26997c19-4192-534f-a975-3670e6e81e8b.html",
+      "published": "2026-12-23T23:40:01+00:00",
+      "content_status": "full",
+      "word_count": 221,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1503,6 +1535,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "0e0da3dbcd053720",
+      "source": "Global News Canada",
+      "title": "Cohere completes merger with German company to grow sovereign AI capacity",
+      "url": "https://globalnews.ca/news/12205113/cohere-merger-german-ai-company",
+      "published": "2026-12-23T23:57:14+00:00",
+      "content_status": "full",
+      "word_count": 137,
+      "quality_score": 61,
+      "extraction_method": "dom:global:main:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "902c87bdd0535470",
       "source": "Global News Canada",
       "title": "Cowichan Nation proposes limits on private property sales in Richmond land dispute",
@@ -1540,21 +1587,6 @@
       "published": "2026-12-23T22:51:13+00:00",
       "content_status": "full",
       "word_count": 606,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "f9d971a030eec52b",
-      "source": "Global News Canada",
-      "title": "Online holiday shopping soars as Canadians seek more deals, Visa report",
-      "url": "https://globalnews.ca/news/12204529/visa-report-holiday-shopping",
-      "published": "2026-12-23T19:23:38+00:00",
-      "content_status": "full",
-      "word_count": 514,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -2193,6 +2225,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "a18adb83d5e1f9a2",
+      "source": "Toronto Star",
+      "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
+      "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-b-c-post-secondary-audit-found-60-institutions-where-loans-soared/article_26997c19-4192-534f-a975-3670e6e81e8b.html",
+      "published": "2026-12-23T23:40:01+00:00",
+      "content_status": "full",
+      "word_count": 221,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "c3f71cc7193523a8",
       "source": "Toronto Star",
       "title": "CP NewsAlert: Feds delay salmon net farm ban in B.C., lift 'closed containment' rule",
@@ -2215,21 +2262,6 @@
       "published": "2026-12-23T21:35:42+00:00",
       "content_status": "full",
       "word_count": 174,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "d28ebb59e4076937",
-      "source": "Toronto Star",
-      "title": "Lawyers make closing arguments in last day of doctor's sexual assault trial in N.S.",
-      "url": "https://www.thestar.com/news/canada/nova-scotia/lawyers-make-closing-arguments-in-last-day-of-doctor-s-sexual-assault-trial-in-n-s/article_81686db7-0583-5403-8d48-84196ffca6e2.html",
-      "published": "2026-12-23T17:13:35+00:00",
-      "content_status": "full",
-      "word_count": 594,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3364,6 +3396,35 @@
       ]
     },
     {
+      "id": "0e0da3dbcd053720",
+      "source": "Global News Canada",
+      "title": "Cohere completes merger with German company to grow sovereign AI capacity",
+      "url": "https://globalnews.ca/news/12205113/cohere-merger-german-ai-company",
+      "published": "2026-12-23T23:57:14+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 137,
+      "paragraph_count": 6,
+      "inline_image_count": 2,
+      "quality_score": 61,
+      "quality_grade": "partial",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "b8b9f6c64778dd69",
       "source": "Global News Canada",
       "title": "Moe says Sask. using its relationships to help Ottawa ‘find way’ to U.S. trade deal",
@@ -3610,35 +3671,6 @@
       "word_count": 229,
       "paragraph_count": 8,
       "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "f9d971a030eec52b",
-      "source": "Global News Canada",
-      "title": "Online holiday shopping soars as Canadians seek more deals, Visa report",
-      "url": "https://globalnews.ca/news/12204529/visa-report-holiday-shopping",
-      "published": "2026-12-23T19:23:38+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 514,
-      "paragraph_count": 15,
-      "inline_image_count": 4,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4583,6 +4615,47 @@
       ]
     },
     {
+      "id": "a18adb83d5e1f9a2",
+      "source": "Toronto Star",
+      "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
+      "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-b-c-post-secondary-audit-found-60-institutions-where-loans-soared/article_26997c19-4192-534f-a975-3670e6e81e8b.html",
+      "published": "2026-12-23T23:40:01+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 221,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "3baed6dcd72bdc1d",
       "source": "Toronto Star",
       "title": "Police say SUV crash into daycare centre south of Montreal was accidental",
@@ -4846,35 +4919,6 @@
       "content_status": "full",
       "word_count": 236,
       "paragraph_count": 19,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "d28ebb59e4076937",
-      "source": "Toronto Star",
-      "title": "Lawyers make closing arguments in last day of doctor's sexual assault trial in N.S.",
-      "url": "https://www.thestar.com/news/canada/nova-scotia/lawyers-make-closing-arguments-in-last-day-of-doctor-s-sexual-assault-trial-in-n-s/article_81686db7-0583-5403-8d48-84196ffca6e2.html",
-      "published": "2026-12-23T17:13:35+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 594,
-      "paragraph_count": 29,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
