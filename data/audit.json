@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-24T17:41:03.120438+00:00",
-  "generated_at_london": "2026-12-24T12:41:03.120438-05:00",
-  "news_generated_at": "2026-12-24T17:36:45.620673+00:00",
+  "generated_at": "2026-12-24T17:53:38.208581+00:00",
+  "generated_at_london": "2026-12-24T12:53:38.208581-05:00",
+  "news_generated_at": "2026-12-24T17:52:19.139703+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 568,
+    "archive_story_count": 567,
     "source_count": 28,
     "audited_story_count": 88,
     "pass_story_count": 76,
-    "review_story_count": 7,
-    "fail_story_count": 5,
-    "critical_issue_count": 5,
-    "warning_issue_count": 10,
+    "review_story_count": 8,
+    "fail_story_count": 4,
+    "critical_issue_count": 4,
+    "warning_issue_count": 12,
     "info_issue_count": 83,
     "healthy_source_count": 11,
     "review_source_count": 3,
@@ -133,23 +133,24 @@
       "profile": "star",
       "sample_size": 10,
       "pass": 7,
-      "review": 0,
-      "fail": 3,
+      "review": 1,
+      "fail": 2,
       "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 230,
-      "average_quality": 96,
+      "average_words": 244,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
-      "critical_issues": 3,
-      "warning_issues": 0,
+      "critical_issues": 2,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-24T16:56:16+00:00",
+      "latest_published": "2026-12-24T17:32:35+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T17:19:51.532966+00:00",
+      "last_scrape": "2026-12-24T17:50:44.550832+00:00",
       "last_error": ""
     },
     {
@@ -222,7 +223,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10003 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "City of London Newsroom",
@@ -464,7 +465,7 @@
       "latest_published": "2026-12-24T15:04:50.629000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T17:24:39.773009+00:00",
+      "last_scrape": "2026-12-24T17:39:02.847040+00:00",
       "last_error": ""
     },
     {
@@ -648,7 +649,7 @@
       "latest_published": "2026-12-24T16:43:34+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T17:35:13.888199+00:00",
+      "last_scrape": "2026-12-24T17:50:43.293490+00:00",
       "last_error": ""
     },
     {
@@ -760,21 +761,6 @@
       "word_count": 0,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "75 words",
-      "story_id": "a18adb83d5e1f9a2",
-      "source": "Toronto Star",
-      "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
-      "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-b-c-post-secondary-audit-found-60-institutions-where-loans-soared/article_26997c19-4192-534f-a975-3670e6e81e8b.html",
-      "published": "2026-12-23T23:40:01+00:00",
-      "content_status": "full",
-      "word_count": 75,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
     },
     {
       "severity": "critical",
@@ -955,6 +941,36 @@
       "word_count": 805,
       "quality_score": 86,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "4bec296463907b10",
+      "source": "Toronto Star",
+      "title": "Canadians are 'stronger together,' Carney says in Christmas message",
+      "url": "https://www.thestar.com/news/canada/canadians-are-stronger-together-carney-says-in-christmas-message/article_f591fbc8-1b64-5c1f-9878-7a125b1d2c33.html",
+      "published": "2026-12-24T17:32:35+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "4bec296463907b10",
+      "source": "Toronto Star",
+      "title": "Canadians are 'stronger together,' Carney says in Christmas message",
+      "url": "https://www.thestar.com/news/canada/canadians-are-stronger-together-carney-says-in-christmas-message/article_f591fbc8-1b64-5c1f-9878-7a125b1d2c33.html",
+      "published": "2026-12-24T17:32:35+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2071,21 +2087,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "a18adb83d5e1f9a2",
-      "source": "Toronto Star",
-      "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
-      "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-b-c-post-secondary-audit-found-60-institutions-where-loans-soared/article_26997c19-4192-534f-a975-3670e6e81e8b.html",
-      "published": "2026-12-23T23:40:01+00:00",
-      "content_status": "full",
-      "word_count": 75,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "26e07a69b46b9311",
       "source": "Toronto Star",
       "title": "B.C. settles class-action lawsuit over 'birth alerts' for $66 million",
@@ -2110,6 +2111,21 @@
       "word_count": 59,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "4bec296463907b10",
+      "source": "Toronto Star",
+      "title": "Canadians are 'stronger together,' Carney says in Christmas message",
+      "url": "https://www.thestar.com/news/canada/canadians-are-stronger-together-carney-says-in-christmas-message/article_f591fbc8-1b64-5c1f-9878-7a125b1d2c33.html",
+      "published": "2026-12-24T17:32:35+00:00",
+      "content_status": "full",
+      "word_count": 212,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4211,6 +4227,47 @@
       ]
     },
     {
+      "id": "4bec296463907b10",
+      "source": "Toronto Star",
+      "title": "Canadians are 'stronger together,' Carney says in Christmas message",
+      "url": "https://www.thestar.com/news/canada/canadians-are-stronger-together-carney-says-in-christmas-message/article_f591fbc8-1b64-5c1f-9878-7a125b1d2c33.html",
+      "published": "2026-12-24T17:32:35+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 212,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "9dfcfe3a5522a08f",
       "source": "Toronto Star",
       "title": "Orange alert: Northern Manitoba braces for Christmas Day blizzard",
@@ -4474,41 +4531,6 @@
           "code": "status_mismatch",
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "76 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "a18adb83d5e1f9a2",
-      "source": "Toronto Star",
-      "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
-      "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-b-c-post-secondary-audit-found-60-institutions-where-loans-soared/article_26997c19-4192-534f-a975-3670e6e81e8b.html",
-      "published": "2026-12-23T23:40:01+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 75,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "75 words"
         },
         {
           "severity": "info",
