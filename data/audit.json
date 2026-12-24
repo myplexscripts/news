@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-24T10:54:35.205751+00:00",
-  "generated_at_london": "2026-12-24T05:54:35.205751-05:00",
-  "news_generated_at": "2026-12-24T10:49:47.173475+00:00",
+  "generated_at": "2026-12-24T11:06:59.644932+00:00",
+  "generated_at_london": "2026-12-24T06:06:59.644932-05:00",
+  "news_generated_at": "2026-12-24T11:05:13.418923+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 583,
+    "archive_story_count": 578,
     "source_count": 28,
     "audited_story_count": 89,
     "pass_story_count": 77,
@@ -129,7 +129,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 7,
@@ -147,10 +147,10 @@
       "warning_issues": 0,
       "info_issues": 11,
       "latest_published": "2026-12-24T10:00:07+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-24T10:15:49.563295+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -222,7 +222,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10003 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "City of London Newsroom",
@@ -464,7 +464,7 @@
       "latest_published": "2026-12-23T22:36:53.526000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T10:35:07.241663+00:00",
+      "last_scrape": "2026-12-24T10:52:26.515499+00:00",
       "last_error": ""
     },
     {
@@ -504,19 +504,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 385,
-      "average_quality": 96,
+      "average_words": 419,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-24T02:56:36+00:00",
+      "latest_published": "2026-12-24T11:00:11+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T03:09:41.164075+00:00",
+      "last_scrape": "2026-12-24T11:03:15.221140+00:00",
       "last_error": ""
     },
     {
@@ -633,21 +634,22 @@
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 1203,
-      "average_quality": 82,
+      "usable_body_rate": 90,
+      "average_words": 1098,
+      "average_quality": 77,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 9,
+        "dom:postmedia:article:strict": 1,
+        "reader:semantic-rich-v1": 8,
         "trafilatura:postmedia-repair": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 9,
-      "latest_published": "2026-12-23T22:34:00+00:00",
+      "latest_published": "2026-12-24T11:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T10:47:43.009724+00:00",
+      "last_scrape": "2026-12-24T11:03:18.468548+00:00",
       "last_error": ""
     },
     {
@@ -1485,6 +1487,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "9e4727f817cbc6a6",
+      "source": "Global News Canada",
+      "title": "Can a credit freeze protect you if AI hackers steal your personal data?",
+      "url": "https://globalnews.ca/news/12204390/credit-freeze-lock-cybersecurity-protection",
+      "published": "2026-12-24T11:00:11+00:00",
+      "content_status": "full",
+      "word_count": 714,
+      "quality_score": 88,
+      "extraction_method": "dom:global:main:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "cd7c9560c944b2c2",
       "source": "Global News Canada",
       "title": "Car crashes into Longueuil daycare after driver suffers medical emergency",
@@ -1582,21 +1599,6 @@
       "published": "2026-12-23T20:59:36+00:00",
       "content_status": "full",
       "word_count": 353,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "2b2580012e999003",
-      "source": "Global News Canada",
-      "title": "Wayne Ewasko, former Manitoba PC interim leader, won’t seek re-election",
-      "url": "https://globalnews.ca/news/12204793/wayne-ewasko-former-manitoba-pc-interim-leader-wont-seek-re-election",
-      "published": "2026-12-23T20:16:12+00:00",
-      "content_status": "full",
-      "word_count": 370,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -1770,6 +1772,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "1af76d892c0fb905",
+      "source": "National Post",
+      "title": "The sacraments and sacrifice of Pte. William Dal Bianco",
+      "url": "https://nationalpost.com/news/canada/christmas-stained-glass-william-dal-bianco",
+      "published": "2026-12-24T11:00:00+00:00",
+      "content_status": "summary",
+      "word_count": 32,
+      "quality_score": 32,
+      "extraction_method": "dom:postmedia:article:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "8425aa2cef1be90e",
       "source": "National Post",
       "title": "Toronto man charged with threatening Jewish community under new hate crimes law",
@@ -1778,21 +1795,6 @@
       "content_status": "partial",
       "word_count": 584,
       "quality_score": 78,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "f6bc7d2cadeebeb9",
-      "source": "National Post",
-      "title": "U.S. Ambassador Pete Hoekstra’s year-end message to Canadians is about being a ‘good neighbour’",
-      "url": "https://nationalpost.com/news/canada/u-s-ambassador-pete-hoekstra-canada-year-end-message",
-      "published": "2026-12-22T14:56:29+00:00",
-      "content_status": "partial",
-      "word_count": 1082,
-      "quality_score": 83,
       "extraction_method": "reader:semantic-rich-v1"
     },
     {
@@ -3053,6 +3055,35 @@
       ]
     },
     {
+      "id": "9e4727f817cbc6a6",
+      "source": "Global News Canada",
+      "title": "Can a credit freeze protect you if AI hackers steal your personal data?",
+      "url": "https://globalnews.ca/news/12204390/credit-freeze-lock-cybersecurity-protection",
+      "published": "2026-12-24T11:00:11+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 714,
+      "paragraph_count": 20,
+      "inline_image_count": 1,
+      "quality_score": 88,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "e074d77c4ba6887c",
       "source": "Global News Canada",
       "title": "Salvation Army in Central Okanagan faces significant fundraising shortfall",
@@ -3298,35 +3329,6 @@
       "content_status": "full",
       "word_count": 139,
       "paragraph_count": 5,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "2b2580012e999003",
-      "source": "Global News Canada",
-      "title": "Wayne Ewasko, former Manitoba PC interim leader, won’t seek re-election",
-      "url": "https://globalnews.ca/news/12204793/wayne-ewasko-former-manitoba-pc-interim-leader-wont-seek-re-election",
-      "published": "2026-12-23T20:16:12+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 370,
-      "paragraph_count": 12,
       "inline_image_count": 1,
       "quality_score": 96,
       "quality_grade": "good",
@@ -3965,6 +3967,35 @@
       ]
     },
     {
+      "id": "1af76d892c0fb905",
+      "source": "National Post",
+      "title": "The sacraments and sacrifice of Pte. William Dal Bianco",
+      "url": "https://nationalpost.com/news/canada/christmas-stained-glass-william-dal-bianco",
+      "published": "2026-12-24T11:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 32,
+      "paragraph_count": 2,
+      "inline_image_count": 0,
+      "quality_score": 32,
+      "quality_grade": "poor",
+      "extraction_method": "dom:postmedia:article:strict",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "8425aa2cef1be90e",
       "source": "National Post",
       "title": "Toronto man charged with threatening Jewish community under new hate crimes law",
@@ -4203,35 +4234,6 @@
       "content_status": "partial",
       "word_count": 811,
       "paragraph_count": 25,
-      "inline_image_count": 0,
-      "quality_score": 83,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "f6bc7d2cadeebeb9",
-      "source": "National Post",
-      "title": "U.S. Ambassador Pete Hoekstra’s year-end message to Canadians is about being a ‘good neighbour’",
-      "url": "https://nationalpost.com/news/canada/u-s-ambassador-pete-hoekstra-canada-year-end-message",
-      "published": "2026-12-22T14:56:29+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 1082,
-      "paragraph_count": 29,
       "inline_image_count": 0,
       "quality_score": 83,
       "quality_grade": "good",
