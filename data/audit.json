@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-24T17:09:42.491314+00:00",
-  "generated_at_london": "2026-12-24T12:09:42.491314-05:00",
-  "news_generated_at": "2026-12-24T17:05:41.976980+00:00",
+  "generated_at": "2026-12-24T17:23:24.256048+00:00",
+  "generated_at_london": "2026-12-24T12:23:24.256048-05:00",
+  "news_generated_at": "2026-12-24T17:21:39.668619+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 574,
+    "archive_story_count": 571,
     "source_count": 28,
     "audited_story_count": 88,
-    "pass_story_count": 76,
-    "review_story_count": 7,
+    "pass_story_count": 75,
+    "review_story_count": 8,
     "fail_story_count": 5,
     "critical_issue_count": 5,
-    "warning_issue_count": 10,
+    "warning_issue_count": 12,
     "info_issue_count": 83,
     "healthy_source_count": 11,
     "review_source_count": 3,
@@ -129,28 +129,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 7,
-      "review": 0,
+      "pass": 6,
+      "review": 1,
       "fail": 3,
-      "pass_rate": 70,
+      "pass_rate": 60,
       "usable_body_rate": 100,
-      "average_words": 216,
-      "average_quality": 96,
+      "average_words": 235,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 3,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-24T16:04:31+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-24T16:56:16+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T16:17:00.317569+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-24T17:19:51.532966+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -464,7 +465,7 @@
       "latest_published": "2026-12-24T15:04:50.629000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T16:52:45.705758+00:00",
+      "last_scrape": "2026-12-24T17:07:55.331188+00:00",
       "last_error": ""
     },
     {
@@ -648,7 +649,7 @@
       "latest_published": "2026-12-24T16:43:34+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T17:04:06.791356+00:00",
+      "last_scrape": "2026-12-24T17:19:50.110392+00:00",
       "last_error": ""
     },
     {
@@ -955,6 +956,36 @@
       "word_count": 805,
       "quality_score": 86,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "9dfcfe3a5522a08f",
+      "source": "Toronto Star",
+      "title": "Orange alert: Northern Manitoba braces for Christmas Day blizzard",
+      "url": "https://www.thestar.com/news/canada/manitoba/orange-alert-northern-manitoba-braces-for-christmas-day-blizzard/article_bfa00722-6bdb-56d3-8a5d-684740a091fc.html",
+      "published": "2026-12-24T16:56:16+00:00",
+      "content_status": "full",
+      "word_count": 203,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "9dfcfe3a5522a08f",
+      "source": "Toronto Star",
+      "title": "Orange alert: Northern Manitoba braces for Christmas Day blizzard",
+      "url": "https://www.thestar.com/news/canada/manitoba/orange-alert-northern-manitoba-braces-for-christmas-day-blizzard/article_bfa00722-6bdb-56d3-8a5d-684740a091fc.html",
+      "published": "2026-12-24T16:56:16+00:00",
+      "content_status": "full",
+      "word_count": 203,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2161,6 +2192,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "9dfcfe3a5522a08f",
+      "source": "Toronto Star",
+      "title": "Orange alert: Northern Manitoba braces for Christmas Day blizzard",
+      "url": "https://www.thestar.com/news/canada/manitoba/orange-alert-northern-manitoba-braces-for-christmas-day-blizzard/article_bfa00722-6bdb-56d3-8a5d-684740a091fc.html",
+      "published": "2026-12-24T16:56:16+00:00",
+      "content_status": "full",
+      "word_count": 203,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "23ddeca0e81523bb",
       "source": "Toronto Star",
       "title": "Peel police arrest man in Brampton home invasion, shooting",
@@ -2168,21 +2214,6 @@
       "published": "2026-12-24T15:57:29+00:00",
       "content_status": "full",
       "word_count": 146,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "3baed6dcd72bdc1d",
-      "source": "Toronto Star",
-      "title": "Police say SUV crash into daycare centre south of Montreal was accidental",
-      "url": "https://www.thestar.com/news/canada/quebec/police-say-suv-crash-into-daycare-centre-south-of-montreal-was-accidental/article_6752600d-ec37-544f-af59-02f5334845a2.html",
-      "published": "2026-12-23T22:29:29+00:00",
-      "content_status": "partial",
-      "word_count": 19,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -4211,6 +4242,47 @@
       ]
     },
     {
+      "id": "9dfcfe3a5522a08f",
+      "source": "Toronto Star",
+      "title": "Orange alert: Northern Manitoba braces for Christmas Day blizzard",
+      "url": "https://www.thestar.com/news/canada/manitoba/orange-alert-northern-manitoba-braces-for-christmas-day-blizzard/article_bfa00722-6bdb-56d3-8a5d-684740a091fc.html",
+      "published": "2026-12-24T16:56:16+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 203,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "f35ac283291ee800",
       "source": "Toronto Star",
       "title": "High wind, heavy rain forecast prompts weather alert across southern Ontario",
@@ -4481,35 +4553,6 @@
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "75 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "3baed6dcd72bdc1d",
-      "source": "Toronto Star",
-      "title": "Police say SUV crash into daycare centre south of Montreal was accidental",
-      "url": "https://www.thestar.com/news/canada/quebec/police-say-suv-crash-into-daycare-centre-south-of-montreal-was-accidental/article_6752600d-ec37-544f-af59-02f5334845a2.html",
-      "published": "2026-12-23T22:29:29+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 19,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
