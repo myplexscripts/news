@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-24T13:31:45.135617+00:00",
-  "generated_at_london": "2026-12-24T08:31:45.135617-05:00",
-  "news_generated_at": "2026-12-24T13:26:13.668382+00:00",
+  "generated_at": "2026-12-24T13:42:22.204968+00:00",
+  "generated_at_london": "2026-12-24T08:42:22.204968-05:00",
+  "news_generated_at": "2026-12-24T13:41:22.256455+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 577,
@@ -129,7 +129,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
       "pass": 7,
@@ -147,10 +147,10 @@
       "warning_issues": 0,
       "info_issues": 11,
       "latest_published": "2026-12-24T10:00:07+00:00",
-      "found_this_run": 0,
+      "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-24T10:15:49.563295+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -222,7 +222,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10001 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "City of London Newsroom",
@@ -464,7 +464,7 @@
       "latest_published": "2026-12-24T11:44:40.882000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T13:12:16.334862+00:00",
+      "last_scrape": "2026-12-24T13:29:26.528344+00:00",
       "last_error": ""
     },
     {
@@ -647,7 +647,7 @@
       "latest_published": "2026-12-24T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T13:24:21.492491+00:00",
+      "last_scrape": "2026-12-24T13:40:02.880263+00:00",
       "last_error": ""
     },
     {
@@ -687,19 +687,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 955,
-      "average_quality": 94,
+      "average_words": 924,
+      "average_quality": 90,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 13,
-      "latest_published": "2026-12-24T11:00:00+00:00",
+      "latest_published": "2026-12-24T13:26:53.122000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T11:18:50.439453+00:00",
+      "last_scrape": "2026-12-24T13:40:01.545125+00:00",
       "last_error": ""
     },
     {
@@ -1890,6 +1891,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "3933bd384c07b7d1",
+      "source": "The Globe and Mail",
+      "title": "Canadian Astronaut Joshua Kutryk begins third spacewalk",
+      "url": "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-begins-third-spacewalk",
+      "published": "2026-12-24T13:26:53.122000+00:00",
+      "content_status": "full",
+      "word_count": 135,
+      "quality_score": 57,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "3f93bca8deba2b35",
       "source": "The Globe and Mail",
       "title": "Defence, Crown spar over complainant testimony on final day of Sirpal sex-assault trial",
@@ -1958,21 +1974,6 @@
       "content_status": "partial",
       "word_count": 2176,
       "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "c17167ba60d74a4f",
-      "source": "The Globe and Mail",
-      "title": "Student loans soared at 60 B.C. schools, government audit finds",
-      "url": "https://www.theglobeandmail.com/canada/article-student-loans-soared-at-60-bc-schools-government-audit-finds",
-      "published": "2026-12-24T00:59:41.288000+00:00",
-      "content_status": "full",
-      "word_count": 449,
-      "quality_score": 94,
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
@@ -3678,6 +3679,35 @@
       ]
     },
     {
+      "id": "3933bd384c07b7d1",
+      "source": "The Globe and Mail",
+      "title": "Canadian Astronaut Joshua Kutryk begins third spacewalk",
+      "url": "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-begins-third-spacewalk",
+      "published": "2026-12-24T13:26:53.122000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 135,
+      "paragraph_count": 7,
+      "inline_image_count": 0,
+      "quality_score": 57,
+      "quality_grade": "partial",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "837f09745050501d",
       "source": "The Globe and Mail",
       "title": "Love among coral reefs",
@@ -3943,35 +3973,6 @@
       "paragraph_count": 15,
       "inline_image_count": 0,
       "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c17167ba60d74a4f",
-      "source": "The Globe and Mail",
-      "title": "Student loans soared at 60 B.C. schools, government audit finds",
-      "url": "https://www.theglobeandmail.com/canada/article-student-loans-soared-at-60-bc-schools-government-audit-finds",
-      "published": "2026-12-24T00:59:41.288000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 449,
-      "paragraph_count": 14,
-      "inline_image_count": 0,
-      "quality_score": 94,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "globe",
