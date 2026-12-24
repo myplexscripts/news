@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-24T14:01:00.665420+00:00",
-  "generated_at_london": "2026-12-24T09:01:00.665420-05:00",
-  "news_generated_at": "2026-12-24T13:57:08.686455+00:00",
+  "generated_at": "2026-12-24T14:13:40.519537+00:00",
+  "generated_at_london": "2026-12-24T09:13:40.519537-05:00",
+  "news_generated_at": "2026-12-24T14:12:34.226957+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 576,
+    "archive_story_count": 577,
     "source_count": 28,
-    "audited_story_count": 89,
-    "pass_story_count": 77,
+    "audited_story_count": 88,
+    "pass_story_count": 76,
     "review_story_count": 7,
     "fail_story_count": 5,
     "critical_issue_count": 5,
     "warning_issue_count": 10,
-    "info_issue_count": 85,
+    "info_issue_count": 84,
     "healthy_source_count": 11,
     "review_source_count": 3,
     "error_source_count": 2,
@@ -129,7 +129,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 7,
@@ -147,10 +147,10 @@
       "warning_issues": 0,
       "info_issues": 11,
       "latest_published": "2026-12-24T10:00:07+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-24T10:15:49.563295+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -464,7 +464,7 @@
       "latest_published": "2026-12-24T11:44:40.882000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T13:43:15.876791+00:00",
+      "last_scrape": "2026-12-24T13:59:19.466080+00:00",
       "last_error": ""
     },
     {
@@ -479,18 +479,19 @@
       "pass_rate": 100,
       "usable_body_rate": 100,
       "average_words": 525,
-      "average_quality": 94,
+      "average_quality": 90,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:citynews:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-24T09:00:10+00:00",
+      "latest_published": "2026-12-24T14:06:46+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T12:37:15.199755+00:00",
+      "last_scrape": "2026-12-24T14:11:17.341960+00:00",
       "last_error": ""
     },
     {
@@ -504,19 +505,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 495,
-      "average_quality": 96,
+      "average_words": 475,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-24T12:48:34+00:00",
+      "latest_published": "2026-12-24T14:01:14+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T12:53:11.976002+00:00",
+      "last_scrape": "2026-12-24T14:11:12.817538+00:00",
       "last_error": ""
     },
     {
@@ -647,7 +649,7 @@
       "latest_published": "2026-12-24T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T13:55:35.129782+00:00",
+      "last_scrape": "2026-12-24T14:11:14.544723+00:00",
       "last_error": ""
     },
     {
@@ -707,24 +709,24 @@
       "status": "healthy",
       "collector_status": "healthy",
       "profile": "western",
-      "sample_size": 4,
-      "pass": 4,
+      "sample_size": 3,
+      "pass": 3,
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1460,
+      "average_words": 1644,
       "average_quality": 86,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 4
+        "reader:semantic-rich-v1": 3
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 2,
+      "info_issues": 1,
       "latest_published": "2026-12-19T22:46:45+00:00",
       "found_this_run": 10,
-      "tracked": 4,
+      "tracked": 3,
       "last_scrape": "2026-12-19T22:53:08.089319+00:00",
       "last_error": ""
     }
@@ -1290,6 +1292,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "3723659dc66147ef",
+      "source": "CityNews Canada",
+      "title": "$85M Lotto Max jackpot available in Christmas Day draw",
+      "url": "https://toronto.citynews.ca/2026/12/24/85m-lotto-max-jackpot-available-in-christmas-day-draw",
+      "published": "2026-12-24T14:06:46+00:00",
+      "content_status": "partial",
+      "word_count": 108,
+      "quality_score": 53,
+      "extraction_method": "dom:citynews:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "db4247ff3e84015e",
       "source": "CityNews Canada",
       "title": "Blizzard conditions hamper efforts to reconnect thousands in Newfoundland",
@@ -1410,21 +1427,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "4c1505eb63550a51",
-      "source": "CityNews Canada",
-      "title": "The political price of fighting cancer",
-      "url": "https://toronto.citynews.ca/2026/12/22/cancer-treatment-ontario-big-story-podcast",
-      "published": "2026-12-22T12:25:59+00:00",
-      "content_status": "full",
-      "word_count": 100,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "ec982cb76de0e560",
       "source": "CityNews Canada",
       "title": "Will 2027 bring better protections for bank fraud victims?",
@@ -1449,6 +1451,21 @@
       "word_count": 433,
       "quality_score": 78,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 12/100",
+      "story_id": "11a4b34c37aee510",
+      "source": "Global News Canada",
+      "title": "Air Canada plane hits parked Air New Zealand aircraft at Vancouver airport",
+      "url": "https://globalnews.ca/news/12205615/air-new-zealand-plane-hit-by-air-canada-aircraft",
+      "published": "2026-12-24T14:01:14+00:00",
+      "content_status": "full",
+      "word_count": 156,
+      "quality_score": 68,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -1582,21 +1599,6 @@
       "published": "2026-12-24T02:56:36+00:00",
       "content_status": "full",
       "word_count": 362,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "1fcdec998985800a",
-      "source": "Global News Canada",
-      "title": "Santa’s sleigh cleared for takeoff after officials ‘overrule’ AI errors",
-      "url": "https://globalnews.ca/news/12204752/santa-flight-plan-ai-blunder",
-      "published": "2026-12-23T20:59:36+00:00",
-      "content_status": "full",
-      "word_count": 353,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -2198,21 +2200,6 @@
       "content_status": "full",
       "word_count": 93,
       "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "201af67680339a13",
-      "source": "Western News",
-      "title": "Expert insight: Balancing family holiday traditions in a long-term relationship",
-      "url": "https://news.westernu.ca/2026/12/couples-balance-holiday-family-traditions",
-      "published": "2026-12-17T14:00:53+00:00",
-      "content_status": "full",
-      "word_count": 910,
-      "quality_score": 83,
       "extraction_method": "reader:semantic-rich-v1"
     },
     {
@@ -2866,35 +2853,6 @@
       ]
     },
     {
-      "id": "201af67680339a13",
-      "source": "Western News",
-      "title": "Expert insight: Balancing family holiday traditions in a long-term relationship",
-      "url": "https://news.westernu.ca/2026/12/couples-balance-holiday-family-traditions",
-      "published": "2026-12-17T14:00:53+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 910,
-      "paragraph_count": 27,
-      "inline_image_count": 0,
-      "quality_score": 83,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "western",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
       "id": "e30af6bebfd3157a",
       "source": "Fanshawe College Newsroom",
       "title": "News Archive",
@@ -3064,6 +3022,35 @@
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
           "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "11a4b34c37aee510",
+      "source": "Global News Canada",
+      "title": "Air Canada plane hits parked Air New Zealand aircraft at Vancouver airport",
+      "url": "https://globalnews.ca/news/12205615/air-new-zealand-plane-hit-by-air-canada-aircraft",
+      "published": "2026-12-24T14:01:14+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 156,
+      "paragraph_count": 8,
+      "inline_image_count": 1,
+      "quality_score": 68,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 12,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 12/100"
         }
       ]
     },
@@ -3314,35 +3301,6 @@
       "word_count": 461,
       "paragraph_count": 13,
       "inline_image_count": 3,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "1fcdec998985800a",
-      "source": "Global News Canada",
-      "title": "Santa’s sleigh cleared for takeoff after officials ‘overrule’ AI errors",
-      "url": "https://globalnews.ca/news/12204752/santa-flight-plan-ai-blunder",
-      "published": "2026-12-23T20:59:36+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 353,
-      "paragraph_count": 12,
-      "inline_image_count": 1,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -4583,6 +4541,35 @@
       ]
     },
     {
+      "id": "3723659dc66147ef",
+      "source": "CityNews Canada",
+      "title": "$85M Lotto Max jackpot available in Christmas Day draw",
+      "url": "https://toronto.citynews.ca/2026/12/24/85m-lotto-max-jackpot-available-in-christmas-day-draw",
+      "published": "2026-12-24T14:06:46+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "partial",
+      "word_count": 108,
+      "paragraph_count": 5,
+      "inline_image_count": 0,
+      "quality_score": 53,
+      "quality_grade": "partial",
+      "extraction_method": "dom:citynews:article",
+      "extraction_profile": "citynews",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "f726f0aacc18763f",
       "source": "CityNews Canada",
       "title": "Maple leaf absence at world juniors stirs emotions for a trio of provincial leaders",
@@ -4828,35 +4815,6 @@
       "content_status": "full",
       "word_count": 410,
       "paragraph_count": 15,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "citynews",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "4c1505eb63550a51",
-      "source": "CityNews Canada",
-      "title": "The political price of fighting cancer",
-      "url": "https://toronto.citynews.ca/2026/12/22/cancer-treatment-ontario-big-story-podcast",
-      "published": "2026-12-22T12:25:59+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 100,
-      "paragraph_count": 3,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
