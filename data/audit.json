@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-24T00:08:33.369418+00:00",
-  "generated_at_london": "2026-12-23T19:08:33.369418-05:00",
-  "news_generated_at": "2026-12-24T00:03:36.363011+00:00",
+  "generated_at": "2026-12-24T00:19:52.254444+00:00",
+  "generated_at_london": "2026-12-23T19:19:52.254444-05:00",
+  "news_generated_at": "2026-12-24T00:18:39.788474+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 601,
+    "archive_story_count": 602,
     "source_count": 28,
     "audited_story_count": 96,
-    "pass_story_count": 85,
-    "review_story_count": 9,
+    "pass_story_count": 84,
+    "review_story_count": 10,
     "fail_story_count": 2,
     "critical_issue_count": 2,
-    "warning_issue_count": 13,
+    "warning_issue_count": 15,
     "info_issue_count": 92,
-    "healthy_source_count": 11,
-    "review_source_count": 4,
+    "healthy_source_count": 10,
+    "review_source_count": 5,
     "error_source_count": 2,
     "waiting_source_count": 11
   },
@@ -42,10 +42,10 @@
       "warning_issues": 0,
       "info_issues": 1,
       "latest_published": "2026-12-19T09:57:56+00:00",
-      "found_this_run": 0,
+      "found_this_run": 1,
       "tracked": 1,
       "last_scrape": "2026-12-22T04:17:10.208732+00:00",
-      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7f4d50f87350>, 'Connection to weather.gc"
+      "last_error": ""
     },
     {
       "source": "Fanshawe College Newsroom",
@@ -179,6 +179,33 @@
       "last_error": ""
     },
     {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 207,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 13,
+      "latest_published": "2026-12-24T00:01:26+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-24T00:17:15.186251+00:00",
+      "last_error": ""
+    },
+    {
       "source": "106.9 The X",
       "status": "waiting",
       "collector_status": "waiting",
@@ -293,7 +320,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 7,
+      "found_this_run": 8,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -466,7 +493,7 @@
       "latest_published": "2026-12-23T22:36:53.526000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-23T23:48:24.510966+00:00",
+      "last_scrape": "2026-12-24T00:05:56.652467+00:00",
       "last_error": ""
     },
     {
@@ -650,7 +677,7 @@
       "latest_published": "2026-12-23T22:34:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-24T00:01:37.939007+00:00",
+      "last_scrape": "2026-12-24T00:17:13.656108+00:00",
       "last_error": ""
     },
     {
@@ -677,32 +704,6 @@
       "found_this_run": 10,
       "tracked": 5,
       "last_scrape": "2026-12-21T05:14:00.057427+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 207,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 13,
-      "latest_published": "2026-12-23T23:40:01+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-24T00:01:40.067211+00:00",
       "last_error": ""
     },
     {
@@ -957,6 +958,36 @@
       "word_count": 755,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "26e07a69b46b9311",
+      "source": "Toronto Star",
+      "title": "B.C. settles class-action lawsuit over 'birth alerts' for $66 million",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-settles-class-action-lawsuit-over-birth-alerts-for-66-million/article_115f4705-b217-50e2-bae8-4e4063f467fd.html",
+      "published": "2026-12-24T00:01:26+00:00",
+      "content_status": "full",
+      "word_count": 230,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "26e07a69b46b9311",
+      "source": "Toronto Star",
+      "title": "B.C. settles class-action lawsuit over 'birth alerts' for $66 million",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-settles-class-action-lawsuit-over-birth-alerts-for-66-million/article_115f4705-b217-50e2-bae8-4e4063f467fd.html",
+      "published": "2026-12-24T00:01:26+00:00",
+      "content_status": "full",
+      "word_count": 230,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2208,15 +2239,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "c3f71cc7193523a8",
+      "story_id": "26e07a69b46b9311",
       "source": "Toronto Star",
-      "title": "CP NewsAlert: Feds delay salmon net farm ban in B.C., lift 'closed containment' rule",
-      "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-feds-delay-salmon-net-farm-ban-in-b-c-lift-closed-containment-rule/article_4baf2d1d-d11e-537b-9c3a-61d8c4bf1788.html",
-      "published": "2026-12-23T18:00:03+00:00",
+      "title": "B.C. settles class-action lawsuit over 'birth alerts' for $66 million",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-settles-class-action-lawsuit-over-birth-alerts-for-66-million/article_115f4705-b217-50e2-bae8-4e4063f467fd.html",
+      "published": "2026-12-24T00:01:26+00:00",
       "content_status": "full",
-      "word_count": 236,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 230,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -4583,6 +4614,47 @@
       ]
     },
     {
+      "id": "26e07a69b46b9311",
+      "source": "Toronto Star",
+      "title": "B.C. settles class-action lawsuit over 'birth alerts' for $66 million",
+      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-settles-class-action-lawsuit-over-birth-alerts-for-66-million/article_115f4705-b217-50e2-bae8-4e4063f467fd.html",
+      "published": "2026-12-24T00:01:26+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 230,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "a18adb83d5e1f9a2",
       "source": "Toronto Star",
       "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
@@ -4846,35 +4918,6 @@
       "content_status": "full",
       "word_count": 457,
       "paragraph_count": 26,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c3f71cc7193523a8",
-      "source": "Toronto Star",
-      "title": "CP NewsAlert: Feds delay salmon net farm ban in B.C., lift 'closed containment' rule",
-      "url": "https://www.thestar.com/news/canada/british-columbia/cp-newsalert-feds-delay-salmon-net-farm-ban-in-b-c-lift-closed-containment-rule/article_4baf2d1d-d11e-537b-9c3a-61d8c4bf1788.html",
-      "published": "2026-12-23T18:00:03+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 236,
-      "paragraph_count": 19,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
