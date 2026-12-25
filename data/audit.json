@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-25T15:37:39.087202+00:00",
-  "generated_at_london": "2026-12-25T10:37:39.087202-05:00",
-  "news_generated_at": "2026-12-25T15:34:26.075269+00:00",
+  "generated_at": "2026-12-25T15:50:53.382967+00:00",
+  "generated_at_london": "2026-12-25T10:50:53.382967-05:00",
+  "news_generated_at": "2026-12-25T15:49:48.422275+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 492,
     "source_count": 28,
     "audited_story_count": 78,
-    "pass_story_count": 70,
-    "review_story_count": 4,
+    "pass_story_count": 69,
+    "review_story_count": 5,
     "fail_story_count": 4,
     "critical_issue_count": 4,
-    "warning_issue_count": 5,
+    "warning_issue_count": 7,
     "info_issue_count": 77,
     "healthy_source_count": 6,
     "review_source_count": 4,
@@ -155,28 +155,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
+      "pass": 7,
+      "review": 1,
       "fail": 2,
-      "pass_rate": 80,
+      "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 474,
-      "average_quality": 96,
+      "average_words": 484,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 2,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-25T11:00:13+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-25T15:21:47+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-25T11:22:20.340062+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-25T15:48:38.863231+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -585,7 +586,7 @@
       "latest_published": "2026-12-24T21:27:38.682000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-25T15:21:50.407467+00:00",
+      "last_scrape": "2026-12-25T15:36:04.234478+00:00",
       "last_error": ""
     },
     {
@@ -665,7 +666,7 @@
       "latest_published": "2026-12-25T14:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-25T15:33:15.649506+00:00",
+      "last_scrape": "2026-12-25T15:48:37.854386+00:00",
       "last_error": ""
     },
     {
@@ -856,6 +857,36 @@
       "word_count": 535,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "c925bbd62f1d5142",
+      "source": "Toronto Star",
+      "title": "Teen arrested, three suspects at large in Etobicoke home invasion",
+      "url": "https://www.thestar.com/news/ontario/teen-arrested-three-suspects-at-large-in-etobicoke-home-invasion/article_75e70dc0-ba2a-526f-b48e-75ee427a289e.html",
+      "published": "2026-12-25T15:21:47+00:00",
+      "content_status": "full",
+      "word_count": 187,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "c925bbd62f1d5142",
+      "source": "Toronto Star",
+      "title": "Teen arrested, three suspects at large in Etobicoke home invasion",
+      "url": "https://www.thestar.com/news/ontario/teen-arrested-three-suspects-at-large-in-etobicoke-home-invasion/article_75e70dc0-ba2a-526f-b48e-75ee427a289e.html",
+      "published": "2026-12-25T15:21:47+00:00",
+      "content_status": "full",
+      "word_count": 187,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1927,21 +1958,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "7b46bccc164a93a0",
-      "source": "Toronto Star",
-      "title": "Leader Emily Lowan says BC Greens will be 'only true opposition' voice",
-      "url": "https://www.thestar.com/news/canada/british-columbia/leader-emily-lowan-says-bc-greens-will-be-only-true-opposition-voice/article_a0a4cfae-a48b-5e25-ad7e-b5af5d40efab.html",
-      "published": "2026-12-24T19:24:44+00:00",
-      "content_status": "full",
-      "word_count": 80,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "6b4d37bb239f229d",
       "source": "Toronto Star",
       "title": "Ontario adds vaginal cream to drug plan after Pfizer discontinues product in Canada",
@@ -1981,6 +1997,21 @@
       "word_count": 134,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "c925bbd62f1d5142",
+      "source": "Toronto Star",
+      "title": "Teen arrested, three suspects at large in Etobicoke home invasion",
+      "url": "https://www.thestar.com/news/ontario/teen-arrested-three-suspects-at-large-in-etobicoke-home-invasion/article_75e70dc0-ba2a-526f-b48e-75ee427a289e.html",
+      "published": "2026-12-25T15:21:47+00:00",
+      "content_status": "full",
+      "word_count": 187,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3727,6 +3758,47 @@
       ]
     },
     {
+      "id": "c925bbd62f1d5142",
+      "source": "Toronto Star",
+      "title": "Teen arrested, three suspects at large in Etobicoke home invasion",
+      "url": "https://www.thestar.com/news/ontario/teen-arrested-three-suspects-at-large-in-etobicoke-home-invasion/article_75e70dc0-ba2a-526f-b48e-75ee427a289e.html",
+      "published": "2026-12-25T15:21:47+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 187,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "bb39b6f42d98fb88",
       "source": "Toronto Star",
       "title": "Lack of snow in southern Ontario doesn't mean you should skip winter tires: expert",
@@ -3984,35 +4056,6 @@
       "content_status": "full",
       "word_count": 777,
       "paragraph_count": 26,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "7b46bccc164a93a0",
-      "source": "Toronto Star",
-      "title": "Leader Emily Lowan says BC Greens will be 'only true opposition' voice",
-      "url": "https://www.thestar.com/news/canada/british-columbia/leader-emily-lowan-says-bc-greens-will-be-only-true-opposition-voice/article_a0a4cfae-a48b-5e25-ad7e-b5af5d40efab.html",
-      "published": "2026-12-24T19:24:44+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 80,
-      "paragraph_count": 2,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
