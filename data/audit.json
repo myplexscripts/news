@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-25T16:57:03.166395+00:00",
-  "generated_at_london": "2026-12-25T11:57:03.166395-05:00",
-  "news_generated_at": "2026-12-25T16:53:25.152022+00:00",
+  "generated_at": "2026-12-25T17:10:19.323359+00:00",
+  "generated_at_london": "2026-12-25T12:10:19.323359-05:00",
+  "news_generated_at": "2026-12-25T17:08:58.911377+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 488,
     "source_count": 28,
     "audited_story_count": 78,
-    "pass_story_count": 69,
-    "review_story_count": 4,
+    "pass_story_count": 68,
+    "review_story_count": 5,
     "fail_story_count": 5,
     "critical_issue_count": 5,
-    "warning_issue_count": 5,
-    "info_issue_count": 77,
+    "warning_issue_count": 7,
+    "info_issue_count": 76,
     "healthy_source_count": 6,
     "review_source_count": 4,
     "error_source_count": 2,
@@ -155,28 +155,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 7,
-      "review": 0,
+      "pass": 6,
+      "review": 1,
       "fail": 3,
-      "pass_rate": 70,
+      "pass_rate": 60,
       "usable_body_rate": 100,
-      "average_words": 485,
-      "average_quality": 96,
+      "average_words": 427,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 3,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-25T15:21:47+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-25T16:40:59+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-25T15:48:38.863231+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-25T17:07:26.844885+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -301,7 +302,7 @@
     {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -320,7 +321,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb0lMMjB2TUdJeGRERW9"
     },
     {
       "source": "Government of Canada News",
@@ -585,7 +586,7 @@
       "latest_published": "2026-12-24T21:27:38.682000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-25T16:40:34.507731+00:00",
+      "last_scrape": "2026-12-25T16:55:36.348787+00:00",
       "last_error": ""
     },
     {
@@ -665,7 +666,7 @@
       "latest_published": "2026-12-25T14:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-25T16:51:48.304276+00:00",
+      "last_scrape": "2026-12-25T17:07:25.308134+00:00",
       "last_error": ""
     },
     {
@@ -679,19 +680,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 656,
-      "average_quality": 96,
+      "average_words": 607,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 13,
-      "latest_published": "2026-12-25T13:23:42.379000+00:00",
+      "info_issues": 12,
+      "latest_published": "2026-12-25T17:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-25T13:43:16.766136+00:00",
+      "last_scrape": "2026-12-25T17:07:21.799072+00:00",
       "last_error": ""
     },
     {
@@ -871,6 +873,36 @@
       "word_count": 535,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "d18b5c258ce35480",
+      "source": "Toronto Star",
+      "title": "Teen dies in single-vehicle crash north of Montreal",
+      "url": "https://www.thestar.com/news/canada/quebec/teen-dies-in-single-vehicle-crash-north-of-montreal/article_3fa15de1-d938-5f63-8364-e47d29868f51.html",
+      "published": "2026-12-25T16:40:59+00:00",
+      "content_status": "full",
+      "word_count": 198,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "d18b5c258ce35480",
+      "source": "Toronto Star",
+      "title": "Teen dies in single-vehicle crash north of Montreal",
+      "url": "https://www.thestar.com/news/canada/quebec/teen-dies-in-single-vehicle-crash-north-of-montreal/article_3fa15de1-d938-5f63-8364-e47d29868f51.html",
+      "published": "2026-12-25T16:40:59+00:00",
+      "content_status": "full",
+      "word_count": 198,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1849,33 +1881,18 @@
     },
     {
       "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "fe895e617169235b",
-      "source": "The Globe and Mail",
-      "title": "We can’t slam the brakes on Waymo. But Canada should drive defensively",
-      "url": "https://www.theglobeandmail.com/opinion/article-we-cant-slam-the-brakes-on-waymo-but-canada-should-drive-defensively",
-      "published": "2026-12-24T11:00:00+00:00",
-      "content_status": "full",
-      "word_count": 1254,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "fe895e617169235b",
+      "story_id": "c78edbd5c566169c",
       "source": "The Globe and Mail",
-      "title": "We can’t slam the brakes on Waymo. But Canada should drive defensively",
-      "url": "https://www.theglobeandmail.com/opinion/article-we-cant-slam-the-brakes-on-waymo-but-canada-should-drive-defensively",
-      "published": "2026-12-24T11:00:00+00:00",
+      "title": "The end of days – or the beginning?",
+      "url": "https://www.theglobeandmail.com/canada/toronto/article-the-end-of-days-or-the-beginning",
+      "published": "2026-12-25T17:00:00+00:00",
       "content_status": "full",
-      "word_count": 1254,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 758,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -1904,21 +1921,6 @@
       "published": "2026-12-24T20:33:03+00:00",
       "content_status": "full",
       "word_count": 547,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "5ef2fcb5e6b268c4",
-      "source": "Toronto Star",
-      "title": "Fierce rain, snow and wind gripping Canada from one end to the other this Christmas",
-      "url": "https://www.thestar.com/news/canada/fierce-rain-snow-and-wind-gripping-canada-from-one-end-to-the-other-this-christmas/article_bc3c9f09-9ffd-5b0e-83b6-9a9b502caf67.html",
-      "published": "2026-12-24T19:26:27+00:00",
-      "content_status": "full",
-      "word_count": 777,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -1996,6 +1998,21 @@
       "word_count": 308,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "d18b5c258ce35480",
+      "source": "Toronto Star",
+      "title": "Teen dies in single-vehicle crash north of Montreal",
+      "url": "https://www.thestar.com/news/canada/quebec/teen-dies-in-single-vehicle-crash-north-of-montreal/article_3fa15de1-d938-5f63-8364-e47d29868f51.html",
+      "published": "2026-12-25T16:40:59+00:00",
+      "content_status": "full",
+      "word_count": 198,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3151,6 +3168,35 @@
       ]
     },
     {
+      "id": "c78edbd5c566169c",
+      "source": "The Globe and Mail",
+      "title": "The end of days – or the beginning?",
+      "url": "https://www.theglobeandmail.com/canada/toronto/article-the-end-of-days-or-the-beginning",
+      "published": "2026-12-25T17:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 758,
+      "paragraph_count": 16,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "bafab1ed68881857",
       "source": "The Globe and Mail",
       "title": "Parts of Canada face stormy Christmas morning",
@@ -3415,41 +3461,6 @@
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "fe895e617169235b",
-      "source": "The Globe and Mail",
-      "title": "We can’t slam the brakes on Waymo. But Canada should drive defensively",
-      "url": "https://www.theglobeandmail.com/opinion/article-we-cant-slam-the-brakes-on-waymo-but-canada-should-drive-defensively",
-      "published": "2026-12-24T11:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 1254,
-      "paragraph_count": 15,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -3742,6 +3753,47 @@
       ]
     },
     {
+      "id": "d18b5c258ce35480",
+      "source": "Toronto Star",
+      "title": "Teen dies in single-vehicle crash north of Montreal",
+      "url": "https://www.thestar.com/news/canada/quebec/teen-dies-in-single-vehicle-crash-north-of-montreal/article_3fa15de1-d938-5f63-8364-e47d29868f51.html",
+      "published": "2026-12-25T16:40:59+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 198,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "c925bbd62f1d5142",
       "source": "Toronto Star",
       "title": "Teen arrested, three suspects at large in Etobicoke home invasion",
@@ -4012,35 +4064,6 @@
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "63 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "5ef2fcb5e6b268c4",
-      "source": "Toronto Star",
-      "title": "Fierce rain, snow and wind gripping Canada from one end to the other this Christmas",
-      "url": "https://www.thestar.com/news/canada/fierce-rain-snow-and-wind-gripping-canada-from-one-end-to-the-other-this-christmas/article_bc3c9f09-9ffd-5b0e-83b6-9a9b502caf67.html",
-      "published": "2026-12-24T19:26:27+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 777,
-      "paragraph_count": 26,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
