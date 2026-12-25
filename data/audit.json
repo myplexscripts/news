@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-25T10:09:08.728117+00:00",
-  "generated_at_london": "2026-12-25T05:09:08.728117-05:00",
-  "news_generated_at": "2026-12-25T10:05:13.520138+00:00",
+  "generated_at": "2026-12-25T10:22:07.749563+00:00",
+  "generated_at_london": "2026-12-25T05:22:07.749563-05:00",
+  "news_generated_at": "2026-12-25T10:21:03.946136+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 515,
+    "archive_story_count": 516,
     "source_count": 28,
     "audited_story_count": 79,
-    "pass_story_count": 69,
-    "review_story_count": 5,
+    "pass_story_count": 68,
+    "review_story_count": 6,
     "fail_story_count": 5,
     "critical_issue_count": 5,
-    "warning_issue_count": 7,
+    "warning_issue_count": 9,
     "info_issue_count": 77,
     "healthy_source_count": 6,
     "review_source_count": 4,
@@ -155,28 +155,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 7,
-      "review": 0,
+      "pass": 6,
+      "review": 1,
       "fail": 3,
-      "pass_rate": 70,
+      "pass_rate": 60,
       "usable_body_rate": 100,
-      "average_words": 421,
-      "average_quality": 96,
+      "average_words": 420,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 3,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-25T09:00:10+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-25T09:42:09+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-25T09:17:08.548236+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-25T10:19:40.588816+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -585,7 +586,7 @@
       "latest_published": "2026-12-24T21:27:38.682000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-25T09:50:58.674796+00:00",
+      "last_scrape": "2026-12-25T10:07:26.007568+00:00",
       "last_error": ""
     },
     {
@@ -665,7 +666,7 @@
       "latest_published": "2026-12-24T16:43:34+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-25T10:03:50.909924+00:00",
+      "last_scrape": "2026-12-25T10:19:39.414013+00:00",
       "last_error": ""
     },
     {
@@ -901,6 +902,36 @@
       "word_count": 535,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "7fcc005d9a6be1ce",
+      "source": "Toronto Star",
+      "title": "Stormy Christmas morning for parts of Canada",
+      "url": "https://www.thestar.com/news/canada/stormy-christmas-morning-for-parts-of-canada/article_8867ccdd-019d-5d4d-9a24-cf884ca21692.html",
+      "published": "2026-12-25T09:42:09+00:00",
+      "content_status": "full",
+      "word_count": 190,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "7fcc005d9a6be1ce",
+      "source": "Toronto Star",
+      "title": "Stormy Christmas morning for parts of Canada",
+      "url": "https://www.thestar.com/news/canada/stormy-christmas-morning-for-parts-of-canada/article_8867ccdd-019d-5d4d-9a24-cf884ca21692.html",
+      "published": "2026-12-25T09:42:09+00:00",
+      "content_status": "full",
+      "word_count": 190,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1927,21 +1958,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "7a5646b01bc978f7",
-      "source": "Toronto Star",
-      "title": "Drugs, cellphones valued at $680,000 seized at Alberta's Drumheller prison",
-      "url": "https://www.thestar.com/news/canada/alberta/drugs-cellphones-valued-at-680-000-seized-at-alberta-s-drumheller-prison/article_5d095c0c-fd93-54ab-9a25-950119fcee02.html",
-      "published": "2026-12-24T17:44:33+00:00",
-      "content_status": "full",
-      "word_count": 196,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "5ec175a046ed93a8",
       "source": "Toronto Star",
       "title": "Energy expert cautions against ideological policy changes as B.C. revamps rules",
@@ -2026,6 +2042,21 @@
       "word_count": 761,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "7fcc005d9a6be1ce",
+      "source": "Toronto Star",
+      "title": "Stormy Christmas morning for parts of Canada",
+      "url": "https://www.thestar.com/news/canada/stormy-christmas-morning-for-parts-of-canada/article_8867ccdd-019d-5d4d-9a24-cf884ca21692.html",
+      "published": "2026-12-25T09:42:09+00:00",
+      "content_status": "full",
+      "word_count": 190,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3807,6 +3838,47 @@
       ]
     },
     {
+      "id": "7fcc005d9a6be1ce",
+      "source": "Toronto Star",
+      "title": "Stormy Christmas morning for parts of Canada",
+      "url": "https://www.thestar.com/news/canada/stormy-christmas-morning-for-parts-of-canada/article_8867ccdd-019d-5d4d-9a24-cf884ca21692.html",
+      "published": "2026-12-25T09:42:09+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 190,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "fb39bb6e8b4d70d0",
       "source": "Toronto Star",
       "title": "With threats rising, crisis-response advocate touts German volunteer model for Canada",
@@ -4077,35 +4149,6 @@
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "56 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "7a5646b01bc978f7",
-      "source": "Toronto Star",
-      "title": "Drugs, cellphones valued at $680,000 seized at Alberta's Drumheller prison",
-      "url": "https://www.thestar.com/news/canada/alberta/drugs-cellphones-valued-at-680-000-seized-at-alberta-s-drumheller-prison/article_5d095c0c-fd93-54ab-9a25-950119fcee02.html",
-      "published": "2026-12-24T17:44:33+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 196,
-      "paragraph_count": 18,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
