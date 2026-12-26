@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-26T18:56:26.955176+00:00",
-  "generated_at_london": "2026-12-26T13:56:26.955176-05:00",
-  "news_generated_at": "2026-12-26T18:52:58.636399+00:00",
+  "generated_at": "2026-12-26T19:10:04.855772+00:00",
+  "generated_at_london": "2026-12-26T14:10:04.855772-05:00",
+  "news_generated_at": "2026-12-26T19:09:06.892731+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 444,
+    "archive_story_count": 445,
     "source_count": 28,
     "audited_story_count": 76,
-    "pass_story_count": 70,
-    "review_story_count": 2,
+    "pass_story_count": 69,
+    "review_story_count": 3,
     "fail_story_count": 4,
     "critical_issue_count": 4,
-    "warning_issue_count": 3,
-    "info_issue_count": 78,
+    "warning_issue_count": 5,
+    "info_issue_count": 79,
     "healthy_source_count": 7,
     "review_source_count": 3,
     "error_source_count": 1,
@@ -106,24 +106,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 7,
-      "review": 0,
+      "pass": 6,
+      "review": 1,
       "fail": 3,
-      "pass_rate": 70,
+      "pass_rate": 60,
       "usable_body_rate": 100,
-      "average_words": 472,
-      "average_quality": 96,
+      "average_words": 406,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "reader:semantic-rich-v1": 9,
+        "dom:star:article": 1
       },
       "critical_issues": 3,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
       "latest_published": "2026-12-26T15:59:03+00:00",
-      "found_this_run": 9,
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T16:16:02.945109+00:00",
+      "last_scrape": "2026-12-26T19:07:26.811643+00:00",
       "last_error": ""
     },
     {
@@ -225,7 +226,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -241,10 +242,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 1,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7f6762b7e8d0>, 'Connection to weather.gc"
     },
     {
       "source": "Global News London",
@@ -313,7 +314,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 8,
+      "found_this_run": 7,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -545,19 +546,19 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 310,
-      "average_quality": 73,
+      "average_words": 251,
+      "average_quality": 70,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 10
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 9,
-      "latest_published": "2026-12-26T17:28:52.045000+00:00",
+      "info_issues": 10,
+      "latest_published": "2026-12-26T19:04:19.137000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T18:39:38.887680+00:00",
+      "last_scrape": "2026-12-26T18:54:59.574516+00:00",
       "last_error": ""
     },
     {
@@ -662,7 +663,7 @@
       "latest_published": "2026-12-26T14:16:37+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T18:51:48.362210+00:00",
+      "last_scrape": "2026-12-26T19:07:25.775510+00:00",
       "last_error": ""
     },
     {
@@ -824,6 +825,36 @@
       "word_count": 568,
       "quality_score": 83,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "41b612a04843d2e9",
+      "source": "Toronto Star",
+      "title": "Career colleges warn of closings, student dropouts if Osap freeze continues into new year",
+      "url": "https://www.thestar.com/news/canada/career-colleges-warn-of-closings-student-dropouts-if-osap-freeze-continues-into-new-year/article_d95da058-78da-47d0-9798-09944dcdb8ed.html",
+      "published": "2026-12-26T15:33:00+00:00",
+      "content_status": "full",
+      "word_count": 227,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "41b612a04843d2e9",
+      "source": "Toronto Star",
+      "title": "Career colleges warn of closings, student dropouts if Osap freeze continues into new year",
+      "url": "https://www.thestar.com/news/canada/career-colleges-warn-of-closings-student-dropouts-if-osap-freeze-continues-into-new-year/article_d95da058-78da-47d0-9798-09944dcdb8ed.html",
+      "published": "2026-12-26T15:33:00+00:00",
+      "content_status": "full",
+      "word_count": 227,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1160,14 +1191,29 @@
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
-      "story_id": "7c1bab460421194b",
+      "story_id": "67e64cf9ff15de7c",
       "source": "CTV News London",
-      "title": "Sports Briefs: Knights GM wants ‘consistency’, Lincolns lead Gohl into break and Sports Spectacular Head Table Finalized",
-      "url": "https://www.ctvnews.ca/london/article/sports-briefs-knights-gm-wants-consistency-lincolns-lead-gohl-into-break-and-sports-spectacular-head-table-finalized",
-      "published": "2026-12-23T22:25:07.736000+00:00",
+      "title": "St. Clair Township receives nearly $100,000 for firefighter safety",
+      "url": "https://www.ctvnews.ca/london/article/st-clair-township-receives-nearly-100000-for-firefighter-safety",
+      "published": "2026-12-26T19:04:19.137000+00:00",
       "content_status": "full",
-      "word_count": 725,
-      "quality_score": 91,
+      "word_count": 131,
+      "quality_score": 57,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "67e64cf9ff15de7c",
+      "source": "CTV News London",
+      "title": "St. Clair Township receives nearly $100,000 for firefighter safety",
+      "url": "https://www.ctvnews.ca/london/article/st-clair-township-receives-nearly-100000-for-firefighter-safety",
+      "published": "2026-12-26T19:04:19.137000+00:00",
+      "content_status": "full",
+      "word_count": 131,
+      "quality_score": 57,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -1865,6 +1911,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "41b612a04843d2e9",
+      "source": "Toronto Star",
+      "title": "Career colleges warn of closings, student dropouts if Osap freeze continues into new year",
+      "url": "https://www.thestar.com/news/canada/career-colleges-warn-of-closings-student-dropouts-if-osap-freeze-continues-into-new-year/article_d95da058-78da-47d0-9798-09944dcdb8ed.html",
+      "published": "2026-12-26T15:33:00+00:00",
+      "content_status": "full",
+      "word_count": 227,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "5aa67cf8a2b25fa0",
       "source": "Toronto Star",
       "title": "Carney condemns 'highly likely' cruise missile from Russia into Finnish airspace",
@@ -1955,21 +2016,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "7fcc005d9a6be1ce",
-      "source": "Toronto Star",
-      "title": "Stormy Christmas morning for parts of Canada",
-      "url": "https://www.thestar.com/news/canada/stormy-christmas-morning-for-parts-of-canada/article_8867ccdd-019d-5d4d-9a24-cf884ca21692.html",
-      "published": "2026-12-25T09:42:09+00:00",
-      "content_status": "full",
-      "word_count": 878,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "c925bbd62f1d5142",
       "source": "Toronto Star",
       "title": "Teen arrested, three suspects at large in Etobicoke home invasion",
@@ -1997,6 +2043,41 @@
     }
   ],
   "stories": [
+    {
+      "id": "67e64cf9ff15de7c",
+      "source": "CTV News London",
+      "title": "St. Clair Township receives nearly $100,000 for firefighter safety",
+      "url": "https://www.ctvnews.ca/london/article/st-clair-township-receives-nearly-100000-for-firefighter-safety",
+      "published": "2026-12-26T19:04:19.137000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 131,
+      "paragraph_count": 6,
+      "inline_image_count": 0,
+      "quality_score": 57,
+      "quality_grade": "partial",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
     {
       "id": "37c478981523a850",
       "source": "CTV News London",
@@ -2247,35 +2328,6 @@
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
           "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "7c1bab460421194b",
-      "source": "CTV News London",
-      "title": "Sports Briefs: Knights GM wants ‘consistency’, Lincolns lead Gohl into break and Sports Spectacular Head Table Finalized",
-      "url": "https://www.ctvnews.ca/london/article/sports-briefs-knights-gm-wants-consistency-lincolns-lead-gohl-into-break-and-sports-spectacular-head-table-finalized",
-      "published": "2026-12-23T22:25:07.736000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 725,
-      "paragraph_count": 32,
-      "inline_image_count": 2,
-      "quality_score": 91,
-      "quality_grade": "excellent",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 36,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
         }
       ]
     },
@@ -3682,6 +3734,47 @@
       ]
     },
     {
+      "id": "41b612a04843d2e9",
+      "source": "Toronto Star",
+      "title": "Career colleges warn of closings, student dropouts if Osap freeze continues into new year",
+      "url": "https://www.thestar.com/news/canada/career-colleges-warn-of-closings-student-dropouts-if-osap-freeze-continues-into-new-year/article_d95da058-78da-47d0-9798-09944dcdb8ed.html",
+      "published": "2026-12-26T15:33:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 227,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "50ac72fe5447d2ba",
       "source": "Toronto Star",
       "title": "Rogers reports cyber security incident, warns customer data May have been accessed",
@@ -3916,35 +4009,6 @@
       "content_status": "full",
       "word_count": 578,
       "paragraph_count": 21,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "7fcc005d9a6be1ce",
-      "source": "Toronto Star",
-      "title": "Stormy Christmas morning for parts of Canada",
-      "url": "https://www.thestar.com/news/canada/stormy-christmas-morning-for-parts-of-canada/article_8867ccdd-019d-5d4d-9a24-cf884ca21692.html",
-      "published": "2026-12-25T09:42:09+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 878,
-      "paragraph_count": 35,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
