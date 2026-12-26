@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-26T19:27:34.774570+00:00",
-  "generated_at_london": "2026-12-26T14:27:34.774570-05:00",
-  "news_generated_at": "2026-12-26T19:23:50.751312+00:00",
+  "generated_at": "2026-12-26T19:41:37.944382+00:00",
+  "generated_at_london": "2026-12-26T14:41:37.944382-05:00",
+  "news_generated_at": "2026-12-26T19:40:44.440557+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 444,
+    "archive_story_count": 445,
     "source_count": 28,
     "audited_story_count": 76,
-    "pass_story_count": 70,
-    "review_story_count": 2,
+    "pass_story_count": 69,
+    "review_story_count": 3,
     "fail_story_count": 4,
     "critical_issue_count": 4,
-    "warning_issue_count": 3,
+    "warning_issue_count": 5,
     "info_issue_count": 79,
     "healthy_source_count": 7,
     "review_source_count": 3,
@@ -106,24 +106,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 7,
-      "review": 0,
+      "pass": 6,
+      "review": 1,
       "fail": 3,
-      "pass_rate": 70,
+      "pass_rate": 60,
       "usable_body_rate": 100,
-      "average_words": 466,
-      "average_quality": 96,
+      "average_words": 430,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 3,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-26T15:59:03+00:00",
+      "latest_published": "2026-12-26T19:28:01+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T19:07:26.811643+00:00",
+      "last_scrape": "2026-12-26T19:39:01.206386+00:00",
       "last_error": ""
     },
     {
@@ -225,7 +226,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -241,10 +242,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 1,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7f74ac71f950>, 'Connection to weather.gc"
     },
     {
       "source": "Global News London",
@@ -313,7 +314,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 8,
+      "found_this_run": 7,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -557,7 +558,7 @@
       "latest_published": "2026-12-26T19:04:19.137000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T19:10:50.366955+00:00",
+      "last_scrape": "2026-12-26T19:25:26.846993+00:00",
       "last_error": ""
     },
     {
@@ -662,7 +663,7 @@
       "latest_published": "2026-12-26T14:16:37+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T19:22:44.122127+00:00",
+      "last_scrape": "2026-12-26T19:38:59.932420+00:00",
       "last_error": ""
     },
     {
@@ -824,6 +825,36 @@
       "word_count": 568,
       "quality_score": 83,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "65c70a267c27f7f9",
+      "source": "Toronto Star",
+      "title": "Human skeletal remains found in Ottawa's west end: police",
+      "url": "https://www.thestar.com/news/ontario/human-skeletal-remains-found-in-ottawa-s-west-end-police/article_dec413cb-a353-5451-96ac-f37668c67505.html",
+      "published": "2026-12-26T19:28:01+00:00",
+      "content_status": "full",
+      "word_count": 218,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "11 inline images",
+      "story_id": "65c70a267c27f7f9",
+      "source": "Toronto Star",
+      "title": "Human skeletal remains found in Ottawa's west end: police",
+      "url": "https://www.thestar.com/news/ontario/human-skeletal-remains-found-in-ottawa-s-west-end-police/article_dec413cb-a353-5451-96ac-f37668c67505.html",
+      "published": "2026-12-26T19:28:01+00:00",
+      "content_status": "full",
+      "word_count": 218,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1940,15 +1971,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "bb39b6f42d98fb88",
+      "story_id": "65c70a267c27f7f9",
       "source": "Toronto Star",
-      "title": "Lack of snow in southern Ontario doesn't mean you should skip winter tires: expert",
-      "url": "https://www.thestar.com/news/ontario/lack-of-snow-in-southern-ontario-doesn-t-mean-you-should-skip-winter-tires-expert/article_e9247d18-698b-5185-a240-2ba304ddf683.html",
-      "published": "2026-12-25T11:00:13+00:00",
+      "title": "Human skeletal remains found in Ottawa's west end: police",
+      "url": "https://www.thestar.com/news/ontario/human-skeletal-remains-found-in-ottawa-s-west-end-police/article_dec413cb-a353-5451-96ac-f37668c67505.html",
+      "published": "2026-12-26T19:28:01+00:00",
       "content_status": "full",
-      "word_count": 578,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 218,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3674,6 +3705,47 @@
       "issues": []
     },
     {
+      "id": "65c70a267c27f7f9",
+      "source": "Toronto Star",
+      "title": "Human skeletal remains found in Ottawa's west end: police",
+      "url": "https://www.thestar.com/news/ontario/human-skeletal-remains-found-in-ottawa-s-west-end-police/article_dec413cb-a353-5451-96ac-f37668c67505.html",
+      "published": "2026-12-26T19:28:01+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 218,
+      "paragraph_count": 2,
+      "inline_image_count": 11,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "11 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "27a9ed8faf0c49ec",
       "source": "Toronto Star",
       "title": "Quebec police watchdog investigates fatal police shooting",
@@ -3944,35 +4016,6 @@
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "58 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "bb39b6f42d98fb88",
-      "source": "Toronto Star",
-      "title": "Lack of snow in southern Ontario doesn't mean you should skip winter tires: expert",
-      "url": "https://www.thestar.com/news/ontario/lack-of-snow-in-southern-ontario-doesn-t-mean-you-should-skip-winter-tires-expert/article_e9247d18-698b-5185-a240-2ba304ddf683.html",
-      "published": "2026-12-25T11:00:13+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 578,
-      "paragraph_count": 21,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
