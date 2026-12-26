@@ -1,23 +1,23 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-26T11:08:59.433683+00:00",
-  "generated_at_london": "2026-12-26T06:08:59.433683-05:00",
-  "news_generated_at": "2026-12-26T11:05:01.577803+00:00",
+  "generated_at": "2026-12-26T11:22:03.436426+00:00",
+  "generated_at_london": "2026-12-26T06:22:03.436426-05:00",
+  "news_generated_at": "2026-12-26T11:20:53.398387+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 434,
+    "archive_story_count": 439,
     "source_count": 28,
     "audited_story_count": 76,
-    "pass_story_count": 68,
-    "review_story_count": 3,
+    "pass_story_count": 67,
+    "review_story_count": 4,
     "fail_story_count": 5,
     "critical_issue_count": 5,
-    "warning_issue_count": 4,
+    "warning_issue_count": 6,
     "info_issue_count": 77,
     "healthy_source_count": 6,
-    "review_source_count": 4,
-    "error_source_count": 1,
+    "review_source_count": 3,
+    "error_source_count": 2,
     "waiting_source_count": 17
   },
   "source_reports": [
@@ -45,6 +45,33 @@
       "found_this_run": 10,
       "tracked": 1,
       "last_scrape": "2026-12-23T05:09:14.207961+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "error",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 5,
+      "review": 1,
+      "fail": 4,
+      "pass_rate": 50,
+      "usable_body_rate": 100,
+      "average_words": 411,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 4,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-26T11:00:07+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-26T11:19:24.641110+00:00",
       "last_error": ""
     },
     {
@@ -111,45 +138,21 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 606,
-      "average_quality": 96,
+      "average_words": 793,
+      "average_quality": 90,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 3,
+        "trafilatura:fallback": 1,
+        "dom:semantic-rich-v1": 6
       },
       "critical_issues": 0,
       "warning_issues": 1,
       "info_issues": 12,
-      "latest_published": "2026-12-26T10:00:00+00:00",
+      "latest_published": "2026-12-26T11:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T10:17:31.184268+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "review",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 6,
-      "review": 0,
-      "fail": 4,
-      "pass_rate": 60,
-      "usable_body_rate": 100,
-      "average_words": 447,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 4,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-25T20:20:58+00:00",
-      "found_this_run": 9,
-      "tracked": 30,
-      "last_scrape": "2026-12-25T20:46:10.294055+00:00",
+      "last_scrape": "2026-12-26T11:19:18.458103+00:00",
       "last_error": ""
     },
     {
@@ -583,7 +586,7 @@
       "latest_published": "2026-12-26T11:00:00+00:00",
       "found_this_run": 7,
       "tracked": 29,
-      "last_scrape": "2026-12-26T11:03:47.899565+00:00",
+      "last_scrape": "2026-12-26T11:06:54.064038+00:00",
       "last_error": ""
     },
     {
@@ -609,7 +612,7 @@
       "latest_published": "2026-12-24T21:27:38.682000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T10:51:42.481692+00:00",
+      "last_scrape": "2026-12-26T11:06:55.555119+00:00",
       "last_error": ""
     },
     {
@@ -689,7 +692,7 @@
       "latest_published": "2026-12-25T14:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T11:03:53.508814+00:00",
+      "last_scrape": "2026-12-26T11:19:22.866429+00:00",
       "last_error": ""
     },
     {
@@ -854,6 +857,36 @@
       "word_count": 2128,
       "quality_score": 97,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "540bb1b8cd6a92c5",
+      "source": "Toronto Star",
+      "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
+      "url": "https://www.thestar.com/news/ontario/a-wave-of-local-moratoriums-is-testing-ontario-s-ai-data-centre-push/article_15962e89-3428-501c-892d-6c619ea5e874.html",
+      "published": "2026-12-26T11:00:07+00:00",
+      "content_status": "full",
+      "word_count": 184,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "540bb1b8cd6a92c5",
+      "source": "Toronto Star",
+      "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
+      "url": "https://www.thestar.com/news/ontario/a-wave-of-local-moratoriums-is-testing-ontario-s-ai-data-centre-push/article_15962e89-3428-501c-892d-6c619ea5e874.html",
+      "published": "2026-12-26T11:00:07+00:00",
+      "content_status": "full",
+      "word_count": 184,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1682,51 +1715,6 @@
     },
     {
       "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "c3c7891475ccffd0",
-      "source": "The Globe and Mail",
-      "title": "Bank of Canada says there’s enough cash to go around as demand jumps amid warnings of cyberattacks",
-      "url": "https://www.theglobeandmail.com/canada/article-bank-of-canada-cash-demand-increase-cyberattack-warning",
-      "published": "2026-12-24T18:44:50.185000+00:00",
-      "content_status": "full",
-      "word_count": 416,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "c3c7891475ccffd0",
-      "source": "The Globe and Mail",
-      "title": "Bank of Canada says there’s enough cash to go around as demand jumps amid warnings of cyberattacks",
-      "url": "https://www.theglobeandmail.com/canada/article-bank-of-canada-cash-demand-increase-cyberattack-warning",
-      "published": "2026-12-24T18:44:50.185000+00:00",
-      "content_status": "full",
-      "word_count": 416,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "02917cee835ae875",
-      "source": "The Globe and Mail",
-      "title": "Canadians are ‘stronger together,’ Carney says in Christmas message",
-      "url": "https://www.theglobeandmail.com/canada/article-carney-christmas-message-canadians-are-stronger-together",
-      "published": "2026-12-24T17:43:20.028000+00:00",
-      "content_status": "full",
-      "word_count": 310,
-      "quality_score": 94,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
@@ -1760,6 +1748,51 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "3abd0649d1f76af6",
+      "source": "The Globe and Mail",
+      "title": "Here’s how Canadians are preparing for a potential cyberattack",
+      "url": "https://www.theglobeandmail.com/canada/article-how-are-canadians-preparing-for-cyberattack",
+      "published": "2026-12-26T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 592,
+      "quality_score": 89,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "2f6f26ac80c76094",
+      "source": "The Globe and Mail",
+      "title": "I have a rare and aggressive cancer – and Ontario has denied me the care I need to live",
+      "url": "https://www.theglobeandmail.com/opinion/article-i-have-a-rare-and-aggressive-cancer-and-ontario-has-denied-me-the-care",
+      "published": "2026-12-26T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 919,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "2f6f26ac80c76094",
+      "source": "The Globe and Mail",
+      "title": "I have a rare and aggressive cancer – and Ontario has denied me the care I need to live",
+      "url": "https://www.theglobeandmail.com/opinion/article-i-have-a-rare-and-aggressive-cancer-and-ontario-has-denied-me-the-care",
+      "published": "2026-12-26T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 919,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "bf6e3e6613ffa3f7",
       "source": "The Globe and Mail",
       "title": "In memoriam: Notable people we lost in 2026",
@@ -1775,6 +1808,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "30402b656e6b641c",
+      "source": "The Globe and Mail",
+      "title": "Indigenous leaders push for community-based missing-person searches",
+      "url": "https://www.theglobeandmail.com/canada/article-indigenous-missing-person-searches-community-based-northwestern",
+      "published": "2026-12-26T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 1208,
+      "quality_score": 91,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "1193a51272f0a4c4",
       "source": "The Globe and Mail",
       "title": "Joshua Kutryk to conduct fourth spacewalk Sunday after setting a Canadian record",
@@ -1782,36 +1830,6 @@
       "published": "2026-12-25T19:13:46.311000+00:00",
       "content_status": "full",
       "word_count": 268,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "bba1162c007a6a44",
-      "source": "The Globe and Mail",
-      "title": "Ontario adds temporary coverage for menopause cream",
-      "url": "https://www.theglobeandmail.com/canada/article-ontario-adds-temporary-coverage-estragyn-menopause-cream",
-      "published": "2026-12-24T22:42:03.608000+00:00",
-      "content_status": "full",
-      "word_count": 345,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "bba1162c007a6a44",
-      "source": "The Globe and Mail",
-      "title": "Ontario adds temporary coverage for menopause cream",
-      "url": "https://www.theglobeandmail.com/canada/article-ontario-adds-temporary-coverage-estragyn-menopause-cream",
-      "published": "2026-12-24T22:42:03.608000+00:00",
-      "content_status": "full",
-      "word_count": 345,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -1835,21 +1853,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "da94dbd11b85b836",
-      "source": "The Globe and Mail",
-      "title": "Santa’s sleigh has been cleared for Canadian skies",
-      "url": "https://www.theglobeandmail.com/canada/article-santa-cleared-for-canadian-airspace",
-      "published": "2026-12-24T16:54:39.277000+00:00",
-      "content_status": "full",
-      "word_count": 163,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "c78edbd5c566169c",
       "source": "The Globe and Mail",
       "title": "The end of days – or the beginning?",
@@ -1859,6 +1862,51 @@
       "word_count": 729,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "5ad41bc630266dc3",
+      "source": "The Globe and Mail",
+      "title": "Toronto’s disappearing CN Tower",
+      "url": "https://www.theglobeandmail.com/opinion/article-toronto-disappearing-cn-tower",
+      "published": "2026-12-26T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 384,
+      "quality_score": 55,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "5ad41bc630266dc3",
+      "source": "The Globe and Mail",
+      "title": "Toronto’s disappearing CN Tower",
+      "url": "https://www.theglobeandmail.com/opinion/article-toronto-disappearing-cn-tower",
+      "published": "2026-12-26T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 384,
+      "quality_score": 55,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "540bb1b8cd6a92c5",
+      "source": "Toronto Star",
+      "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
+      "url": "https://www.thestar.com/news/ontario/a-wave-of-local-moratoriums-is-testing-ontario-s-ai-data-centre-push/article_15962e89-3428-501c-892d-6c619ea5e874.html",
+      "published": "2026-12-26T11:00:07+00:00",
+      "content_status": "full",
+      "word_count": 184,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1887,21 +1935,6 @@
       "published": "2026-12-25T20:20:58+00:00",
       "content_status": "full",
       "word_count": 633,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "5ec175a046ed93a8",
-      "source": "Toronto Star",
-      "title": "Energy expert cautions against ideological policy changes as B.C. revamps rules",
-      "url": "https://www.thestar.com/news/canada/british-columbia/energy-expert-cautions-against-ideological-policy-changes-as-b-c-revamps-rules/article_c32faa68-8532-54e4-a663-dae3b8bbb403.html",
-      "published": "2026-12-24T20:33:03+00:00",
-      "content_status": "full",
-      "word_count": 547,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3077,6 +3110,134 @@
       ]
     },
     {
+      "id": "30402b656e6b641c",
+      "source": "The Globe and Mail",
+      "title": "Indigenous leaders push for community-based missing-person searches",
+      "url": "https://www.theglobeandmail.com/canada/article-indigenous-missing-person-searches-community-based-northwestern",
+      "published": "2026-12-26T11:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1208,
+      "paragraph_count": 35,
+      "inline_image_count": 7,
+      "quality_score": 91,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "3abd0649d1f76af6",
+      "source": "The Globe and Mail",
+      "title": "Here’s how Canadians are preparing for a potential cyberattack",
+      "url": "https://www.theglobeandmail.com/canada/article-how-are-canadians-preparing-for-cyberattack",
+      "published": "2026-12-26T11:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 592,
+      "paragraph_count": 13,
+      "inline_image_count": 2,
+      "quality_score": 89,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "5ad41bc630266dc3",
+      "source": "The Globe and Mail",
+      "title": "Toronto’s disappearing CN Tower",
+      "url": "https://www.theglobeandmail.com/opinion/article-toronto-disappearing-cn-tower",
+      "published": "2026-12-26T11:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 384,
+      "paragraph_count": 1,
+      "inline_image_count": 0,
+      "quality_score": 55,
+      "quality_grade": "partial",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "2f6f26ac80c76094",
+      "source": "The Globe and Mail",
+      "title": "I have a rare and aggressive cancer – and Ontario has denied me the care I need to live",
+      "url": "https://www.theglobeandmail.com/opinion/article-i-have-a-rare-and-aggressive-cancer-and-ontario-has-denied-me-the-care",
+      "published": "2026-12-26T11:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 919,
+      "paragraph_count": 21,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "bf6e3e6613ffa3f7",
       "source": "The Globe and Mail",
       "title": "In memoriam: Notable people we lost in 2026",
@@ -3243,134 +3404,6 @@
       "paragraph_count": 26,
       "inline_image_count": 0,
       "quality_score": 94,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "bba1162c007a6a44",
-      "source": "The Globe and Mail",
-      "title": "Ontario adds temporary coverage for menopause cream",
-      "url": "https://www.theglobeandmail.com/canada/article-ontario-adds-temporary-coverage-estragyn-menopause-cream",
-      "published": "2026-12-24T22:42:03.608000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 345,
-      "paragraph_count": 13,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c3c7891475ccffd0",
-      "source": "The Globe and Mail",
-      "title": "Bank of Canada says there’s enough cash to go around as demand jumps amid warnings of cyberattacks",
-      "url": "https://www.theglobeandmail.com/canada/article-bank-of-canada-cash-demand-increase-cyberattack-warning",
-      "published": "2026-12-24T18:44:50.185000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 416,
-      "paragraph_count": 15,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "02917cee835ae875",
-      "source": "The Globe and Mail",
-      "title": "Canadians are ‘stronger together,’ Carney says in Christmas message",
-      "url": "https://www.theglobeandmail.com/canada/article-carney-christmas-message-canadians-are-stronger-together",
-      "published": "2026-12-24T17:43:20.028000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 310,
-      "paragraph_count": 11,
-      "inline_image_count": 0,
-      "quality_score": 94,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "da94dbd11b85b836",
-      "source": "The Globe and Mail",
-      "title": "Santa’s sleigh has been cleared for Canadian skies",
-      "url": "https://www.theglobeandmail.com/canada/article-santa-cleared-for-canadian-airspace",
-      "published": "2026-12-24T16:54:39.277000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 163,
-      "paragraph_count": 7,
-      "inline_image_count": 0,
-      "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "globe",
@@ -3668,6 +3701,47 @@
       ]
     },
     {
+      "id": "540bb1b8cd6a92c5",
+      "source": "Toronto Star",
+      "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
+      "url": "https://www.thestar.com/news/ontario/a-wave-of-local-moratoriums-is-testing-ontario-s-ai-data-centre-push/article_15962e89-3428-501c-892d-6c619ea5e874.html",
+      "published": "2026-12-26T11:00:07+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 184,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "92857654919f94e1",
       "source": "Toronto Star",
       "title": "Coffee instead of cocktails: morning dance parties gain popularity in Quebec",
@@ -3944,35 +4018,6 @@
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "55 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "5ec175a046ed93a8",
-      "source": "Toronto Star",
-      "title": "Energy expert cautions against ideological policy changes as B.C. revamps rules",
-      "url": "https://www.thestar.com/news/canada/british-columbia/energy-expert-cautions-against-ideological-policy-changes-as-b-c-revamps-rules/article_c32faa68-8532-54e4-a663-dae3b8bbb403.html",
-      "published": "2026-12-24T20:33:03+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 547,
-      "paragraph_count": 21,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
