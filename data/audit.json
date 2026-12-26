@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-26T21:47:40.848836+00:00",
-  "generated_at_london": "2026-12-26T16:47:40.848836-05:00",
-  "news_generated_at": "2026-12-26T21:44:02.625189+00:00",
+  "generated_at": "2026-12-26T22:00:33.290420+00:00",
+  "generated_at_london": "2026-12-26T17:00:33.290420-05:00",
+  "news_generated_at": "2026-12-26T21:59:36.988788+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 443,
+    "archive_story_count": 444,
     "source_count": 28,
     "audited_story_count": 76,
     "pass_story_count": 70,
-    "review_story_count": 2,
-    "fail_story_count": 4,
-    "critical_issue_count": 4,
-    "warning_issue_count": 3,
+    "review_story_count": 4,
+    "fail_story_count": 2,
+    "critical_issue_count": 2,
+    "warning_issue_count": 7,
     "info_issue_count": 80,
     "healthy_source_count": 7,
     "review_source_count": 3,
@@ -107,23 +107,24 @@
       "profile": "star",
       "sample_size": 10,
       "pass": 7,
-      "review": 0,
-      "fail": 3,
+      "review": 2,
+      "fail": 1,
       "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 421,
-      "average_quality": 96,
+      "average_words": 456,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "reader:semantic-rich-v1": 8,
+        "dom:star:article": 2
       },
-      "critical_issues": 3,
-      "warning_issues": 0,
+      "critical_issues": 1,
+      "warning_issues": 4,
       "info_issues": 10,
       "latest_published": "2026-12-26T19:28:01+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T19:39:01.206386+00:00",
+      "last_scrape": "2026-12-26T21:58:23.919642+00:00",
       "last_error": ""
     },
     {
@@ -557,7 +558,7 @@
       "latest_published": "2026-12-26T19:04:19.137000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T21:30:28.897227+00:00",
+      "last_scrape": "2026-12-26T21:46:01.793229+00:00",
       "last_error": ""
     },
     {
@@ -583,7 +584,7 @@
       "info_issues": 10,
       "latest_published": "2026-12-26T15:37:58+00:00",
       "found_this_run": 10,
-      "tracked": 25,
+      "tracked": 24,
       "last_scrape": "2026-12-26T15:44:22.833880+00:00",
       "last_error": ""
     },
@@ -662,7 +663,7 @@
       "latest_published": "2026-12-26T14:16:37+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T21:42:34.358096+00:00",
+      "last_scrape": "2026-12-26T21:58:21.576025+00:00",
       "last_error": ""
     },
     {
@@ -751,36 +752,6 @@
       "extraction_method": "reader:semantic-rich-v1"
     },
     {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "58 words",
-      "story_id": "c925bbd62f1d5142",
-      "source": "Toronto Star",
-      "title": "Teen arrested, three suspects at large in Etobicoke home invasion",
-      "url": "https://www.thestar.com/news/ontario/teen-arrested-three-suspects-at-large-in-etobicoke-home-invasion/article_75e70dc0-ba2a-526f-b48e-75ee427a289e.html",
-      "published": "2026-12-25T15:21:47+00:00",
-      "content_status": "full",
-      "word_count": 58,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "54 words",
-      "story_id": "d18b5c258ce35480",
-      "source": "Toronto Star",
-      "title": "Teen dies in single-vehicle crash north of Montreal",
-      "url": "https://www.thestar.com/news/canada/quebec/teen-dies-in-single-vehicle-crash-north-of-montreal/article_3fa15de1-d938-5f63-8364-e47d29868f51.html",
-      "published": "2026-12-25T16:40:59+00:00",
-      "content_status": "full",
-      "word_count": 54,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
       "severity": "warning",
       "code": "too_many_images",
       "message": "Article contains an unusually large number of inline images.",
@@ -824,6 +795,66 @@
       "word_count": 568,
       "quality_score": 83,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "e6cd710c195affac",
+      "source": "Toronto Star",
+      "title": "Outages? Disruptions? Cyberattacks? We've seen lots in recent years. These were some of the big ones",
+      "url": "https://www.thestar.com/news/gta/outages-disruptions-cyberattacks-we-ve-seen-lots-in-recent-years-these-were-some-of-the-big-ones/article_462a654f-a079-4325-9901-9c172d23d3a4.html",
+      "published": "2026-12-26T12:00:00+00:00",
+      "content_status": "full",
+      "word_count": 252,
+      "quality_score": 87,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "e6cd710c195affac",
+      "source": "Toronto Star",
+      "title": "Outages? Disruptions? Cyberattacks? We've seen lots in recent years. These were some of the big ones",
+      "url": "https://www.thestar.com/news/gta/outages-disruptions-cyberattacks-we-ve-seen-lots-in-recent-years-these-were-some-of-the-big-ones/article_462a654f-a079-4325-9901-9c172d23d3a4.html",
+      "published": "2026-12-26T12:00:00+00:00",
+      "content_status": "full",
+      "word_count": 252,
+      "quality_score": 87,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "62cc30fb62352001",
+      "source": "Toronto Star",
+      "title": "Why quitting the internet has become virtually impossible",
+      "url": "https://www.thestar.com/news/gta/why-quitting-the-internet-has-become-virtually-impossible/article_646a5a79-52a5-485d-9109-daac2855a522.html",
+      "published": "2026-12-26T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 218,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "62cc30fb62352001",
+      "source": "Toronto Star",
+      "title": "Why quitting the internet has become virtually impossible",
+      "url": "https://www.thestar.com/news/gta/why-quitting-the-internet-has-become-virtually-impossible/article_646a5a79-52a5-485d-9109-daac2855a522.html",
+      "published": "2026-12-26T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 218,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1970,6 +2001,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "e6cd710c195affac",
+      "source": "Toronto Star",
+      "title": "Outages? Disruptions? Cyberattacks? We've seen lots in recent years. These were some of the big ones",
+      "url": "https://www.thestar.com/news/gta/outages-disruptions-cyberattacks-we-ve-seen-lots-in-recent-years-these-were-some-of-the-big-ones/article_462a654f-a079-4325-9901-9c172d23d3a4.html",
+      "published": "2026-12-26T12:00:00+00:00",
+      "content_status": "full",
+      "word_count": 252,
+      "quality_score": 87,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "27a9ed8faf0c49ec",
       "source": "Toronto Star",
       "title": "Quebec police watchdog investigates fatal police shooting",
@@ -2000,30 +2046,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "c925bbd62f1d5142",
+      "story_id": "62cc30fb62352001",
       "source": "Toronto Star",
-      "title": "Teen arrested, three suspects at large in Etobicoke home invasion",
-      "url": "https://www.thestar.com/news/ontario/teen-arrested-three-suspects-at-large-in-etobicoke-home-invasion/article_75e70dc0-ba2a-526f-b48e-75ee427a289e.html",
-      "published": "2026-12-25T15:21:47+00:00",
+      "title": "Why quitting the internet has become virtually impossible",
+      "url": "https://www.thestar.com/news/gta/why-quitting-the-internet-has-become-virtually-impossible/article_646a5a79-52a5-485d-9109-daac2855a522.html",
+      "published": "2026-12-26T05:00:00+00:00",
       "content_status": "full",
-      "word_count": 58,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "d18b5c258ce35480",
-      "source": "Toronto Star",
-      "title": "Teen dies in single-vehicle crash north of Montreal",
-      "url": "https://www.thestar.com/news/canada/quebec/teen-dies-in-single-vehicle-crash-north-of-montreal/article_3fa15de1-d938-5f63-8364-e47d29868f51.html",
-      "published": "2026-12-25T16:40:59+00:00",
-      "content_status": "full",
-      "word_count": 54,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 218,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     }
   ],
   "stories": [
@@ -3840,6 +3871,47 @@
       ]
     },
     {
+      "id": "e6cd710c195affac",
+      "source": "Toronto Star",
+      "title": "Outages? Disruptions? Cyberattacks? We've seen lots in recent years. These were some of the big ones",
+      "url": "https://www.thestar.com/news/gta/outages-disruptions-cyberattacks-we-ve-seen-lots-in-recent-years-these-were-some-of-the-big-ones/article_462a654f-a079-4325-9901-9c172d23d3a4.html",
+      "published": "2026-12-26T12:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 252,
+      "paragraph_count": 4,
+      "inline_image_count": 14,
+      "quality_score": 87,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "540bb1b8cd6a92c5",
       "source": "Toronto Star",
       "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
@@ -3860,6 +3932,47 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "62cc30fb62352001",
+      "source": "Toronto Star",
+      "title": "Why quitting the internet has become virtually impossible",
+      "url": "https://www.thestar.com/news/gta/why-quitting-the-internet-has-become-virtually-impossible/article_646a5a79-52a5-485d-9109-daac2855a522.html",
+      "published": "2026-12-26T05:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 218,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -3923,76 +4036,6 @@
           "code": "status_mismatch",
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "62 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "d18b5c258ce35480",
-      "source": "Toronto Star",
-      "title": "Teen dies in single-vehicle crash north of Montreal",
-      "url": "https://www.thestar.com/news/canada/quebec/teen-dies-in-single-vehicle-crash-north-of-montreal/article_3fa15de1-d938-5f63-8364-e47d29868f51.html",
-      "published": "2026-12-25T16:40:59+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 54,
-      "paragraph_count": 4,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "54 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c925bbd62f1d5142",
-      "source": "Toronto Star",
-      "title": "Teen arrested, three suspects at large in Etobicoke home invasion",
-      "url": "https://www.thestar.com/news/ontario/teen-arrested-three-suspects-at-large-in-etobicoke-home-invasion/article_75e70dc0-ba2a-526f-b48e-75ee427a289e.html",
-      "published": "2026-12-25T15:21:47+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 58,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "58 words"
         },
         {
           "severity": "info",
