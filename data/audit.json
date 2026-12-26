@@ -1,23 +1,23 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-26T14:01:20.796955+00:00",
-  "generated_at_london": "2026-12-26T09:01:20.796955-05:00",
-  "news_generated_at": "2026-12-26T13:57:11.763628+00:00",
+  "generated_at": "2026-12-26T14:14:19.814549+00:00",
+  "generated_at_london": "2026-12-26T09:14:19.814549-05:00",
+  "news_generated_at": "2026-12-26T14:13:07.971810+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 437,
+    "archive_story_count": 439,
     "source_count": 28,
     "audited_story_count": 76,
-    "pass_story_count": 68,
-    "review_story_count": 3,
-    "fail_story_count": 5,
-    "critical_issue_count": 5,
-    "warning_issue_count": 4,
+    "pass_story_count": 67,
+    "review_story_count": 5,
+    "fail_story_count": 4,
+    "critical_issue_count": 4,
+    "warning_issue_count": 8,
     "info_issue_count": 77,
     "healthy_source_count": 6,
-    "review_source_count": 4,
-    "error_source_count": 1,
+    "review_source_count": 3,
+    "error_source_count": 2,
     "waiting_source_count": 17
   },
   "source_reports": [
@@ -45,6 +45,33 @@
       "found_this_run": 10,
       "tracked": 1,
       "last_scrape": "2026-12-23T05:09:14.207961+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "error",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 5,
+      "review": 2,
+      "fail": 3,
+      "pass_rate": 50,
+      "usable_body_rate": 100,
+      "average_words": 580,
+      "average_quality": 93,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
+      },
+      "critical_issues": 3,
+      "warning_issues": 4,
+      "info_issues": 10,
+      "latest_published": "2026-12-26T13:48:39+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-26T14:11:34.436307+00:00",
       "last_error": ""
     },
     {
@@ -126,32 +153,6 @@
       "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-26T13:55:53.879722+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "review",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 6,
-      "review": 0,
-      "fail": 4,
-      "pass_rate": 60,
-      "usable_body_rate": 100,
-      "average_words": 580,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 4,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-26T11:00:07+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-26T11:19:24.641110+00:00",
       "last_error": ""
     },
     {
@@ -611,7 +612,7 @@
       "latest_published": "2026-12-24T21:27:38.682000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T13:43:23.912144+00:00",
+      "last_scrape": "2026-12-26T13:59:11.966674+00:00",
       "last_error": ""
     },
     {
@@ -691,7 +692,7 @@
       "latest_published": "2026-12-25T14:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T13:55:55.790887+00:00",
+      "last_scrape": "2026-12-26T14:11:31.899533+00:00",
       "last_error": ""
     },
     {
@@ -783,21 +784,6 @@
       "extraction_method": "reader:semantic-rich-v1"
     },
     {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "55 words",
-      "story_id": "67a8f4428ce7369c",
-      "source": "Toronto Star",
-      "title": "Woman dead, man seriously injured in downtown Toronto collision: Police",
-      "url": "https://www.thestar.com/news/ontario/woman-dead-man-seriously-injured-in-downtown-toronto-collision-police/article_699e6a00-3d33-508d-b887-84cc1a8e621b.html",
-      "published": "2026-12-24T21:36:20+00:00",
-      "content_status": "full",
-      "word_count": 55,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
       "severity": "warning",
       "code": "too_many_images",
       "message": "Article contains an unusually large number of inline images.",
@@ -856,6 +842,66 @@
       "word_count": 2128,
       "quality_score": 97,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "75c073bdc3e36e1c",
+      "source": "Toronto Star",
+      "title": "HelloFresh says AI was used to access customer information across its brands",
+      "url": "https://www.thestar.com/news/canada/hellofresh-says-hackers-used-ai-to-access-customer-information-across-its-brands/article_14ddde19-ca8b-41f7-8b75-93f33f6ca12d.html",
+      "published": "2026-12-26T13:31:00+00:00",
+      "content_status": "full",
+      "word_count": 221,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "75c073bdc3e36e1c",
+      "source": "Toronto Star",
+      "title": "HelloFresh says AI was used to access customer information across its brands",
+      "url": "https://www.thestar.com/news/canada/hellofresh-says-hackers-used-ai-to-access-customer-information-across-its-brands/article_14ddde19-ca8b-41f7-8b75-93f33f6ca12d.html",
+      "published": "2026-12-26T13:31:00+00:00",
+      "content_status": "full",
+      "word_count": 221,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "50ac72fe5447d2ba",
+      "source": "Toronto Star",
+      "title": "Rogers reports cyber security incident, warns customer data May have been accessed",
+      "url": "https://www.thestar.com/news/canada/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/article_ba78654c-907f-5171-ad5b-01acdc1b6915.html",
+      "published": "2026-12-26T13:48:39+00:00",
+      "content_status": "full",
+      "word_count": 207,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "50ac72fe5447d2ba",
+      "source": "Toronto Star",
+      "title": "Rogers reports cyber security incident, warns customer data May have been accessed",
+      "url": "https://www.thestar.com/news/canada/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/article_ba78654c-907f-5171-ad5b-01acdc1b6915.html",
+      "published": "2026-12-26T13:48:39+00:00",
+      "content_status": "full",
+      "word_count": 207,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1912,6 +1958,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "75c073bdc3e36e1c",
+      "source": "Toronto Star",
+      "title": "HelloFresh says AI was used to access customer information across its brands",
+      "url": "https://www.thestar.com/news/canada/hellofresh-says-hackers-used-ai-to-access-customer-information-across-its-brands/article_14ddde19-ca8b-41f7-8b75-93f33f6ca12d.html",
+      "published": "2026-12-26T13:31:00+00:00",
+      "content_status": "full",
+      "word_count": 221,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "bb39b6f42d98fb88",
       "source": "Toronto Star",
       "title": "Lack of snow in southern Ontario doesn't mean you should skip winter tires: expert",
@@ -1927,15 +1988,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "6b4d37bb239f229d",
+      "story_id": "50ac72fe5447d2ba",
       "source": "Toronto Star",
-      "title": "Ontario adds vaginal cream to drug plan after Pfizer discontinues product in Canada",
-      "url": "https://www.thestar.com/news/canada/ontario-adds-vaginal-cream-to-drug-plan-after-pfizer-discontinues-product-in-canada/article_49543fa5-24eb-5772-8885-a33dced43e9b.html",
-      "published": "2026-12-24T21:56:45+00:00",
+      "title": "Rogers reports cyber security incident, warns customer data May have been accessed",
+      "url": "https://www.thestar.com/news/canada/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/article_ba78654c-907f-5171-ad5b-01acdc1b6915.html",
+      "published": "2026-12-26T13:48:39+00:00",
       "content_status": "full",
-      "word_count": 378,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 207,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1994,21 +2055,6 @@
       "published": "2026-12-25T09:00:10+00:00",
       "content_status": "full",
       "word_count": 1231,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "67a8f4428ce7369c",
-      "source": "Toronto Star",
-      "title": "Woman dead, man seriously injured in downtown Toronto collision: Police",
-      "url": "https://www.thestar.com/news/ontario/woman-dead-man-seriously-injured-in-downtown-toronto-collision-police/article_699e6a00-3d33-508d-b887-84cc1a8e621b.html",
-      "published": "2026-12-24T21:36:20+00:00",
-      "content_status": "full",
-      "word_count": 55,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     }
@@ -3670,6 +3716,88 @@
       ]
     },
     {
+      "id": "50ac72fe5447d2ba",
+      "source": "Toronto Star",
+      "title": "Rogers reports cyber security incident, warns customer data May have been accessed",
+      "url": "https://www.thestar.com/news/canada/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/article_ba78654c-907f-5171-ad5b-01acdc1b6915.html",
+      "published": "2026-12-26T13:48:39+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 207,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "75c073bdc3e36e1c",
+      "source": "Toronto Star",
+      "title": "HelloFresh says AI was used to access customer information across its brands",
+      "url": "https://www.thestar.com/news/canada/hellofresh-says-hackers-used-ai-to-access-customer-information-across-its-brands/article_14ddde19-ca8b-41f7-8b75-93f33f6ca12d.html",
+      "published": "2026-12-26T13:31:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 221,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "540bb1b8cd6a92c5",
       "source": "Toronto Star",
       "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
@@ -3911,70 +4039,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "6b4d37bb239f229d",
-      "source": "Toronto Star",
-      "title": "Ontario adds vaginal cream to drug plan after Pfizer discontinues product in Canada",
-      "url": "https://www.thestar.com/news/canada/ontario-adds-vaginal-cream-to-drug-plan-after-pfizer-discontinues-product-in-canada/article_49543fa5-24eb-5772-8885-a33dced43e9b.html",
-      "published": "2026-12-24T21:56:45+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 378,
-      "paragraph_count": 15,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "67a8f4428ce7369c",
-      "source": "Toronto Star",
-      "title": "Woman dead, man seriously injured in downtown Toronto collision: Police",
-      "url": "https://www.thestar.com/news/ontario/woman-dead-man-seriously-injured-in-downtown-toronto-collision-police/article_699e6a00-3d33-508d-b887-84cc1a8e621b.html",
-      "published": "2026-12-24T21:36:20+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 55,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "55 words"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
