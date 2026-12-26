@@ -1,52 +1,26 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-26T09:51:20.100265+00:00",
-  "generated_at_london": "2026-12-26T04:51:20.100265-05:00",
-  "news_generated_at": "2026-12-26T09:47:45.736140+00:00",
+  "generated_at": "2026-12-26T10:03:39.752434+00:00",
+  "generated_at_london": "2026-12-26T05:03:39.752434-05:00",
+  "news_generated_at": "2026-12-26T10:02:40.758469+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 443,
+    "archive_story_count": 440,
     "source_count": 28,
-    "audited_story_count": 77,
+    "audited_story_count": 76,
     "pass_story_count": 69,
     "review_story_count": 2,
-    "fail_story_count": 6,
-    "critical_issue_count": 6,
+    "fail_story_count": 5,
+    "critical_issue_count": 5,
     "warning_issue_count": 3,
-    "info_issue_count": 78,
+    "info_issue_count": 77,
     "healthy_source_count": 7,
     "review_source_count": 3,
-    "error_source_count": 2,
-    "waiting_source_count": 16
+    "error_source_count": 1,
+    "waiting_source_count": 17
   },
   "source_reports": [
-    {
-      "source": "Environment Canada London Alerts",
-      "status": "error",
-      "collector_status": "degraded",
-      "profile": "generic",
-      "sample_size": 1,
-      "pass": 0,
-      "review": 0,
-      "fail": 1,
-      "pass_rate": 0,
-      "usable_body_rate": 100,
-      "average_words": 433,
-      "average_quality": 78,
-      "primary_method": "dom:semantic-rich-v1",
-      "method_counts": {
-        "dom:semantic-rich-v1": 1
-      },
-      "critical_issues": 1,
-      "warning_issues": 0,
-      "info_issues": 1,
-      "latest_published": "2026-12-19T09:57:56+00:00",
-      "found_this_run": 1,
-      "tracked": 1,
-      "last_scrape": "2026-12-22T04:17:10.208732+00:00",
-      "last_error": ""
-    },
     {
       "source": "Fanshawe College Newsroom",
       "status": "error",
@@ -247,6 +221,30 @@
       "tracked": 0,
       "last_scrape": "",
       "last_error": "403 Client Error: Forbidden for url: https://london.ca/newsroom"
+    },
+    {
+      "source": "Environment Canada London Alerts",
+      "status": "waiting",
+      "collector_status": "waiting",
+      "profile": "generic",
+      "sample_size": 0,
+      "pass": 0,
+      "review": 0,
+      "fail": 0,
+      "pass_rate": 0,
+      "usable_body_rate": 0,
+      "average_words": 0,
+      "average_quality": 0,
+      "primary_method": "unknown",
+      "method_counts": {},
+      "critical_issues": 0,
+      "warning_issues": 0,
+      "info_issues": 0,
+      "latest_published": "",
+      "found_this_run": 1,
+      "tracked": 0,
+      "last_scrape": "",
+      "last_error": ""
     },
     {
       "source": "Global News London",
@@ -585,7 +583,7 @@
       "latest_published": "2026-12-24T21:27:38.682000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T09:32:53.080470+00:00",
+      "last_scrape": "2026-12-26T09:49:39.990051+00:00",
       "last_error": ""
     },
     {
@@ -665,7 +663,7 @@
       "latest_published": "2026-12-25T14:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-26T09:46:17.730432+00:00",
+      "last_scrape": "2026-12-26T10:01:25.005052+00:00",
       "last_error": ""
     },
     {
@@ -722,21 +720,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "scrape_error",
-      "message": "Scoop recorded a scraping error.",
-      "detail": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /warnings/report_e.html (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-      "story_id": "e42e283969be3b16",
-      "source": "Environment Canada London Alerts",
-      "title": "Weather Alerts - Environment Canada",
-      "url": "https://weather.gc.ca/warnings/report_e.html",
-      "published": "2026-12-19T09:57:56+00:00",
-      "content_status": "full",
-      "word_count": 433,
-      "quality_score": 78,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
     {
       "severity": "critical",
       "code": "status_mismatch",
@@ -1366,21 +1349,6 @@
       "word_count": 726,
       "quality_score": 86,
       "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "e42e283969be3b16",
-      "source": "Environment Canada London Alerts",
-      "title": "Weather Alerts - Environment Canada",
-      "url": "https://weather.gc.ca/warnings/report_e.html",
-      "published": "2026-12-19T09:57:56+00:00",
-      "content_status": "full",
-      "word_count": 433,
-      "quality_score": 78,
-      "extraction_method": "dom:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -2480,41 +2448,6 @@
           "code": "status_mismatch",
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "0 words"
-        }
-      ]
-    },
-    {
-      "id": "e42e283969be3b16",
-      "source": "Environment Canada London Alerts",
-      "title": "Weather Alerts - Environment Canada",
-      "url": "https://weather.gc.ca/warnings/report_e.html",
-      "published": "2026-12-19T09:57:56+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 433,
-      "paragraph_count": 8,
-      "inline_image_count": 0,
-      "quality_score": 78,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "generic",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "scrape_error",
-          "message": "Scoop recorded a scraping error.",
-          "detail": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /warnings/report_e.html (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
         }
       ]
     },
