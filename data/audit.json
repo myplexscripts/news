@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-27T19:44:56.429445+00:00",
-  "generated_at_london": "2026-12-27T14:44:56.429445-05:00",
-  "news_generated_at": "2026-12-27T19:41:17.852613+00:00",
+  "generated_at": "2026-12-27T19:59:45.688669+00:00",
+  "generated_at_london": "2026-12-27T14:59:45.688669-05:00",
+  "news_generated_at": "2026-12-27T19:58:36.052814+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 437,
+    "archive_story_count": 436,
     "source_count": 28,
     "audited_story_count": 75,
     "pass_story_count": 71,
@@ -225,7 +225,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -241,10 +241,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 1,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7f00ea797e60>, 'Connection to weather.gc"
     },
     {
       "source": "Global News London",
@@ -313,7 +313,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 8,
+      "found_this_run": 7,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -582,7 +582,7 @@
       "latest_published": "2026-12-27T19:33:56.756000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T19:38:15.459134+00:00",
+      "last_scrape": "2026-12-27T19:43:18.584830+00:00",
       "last_error": ""
     },
     {
@@ -608,7 +608,7 @@
       "info_issues": 10,
       "latest_published": "2026-12-27T11:00:12+00:00",
       "found_this_run": 10,
-      "tracked": 25,
+      "tracked": 24,
       "last_scrape": "2026-12-27T13:01:11.516467+00:00",
       "last_error": ""
     },
@@ -686,8 +686,8 @@
       "info_issues": 10,
       "latest_published": "2026-12-27T14:16:12+00:00",
       "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-27T19:40:12.238468+00:00",
+      "tracked": 29,
+      "last_scrape": "2026-12-27T19:56:37.911430+00:00",
       "last_error": ""
     },
     {
@@ -701,19 +701,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 664,
-      "average_quality": 95,
+      "average_words": 642,
+      "average_quality": 96,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:main": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 12,
-      "latest_published": "2026-12-27T19:34:00.944000+00:00",
+      "latest_published": "2026-12-27T19:42:53.761000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T19:40:11.082890+00:00",
+      "last_scrape": "2026-12-27T19:56:35.266181+00:00",
       "last_error": ""
     }
   ],
@@ -1638,6 +1639,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "35b4220dae672c08",
+      "source": "The Globe and Mail",
+      "title": "A rural hangout, built by a former addictions counsellor, keeps Ontario teens on the sunny side of life",
+      "url": "https://www.theglobeandmail.com/life/article-a-rural-hangout-keeps-ontario-teens-on-the-sunny-side-of-life",
+      "published": "2026-12-27T19:42:53.761000+00:00",
+      "content_status": "full",
+      "word_count": 978,
+      "quality_score": 97,
+      "extraction_method": "dom:globe:main"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "d7fcde53e4dcf85a",
       "source": "The Globe and Mail",
       "title": "Banks are increasingly seizing homes from landlords. What happens if you’re a renter in one of those homes?",
@@ -1720,21 +1736,6 @@
       "published": "2026-12-26T12:00:00+00:00",
       "content_status": "full",
       "word_count": 968,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "30402b656e6b641c",
-      "source": "The Globe and Mail",
-      "title": "Indigenous leaders push for community-based missing-person searches",
-      "url": "https://www.theglobeandmail.com/canada/article-indigenous-missing-person-searches-community-based-northwestern",
-      "published": "2026-12-26T11:00:00+00:00",
-      "content_status": "full",
-      "word_count": 1197,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -3007,6 +3008,35 @@
       ]
     },
     {
+      "id": "35b4220dae672c08",
+      "source": "The Globe and Mail",
+      "title": "A rural hangout, built by a former addictions counsellor, keeps Ontario teens on the sunny side of life",
+      "url": "https://www.theglobeandmail.com/life/article-a-rural-hangout-keeps-ontario-teens-on-the-sunny-side-of-life",
+      "published": "2026-12-27T19:42:53.761000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 978,
+      "paragraph_count": 26,
+      "inline_image_count": 7,
+      "quality_score": 97,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:main",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "1fdafb87a9e2dc53",
       "source": "The Globe and Mail",
       "title": "Maritimes brace for potential power outages as more stormy weather approaches",
@@ -3265,35 +3295,6 @@
       "word_count": 968,
       "paragraph_count": 23,
       "inline_image_count": 5,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "30402b656e6b641c",
-      "source": "The Globe and Mail",
-      "title": "Indigenous leaders push for community-based missing-person searches",
-      "url": "https://www.theglobeandmail.com/canada/article-indigenous-missing-person-searches-community-based-northwestern",
-      "published": "2026-12-26T11:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1197,
-      "paragraph_count": 34,
-      "inline_image_count": 7,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
