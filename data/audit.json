@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-27T11:01:27.768975+00:00",
-  "generated_at_london": "2026-12-27T06:01:27.768975-05:00",
-  "news_generated_at": "2026-12-27T10:57:41.550887+00:00",
+  "generated_at": "2026-12-27T11:14:23.646740+00:00",
+  "generated_at_london": "2026-12-27T06:14:23.646740-05:00",
+  "news_generated_at": "2026-12-27T11:13:15.866914+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 437,
+    "archive_story_count": 438,
     "source_count": 28,
     "audited_story_count": 75,
     "pass_story_count": 70,
@@ -14,7 +14,7 @@
     "fail_story_count": 3,
     "critical_issue_count": 3,
     "warning_issue_count": 3,
-    "info_issue_count": 78,
+    "info_issue_count": 79,
     "healthy_source_count": 6,
     "review_source_count": 3,
     "error_source_count": 1,
@@ -441,7 +441,7 @@
     {
       "source": "Middlesex-London Health Unit",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -457,10 +457,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='www.healthunit.com', port=443): Max retries exceeded with url: /news/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.healthunit.com', port=443): Read timed out. (read timeout=8)\"))"
     },
     {
       "source": "Ontario Newsroom",
@@ -581,7 +581,7 @@
       "latest_published": "2026-12-26T19:04:19.137000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T10:44:38.488135+00:00",
+      "last_scrape": "2026-12-27T10:59:38.251517+00:00",
       "last_error": ""
     },
     {
@@ -674,19 +674,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1103,
-      "average_quality": 80,
+      "average_words": 1149,
+      "average_quality": 79,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "trafilatura:postmedia-last-resort": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 9,
-      "latest_published": "2026-12-26T14:16:37+00:00",
+      "info_issues": 10,
+      "latest_published": "2026-12-27T11:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T10:56:14.498969+00:00",
+      "last_scrape": "2026-12-27T11:11:54.007729+00:00",
       "last_error": ""
     },
     {
@@ -1632,6 +1633,21 @@
       "word_count": 584,
       "quality_score": 78,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "c8fb0c6024bc5e77",
+      "source": "National Post",
+      "title": "What Canada’s lone elected senator thinks about all the upper-house drama",
+      "url": "https://nationalpost.com/news/canada/what-canadas-lone-elected-senator-thinks-about-all-the-upper-house-drama",
+      "published": "2026-12-27T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 1359,
+      "quality_score": 81,
+      "extraction_method": "trafilatura:postmedia-last-resort"
     },
     {
       "severity": "info",
@@ -3331,6 +3347,35 @@
       ]
     },
     {
+      "id": "c8fb0c6024bc5e77",
+      "source": "National Post",
+      "title": "What Canada’s lone elected senator thinks about all the upper-house drama",
+      "url": "https://nationalpost.com/news/canada/what-canadas-lone-elected-senator-thinks-about-all-the-upper-house-drama",
+      "published": "2026-12-27T11:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1359,
+      "paragraph_count": 27,
+      "inline_image_count": 0,
+      "quality_score": 81,
+      "quality_grade": "good",
+      "extraction_method": "trafilatura:postmedia-last-resort",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "070cd3bd25dc4790",
       "source": "National Post",
       "title": "Métis man who sexually assaulted friend has reduced moral culpability because grandparents went to residential school: judge",
@@ -3590,28 +3635,6 @@
           "detail": "Local score 0/100"
         }
       ]
-    },
-    {
-      "id": "8aa065ab87edbc47",
-      "source": "National Post",
-      "title": "Man who abducted, killed five-year-old London, Ont., girl in 2001 denied day parole",
-      "url": "https://nationalpost.com/news/canada/man-who-abducted-killed-five-year-old-girl-in-2001-denied-day-parole",
-      "published": "2026-12-22T23:02:12+00:00",
-      "audit_status": "pass",
-      "audit_score": 100,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 0,
-      "content_status": "full",
-      "word_count": 899,
-      "paragraph_count": 33,
-      "inline_image_count": 0,
-      "quality_score": 86,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 61,
-      "issues": []
     },
     {
       "id": "f03773fefb3d66e5",
