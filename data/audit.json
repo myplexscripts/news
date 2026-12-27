@@ -1,18 +1,18 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-27T09:28:26.829721+00:00",
-  "generated_at_london": "2026-12-27T04:28:26.829721-05:00",
-  "news_generated_at": "2026-12-27T09:24:37.810512+00:00",
+  "generated_at": "2026-12-27T09:39:47.503425+00:00",
+  "generated_at_london": "2026-12-27T04:39:47.503425-05:00",
+  "news_generated_at": "2026-12-27T09:39:02.348655+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 437,
+    "archive_story_count": 439,
     "source_count": 28,
     "audited_story_count": 75,
-    "pass_story_count": 70,
+    "pass_story_count": 69,
     "review_story_count": 2,
-    "fail_story_count": 3,
-    "critical_issue_count": 3,
+    "fail_story_count": 4,
+    "critical_issue_count": 4,
     "warning_issue_count": 3,
     "info_issue_count": 79,
     "healthy_source_count": 6,
@@ -103,28 +103,30 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
+      "pass": 7,
       "review": 0,
-      "fail": 2,
-      "pass_rate": 80,
-      "usable_body_rate": 100,
-      "average_words": 846,
-      "average_quality": 96,
+      "fail": 3,
+      "pass_rate": 70,
+      "usable_body_rate": 90,
+      "average_words": 523,
+      "average_quality": 86,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "trafilatura:fallback": 1,
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 8
       },
-      "critical_issues": 2,
+      "critical_issues": 3,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-27T03:28:50+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-27T09:00:09+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T03:41:35.282539+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-27T09:38:03.169924+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -581,7 +583,7 @@
       "latest_published": "2026-12-26T19:04:19.137000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T09:09:44.297685+00:00",
+      "last_scrape": "2026-12-27T09:26:43.895995+00:00",
       "last_error": ""
     },
     {
@@ -686,7 +688,7 @@
       "latest_published": "2026-12-26T14:16:37+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T09:23:16.070045+00:00",
+      "last_scrape": "2026-12-27T09:38:01.329623+00:00",
       "last_error": ""
     },
     {
@@ -747,6 +749,21 @@
       "word_count": 25,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "critical",
+      "code": "status_mismatch",
+      "message": "Story is marked full but the extracted body is extremely short.",
+      "detail": "56 words",
+      "story_id": "c2315c79d01a9cc7",
+      "source": "Toronto Star",
+      "title": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags",
+      "url": "https://www.thestar.com/news/canada/ottawa-s-made-a-big-bet-on-cohere-but-some-say-it-s-raising-red-flags/article_134cc656-4595-5a12-8de6-d3fb1988c43b.html",
+      "published": "2026-12-27T09:00:05+00:00",
+      "content_status": "full",
+      "word_count": 56,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "critical",
@@ -1863,6 +1880,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "f03773fefb3d66e5",
+      "source": "Toronto Star",
+      "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
+      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/article_39cd64f4-eba7-588f-9b10-271841cd37ac.html",
+      "published": "2026-12-27T09:00:09+00:00",
+      "content_status": "summary",
+      "word_count": 0,
+      "quality_score": 30,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "41b612a04843d2e9",
       "source": "Toronto Star",
       "title": "Career colleges warn of closings, student dropouts if Osap freeze continues into new year",
@@ -1870,21 +1902,6 @@
       "published": "2026-12-26T15:33:00+00:00",
       "content_status": "full",
       "word_count": 773,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "db62ea0ea4134f25",
-      "source": "Toronto Star",
-      "title": "From stocking cash to buying survival gear, why Canadians are preparing for an AI disaster",
-      "url": "https://www.thestar.com/news/gta/canadians-brace-for-an-ai-fuelled-future-go-bags-cash-stashes-and-the-kindness-of-neighbours/article_156a11b5-5d7b-49a3-b083-886fc471f087.html",
-      "published": "2026-12-26T05:00:00+00:00",
-      "content_status": "full",
-      "word_count": 2258,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -1938,6 +1955,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "c2315c79d01a9cc7",
+      "source": "Toronto Star",
+      "title": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags",
+      "url": "https://www.thestar.com/news/canada/ottawa-s-made-a-big-bet-on-cohere-but-some-say-it-s-raising-red-flags/article_134cc656-4595-5a12-8de6-d3fb1988c43b.html",
+      "published": "2026-12-27T09:00:05+00:00",
+      "content_status": "full",
+      "word_count": 56,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "e6cd710c195affac",
       "source": "Toronto Star",
       "title": "Outages? Disruptions? Cyberattacks? We've seen lots in recent years. These were some of the big ones",
@@ -1975,21 +2007,6 @@
       "published": "2026-12-26T13:48:39+00:00",
       "content_status": "full",
       "word_count": 532,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "62cc30fb62352001",
-      "source": "Toronto Star",
-      "title": "Why quitting the internet has become virtually impossible",
-      "url": "https://www.thestar.com/news/gta/why-quitting-the-internet-has-become-virtually-impossible/article_646a5a79-52a5-485d-9109-daac2855a522.html",
-      "published": "2026-12-26T05:00:00+00:00",
-      "content_status": "full",
-      "word_count": 1555,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     }
@@ -3635,6 +3652,70 @@
       "issues": []
     },
     {
+      "id": "f03773fefb3d66e5",
+      "source": "Toronto Star",
+      "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
+      "url": "https://www.thestar.com/news/canada/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk/article_39cd64f4-eba7-588f-9b10-271841cd37ac.html",
+      "published": "2026-12-27T09:00:09+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 0,
+      "paragraph_count": 0,
+      "inline_image_count": 0,
+      "quality_score": 30,
+      "quality_grade": "poor",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "c2315c79d01a9cc7",
+      "source": "Toronto Star",
+      "title": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags",
+      "url": "https://www.thestar.com/news/canada/ottawa-s-made-a-big-bet-on-cohere-but-some-say-it-s-raising-red-flags/article_134cc656-4595-5a12-8de6-d3fb1988c43b.html",
+      "published": "2026-12-27T09:00:05+00:00",
+      "audit_status": "fail",
+      "audit_score": 62,
+      "critical_count": 1,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 56,
+      "paragraph_count": 2,
+      "inline_image_count": 5,
+      "quality_score": 62,
+      "quality_grade": "partial",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "status_mismatch",
+          "message": "Story is marked full but the extracted body is extremely short.",
+          "detail": "56 words"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "911d04bbaf2c5fc4",
       "source": "Toronto Star",
       "title": "Nelson Skalbania, who signed Gretzky to first pro-hockey contract, dies at 88",
@@ -3864,64 +3945,6 @@
       "word_count": 1784,
       "paragraph_count": 41,
       "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "62cc30fb62352001",
-      "source": "Toronto Star",
-      "title": "Why quitting the internet has become virtually impossible",
-      "url": "https://www.thestar.com/news/gta/why-quitting-the-internet-has-become-virtually-impossible/article_646a5a79-52a5-485d-9109-daac2855a522.html",
-      "published": "2026-12-26T05:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1555,
-      "paragraph_count": 48,
-      "inline_image_count": 3,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "db62ea0ea4134f25",
-      "source": "Toronto Star",
-      "title": "From stocking cash to buying survival gear, why Canadians are preparing for an AI disaster",
-      "url": "https://www.thestar.com/news/gta/canadians-brace-for-an-ai-fuelled-future-go-bags-cash-stashes-and-the-kindness-of-neighbours/article_156a11b5-5d7b-49a3-b083-886fc471f087.html",
-      "published": "2026-12-26T05:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 2258,
-      "paragraph_count": 80,
-      "inline_image_count": 5,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
