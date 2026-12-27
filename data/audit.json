@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-27T16:38:00.536165+00:00",
-  "generated_at_london": "2026-12-27T11:38:00.536165-05:00",
-  "news_generated_at": "2026-12-27T16:34:23.651085+00:00",
+  "generated_at": "2026-12-27T16:51:08.026310+00:00",
+  "generated_at_london": "2026-12-27T11:51:08.026310-05:00",
+  "news_generated_at": "2026-12-27T16:50:19.886377+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 442,
+    "archive_story_count": 443,
     "source_count": 28,
     "audited_story_count": 75,
     "pass_story_count": 70,
-    "review_story_count": 2,
-    "fail_story_count": 3,
-    "critical_issue_count": 3,
-    "warning_issue_count": 3,
-    "info_issue_count": 79,
+    "review_story_count": 3,
+    "fail_story_count": 2,
+    "critical_issue_count": 2,
+    "warning_issue_count": 5,
+    "info_issue_count": 80,
     "healthy_source_count": 6,
     "review_source_count": 3,
     "error_source_count": 1,
@@ -95,7 +95,7 @@
       "warning_issues": 1,
       "info_issues": 14,
       "latest_published": "2026-12-27T12:40:55.730000+00:00",
-      "found_this_run": 5,
+      "found_this_run": 6,
       "tracked": 30,
       "last_scrape": "2026-12-27T12:48:20.652395+00:00",
       "last_error": ""
@@ -107,23 +107,24 @@
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
-      "review": 0,
-      "fail": 2,
+      "review": 1,
+      "fail": 1,
       "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 968,
-      "average_quality": 96,
+      "average_words": 987,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
-      "critical_issues": 2,
-      "warning_issues": 0,
+      "critical_issues": 1,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-27T12:00:10+00:00",
+      "latest_published": "2026-12-27T16:41:15+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T12:14:51.666791+00:00",
+      "last_scrape": "2026-12-27T16:49:05.071260+00:00",
       "last_error": ""
     },
     {
@@ -569,19 +570,19 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 251,
-      "average_quality": 70,
+      "average_words": 214,
+      "average_quality": 64,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 10
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-26T19:04:19.137000+00:00",
+      "info_issues": 11,
+      "latest_published": "2026-12-27T16:46:34.087000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T16:21:02.473288+00:00",
+      "last_scrape": "2026-12-27T16:46:49.574009+00:00",
       "last_error": ""
     },
     {
@@ -686,7 +687,7 @@
       "latest_published": "2026-12-27T14:16:12+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T16:33:06.427915+00:00",
+      "last_scrape": "2026-12-27T16:49:03.698345+00:00",
       "last_error": ""
     },
     {
@@ -748,21 +749,6 @@
       "extraction_method": "reader:semantic-rich-v1"
     },
     {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "25 words",
-      "story_id": "65c70a267c27f7f9",
-      "source": "Toronto Star",
-      "title": "Human skeletal remains found in Ottawa's west end: police",
-      "url": "https://www.thestar.com/news/ontario/human-skeletal-remains-found-in-ottawa-s-west-end-police/article_dec413cb-a353-5451-96ac-f37668c67505.html",
-      "published": "2026-12-26T19:28:01+00:00",
-      "content_status": "full",
-      "word_count": 25,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
       "severity": "warning",
       "code": "too_many_images",
       "message": "Article contains an unusually large number of inline images.",
@@ -806,6 +792,36 @@
       "word_count": 568,
       "quality_score": 83,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "2dbe985f41217f78",
+      "source": "Toronto Star",
+      "title": "Two dead, four injured in wrong-way crash in Quebec City",
+      "url": "https://www.thestar.com/news/canada/quebec/two-dead-four-injured-in-wrong-way-crash-in-quebec-city/article_9c32507e-7ab9-5eb8-8c84-3d573c2e8014.html",
+      "published": "2026-12-27T16:41:15+00:00",
+      "content_status": "full",
+      "word_count": 220,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "2dbe985f41217f78",
+      "source": "Toronto Star",
+      "title": "Two dead, four injured in wrong-way crash in Quebec City",
+      "url": "https://www.thestar.com/news/canada/quebec/two-dead-four-injured-in-wrong-way-crash-in-quebec-city/article_9c32507e-7ab9-5eb8-8c84-3d573c2e8014.html",
+      "published": "2026-12-27T16:41:15+00:00",
+      "content_status": "full",
+      "word_count": 220,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1049,21 +1065,6 @@
     },
     {
       "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 12/100",
-      "story_id": "c3f4cbe642f3cce6",
-      "source": "CTV News London",
-      "title": "London woman wins $100,000 Maxplus prize",
-      "url": "https://www.ctvnews.ca/london/article/london-woman-wins-100000-maxplus-prize",
-      "published": "2026-12-24T11:36:54.047000+00:00",
-      "content_status": "full",
-      "word_count": 162,
-      "quality_score": 66,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1109,6 +1110,36 @@
     },
     {
       "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "e34a622b0e6b363b",
+      "source": "CTV News London",
+      "title": "One person in hospital after Seaforth building fire",
+      "url": "https://www.ctvnews.ca/london/article/one-person-in-hospital-after-seaforth-building-fire",
+      "published": "2026-12-27T16:46:34.087000+00:00",
+      "content_status": "partial",
+      "word_count": 64,
+      "quality_score": 44,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "e34a622b0e6b363b",
+      "source": "CTV News London",
+      "title": "One person in hospital after Seaforth building fire",
+      "url": "https://www.ctvnews.ca/london/article/one-person-in-hospital-after-seaforth-building-fire",
+      "published": "2026-12-27T16:46:34.087000+00:00",
+      "content_status": "partial",
+      "word_count": 64,
+      "quality_score": 44,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 12/100",
@@ -1139,6 +1170,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 12/100",
+      "story_id": "836df25467f0bbcc",
+      "source": "CTV News London",
+      "title": "Rain or flurries possible in London Sunday",
+      "url": "https://www.ctvnews.ca/london/article/rain-or-flurries-possible-in-london-sunday",
+      "published": "2026-12-27T16:32:29.729000+00:00",
+      "content_status": "full",
+      "word_count": 99,
+      "quality_score": 53,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1165,21 +1211,6 @@
       "content_status": "full",
       "word_count": 131,
       "quality_score": 57,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "9fdaf5091eeb61e5",
-      "source": "CTV News London",
-      "title": "‘It’s a love letter to Goderich’: 28 artists come together for new song and music video to mark Goderich’s bicentennial",
-      "url": "https://www.ctvnews.ca/london/article/its-a-love-letter-to-goderich-28-artists-come-together-for-new-song-and-music-video-to-mark-goderichs-bicentennial",
-      "published": "2026-12-23T22:36:53.526000+00:00",
-      "content_status": "full",
-      "word_count": 363,
-      "quality_score": 81,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -1922,21 +1953,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "65c70a267c27f7f9",
-      "source": "Toronto Star",
-      "title": "Human skeletal remains found in Ottawa's west end: police",
-      "url": "https://www.thestar.com/news/ontario/human-skeletal-remains-found-in-ottawa-s-west-end-police/article_dec413cb-a353-5451-96ac-f37668c67505.html",
-      "published": "2026-12-26T19:28:01+00:00",
-      "content_status": "full",
-      "word_count": 25,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "911d04bbaf2c5fc4",
       "source": "Toronto Star",
       "title": "Nelson Skalbania, who signed Gretzky to first pro-hockey contract, dies at 88",
@@ -1991,9 +2007,88 @@
       "word_count": 1338,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "2dbe985f41217f78",
+      "source": "Toronto Star",
+      "title": "Two dead, four injured in wrong-way crash in Quebec City",
+      "url": "https://www.thestar.com/news/canada/quebec/two-dead-four-injured-in-wrong-way-crash-in-quebec-city/article_9c32507e-7ab9-5eb8-8c84-3d573c2e8014.html",
+      "published": "2026-12-27T16:41:15+00:00",
+      "content_status": "full",
+      "word_count": 220,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     }
   ],
   "stories": [
+    {
+      "id": "e34a622b0e6b363b",
+      "source": "CTV News London",
+      "title": "One person in hospital after Seaforth building fire",
+      "url": "https://www.ctvnews.ca/london/article/one-person-in-hospital-after-seaforth-building-fire",
+      "published": "2026-12-27T16:46:34.087000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "partial",
+      "word_count": 64,
+      "paragraph_count": 4,
+      "inline_image_count": 0,
+      "quality_score": 44,
+      "quality_grade": "poor",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "836df25467f0bbcc",
+      "source": "CTV News London",
+      "title": "Rain or flurries possible in London Sunday",
+      "url": "https://www.ctvnews.ca/london/article/rain-or-flurries-possible-in-london-sunday",
+      "published": "2026-12-27T16:32:29.729000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 99,
+      "paragraph_count": 3,
+      "inline_image_count": 0,
+      "quality_score": 53,
+      "quality_grade": "partial",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 12,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 12/100"
+        }
+      ]
+    },
     {
       "id": "67e64cf9ff15de7c",
       "source": "CTV News London",
@@ -2221,64 +2316,6 @@
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
           "detail": "Local score 12/100"
-        }
-      ]
-    },
-    {
-      "id": "c3f4cbe642f3cce6",
-      "source": "CTV News London",
-      "title": "London woman wins $100,000 Maxplus prize",
-      "url": "https://www.ctvnews.ca/london/article/london-woman-wins-100000-maxplus-prize",
-      "published": "2026-12-24T11:36:54.047000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 162,
-      "paragraph_count": 6,
-      "inline_image_count": 0,
-      "quality_score": 66,
-      "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 12,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 12/100"
-        }
-      ]
-    },
-    {
-      "id": "9fdaf5091eeb61e5",
-      "source": "CTV News London",
-      "title": "‘It’s a love letter to Goderich’: 28 artists come together for new song and music video to mark Goderich’s bicentennial",
-      "url": "https://www.ctvnews.ca/london/article/its-a-love-letter-to-goderich-28-artists-come-together-for-new-song-and-music-video-to-mark-goderichs-bicentennial",
-      "published": "2026-12-23T22:36:53.526000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 363,
-      "paragraph_count": 12,
-      "inline_image_count": 4,
-      "quality_score": 81,
-      "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
         }
       ]
     },
@@ -3635,6 +3672,47 @@
       ]
     },
     {
+      "id": "2dbe985f41217f78",
+      "source": "Toronto Star",
+      "title": "Two dead, four injured in wrong-way crash in Quebec City",
+      "url": "https://www.thestar.com/news/canada/quebec/two-dead-four-injured-in-wrong-way-crash-in-quebec-city/article_9c32507e-7ab9-5eb8-8c84-3d573c2e8014.html",
+      "published": "2026-12-27T16:41:15+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 220,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "e119b869ebb3b4d7",
       "source": "Toronto Star",
       "title": "Premier Danielle Smith and Alberta gear up for 2027 election after tumultuous year",
@@ -3893,41 +3971,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "65c70a267c27f7f9",
-      "source": "Toronto Star",
-      "title": "Human skeletal remains found in Ottawa's west end: police",
-      "url": "https://www.thestar.com/news/ontario/human-skeletal-remains-found-in-ottawa-s-west-end-police/article_dec413cb-a353-5451-96ac-f37668c67505.html",
-      "published": "2026-12-26T19:28:01+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 25,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "25 words"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
