@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-27T11:17:09.429942+00:00",
-  "generated_at_london": "2026-12-27T06:17:09.429942-05:00",
-  "news_generated_at": "2026-12-27T11:13:15.866914+00:00",
+  "generated_at": "2026-12-27T11:29:44.975716+00:00",
+  "generated_at_london": "2026-12-27T06:29:44.975716-05:00",
+  "news_generated_at": "2026-12-27T11:28:36.443035+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 438,
+    "archive_story_count": 439,
     "source_count": 28,
     "audited_story_count": 75,
-    "pass_story_count": 70,
-    "review_story_count": 2,
+    "pass_story_count": 69,
+    "review_story_count": 3,
     "fail_story_count": 3,
     "critical_issue_count": 3,
-    "warning_issue_count": 3,
+    "warning_issue_count": 5,
     "info_issue_count": 79,
     "healthy_source_count": 6,
     "review_source_count": 3,
@@ -106,24 +106,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
+      "pass": 7,
+      "review": 1,
       "fail": 2,
-      "pass_rate": 80,
+      "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 629,
-      "average_quality": 96,
+      "average_words": 469,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 2,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-27T09:00:09+00:00",
+      "latest_published": "2026-12-27T11:00:22+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T09:40:28.717512+00:00",
+      "last_scrape": "2026-12-27T11:27:10.959767+00:00",
       "last_error": ""
     },
     {
@@ -441,7 +442,7 @@
     {
       "source": "Middlesex-London Health Unit",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -457,10 +458,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 0,
+      "found_this_run": 10,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "HTTPSConnectionPool(host='www.healthunit.com', port=443): Max retries exceeded with url: /news/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.healthunit.com', port=443): Read timed out. (read timeout=8)\"))"
+      "last_error": ""
     },
     {
       "source": "Ontario Newsroom",
@@ -581,7 +582,7 @@
       "latest_published": "2026-12-26T19:04:19.137000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T10:59:38.251517+00:00",
+      "last_scrape": "2026-12-27T11:15:13.707843+00:00",
       "last_error": ""
     },
     {
@@ -687,7 +688,7 @@
       "latest_published": "2026-12-27T11:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T11:11:54.007729+00:00",
+      "last_scrape": "2026-12-27T11:27:09.542878+00:00",
       "last_error": ""
     },
     {
@@ -808,6 +809,36 @@
       "word_count": 568,
       "quality_score": 83,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "b9076c65cc59fa21",
+      "source": "Toronto Star",
+      "title": "Cleanup continues across B.C. after holiday storm triggers outages and cancellations",
+      "url": "https://www.thestar.com/news/canada/british-columbia/cleanup-continues-across-b-c-after-holiday-storm-triggers-outages-and-cancellations/article_7fba3ef6-57a6-51f4-9af1-5ccf3505bcec.html",
+      "published": "2026-12-27T11:00:22+00:00",
+      "content_status": "full",
+      "word_count": 190,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "b9076c65cc59fa21",
+      "source": "Toronto Star",
+      "title": "Cleanup continues across B.C. after holiday storm triggers outages and cancellations",
+      "url": "https://www.thestar.com/news/canada/british-columbia/cleanup-continues-across-b-c-after-holiday-storm-triggers-outages-and-cancellations/article_7fba3ef6-57a6-51f4-9af1-5ccf3505bcec.html",
+      "published": "2026-12-27T11:00:22+00:00",
+      "content_status": "full",
+      "word_count": 190,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1849,21 +1880,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "540bb1b8cd6a92c5",
-      "source": "Toronto Star",
-      "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
-      "url": "https://www.thestar.com/news/ontario/a-wave-of-local-moratoriums-is-testing-ontario-s-ai-data-centre-push/article_15962e89-3428-501c-892d-6c619ea5e874.html",
-      "published": "2026-12-26T11:00:07+00:00",
-      "content_status": "full",
-      "word_count": 1784,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "f03773fefb3d66e5",
       "source": "Toronto Star",
       "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
@@ -1888,6 +1904,21 @@
       "word_count": 773,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "b9076c65cc59fa21",
+      "source": "Toronto Star",
+      "title": "Cleanup continues across B.C. after holiday storm triggers outages and cancellations",
+      "url": "https://www.thestar.com/news/canada/british-columbia/cleanup-continues-across-b-c-after-holiday-storm-triggers-outages-and-cancellations/article_7fba3ef6-57a6-51f4-9af1-5ccf3505bcec.html",
+      "published": "2026-12-27T11:00:22+00:00",
+      "content_status": "full",
+      "word_count": 190,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3637,6 +3668,47 @@
       ]
     },
     {
+      "id": "b9076c65cc59fa21",
+      "source": "Toronto Star",
+      "title": "Cleanup continues across B.C. after holiday storm triggers outages and cancellations",
+      "url": "https://www.thestar.com/news/canada/british-columbia/cleanup-continues-across-b-c-after-holiday-storm-triggers-outages-and-cancellations/article_7fba3ef6-57a6-51f4-9af1-5ccf3505bcec.html",
+      "published": "2026-12-27T11:00:22+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 190,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "f03773fefb3d66e5",
       "source": "Toronto Star",
       "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
@@ -3895,35 +3967,6 @@
       "word_count": 931,
       "paragraph_count": 28,
       "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "540bb1b8cd6a92c5",
-      "source": "Toronto Star",
-      "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
-      "url": "https://www.thestar.com/news/ontario/a-wave-of-local-moratoriums-is-testing-ontario-s-ai-data-centre-push/article_15962e89-3428-501c-892d-6c619ea5e874.html",
-      "published": "2026-12-26T11:00:07+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1784,
-      "paragraph_count": 41,
-      "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
