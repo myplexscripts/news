@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-27T17:56:25.354396+00:00",
-  "generated_at_london": "2026-12-27T12:56:25.354396-05:00",
-  "news_generated_at": "2026-12-27T17:52:39.928092+00:00",
+  "generated_at": "2026-12-27T18:09:09.497913+00:00",
+  "generated_at_london": "2026-12-27T13:09:09.497913-05:00",
+  "news_generated_at": "2026-12-27T18:08:15.630000+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 438,
+    "archive_story_count": 439,
     "source_count": 28,
     "audited_story_count": 75,
-    "pass_story_count": 71,
-    "review_story_count": 2,
+    "pass_story_count": 70,
+    "review_story_count": 3,
     "fail_story_count": 2,
     "critical_issue_count": 2,
-    "warning_issue_count": 3,
+    "warning_issue_count": 5,
     "info_issue_count": 79,
     "healthy_source_count": 6,
     "review_source_count": 3,
@@ -95,7 +95,7 @@
       "warning_issues": 1,
       "info_issues": 13,
       "latest_published": "2026-12-27T17:28:32.258000+00:00",
-      "found_this_run": 6,
+      "found_this_run": 5,
       "tracked": 30,
       "last_scrape": "2026-12-27T17:38:11.045529+00:00",
       "last_error": ""
@@ -103,28 +103,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 9,
-      "review": 0,
+      "pass": 8,
+      "review": 1,
       "fail": 1,
-      "pass_rate": 90,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 988,
-      "average_quality": 96,
+      "average_words": 979,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 1,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-27T16:41:15+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-27T17:27:20+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T16:49:05.071260+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-27T18:06:59.634541+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -582,7 +583,7 @@
       "latest_published": "2026-12-27T16:46:34.087000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T17:38:11.592383+00:00",
+      "last_scrape": "2026-12-27T17:54:36.529603+00:00",
       "last_error": ""
     },
     {
@@ -687,7 +688,7 @@
       "latest_published": "2026-12-27T14:16:12+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-27T17:51:13.638382+00:00",
+      "last_scrape": "2026-12-27T18:06:58.142572+00:00",
       "last_error": ""
     },
     {
@@ -792,6 +793,36 @@
       "word_count": 568,
       "quality_score": 83,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "b01e5f620978977c",
+      "source": "Toronto Star",
+      "title": "Companies need stronger cybersecurity measures after string of attacks: experts",
+      "url": "https://www.thestar.com/news/canada/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/article_ff873c73-b015-5c54-98d4-2b2bf7d250c0.html",
+      "published": "2026-12-27T17:27:20+00:00",
+      "content_status": "full",
+      "word_count": 214,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "b01e5f620978977c",
+      "source": "Toronto Star",
+      "title": "Companies need stronger cybersecurity measures after string of attacks: experts",
+      "url": "https://www.thestar.com/news/canada/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/article_ff873c73-b015-5c54-98d4-2b2bf7d250c0.html",
+      "published": "2026-12-27T17:27:20+00:00",
+      "content_status": "full",
+      "word_count": 214,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1893,6 +1924,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "b01e5f620978977c",
+      "source": "Toronto Star",
+      "title": "Companies need stronger cybersecurity measures after string of attacks: experts",
+      "url": "https://www.thestar.com/news/canada/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/article_ff873c73-b015-5c54-98d4-2b2bf7d250c0.html",
+      "published": "2026-12-27T17:27:20+00:00",
+      "content_status": "full",
+      "word_count": 214,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "7c2abd1837ba99f8",
       "source": "Toronto Star",
       "title": "Five reasons Toronto cancer experts are hopeful — even as cases rise in young adults",
@@ -1900,21 +1946,6 @@
       "published": "2026-12-27T12:00:00+00:00",
       "content_status": "full",
       "word_count": 1642,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "911d04bbaf2c5fc4",
-      "source": "Toronto Star",
-      "title": "Nelson Skalbania, who signed Gretzky to first pro-hockey contract, dies at 88",
-      "url": "https://www.thestar.com/sports/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88/article_2fb6d612-878e-51cb-be75-9540b3746b52.html",
-      "published": "2026-12-27T03:28:50+00:00",
-      "content_status": "full",
-      "word_count": 307,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3621,6 +3652,47 @@
       ]
     },
     {
+      "id": "b01e5f620978977c",
+      "source": "Toronto Star",
+      "title": "Companies need stronger cybersecurity measures after string of attacks: experts",
+      "url": "https://www.thestar.com/news/canada/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/article_ff873c73-b015-5c54-98d4-2b2bf7d250c0.html",
+      "published": "2026-12-27T17:27:20+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 214,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "2dbe985f41217f78",
       "source": "Toronto Star",
       "title": "Two dead, four injured in wrong-way crash in Quebec City",
@@ -3872,35 +3944,6 @@
       "content_status": "full",
       "word_count": 1338,
       "paragraph_count": 51,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "911d04bbaf2c5fc4",
-      "source": "Toronto Star",
-      "title": "Nelson Skalbania, who signed Gretzky to first pro-hockey contract, dies at 88",
-      "url": "https://www.thestar.com/sports/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88/article_2fb6d612-878e-51cb-be75-9540b3746b52.html",
-      "published": "2026-12-27T03:28:50+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 307,
-      "paragraph_count": 22,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
