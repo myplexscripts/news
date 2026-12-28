@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-28T22:47:33.219424+00:00",
-  "generated_at_london": "2026-12-28T17:47:33.219424-05:00",
-  "news_generated_at": "2026-12-28T22:34:51.800914+00:00",
+  "generated_at": "2026-12-28T22:51:36.484647+00:00",
+  "generated_at_london": "2026-12-28T17:51:36.484647-05:00",
+  "news_generated_at": "2026-12-28T22:50:44.659418+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 405,
     "source_count": 28,
     "audited_story_count": 72,
-    "pass_story_count": 69,
-    "review_story_count": 3,
+    "pass_story_count": 68,
+    "review_story_count": 4,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 3,
+    "warning_issue_count": 5,
     "info_issue_count": 74,
-    "healthy_source_count": 7,
-    "review_source_count": 2,
+    "healthy_source_count": 6,
+    "review_source_count": 3,
     "error_source_count": 0,
     "waiting_source_count": 19
   },
@@ -72,6 +72,33 @@
       "found_this_run": 10,
       "tracked": 19,
       "last_scrape": "2026-12-28T16:17:45.005752+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 596,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-28T22:34:15+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-28T22:49:37.445275+00:00",
       "last_error": ""
     },
     {
@@ -580,7 +607,7 @@
       "latest_published": "2026-12-28T20:38:56.905000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T22:21:42.082453+00:00",
+      "last_scrape": "2026-12-28T22:36:44.931600+00:00",
       "last_error": ""
     },
     {
@@ -659,7 +686,7 @@
       "latest_published": "2026-12-28T21:43:04+00:00",
       "found_this_run": 10,
       "tracked": 28,
-      "last_scrape": "2026-12-28T22:33:53.316438+00:00",
+      "last_scrape": "2026-12-28T22:49:36.254273+00:00",
       "last_error": ""
     },
     {
@@ -686,32 +713,6 @@
       "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-28T21:31:27.068144+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 704,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-28T18:20:45+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-28T18:38:52.659014+00:00",
       "last_error": ""
     }
   ],
@@ -760,6 +761,36 @@
       "word_count": 1305,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "a317658ac27313ab",
+      "source": "Toronto Star",
+      "title": "Canadian Blood Services makes urgent appeal for donors amid cybersecurity incident",
+      "url": "https://www.thestar.com/news/canada/canadian-blood-services-makes-urgent-appeal-for-donors-amid-cybersecurity-incident/article_0bca21e1-d2f4-58b5-aeae-feb16b6a17c7.html",
+      "published": "2026-12-28T22:34:15+00:00",
+      "content_status": "full",
+      "word_count": 199,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "a317658ac27313ab",
+      "source": "Toronto Star",
+      "title": "Canadian Blood Services makes urgent appeal for donors amid cybersecurity incident",
+      "url": "https://www.thestar.com/news/canada/canadian-blood-services-makes-urgent-appeal-for-donors-amid-cybersecurity-incident/article_0bca21e1-d2f4-58b5-aeae-feb16b6a17c7.html",
+      "published": "2026-12-28T22:34:15+00:00",
+      "content_status": "full",
+      "word_count": 199,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1741,21 +1772,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "f4bb062d4d8eaf98",
-      "source": "Toronto Star",
-      "title": "Avi Lewis says 2026 was the first step on the Ndp's road to recovery",
-      "url": "https://www.thestar.com/news/canada/avi-lewis-says-2026-was-the-first-step-on-the-ndp-s-road-to-recovery/article_c76cc7e0-6481-5806-a0fe-015f9769e575.html",
-      "published": "2026-12-28T09:00:01+00:00",
-      "content_status": "full",
-      "word_count": 1273,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "eb13c69617101f0a",
       "source": "Toronto Star",
       "title": "Canada 'deeply concerned' by U.S. airstrikes on Cuba: Carney",
@@ -1765,6 +1781,21 @@
       "word_count": 148,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "a317658ac27313ab",
+      "source": "Toronto Star",
+      "title": "Canadian Blood Services makes urgent appeal for donors amid cybersecurity incident",
+      "url": "https://www.thestar.com/news/canada/canadian-blood-services-makes-urgent-appeal-for-donors-amid-cybersecurity-incident/article_0bca21e1-d2f4-58b5-aeae-feb16b6a17c7.html",
+      "published": "2026-12-28T22:34:15+00:00",
+      "content_status": "full",
+      "word_count": 199,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3401,6 +3432,47 @@
       ]
     },
     {
+      "id": "a317658ac27313ab",
+      "source": "Toronto Star",
+      "title": "Canadian Blood Services makes urgent appeal for donors amid cybersecurity incident",
+      "url": "https://www.thestar.com/news/canada/canadian-blood-services-makes-urgent-appeal-for-donors-amid-cybersecurity-incident/article_0bca21e1-d2f4-58b5-aeae-feb16b6a17c7.html",
+      "published": "2026-12-28T22:34:15+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 199,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "cf9a3c136f63f1c6",
       "source": "Toronto Star",
       "title": "Quebec's minority government faces a delicate balancing act in 2027",
@@ -3646,35 +3718,6 @@
       "content_status": "partial",
       "word_count": 67,
       "paragraph_count": 4,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "f4bb062d4d8eaf98",
-      "source": "Toronto Star",
-      "title": "Avi Lewis says 2026 was the first step on the Ndp's road to recovery",
-      "url": "https://www.thestar.com/news/canada/avi-lewis-says-2026-was-the-first-step-on-the-ndp-s-road-to-recovery/article_c76cc7e0-6481-5806-a0fe-015f9769e575.html",
-      "published": "2026-12-28T09:00:01+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1273,
-      "paragraph_count": 34,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
