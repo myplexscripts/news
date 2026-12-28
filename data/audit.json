@@ -1,20 +1,20 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-28T10:07:05.714164+00:00",
-  "generated_at_london": "2026-12-28T05:07:05.714164-05:00",
-  "news_generated_at": "2026-12-28T10:02:58.542458+00:00",
+  "generated_at": "2026-12-28T10:19:53.392772+00:00",
+  "generated_at_london": "2026-12-28T05:19:53.392772-05:00",
+  "news_generated_at": "2026-12-28T10:18:46.032862+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 432,
+    "archive_story_count": 433,
     "source_count": 28,
     "audited_story_count": 73,
-    "pass_story_count": 69,
-    "review_story_count": 2,
+    "pass_story_count": 68,
+    "review_story_count": 3,
     "fail_story_count": 2,
     "critical_issue_count": 2,
-    "warning_issue_count": 3,
-    "info_issue_count": 77,
+    "warning_issue_count": 5,
+    "info_issue_count": 76,
     "healthy_source_count": 6,
     "review_source_count": 3,
     "error_source_count": 0,
@@ -77,28 +77,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
+      "pass": 7,
+      "review": 1,
       "fail": 2,
-      "pass_rate": 80,
+      "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 612,
-      "average_quality": 96,
+      "average_words": 490,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 2,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-28T09:00:04+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-28T10:00:00+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T09:17:52.210001+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-28T10:17:21.952770+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -580,7 +581,7 @@
       "latest_published": "2026-12-27T22:10:02.706000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T09:48:45.901660+00:00",
+      "last_scrape": "2026-12-28T10:04:53.095817+00:00",
       "last_error": ""
     },
     {
@@ -686,7 +687,7 @@
       "latest_published": "2026-12-28T10:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T10:01:50.990595+00:00",
+      "last_scrape": "2026-12-28T10:17:20.266460+00:00",
       "last_error": ""
     },
     {
@@ -700,19 +701,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 735,
-      "average_quality": 96,
+      "average_words": 897,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 13,
-      "latest_published": "2026-12-28T01:31:19.006000+00:00",
+      "info_issues": 12,
+      "latest_published": "2026-12-28T10:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T01:55:45.917999+00:00",
+      "last_scrape": "2026-12-28T10:17:18.155069+00:00",
       "last_error": ""
     }
   ],
@@ -791,6 +793,36 @@
       "word_count": 568,
       "quality_score": 83,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "71fb4dc34794425e",
+      "source": "Toronto Star",
+      "title": "Pennsylvania stopped locking up mentally ill patients in isolation — and got safer. This Ontario hospital ignored the lesson",
+      "url": "https://www.thestar.com/news/ontario/pennsylvania-stopped-locking-up-mentally-ill-patients-in-isolation-and-got-safer-this-ontario-hospital-ignored-the-lesson/article_893a47c1-2656-41f3-a7e2-c97bf2361876.html",
+      "published": "2026-12-28T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 219,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "71fb4dc34794425e",
+      "source": "Toronto Star",
+      "title": "Pennsylvania stopped locking up mentally ill patients in isolation — and got safer. This Ontario hospital ignored the lesson",
+      "url": "https://www.thestar.com/news/ontario/pennsylvania-stopped-locking-up-mentally-ill-patients-in-isolation-and-got-safer-this-ontario-hospital-ignored-the-lesson/article_893a47c1-2656-41f3-a7e2-c97bf2361876.html",
+      "published": "2026-12-28T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 219,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1664,6 +1696,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "cb40ed19acb1daaf",
+      "source": "The Globe and Mail",
+      "title": "Can Ontario realize its nuclear export dreams?",
+      "url": "https://www.theglobeandmail.com/business/article-can-ontario-realize-its-nuclear-export-dreams",
+      "published": "2026-12-28T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 2010,
+      "quality_score": 91,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1769,36 +1816,6 @@
     },
     {
       "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "a55f304efe7a99df",
-      "source": "The Globe and Mail",
-      "title": "Thousands without power, ferries cancelled after B.C. windstorm",
-      "url": "https://www.theglobeandmail.com/canada/article-thousands-without-power-ferries-cancelled-after-bc-windstorm",
-      "published": "2026-12-26T18:02:33.442000+00:00",
-      "content_status": "full",
-      "word_count": 389,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "a55f304efe7a99df",
-      "source": "The Globe and Mail",
-      "title": "Thousands without power, ferries cancelled after B.C. windstorm",
-      "url": "https://www.theglobeandmail.com/canada/article-thousands-without-power-ferries-cancelled-after-bc-windstorm",
-      "published": "2026-12-26T18:02:33.442000+00:00",
-      "content_status": "full",
-      "word_count": 389,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
@@ -1877,21 +1894,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "7c2abd1837ba99f8",
-      "source": "Toronto Star",
-      "title": "Five reasons Toronto cancer experts are hopeful — even as cases rise in young adults",
-      "url": "https://www.thestar.com/news/gta/five-reasons-toronto-cancer-experts-are-hopeful-even-as-cases-rise-in-young-adults/article_d45ee294-8140-4cb7-8f1c-b64e2f9c9577.html",
-      "published": "2026-12-27T12:00:00+00:00",
-      "content_status": "full",
-      "word_count": 1438,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "651a7ce21a99f258",
       "source": "Toronto Star",
       "title": "More than 200 youths involved in Boxing Day disturbances at Mississauga mall",
@@ -1901,6 +1903,21 @@
       "word_count": 247,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "71fb4dc34794425e",
+      "source": "Toronto Star",
+      "title": "Pennsylvania stopped locking up mentally ill patients in isolation — and got safer. This Ontario hospital ignored the lesson",
+      "url": "https://www.thestar.com/news/ontario/pennsylvania-stopped-locking-up-mentally-ill-patients-in-isolation-and-got-safer-this-ontario-hospital-ignored-the-lesson/article_893a47c1-2656-41f3-a7e2-c97bf2361876.html",
+      "published": "2026-12-28T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 219,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2926,6 +2943,35 @@
       ]
     },
     {
+      "id": "cb40ed19acb1daaf",
+      "source": "The Globe and Mail",
+      "title": "Can Ontario realize its nuclear export dreams?",
+      "url": "https://www.theglobeandmail.com/business/article-can-ontario-realize-its-nuclear-export-dreams",
+      "published": "2026-12-28T10:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 2010,
+      "paragraph_count": 44,
+      "inline_image_count": 4,
+      "quality_score": 91,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "051dfc3740a7d053",
       "source": "The Globe and Mail",
       "title": "Bernie Farber made the fight against hate his life’s work",
@@ -3177,41 +3223,6 @@
       "content_status": "full",
       "word_count": 800,
       "paragraph_count": 22,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "a55f304efe7a99df",
-      "source": "The Globe and Mail",
-      "title": "Thousands without power, ferries cancelled after B.C. windstorm",
-      "url": "https://www.theglobeandmail.com/canada/article-thousands-without-power-ferries-cancelled-after-bc-windstorm",
-      "published": "2026-12-26T18:02:33.442000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 389,
-      "paragraph_count": 14,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
@@ -3524,6 +3535,47 @@
       ]
     },
     {
+      "id": "71fb4dc34794425e",
+      "source": "Toronto Star",
+      "title": "Pennsylvania stopped locking up mentally ill patients in isolation — and got safer. This Ontario hospital ignored the lesson",
+      "url": "https://www.thestar.com/news/ontario/pennsylvania-stopped-locking-up-mentally-ill-patients-in-isolation-and-got-safer-this-ontario-hospital-ignored-the-lesson/article_893a47c1-2656-41f3-a7e2-c97bf2361876.html",
+      "published": "2026-12-28T10:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 219,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "c0aa996de6074039",
       "source": "Toronto Star",
       "title": "Snow and ice pellets expected across much of Quebec",
@@ -3782,35 +3834,6 @@
       "word_count": 1220,
       "paragraph_count": 46,
       "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "7c2abd1837ba99f8",
-      "source": "Toronto Star",
-      "title": "Five reasons Toronto cancer experts are hopeful — even as cases rise in young adults",
-      "url": "https://www.thestar.com/news/gta/five-reasons-toronto-cancer-experts-are-hopeful-even-as-cases-rise-in-young-adults/article_d45ee294-8140-4cb7-8f1c-b64e2f9c9577.html",
-      "published": "2026-12-27T12:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1438,
-      "paragraph_count": 41,
-      "inline_image_count": 7,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
