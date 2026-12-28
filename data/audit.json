@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-28T01:45:30.038318+00:00",
-  "generated_at_london": "2026-12-27T20:45:30.038318-05:00",
-  "news_generated_at": "2026-12-28T01:41:10.918849+00:00",
+  "generated_at": "2026-12-28T01:57:47.453938+00:00",
+  "generated_at_london": "2026-12-27T20:57:47.453938-05:00",
+  "news_generated_at": "2026-12-28T01:56:53.993837+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 438,
+    "archive_story_count": 439,
     "source_count": 28,
     "audited_story_count": 75,
     "pass_story_count": 69,
@@ -111,19 +111,20 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 593,
-      "average_quality": 96,
+      "average_words": 730,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 1,
       "info_issues": 13,
-      "latest_published": "2026-12-28T00:53:50.103000+00:00",
+      "latest_published": "2026-12-28T01:31:19.006000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T01:08:40.571652+00:00",
+      "last_scrape": "2026-12-28T01:55:45.917999+00:00",
       "last_error": ""
     },
     {
@@ -608,7 +609,7 @@
       "latest_published": "2026-12-27T22:10:02.706000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T01:26:54.178236+00:00",
+      "last_scrape": "2026-12-28T01:43:13.266615+00:00",
       "last_error": ""
     },
     {
@@ -713,7 +714,7 @@
       "latest_published": "2026-12-27T14:16:12+00:00",
       "found_this_run": 10,
       "tracked": 29,
-      "last_scrape": "2026-12-28T01:39:48.197075+00:00",
+      "last_scrape": "2026-12-28T01:55:48.000665+00:00",
       "last_error": ""
     }
   ],
@@ -1695,6 +1696,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "051dfc3740a7d053",
+      "source": "The Globe and Mail",
+      "title": "Bernie Farber made the fight against hate his life’s work",
+      "url": "https://www.theglobeandmail.com/canada/article-bernie-farber-made-the-fight-against-hate-his-lifes-work",
+      "published": "2026-12-28T01:31:19.006000+00:00",
+      "content_status": "full",
+      "word_count": 1658,
+      "quality_score": 91,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1780,21 +1796,6 @@
       "published": "2026-12-27T19:34:00.944000+00:00",
       "content_status": "partial",
       "word_count": 324,
-      "quality_score": 94,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "de674ed92d3463e7",
-      "source": "The Globe and Mail",
-      "title": "Rogers reports cybersecurity incident, warns customer data May have been accessed",
-      "url": "https://www.theglobeandmail.com/canada/article-rogers-reports-cybersecurity-incident",
-      "published": "2026-12-26T14:35:36.646000+00:00",
-      "content_status": "full",
-      "word_count": 287,
       "quality_score": 94,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -3030,6 +3031,35 @@
       ]
     },
     {
+      "id": "051dfc3740a7d053",
+      "source": "The Globe and Mail",
+      "title": "Bernie Farber made the fight against hate his life’s work",
+      "url": "https://www.theglobeandmail.com/canada/article-bernie-farber-made-the-fight-against-hate-his-lifes-work",
+      "published": "2026-12-28T01:31:19.006000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1658,
+      "paragraph_count": 44,
+      "inline_image_count": 3,
+      "quality_score": 91,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "8a743eb4ad04e40a",
       "source": "The Globe and Mail",
       "title": "Last-mile delivery company UniUni leaves packages stranded during holiday rush amid receivership",
@@ -3306,35 +3336,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "de674ed92d3463e7",
-      "source": "The Globe and Mail",
-      "title": "Rogers reports cybersecurity incident, warns customer data May have been accessed",
-      "url": "https://www.theglobeandmail.com/canada/article-rogers-reports-cybersecurity-incident",
-      "published": "2026-12-26T14:35:36.646000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 287,
-      "paragraph_count": 13,
-      "inline_image_count": 0,
-      "quality_score": 94,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
