@@ -1,18 +1,18 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-28T09:04:19.043235+00:00",
-  "generated_at_london": "2026-12-28T04:04:19.043235-05:00",
-  "news_generated_at": "2026-12-28T09:00:25.446923+00:00",
+  "generated_at": "2026-12-28T09:17:05.209569+00:00",
+  "generated_at_london": "2026-12-28T04:17:05.209569-05:00",
+  "news_generated_at": "2026-12-28T09:16:12.921877+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 433,
+    "archive_story_count": 435,
     "source_count": 28,
     "audited_story_count": 73,
-    "pass_story_count": 69,
+    "pass_story_count": 68,
     "review_story_count": 2,
-    "fail_story_count": 2,
-    "critical_issue_count": 2,
+    "fail_story_count": 3,
+    "critical_issue_count": 3,
     "warning_issue_count": 3,
     "info_issue_count": 77,
     "healthy_source_count": 6,
@@ -80,24 +80,26 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
+      "pass": 7,
       "review": 0,
-      "fail": 2,
-      "pass_rate": 80,
-      "usable_body_rate": 100,
-      "average_words": 678,
-      "average_quality": 96,
+      "fail": 3,
+      "pass_rate": 70,
+      "usable_body_rate": 90,
+      "average_words": 511,
+      "average_quality": 86,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "trafilatura:fallback": 1,
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 8
       },
-      "critical_issues": 2,
+      "critical_issues": 3,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-28T01:04:00+00:00",
+      "latest_published": "2026-12-28T09:00:04+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T05:20:08.360646+00:00",
+      "last_scrape": "2026-12-28T09:14:56.655202+00:00",
       "last_error": ""
     },
     {
@@ -580,7 +582,7 @@
       "latest_published": "2026-12-27T22:10:02.706000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T08:46:12.355544+00:00",
+      "last_scrape": "2026-12-28T09:02:23.801336+00:00",
       "last_error": ""
     },
     {
@@ -685,7 +687,7 @@
       "latest_published": "2026-12-27T14:16:12+00:00",
       "found_this_run": 10,
       "tracked": 29,
-      "last_scrape": "2026-12-28T08:59:15.175090+00:00",
+      "last_scrape": "2026-12-28T09:14:54.639544+00:00",
       "last_error": ""
     },
     {
@@ -716,6 +718,21 @@
     }
   ],
   "issues": [
+    {
+      "severity": "critical",
+      "code": "status_mismatch",
+      "message": "Story is marked full but the extracted body is extremely short.",
+      "detail": "60 words",
+      "story_id": "f4bb062d4d8eaf98",
+      "source": "Toronto Star",
+      "title": "Avi Lewis says 2026 was the first step on the Ndp's road to recovery",
+      "url": "https://www.thestar.com/news/canada/avi-lewis-says-2026-was-the-first-step-on-the-ndp-s-road-to-recovery/article_c76cc7e0-6481-5806-a0fe-015f9769e575.html",
+      "published": "2026-12-28T09:00:01+00:00",
+      "content_status": "full",
+      "word_count": 60,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
+    },
     {
       "severity": "critical",
       "code": "status_mismatch",
@@ -1801,21 +1818,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "54048e4bfff10e34",
-      "source": "Toronto Star",
-      "title": "A legal Ontario gun owner insists: I didn’t point a gun at an OPP officer’s kid — even though the ‘donkey kick’ prank was stupid",
-      "url": "https://www.thestar.com/news/ontario/a-legal-ontario-gun-owner-insists-i-didn-t-point-a-gun-at-an-opp-officer-s-kid-even-though-the-donkey-kick-prank-was-stupid/article_8572a036-4982-43a9-a346-9027679d73bc.html",
-      "published": "2026-12-27T12:00:00+00:00",
-      "content_status": "full",
-      "word_count": 2026,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "3a2e4800aa2e62a0",
       "source": "Toronto Star",
       "title": "Alberta town warns public to stay away from water line after snowmobiles hit it",
@@ -1825,6 +1827,21 @@
       "word_count": 225,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "f4bb062d4d8eaf98",
+      "source": "Toronto Star",
+      "title": "Avi Lewis says 2026 was the first step on the Ndp's road to recovery",
+      "url": "https://www.thestar.com/news/canada/avi-lewis-says-2026-was-the-first-step-on-the-ndp-s-road-to-recovery/article_c76cc7e0-6481-5806-a0fe-015f9769e575.html",
+      "published": "2026-12-28T09:00:01+00:00",
+      "content_status": "full",
+      "word_count": 60,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1853,21 +1870,6 @@
       "published": "2026-12-27T20:08:00+00:00",
       "content_status": "full",
       "word_count": 66,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "b9076c65cc59fa21",
-      "source": "Toronto Star",
-      "title": "Cleanup continues across B.C. after holiday storm triggers outages and cancellations",
-      "url": "https://www.thestar.com/news/canada/british-columbia/cleanup-continues-across-b-c-after-holiday-storm-triggers-outages-and-cancellations/article_7fba3ef6-57a6-51f4-9af1-5ccf3505bcec.html",
-      "published": "2026-12-27T11:00:22+00:00",
-      "content_status": "full",
-      "word_count": 212,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -1930,6 +1932,21 @@
       "word_count": 1220,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "c0aa996de6074039",
+      "source": "Toronto Star",
+      "title": "Snow and ice pellets expected across much of Quebec",
+      "url": "https://www.thestar.com/news/canada/quebec/snow-and-ice-pellets-expected-across-much-of-quebec/article_916a1ce3-ba5b-5920-b36e-eeccec1dc9f9.html",
+      "published": "2026-12-28T09:00:04+00:00",
+      "content_status": "summary",
+      "word_count": 0,
+      "quality_score": 30,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
@@ -3523,6 +3540,70 @@
       ]
     },
     {
+      "id": "c0aa996de6074039",
+      "source": "Toronto Star",
+      "title": "Snow and ice pellets expected across much of Quebec",
+      "url": "https://www.thestar.com/news/canada/quebec/snow-and-ice-pellets-expected-across-much-of-quebec/article_916a1ce3-ba5b-5920-b36e-eeccec1dc9f9.html",
+      "published": "2026-12-28T09:00:04+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 0,
+      "paragraph_count": 0,
+      "inline_image_count": 0,
+      "quality_score": 30,
+      "quality_grade": "poor",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "f4bb062d4d8eaf98",
+      "source": "Toronto Star",
+      "title": "Avi Lewis says 2026 was the first step on the Ndp's road to recovery",
+      "url": "https://www.thestar.com/news/canada/avi-lewis-says-2026-was-the-first-step-on-the-ndp-s-road-to-recovery/article_c76cc7e0-6481-5806-a0fe-015f9769e575.html",
+      "published": "2026-12-28T09:00:01+00:00",
+      "audit_status": "fail",
+      "audit_score": 62,
+      "critical_count": 1,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 60,
+      "paragraph_count": 2,
+      "inline_image_count": 5,
+      "quality_score": 62,
+      "quality_grade": "partial",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "status_mismatch",
+          "message": "Story is marked full but the extracted body is extremely short.",
+          "detail": "60 words"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "3a2e4800aa2e62a0",
       "source": "Toronto Star",
       "title": "Alberta town warns public to stay away from water line after snowmobiles hit it",
@@ -3752,64 +3833,6 @@
       "word_count": 1438,
       "paragraph_count": 41,
       "inline_image_count": 7,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "54048e4bfff10e34",
-      "source": "Toronto Star",
-      "title": "A legal Ontario gun owner insists: I didn’t point a gun at an OPP officer’s kid — even though the ‘donkey kick’ prank was stupid",
-      "url": "https://www.thestar.com/news/ontario/a-legal-ontario-gun-owner-insists-i-didn-t-point-a-gun-at-an-opp-officer-s-kid-even-though-the-donkey-kick-prank-was-stupid/article_8572a036-4982-43a9-a346-9027679d73bc.html",
-      "published": "2026-12-27T12:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 2026,
-      "paragraph_count": 63,
-      "inline_image_count": 3,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "b9076c65cc59fa21",
-      "source": "Toronto Star",
-      "title": "Cleanup continues across B.C. after holiday storm triggers outages and cancellations",
-      "url": "https://www.thestar.com/news/canada/british-columbia/cleanup-continues-across-b-c-after-holiday-storm-triggers-outages-and-cancellations/article_7fba3ef6-57a6-51f4-9af1-5ccf3505bcec.html",
-      "published": "2026-12-27T11:00:22+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 212,
-      "paragraph_count": 18,
-      "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
