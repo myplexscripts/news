@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-28T19:31:16.686726+00:00",
-  "generated_at_london": "2026-12-28T14:31:16.686726-05:00",
-  "news_generated_at": "2026-12-28T19:27:14.564722+00:00",
+  "generated_at": "2026-12-28T19:43:14.822230+00:00",
+  "generated_at_london": "2026-12-28T14:43:14.822230-05:00",
+  "news_generated_at": "2026-12-28T19:42:31.480169+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 416,
+    "archive_story_count": 415,
     "source_count": 28,
     "audited_story_count": 72,
     "pass_story_count": 68,
@@ -14,9 +14,9 @@
     "fail_story_count": 0,
     "critical_issue_count": 0,
     "warning_issue_count": 4,
-    "info_issue_count": 73,
-    "healthy_source_count": 7,
-    "review_source_count": 2,
+    "info_issue_count": 72,
+    "healthy_source_count": 6,
+    "review_source_count": 3,
     "error_source_count": 0,
     "waiting_source_count": 19
   },
@@ -73,6 +73,32 @@
       "tracked": 20,
       "last_scrape": "2026-12-28T16:17:45.005752+00:00",
       "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "degraded",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0,
+      "pass_rate": 100,
+      "usable_body_rate": 100,
+      "average_words": 662,
+      "average_quality": 96,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "reader:semantic-rich-v1": 10
+      },
+      "critical_issues": 0,
+      "warning_issues": 0,
+      "info_issues": 10,
+      "latest_published": "2026-12-28T18:20:45+00:00",
+      "found_this_run": 0,
+      "tracked": 30,
+      "last_scrape": "2026-12-28T18:38:52.659014+00:00",
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -567,8 +593,8 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 90,
-      "average_words": 219,
-      "average_quality": 63,
+      "average_words": 220,
+      "average_quality": 62,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 9,
@@ -576,11 +602,11 @@
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 9,
-      "latest_published": "2026-12-28T15:39:01.970000+00:00",
+      "info_issues": 8,
+      "latest_published": "2026-12-28T19:39:32.594000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T19:13:30.968862+00:00",
+      "last_scrape": "2026-12-28T19:29:18.115911+00:00",
       "last_error": ""
     },
     {
@@ -657,8 +683,8 @@
       "info_issues": 10,
       "latest_published": "2026-12-28T18:27:27+00:00",
       "found_this_run": 10,
-      "tracked": 29,
-      "last_scrape": "2026-12-28T19:25:56.121528+00:00",
+      "tracked": 28,
+      "last_scrape": "2026-12-28T19:41:34.437638+00:00",
       "last_error": ""
     },
     {
@@ -685,32 +711,6 @@
       "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-28T17:35:27.596815+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 662,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-28T18:20:45+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-28T18:38:52.659014+00:00",
       "last_error": ""
     }
   ],
@@ -998,21 +998,6 @@
       "content_status": "full",
       "word_count": 121,
       "quality_score": 53,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "57c7c821b491e34e",
-      "source": "CTV News London",
-      "title": "New book to chronicle Walt Disney’s family connections to Huron County",
-      "url": "https://www.ctvnews.ca/london/article/new-book-to-chronicle-walt-disneys-family-connections-to-huron-county",
-      "published": "2026-12-24T21:22:50.109000+00:00",
-      "content_status": "full",
-      "word_count": 493,
-      "quality_score": 86,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -1873,6 +1858,28 @@
   ],
   "stories": [
     {
+      "id": "5cccfaf98d97cc7b",
+      "source": "CTV News London",
+      "title": "Holiday waste: What goes where in London?",
+      "url": "https://www.ctvnews.ca/london/article/holiday-waste-what-goes-where-in-london",
+      "published": "2026-12-28T19:39:32.594000+00:00",
+      "audit_status": "pass",
+      "audit_score": 100,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 0,
+      "content_status": "full",
+      "word_count": 502,
+      "paragraph_count": 11,
+      "inline_image_count": 0,
+      "quality_score": 81,
+      "quality_grade": "good",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 65,
+      "issues": []
+    },
+    {
       "id": "fb4d86510235d969",
       "source": "CTV News London",
       "title": "London temperatures reach 5 C as skies clear Monday",
@@ -2122,35 +2129,6 @@
       "extraction_profile": "ctv",
       "local_score": 45,
       "issues": []
-    },
-    {
-      "id": "57c7c821b491e34e",
-      "source": "CTV News London",
-      "title": "New book to chronicle Walt Disney’s family connections to Huron County",
-      "url": "https://www.ctvnews.ca/london/article/new-book-to-chronicle-walt-disneys-family-connections-to-huron-county",
-      "published": "2026-12-24T21:22:50.109000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 493,
-      "paragraph_count": 16,
-      "inline_image_count": 3,
-      "quality_score": 86,
-      "quality_grade": "excellent",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
     },
     {
       "id": "976175d57df79bef",
