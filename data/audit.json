@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-28T15:51:33.138369+00:00",
-  "generated_at_london": "2026-12-28T10:51:33.138369-05:00",
-  "news_generated_at": "2026-12-28T15:47:36.646857+00:00",
+  "generated_at": "2026-12-28T16:04:15.535572+00:00",
+  "generated_at_london": "2026-12-28T11:04:15.535572-05:00",
+  "news_generated_at": "2026-12-28T16:03:24.990663+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 428,
     "source_count": 28,
     "audited_story_count": 72,
-    "pass_story_count": 69,
-    "review_story_count": 2,
+    "pass_story_count": 68,
+    "review_story_count": 3,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 2,
+    "warning_issue_count": 4,
     "info_issue_count": 74,
     "healthy_source_count": 7,
     "review_source_count": 2,
@@ -44,7 +44,7 @@
       "latest_published": "2026-12-28T15:29:58.858000+00:00",
       "found_this_run": 6,
       "tracked": 30,
-      "last_scrape": "2026-12-28T15:46:10.799673+00:00",
+      "last_scrape": "2026-12-28T15:49:49.554124+00:00",
       "last_error": ""
     },
     {
@@ -53,24 +53,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 9,
-      "review": 0,
+      "pass": 8,
+      "review": 1,
       "fail": 1,
-      "pass_rate": 90,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 711,
-      "average_quality": 96,
+      "average_words": 706,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 1,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-28T14:36:00+00:00",
+      "latest_published": "2026-12-28T15:50:13+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T15:30:31.437759+00:00",
+      "last_scrape": "2026-12-28T16:01:53.159597+00:00",
       "last_error": ""
     },
     {
@@ -172,7 +173,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -188,10 +189,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 1,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7f0eda208aa0>, 'Connection to weather.gc"
     },
     {
       "source": "Fanshawe College Newsroom",
@@ -284,7 +285,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 8,
+      "found_this_run": 7,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -579,7 +580,7 @@
       "latest_published": "2026-12-28T15:39:01.970000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T15:44:00.550320+00:00",
+      "last_scrape": "2026-12-28T15:49:50.963115+00:00",
       "last_error": ""
     },
     {
@@ -684,7 +685,7 @@
       "latest_published": "2026-12-28T11:06:32+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T15:46:15.836289+00:00",
+      "last_scrape": "2026-12-28T16:01:52.224999+00:00",
       "last_error": ""
     },
     {
@@ -759,6 +760,36 @@
       "word_count": 568,
       "quality_score": 83,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "538089740eb9b3ba",
+      "source": "Toronto Star",
+      "title": "Firefighter injured while fighting Danforth blaze overnight",
+      "url": "https://www.thestar.com/news/ontario/firefighter-injured-while-fighting-danforth-blaze-overnight/article_ada73055-b2cf-5827-901c-e69e81925318.html",
+      "published": "2026-12-28T15:50:13+00:00",
+      "content_status": "full",
+      "word_count": 201,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "538089740eb9b3ba",
+      "source": "Toronto Star",
+      "title": "Firefighter injured while fighting Danforth blaze overnight",
+      "url": "https://www.thestar.com/news/ontario/firefighter-injured-while-fighting-danforth-blaze-overnight/article_ada73055-b2cf-5827-901c-e69e81925318.html",
+      "published": "2026-12-28T15:50:13+00:00",
+      "content_status": "full",
+      "word_count": 201,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1815,15 +1846,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "651a7ce21a99f258",
+      "story_id": "538089740eb9b3ba",
       "source": "Toronto Star",
-      "title": "More than 200 youths involved in Boxing Day disturbances at Mississauga mall",
-      "url": "https://www.thestar.com/news/gta/more-than-200-youths-involved-in-boxing-day-disturbances-at-mississauga-mall/article_0b16b5c0-61e9-5bdc-aee9-feffa62d9274.html",
-      "published": "2026-12-27T21:35:00+00:00",
+      "title": "Firefighter injured while fighting Danforth blaze overnight",
+      "url": "https://www.thestar.com/news/ontario/firefighter-injured-while-fighting-danforth-blaze-overnight/article_ada73055-b2cf-5827-901c-e69e81925318.html",
+      "published": "2026-12-28T15:50:13+00:00",
       "content_status": "full",
-      "word_count": 247,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 201,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3400,6 +3431,47 @@
       ]
     },
     {
+      "id": "538089740eb9b3ba",
+      "source": "Toronto Star",
+      "title": "Firefighter injured while fighting Danforth blaze overnight",
+      "url": "https://www.thestar.com/news/ontario/firefighter-injured-while-fighting-danforth-blaze-overnight/article_ada73055-b2cf-5827-901c-e69e81925318.html",
+      "published": "2026-12-28T15:50:13+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 201,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "eb13c69617101f0a",
       "source": "Toronto Star",
       "title": "Canada 'deeply concerned' by U.S. airstrikes on Cuba: Carney",
@@ -3651,35 +3723,6 @@
       "content_status": "full",
       "word_count": 706,
       "paragraph_count": 26,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "651a7ce21a99f258",
-      "source": "Toronto Star",
-      "title": "More than 200 youths involved in Boxing Day disturbances at Mississauga mall",
-      "url": "https://www.thestar.com/news/gta/more-than-200-youths-involved-in-boxing-day-disturbances-at-mississauga-mall/article_0b16b5c0-61e9-5bdc-aee9-feffa62d9274.html",
-      "published": "2026-12-27T21:35:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 247,
-      "paragraph_count": 22,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
