@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-28T18:28:07.631494+00:00",
-  "generated_at_london": "2026-12-28T13:28:07.631494-05:00",
-  "news_generated_at": "2026-12-28T18:24:30.732278+00:00",
+  "generated_at": "2026-12-28T18:40:37.318054+00:00",
+  "generated_at_london": "2026-12-28T13:40:37.318054-05:00",
+  "news_generated_at": "2026-12-28T18:39:47.263763+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 419,
+    "archive_story_count": 420,
     "source_count": 28,
     "audited_story_count": 72,
     "pass_story_count": 67,
-    "review_story_count": 4,
-    "fail_story_count": 1,
-    "critical_issue_count": 1,
-    "warning_issue_count": 4,
+    "review_story_count": 5,
+    "fail_story_count": 0,
+    "critical_issue_count": 0,
+    "warning_issue_count": 6,
     "info_issue_count": 73,
     "healthy_source_count": 6,
     "review_source_count": 3,
@@ -77,28 +77,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
-      "review": 0,
-      "fail": 1,
+      "review": 1,
+      "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 590,
-      "average_quality": 96,
+      "average_words": 605,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
-      "critical_issues": 1,
-      "warning_issues": 0,
+      "critical_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-28T17:30:01+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-28T18:20:45+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T18:07:25.234607+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-28T18:38:52.659014+00:00",
+      "last_error": ""
     },
     {
       "source": "106.9 The X",
@@ -606,7 +607,7 @@
       "latest_published": "2026-12-28T15:39:01.970000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T17:53:50.821078+00:00",
+      "last_scrape": "2026-12-28T18:26:14.374780+00:00",
       "last_error": ""
     },
     {
@@ -671,20 +672,21 @@
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 1182,
-      "average_quality": 78,
+      "usable_body_rate": 90,
+      "average_words": 1132,
+      "average_quality": 74,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:postmedia:article:strict": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-28T16:40:34+00:00",
+      "latest_published": "2026-12-28T18:27:27+00:00",
       "found_this_run": 10,
       "tracked": 29,
-      "last_scrape": "2026-12-28T18:23:22.537372+00:00",
+      "last_scrape": "2026-12-28T18:38:51.491164+00:00",
       "last_error": ""
     },
     {
@@ -715,21 +717,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "65 words",
-      "story_id": "3a2e4800aa2e62a0",
-      "source": "Toronto Star",
-      "title": "Alberta town warns public to stay away from water line after snowmobiles hit it",
-      "url": "https://www.thestar.com/news/canada/alberta/alberta-town-warns-public-to-stay-away-from-water-line-after-snowmobiles-hit-it/article_f1f82458-cdcd-5d7f-8953-770cb0e8970f.html",
-      "published": "2026-12-28T01:04:00+00:00",
-      "content_status": "full",
-      "word_count": 65,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
     {
       "severity": "warning",
       "code": "image_gallery_leak",
@@ -789,6 +776,36 @@
       "word_count": 1305,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "cf9a3c136f63f1c6",
+      "source": "Toronto Star",
+      "title": "Quebec's minority government faces a delicate balancing act in 2027",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-s-minority-government-faces-a-delicate-balancing-act-in-2027/article_ed66b8d0-a9aa-588f-848b-b4cf14a695c7.html",
+      "published": "2026-12-28T18:20:45+00:00",
+      "content_status": "full",
+      "word_count": 216,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "12 inline images",
+      "story_id": "cf9a3c136f63f1c6",
+      "source": "Toronto Star",
+      "title": "Quebec's minority government faces a delicate balancing act in 2027",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-s-minority-government-faces-a-delicate-balancing-act-in-2027/article_ed66b8d0-a9aa-588f-848b-b4cf14a695c7.html",
+      "published": "2026-12-28T18:20:45+00:00",
+      "content_status": "full",
+      "word_count": 216,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1485,21 +1502,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "12bdc29090300f81",
-      "source": "National Post",
-      "title": "In a Netherlands cemetery on Christmas Eve, gratitude for Canadian liberators",
-      "url": "https://nationalpost.com/news/canada/in-netherlands-on-christmas-eve-gratitude-for-canadian-liberators",
-      "published": "2026-12-24T12:00:00+00:00",
-      "content_status": "full",
-      "word_count": 539,
-      "quality_score": 72,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "070cd3bd25dc4790",
       "source": "National Post",
       "title": "Métis man who sexually assaulted friend has reduced moral culpability because grandparents went to residential school: judge",
@@ -1509,6 +1511,21 @@
       "word_count": 1153,
       "quality_score": 79,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "bdcaa796bfb285ab",
+      "source": "National Post",
+      "title": "Ontario man, 73, accused of stealing $23K Rolex from cruise ship jewelry store charged in Florida",
+      "url": "https://nationalpost.com/news/canada/ontario-man-cruise-ship-rolex-theft-florida",
+      "published": "2026-12-28T18:27:27+00:00",
+      "content_status": "summary",
+      "word_count": 34,
+      "quality_score": 32,
+      "extraction_method": "dom:postmedia:article:strict"
     },
     {
       "severity": "info",
@@ -1755,21 +1772,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "3a2e4800aa2e62a0",
-      "source": "Toronto Star",
-      "title": "Alberta town warns public to stay away from water line after snowmobiles hit it",
-      "url": "https://www.thestar.com/news/canada/alberta/alberta-town-warns-public-to-stay-away-from-water-line-after-snowmobiles-hit-it/article_f1f82458-cdcd-5d7f-8953-770cb0e8970f.html",
-      "published": "2026-12-28T01:04:00+00:00",
-      "content_status": "full",
-      "word_count": 65,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "f4bb062d4d8eaf98",
       "source": "Toronto Star",
       "title": "Avi Lewis says 2026 was the first step on the Ndp's road to recovery",
@@ -1854,6 +1856,21 @@
       "word_count": 1502,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "cf9a3c136f63f1c6",
+      "source": "Toronto Star",
+      "title": "Quebec's minority government faces a delicate balancing act in 2027",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-s-minority-government-faces-a-delicate-balancing-act-in-2027/article_ed66b8d0-a9aa-588f-848b-b4cf14a695c7.html",
+      "published": "2026-12-28T18:20:45+00:00",
+      "content_status": "full",
+      "word_count": 216,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3125,6 +3142,35 @@
       ]
     },
     {
+      "id": "bdcaa796bfb285ab",
+      "source": "National Post",
+      "title": "Ontario man, 73, accused of stealing $23K Rolex from cruise ship jewelry store charged in Florida",
+      "url": "https://nationalpost.com/news/canada/ontario-man-cruise-ship-rolex-theft-florida",
+      "published": "2026-12-28T18:27:27+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 34,
+      "paragraph_count": 2,
+      "inline_image_count": 0,
+      "quality_score": 32,
+      "quality_grade": "poor",
+      "extraction_method": "dom:postmedia:article:strict",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "f10ddbf3e8dd054a",
       "source": "National Post",
       "title": "Canadian woman trying to save money with one-way ticket to Hawaii blocked by U.S. customs: report",
@@ -3386,26 +3432,38 @@
       ]
     },
     {
-      "id": "12bdc29090300f81",
-      "source": "National Post",
-      "title": "In a Netherlands cemetery on Christmas Eve, gratitude for Canadian liberators",
-      "url": "https://nationalpost.com/news/canada/in-netherlands-on-christmas-eve-gratitude-for-canadian-liberators",
-      "published": "2026-12-24T12:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
+      "id": "cf9a3c136f63f1c6",
+      "source": "Toronto Star",
+      "title": "Quebec's minority government faces a delicate balancing act in 2027",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-s-minority-government-faces-a-delicate-balancing-act-in-2027/article_ed66b8d0-a9aa-588f-848b-b4cf14a695c7.html",
+      "published": "2026-12-28T18:20:45+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
       "critical_count": 0,
-      "warning_count": 0,
+      "warning_count": 2,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 539,
-      "paragraph_count": 15,
-      "inline_image_count": 0,
-      "quality_score": 72,
+      "word_count": 216,
+      "paragraph_count": 2,
+      "inline_image_count": 12,
+      "quality_score": 80,
       "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "12 inline images"
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -3667,41 +3725,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "3a2e4800aa2e62a0",
-      "source": "Toronto Star",
-      "title": "Alberta town warns public to stay away from water line after snowmobiles hit it",
-      "url": "https://www.thestar.com/news/canada/alberta/alberta-town-warns-public-to-stay-away-from-water-line-after-snowmobiles-hit-it/article_f1f82458-cdcd-5d7f-8953-770cb0e8970f.html",
-      "published": "2026-12-28T01:04:00+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 65,
-      "paragraph_count": 4,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "65 words"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
