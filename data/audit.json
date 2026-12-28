@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-28T09:50:31.217775+00:00",
-  "generated_at_london": "2026-12-28T04:50:31.217775-05:00",
-  "news_generated_at": "2026-12-28T09:47:13.034812+00:00",
+  "generated_at": "2026-12-28T10:03:45.034020+00:00",
+  "generated_at_london": "2026-12-28T05:03:45.034020-05:00",
+  "news_generated_at": "2026-12-28T10:02:58.542458+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 435,
+    "archive_story_count": 432,
     "source_count": 28,
     "audited_story_count": 73,
     "pass_story_count": 69,
@@ -77,7 +77,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
@@ -95,10 +95,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-28T09:00:04+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-28T09:17:52.210001+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "106.9 The X",
@@ -580,7 +580,7 @@
       "latest_published": "2026-12-27T22:10:02.706000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-28T09:33:48.781581+00:00",
+      "last_scrape": "2026-12-28T09:48:45.901660+00:00",
       "last_error": ""
     },
     {
@@ -672,20 +672,21 @@
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 1071,
-      "average_quality": 79,
+      "usable_body_rate": 90,
+      "average_words": 937,
+      "average_quality": 74,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:postmedia:article:strict": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-27T14:16:12+00:00",
+      "latest_published": "2026-12-28T10:00:00+00:00",
       "found_this_run": 10,
-      "tracked": 29,
-      "last_scrape": "2026-12-28T09:46:13.002303+00:00",
+      "tracked": 30,
+      "last_scrape": "2026-12-28T10:01:50.990595+00:00",
       "last_error": ""
     },
     {
@@ -1501,21 +1502,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "55d710b8963d8044",
-      "source": "National Post",
-      "title": "Former CEO of Canadian Jewish Congress Bernie Farber dead at 75",
-      "url": "https://nationalpost.com/news/canada/former-ceo-of-canadian-jewish-congress-bernie-farber-dead",
-      "published": "2026-12-23T17:08:18+00:00",
-      "content_status": "partial",
-      "word_count": 1381,
-      "quality_score": 83,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "12bdc29090300f81",
       "source": "National Post",
       "title": "In a Netherlands cemetery on Christmas Eve, gratitude for Canadian liberators",
@@ -1600,6 +1586,21 @@
       "word_count": 1391,
       "quality_score": 79,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "8ee8a8ba9ea03e2e",
+      "source": "National Post",
+      "title": "‘A romantic spot’: The royal love nest that is Nova Scotia’s latest historic property",
+      "url": "https://nationalpost.com/news/canada/a-romantic-spot-the-royal-love-nest-that-is-nova-scotias-latest-historic-property",
+      "published": "2026-12-28T10:00:00+00:00",
+      "content_status": "summary",
+      "word_count": 35,
+      "quality_score": 32,
+      "extraction_method": "dom:postmedia:article:strict"
     },
     {
       "severity": "info",
@@ -3233,6 +3234,35 @@
       ]
     },
     {
+      "id": "8ee8a8ba9ea03e2e",
+      "source": "National Post",
+      "title": "‘A romantic spot’: The royal love nest that is Nova Scotia’s latest historic property",
+      "url": "https://nationalpost.com/news/canada/a-romantic-spot-the-royal-love-nest-that-is-nova-scotias-latest-historic-property",
+      "published": "2026-12-28T10:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 35,
+      "paragraph_count": 2,
+      "inline_image_count": 0,
+      "quality_score": 32,
+      "quality_grade": "poor",
+      "extraction_method": "dom:postmedia:article:strict",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "c687b77dd56c8800",
       "source": "National Post",
       "title": "A wake-up call for Canadians, from NY Times columnist Bret Stephens",
@@ -3480,35 +3510,6 @@
       "paragraph_count": 24,
       "inline_image_count": 0,
       "quality_score": 78,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "55d710b8963d8044",
-      "source": "National Post",
-      "title": "Former CEO of Canadian Jewish Congress Bernie Farber dead at 75",
-      "url": "https://nationalpost.com/news/canada/former-ceo-of-canadian-jewish-congress-bernie-farber-dead",
-      "published": "2026-12-23T17:08:18+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 1381,
-      "paragraph_count": 35,
-      "inline_image_count": 0,
-      "quality_score": 83,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
