@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-29T10:13:59.087789+00:00",
-  "generated_at_london": "2026-12-29T05:13:59.087789-05:00",
-  "news_generated_at": "2026-12-29T10:10:59.574217+00:00",
+  "generated_at": "2026-12-29T10:28:20.991817+00:00",
+  "generated_at_london": "2026-12-29T05:28:20.991817-05:00",
+  "news_generated_at": "2026-12-29T10:27:10.986247+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 396,
     "source_count": 28,
     "audited_story_count": 72,
-    "pass_story_count": 69,
-    "review_story_count": 3,
+    "pass_story_count": 68,
+    "review_story_count": 4,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 3,
+    "warning_issue_count": 5,
     "info_issue_count": 76,
-    "healthy_source_count": 7,
-    "review_source_count": 2,
+    "healthy_source_count": 6,
+    "review_source_count": 3,
     "error_source_count": 0,
     "waiting_source_count": 19
   },
@@ -72,6 +72,33 @@
       "found_this_run": 10,
       "tracked": 18,
       "last_scrape": "2026-12-28T16:17:45.005752+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 575,
+      "average_quality": 94,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 2,
+      "info_issues": 10,
+      "latest_published": "2026-12-29T10:00:00+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-29T10:25:55.232777+00:00",
       "last_error": ""
     },
     {
@@ -245,7 +272,7 @@
     {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -264,7 +291,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb0lMMjB2TUdJeGRERW9"
     },
     {
       "source": "Government of Canada News",
@@ -580,7 +607,7 @@
       "latest_published": "2026-12-28T20:38:56.905000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-29T10:02:57.305936+00:00",
+      "last_scrape": "2026-12-29T10:12:29.000646+00:00",
       "last_error": ""
     },
     {
@@ -659,7 +686,7 @@
       "latest_published": "2026-12-29T10:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-29T10:10:01.085134+00:00",
+      "last_scrape": "2026-12-29T10:25:53.743663+00:00",
       "last_error": ""
     },
     {
@@ -686,32 +713,6 @@
       "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-29T10:09:58.162157+00:00",
-      "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 700,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-29T09:00:13+00:00",
-      "found_this_run": 9,
-      "tracked": 30,
-      "last_scrape": "2026-12-29T09:54:32.539766+00:00",
       "last_error": ""
     }
   ],
@@ -760,6 +761,36 @@
       "word_count": 1305,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "a53923e0e6efc673",
+      "source": "Toronto Star",
+      "title": "A new mom in Toronto got to a ‘very dark’ place. This is what lifted her out of it",
+      "url": "https://www.thestar.com/news/gta/a-new-mom-in-toronto-got-to-a-very-dark-place-this-is-what-lifted-her-out-of-it/article_8fa9dc03-4c4b-49b9-8597-f198f5f7a386.html",
+      "published": "2026-12-29T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 199,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "a53923e0e6efc673",
+      "source": "Toronto Star",
+      "title": "A new mom in Toronto got to a ‘very dark’ place. This is what lifted her out of it",
+      "url": "https://www.thestar.com/news/gta/a-new-mom-in-toronto-got-to-a-very-dark-place-this-is-what-lifted-her-out-of-it/article_8fa9dc03-4c4b-49b9-8597-f198f5f7a386.html",
+      "published": "2026-12-29T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 199,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1756,15 +1787,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "eb13c69617101f0a",
+      "story_id": "a53923e0e6efc673",
       "source": "Toronto Star",
-      "title": "Canada 'deeply concerned' by U.S. airstrikes on Cuba: Carney",
-      "url": "https://www.thestar.com/news/canada/canada-deeply-concerned-by-u-s-airstrikes-on-cuba-carney/article_bd3712fb-3aee-53ef-a6a9-0e82f82d6817.html",
-      "published": "2026-12-28T14:36:00+00:00",
+      "title": "A new mom in Toronto got to a ‘very dark’ place. This is what lifted her out of it",
+      "url": "https://www.thestar.com/news/gta/a-new-mom-in-toronto-got-to-a-very-dark-place-this-is-what-lifted-her-out-of-it/article_8fa9dc03-4c4b-49b9-8597-f198f5f7a386.html",
+      "published": "2026-12-29T10:00:00+00:00",
       "content_status": "full",
-      "word_count": 1446,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 199,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3443,6 +3474,47 @@
       ]
     },
     {
+      "id": "a53923e0e6efc673",
+      "source": "Toronto Star",
+      "title": "A new mom in Toronto got to a ‘very dark’ place. This is what lifted her out of it",
+      "url": "https://www.thestar.com/news/gta/a-new-mom-in-toronto-got-to-a-very-dark-place-this-is-what-lifted-her-out-of-it/article_8fa9dc03-4c4b-49b9-8597-f198f5f7a386.html",
+      "published": "2026-12-29T10:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 199,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "bd850c1643be0867",
       "source": "Toronto Star",
       "title": "Saskatchewan Premier Scott Moe works to rebuild trust with cities in 2027",
@@ -3688,35 +3760,6 @@
       "content_status": "full",
       "word_count": 107,
       "paragraph_count": 9,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "eb13c69617101f0a",
-      "source": "Toronto Star",
-      "title": "Canada 'deeply concerned' by U.S. airstrikes on Cuba: Carney",
-      "url": "https://www.thestar.com/news/canada/canada-deeply-concerned-by-u-s-airstrikes-on-cuba-carney/article_bd3712fb-3aee-53ef-a6a9-0e82f82d6817.html",
-      "published": "2026-12-28T14:36:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1446,
-      "paragraph_count": 51,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
