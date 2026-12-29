@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-29T09:09:56.914664+00:00",
-  "generated_at_london": "2026-12-29T04:09:56.914664-05:00",
-  "news_generated_at": "2026-12-29T09:08:49.719290+00:00",
+  "generated_at": "2026-12-29T09:25:47.738309+00:00",
+  "generated_at_london": "2026-12-29T04:25:47.738309-05:00",
+  "news_generated_at": "2026-12-29T09:24:52.715929+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 396,
+    "archive_story_count": 398,
     "source_count": 28,
     "audited_story_count": 72,
-    "pass_story_count": 69,
-    "review_story_count": 3,
-    "fail_story_count": 0,
-    "critical_issue_count": 0,
-    "warning_issue_count": 3,
+    "pass_story_count": 67,
+    "review_story_count": 4,
+    "fail_story_count": 1,
+    "critical_issue_count": 1,
+    "warning_issue_count": 4,
     "info_issue_count": 75,
-    "healthy_source_count": 7,
-    "review_source_count": 2,
+    "healthy_source_count": 6,
+    "review_source_count": 3,
     "error_source_count": 0,
     "waiting_source_count": 19
   },
@@ -72,6 +72,34 @@
       "found_this_run": 10,
       "tracked": 18,
       "last_scrape": "2026-12-28T16:17:45.005752+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 8,
+      "review": 1,
+      "fail": 1,
+      "pass_rate": 80,
+      "usable_body_rate": 100,
+      "average_words": 671,
+      "average_quality": 92,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "trafilatura:fallback": 1,
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 8
+      },
+      "critical_issues": 1,
+      "warning_issues": 1,
+      "info_issues": 10,
+      "latest_published": "2026-12-29T09:00:13+00:00",
+      "found_this_run": 8,
+      "tracked": 30,
+      "last_scrape": "2026-12-29T09:23:38.118408+00:00",
       "last_error": ""
     },
     {
@@ -659,7 +687,7 @@
       "latest_published": "2026-12-29T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 29,
-      "last_scrape": "2026-12-29T09:07:35.717084+00:00",
+      "last_scrape": "2026-12-29T09:23:35.583770+00:00",
       "last_error": ""
     },
     {
@@ -687,35 +715,24 @@
       "tracked": 30,
       "last_scrape": "2026-12-29T02:29:47.499602+00:00",
       "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 809,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-28T23:27:49+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-28T23:52:12.816329+00:00",
-      "last_error": ""
     }
   ],
   "issues": [
+    {
+      "severity": "critical",
+      "code": "status_mismatch",
+      "message": "Story is marked full but the extracted body is extremely short.",
+      "detail": "58 words",
+      "story_id": "dd8d8c005a2ab706",
+      "source": "Toronto Star",
+      "title": "With immigration surge coming, some permanent resident applicants are still in limbo",
+      "url": "https://www.thestar.com/news/canada/with-immigration-surge-coming-some-permanent-resident-applicants-are-still-in-limbo/article_0b52fca6-0c3d-5a35-a52d-a77a82cf9d86.html",
+      "published": "2026-12-29T09:00:08+00:00",
+      "content_status": "full",
+      "word_count": 58,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
+    },
     {
       "severity": "warning",
       "code": "image_gallery_leak",
@@ -760,6 +777,21 @@
       "word_count": 1305,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "10 inline images",
+      "story_id": "bd850c1643be0867",
+      "source": "Toronto Star",
+      "title": "Saskatchewan Premier Scott Moe works to rebuild trust with cities in 2027",
+      "url": "https://www.thestar.com/news/canada/saskatchewan/saskatchewan-premier-scott-moe-works-to-rebuild-trust-with-cities-in-2027/article_ccd4c8c5-04d6-58c3-8e60-44ad05859a13.html",
+      "published": "2026-12-29T09:00:13+00:00",
+      "content_status": "full",
+      "word_count": 882,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
@@ -1831,36 +1863,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "741c05ac36e8b2ba",
-      "source": "Toronto Star",
-      "title": "P.E.I. premier not planning early election call despite polling drop, party unrest",
-      "url": "https://www.thestar.com/news/canada/prince-edward-island/p-e-i-premier-not-planning-early-election-call-despite-polling-drop-party-unrest/article_bca6b4b2-1700-5d77-aefd-492b3605dd1d.html",
-      "published": "2026-12-28T11:00:00+00:00",
-      "content_status": "full",
-      "word_count": 818,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "71fb4dc34794425e",
-      "source": "Toronto Star",
-      "title": "Pennsylvania stopped locking up mentally ill patients in isolation — and got safer. This Ontario hospital ignored the lesson",
-      "url": "https://www.thestar.com/news/ontario/pennsylvania-stopped-locking-up-mentally-ill-patients-in-isolation-and-got-safer-this-ontario-hospital-ignored-the-lesson/article_893a47c1-2656-41f3-a7e2-c97bf2361876.html",
-      "published": "2026-12-28T10:00:00+00:00",
-      "content_status": "full",
-      "word_count": 1502,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "cf9a3c136f63f1c6",
       "source": "Toronto Star",
       "title": "Quebec's minority government faces a delicate balancing act in 2027",
@@ -1876,6 +1878,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "bd850c1643be0867",
+      "source": "Toronto Star",
+      "title": "Saskatchewan Premier Scott Moe works to rebuild trust with cities in 2027",
+      "url": "https://www.thestar.com/news/canada/saskatchewan/saskatchewan-premier-scott-moe-works-to-rebuild-trust-with-cities-in-2027/article_ccd4c8c5-04d6-58c3-8e60-44ad05859a13.html",
+      "published": "2026-12-29T09:00:13+00:00",
+      "content_status": "full",
+      "word_count": 882,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "b4575b9d70aee551",
       "source": "Toronto Star",
       "title": "Wind, coastal flooding warnings in effect for Vancouver Island, South B.C.: forecast",
@@ -1885,6 +1902,21 @@
       "word_count": 496,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "dd8d8c005a2ab706",
+      "source": "Toronto Star",
+      "title": "With immigration surge coming, some permanent resident applicants are still in limbo",
+      "url": "https://www.thestar.com/news/canada/with-immigration-surge-coming-some-permanent-resident-applicants-are-still-in-limbo/article_0b52fca6-0c3d-5a35-a52d-a77a82cf9d86.html",
+      "published": "2026-12-29T09:00:08+00:00",
+      "content_status": "full",
+      "word_count": 58,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
     }
   ],
   "stories": [
@@ -3422,6 +3454,76 @@
       ]
     },
     {
+      "id": "bd850c1643be0867",
+      "source": "Toronto Star",
+      "title": "Saskatchewan Premier Scott Moe works to rebuild trust with cities in 2027",
+      "url": "https://www.thestar.com/news/canada/saskatchewan/saskatchewan-premier-scott-moe-works-to-rebuild-trust-with-cities-in-2027/article_ccd4c8c5-04d6-58c3-8e60-44ad05859a13.html",
+      "published": "2026-12-29T09:00:13+00:00",
+      "audit_status": "review",
+      "audit_score": 85,
+      "critical_count": 0,
+      "warning_count": 1,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 882,
+      "paragraph_count": 35,
+      "inline_image_count": 10,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "10 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "dd8d8c005a2ab706",
+      "source": "Toronto Star",
+      "title": "With immigration surge coming, some permanent resident applicants are still in limbo",
+      "url": "https://www.thestar.com/news/canada/with-immigration-surge-coming-some-permanent-resident-applicants-are-still-in-limbo/article_0b52fca6-0c3d-5a35-a52d-a77a82cf9d86.html",
+      "published": "2026-12-29T09:00:08+00:00",
+      "audit_status": "fail",
+      "audit_score": 62,
+      "critical_count": 1,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 58,
+      "paragraph_count": 2,
+      "inline_image_count": 5,
+      "quality_score": 62,
+      "quality_grade": "partial",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "status_mismatch",
+          "message": "Story is marked full but the extracted body is extremely short.",
+          "detail": "58 words"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "1e7d0c7c234fbeb1",
       "source": "Toronto Star",
       "title": "Nanaimo RCMP investigate suspicious fire in vehicle left unattended on roadside",
@@ -3639,64 +3741,6 @@
       "word_count": 919,
       "paragraph_count": 33,
       "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "741c05ac36e8b2ba",
-      "source": "Toronto Star",
-      "title": "P.E.I. premier not planning early election call despite polling drop, party unrest",
-      "url": "https://www.thestar.com/news/canada/prince-edward-island/p-e-i-premier-not-planning-early-election-call-despite-polling-drop-party-unrest/article_bca6b4b2-1700-5d77-aefd-492b3605dd1d.html",
-      "published": "2026-12-28T11:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 818,
-      "paragraph_count": 29,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "71fb4dc34794425e",
-      "source": "Toronto Star",
-      "title": "Pennsylvania stopped locking up mentally ill patients in isolation — and got safer. This Ontario hospital ignored the lesson",
-      "url": "https://www.thestar.com/news/ontario/pennsylvania-stopped-locking-up-mentally-ill-patients-in-isolation-and-got-safer-this-ontario-hospital-ignored-the-lesson/article_893a47c1-2656-41f3-a7e2-c97bf2361876.html",
-      "published": "2026-12-28T10:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1502,
-      "paragraph_count": 44,
-      "inline_image_count": 4,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
