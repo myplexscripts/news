@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-30T10:14:26.220678+00:00",
-  "generated_at_london": "2026-12-30T05:14:26.220678-05:00",
-  "news_generated_at": "2026-12-30T10:10:30.805321+00:00",
+  "generated_at": "2026-12-30T10:27:54.215006+00:00",
+  "generated_at_london": "2026-12-30T05:27:54.215006-05:00",
+  "news_generated_at": "2026-12-30T10:26:40.247920+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 365,
@@ -43,7 +43,7 @@
       "info_issues": 12,
       "latest_published": "2026-12-29T21:06:03.400000+00:00",
       "found_this_run": 4,
-      "tracked": 26,
+      "tracked": 25,
       "last_scrape": "2026-12-29T21:11:42.962600+00:00",
       "last_error": ""
     },
@@ -103,7 +103,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
@@ -121,10 +121,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-30T10:00:00+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-30T10:09:19.923757+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "104.7 Heart FM",
@@ -220,7 +220,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10001 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "City of London Newsroom",
@@ -654,7 +654,7 @@
       "latest_published": "2026-12-29T20:14:20.692000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-30T09:57:05.047173+00:00",
+      "last_scrape": "2026-12-30T10:12:39.861450+00:00",
       "last_error": ""
     },
     {
@@ -681,7 +681,7 @@
       "latest_published": "2026-12-30T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 25,
-      "last_scrape": "2026-12-30T10:09:18.736591+00:00",
+      "last_scrape": "2026-12-30T10:25:24.856024+00:00",
       "last_error": ""
     },
     {
@@ -695,19 +695,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 511,
+      "average_words": 609,
       "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 12,
-      "latest_published": "2026-12-30T02:58:02.541000+00:00",
+      "latest_published": "2026-12-30T10:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-30T07:17:18.237147+00:00",
+      "last_scrape": "2026-12-30T10:25:23.619299+00:00",
       "last_error": ""
     }
   ],
@@ -1704,21 +1705,6 @@
     },
     {
       "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 5/100",
-      "story_id": "fec34d26cf5752f5",
-      "source": "The Globe and Mail",
-      "title": "Growing older doesn’t have to mean growing less adventurous",
-      "url": "https://www.theglobeandmail.com/life/first-person/article-growing-older-doesnt-mean-growing-less-adventurous",
-      "published": "2026-12-29T19:00:00+00:00",
-      "content_status": "full",
-      "word_count": 795,
-      "quality_score": 94,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1746,6 +1732,21 @@
       "word_count": 610,
       "quality_score": 89,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "e113c5ff2d0e66f1",
+      "source": "The Globe and Mail",
+      "title": "Public service union leader Daryl Bean won a landmark pay-equity victory",
+      "url": "https://www.theglobeandmail.com/canada/article-daryl-bean-obituary-public-service-alliance-of-canada",
+      "published": "2026-12-30T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 1780,
+      "quality_score": 91,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2855,6 +2856,35 @@
       ]
     },
     {
+      "id": "e113c5ff2d0e66f1",
+      "source": "The Globe and Mail",
+      "title": "Public service union leader Daryl Bean won a landmark pay-equity victory",
+      "url": "https://www.theglobeandmail.com/canada/article-daryl-bean-obituary-public-service-alliance-of-canada",
+      "published": "2026-12-30T10:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1780,
+      "paragraph_count": 35,
+      "inline_image_count": 3,
+      "quality_score": 91,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "2d4166685c8a862b",
       "source": "The Globe and Mail",
       "title": "Canadians in Cuba assess safety risks as Ottawa urges their return home",
@@ -3124,35 +3154,6 @@
           "code": "low_local_relevance",
           "message": "Story has a low London relevance score.",
           "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "fec34d26cf5752f5",
-      "source": "The Globe and Mail",
-      "title": "Growing older doesn’t have to mean growing less adventurous",
-      "url": "https://www.theglobeandmail.com/life/first-person/article-growing-older-doesnt-mean-growing-less-adventurous",
-      "published": "2026-12-29T19:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 795,
-      "paragraph_count": 19,
-      "inline_image_count": 0,
-      "quality_score": 94,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 5,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 5/100"
         }
       ]
     },
