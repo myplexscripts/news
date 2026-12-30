@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-30T21:40:11.692834+00:00",
-  "generated_at_london": "2026-12-30T16:40:11.692834-05:00",
-  "news_generated_at": "2026-12-30T21:36:55.649089+00:00",
+  "generated_at": "2026-12-30T21:53:31.311781+00:00",
+  "generated_at_london": "2026-12-30T16:53:31.311781-05:00",
+  "news_generated_at": "2026-12-30T21:52:43.689482+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 356,
+    "archive_story_count": 358,
     "source_count": 28,
     "audited_story_count": 72,
-    "pass_story_count": 68,
-    "review_story_count": 4,
+    "pass_story_count": 67,
+    "review_story_count": 5,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 4,
+    "warning_issue_count": 6,
     "info_issue_count": 79,
     "healthy_source_count": 5,
     "review_source_count": 3,
@@ -77,28 +77,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 10,
-      "review": 0,
+      "pass": 9,
+      "review": 1,
       "fail": 0,
-      "pass_rate": 100,
+      "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 392,
-      "average_quality": 96,
+      "average_words": 328,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-30T20:12:55+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-30T21:39:20+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-30T20:48:34.801571+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-30T21:51:31.619883+00:00",
+      "last_error": ""
     },
     {
       "source": "104.7 Heart FM",
@@ -604,7 +605,7 @@
       "latest_published": "2026-12-30T20:34:23.980000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-30T21:22:57.292372+00:00",
+      "last_scrape": "2026-12-30T21:38:41.406839+00:00",
       "last_error": ""
     },
     {
@@ -618,19 +619,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 413,
-      "average_quality": 96,
+      "average_words": 412,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-30T20:18:05+00:00",
+      "latest_published": "2026-12-30T21:38:45+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-30T20:33:20.520676+00:00",
+      "last_scrape": "2026-12-30T21:51:24.888764+00:00",
       "last_error": ""
     },
     {
@@ -682,7 +684,7 @@
       "latest_published": "2026-12-30T20:58:45+00:00",
       "found_this_run": 10,
       "tracked": 28,
-      "last_scrape": "2026-12-30T21:35:39.525890+00:00",
+      "last_scrape": "2026-12-30T21:51:30.176720+00:00",
       "last_error": ""
     },
     {
@@ -772,6 +774,36 @@
       "word_count": 1305,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "6ffa3eedcc508ec5",
+      "source": "Toronto Star",
+      "title": "Quebec politicians offer condolences to family woman killed in possible femicide",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-politicians-offer-condolences-to-family-woman-killed-in-possible-femicide/article_34a9a30f-1b83-579f-bd75-cd47428af52d.html",
+      "published": "2026-12-30T21:39:20+00:00",
+      "content_status": "full",
+      "word_count": 196,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "6ffa3eedcc508ec5",
+      "source": "Toronto Star",
+      "title": "Quebec politicians offer condolences to family woman killed in possible femicide",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-politicians-offer-condolences-to-family-woman-killed-in-possible-femicide/article_34a9a30f-1b83-579f-bd75-cd47428af52d.html",
+      "published": "2026-12-30T21:39:20+00:00",
+      "content_status": "full",
+      "word_count": 196,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1438,6 +1470,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "b6520daa02058aad",
+      "source": "Global News Canada",
+      "title": "Liberal MP Bardish Chagger tabled constituent petition to axe Ukraine aid",
+      "url": "https://globalnews.ca/news/12210410/liberal-mp-tabled-constituent-petition-to-end-ukraine-aid",
+      "published": "2026-12-30T21:38:45+00:00",
+      "content_status": "full",
+      "word_count": 652,
+      "quality_score": 83,
+      "extraction_method": "dom:global:main:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "9d2cbd5e323f9dab",
       "source": "Global News Canada",
       "title": "Riders adjust coaching staff for next CFL season",
@@ -1445,21 +1492,6 @@
       "published": "2026-12-30T17:15:14+00:00",
       "content_status": "full",
       "word_count": 207,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "a0709cf40f599143",
-      "source": "Global News Canada",
-      "title": "Single mom overcomes addiction on Vancouver’s Downtown Eastside",
-      "url": "https://globalnews.ca/news/12209956/vancouver-downtown-eastside-reunites-son",
-      "published": "2026-12-30T15:43:27+00:00",
-      "content_status": "full",
-      "word_count": 659,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -1858,21 +1890,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "908dcc94fc41d453",
-      "source": "Toronto Star",
-      "title": "Canadian carmakers ‘cautiously optimistic’ that Trump will hold off on threatened Jan. 1 hike to 50% tariffs",
-      "url": "https://www.thestar.com/business/canadian-carmakers-cautiously-optimistic-that-trump-will-hold-off-on-threatened-jan-1-hike-to-50-tariffs/article_014b8948-4610-4d41-9945-7eb4d6555580.html",
-      "published": "2026-12-30T10:00:00+00:00",
-      "content_status": "full",
-      "word_count": 841,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "fc2823374daaebff",
       "source": "Toronto Star",
       "title": "Crews work to restore power as outages drag on in parts of Atlantic Canada",
@@ -1942,6 +1959,21 @@
       "word_count": 240,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "6ffa3eedcc508ec5",
+      "source": "Toronto Star",
+      "title": "Quebec politicians offer condolences to family woman killed in possible femicide",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-politicians-offer-condolences-to-family-woman-killed-in-possible-femicide/article_34a9a30f-1b83-579f-bd75-cd47428af52d.html",
+      "published": "2026-12-30T21:39:20+00:00",
+      "content_status": "full",
+      "word_count": 196,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -2338,6 +2370,35 @@
       ]
     },
     {
+      "id": "b6520daa02058aad",
+      "source": "Global News Canada",
+      "title": "Liberal MP Bardish Chagger tabled constituent petition to axe Ukraine aid",
+      "url": "https://globalnews.ca/news/12210410/liberal-mp-tabled-constituent-petition-to-end-ukraine-aid",
+      "published": "2026-12-30T21:38:45+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 652,
+      "paragraph_count": 23,
+      "inline_image_count": 1,
+      "quality_score": 83,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "60eb3a3fdf4260bf",
       "source": "Global News Canada",
       "title": "Health Canada recalls Farm Boy product, Oreo snacks, hot chocolate mix",
@@ -2584,35 +2645,6 @@
       "word_count": 314,
       "paragraph_count": 9,
       "inline_image_count": 3,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "a0709cf40f599143",
-      "source": "Global News Canada",
-      "title": "Single mom overcomes addiction on Vancouver’s Downtown Eastside",
-      "url": "https://globalnews.ca/news/12209956/vancouver-downtown-eastside-reunites-son",
-      "published": "2026-12-30T15:43:27+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 659,
-      "paragraph_count": 25,
-      "inline_image_count": 2,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -3527,6 +3559,47 @@
       ]
     },
     {
+      "id": "6ffa3eedcc508ec5",
+      "source": "Toronto Star",
+      "title": "Quebec politicians offer condolences to family woman killed in possible femicide",
+      "url": "https://www.thestar.com/news/canada/quebec/quebec-politicians-offer-condolences-to-family-woman-killed-in-possible-femicide/article_34a9a30f-1b83-579f-bd75-cd47428af52d.html",
+      "published": "2026-12-30T21:39:20+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 196,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "5e0e2c775f6b08ba",
       "source": "Toronto Star",
       "title": "Halifax entrepreneurs bet on AI to take the guesswork out of home renovations",
@@ -3773,35 +3846,6 @@
       "word_count": 203,
       "paragraph_count": 18,
       "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "908dcc94fc41d453",
-      "source": "Toronto Star",
-      "title": "Canadian carmakers ‘cautiously optimistic’ that Trump will hold off on threatened Jan. 1 hike to 50% tariffs",
-      "url": "https://www.thestar.com/business/canadian-carmakers-cautiously-optimistic-that-trump-will-hold-off-on-threatened-jan-1-hike-to-50-tariffs/article_014b8948-4610-4d41-9945-7eb4d6555580.html",
-      "published": "2026-12-30T10:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 841,
-      "paragraph_count": 24,
-      "inline_image_count": 1,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
