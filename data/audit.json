@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-30T17:28:52.369598+00:00",
-  "generated_at_london": "2026-12-30T12:28:52.369598-05:00",
-  "news_generated_at": "2026-12-30T17:25:52.488922+00:00",
+  "generated_at": "2026-12-30T17:42:44.667610+00:00",
+  "generated_at_london": "2026-12-30T12:42:44.667610-05:00",
+  "news_generated_at": "2026-12-30T17:41:53.054761+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 354,
+    "archive_story_count": 355,
     "source_count": 28,
     "audited_story_count": 70,
-    "pass_story_count": 64,
-    "review_story_count": 5,
-    "fail_story_count": 1,
-    "critical_issue_count": 1,
-    "warning_issue_count": 5,
+    "pass_story_count": 63,
+    "review_story_count": 7,
+    "fail_story_count": 0,
+    "critical_issue_count": 0,
+    "warning_issue_count": 9,
     "info_issue_count": 79,
     "healthy_source_count": 3,
     "review_source_count": 4,
@@ -106,24 +106,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 9,
-      "review": 0,
-      "fail": 1,
-      "pass_rate": 90,
+      "pass": 8,
+      "review": 2,
+      "fail": 0,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 436,
-      "average_quality": 96,
+      "average_words": 432,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
       },
-      "critical_issues": 1,
-      "warning_issues": 0,
+      "critical_issues": 0,
+      "warning_issues": 4,
       "info_issues": 10,
-      "latest_published": "2026-12-30T16:39:44+00:00",
+      "latest_published": "2026-12-30T17:33:19+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-30T16:53:40.888311+00:00",
+      "last_scrape": "2026-12-30T17:40:41.833048+00:00",
       "last_error": ""
     },
     {
@@ -654,7 +655,7 @@
       "latest_published": "2026-12-30T16:58:23.100000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-30T17:12:30.743671+00:00",
+      "last_scrape": "2026-12-30T17:27:29.704622+00:00",
       "last_error": ""
     },
     {
@@ -680,7 +681,7 @@
       "latest_published": "2026-12-30T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 25,
-      "last_scrape": "2026-12-30T17:24:35.086029+00:00",
+      "last_scrape": "2026-12-30T17:40:39.748576+00:00",
       "last_error": ""
     },
     {
@@ -711,21 +712,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "58 words",
-      "story_id": "653c255adc511829",
-      "source": "Toronto Star",
-      "title": "Ontario university student killed in Mexico, 3 other Canadians arrested: officials",
-      "url": "https://www.thestar.com/news/canada/ontario-university-student-killed-in-mexico-3-other-canadians-arrested-officials/article_9cb06ac1-c8d7-5009-9344-edf90cbb7826.html",
-      "published": "2026-12-29T21:33:57+00:00",
-      "content_status": "full",
-      "word_count": 58,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
     {
       "severity": "warning",
       "code": "image_gallery_leak",
@@ -800,6 +786,66 @@
       "word_count": 639,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "9d1dc0ab8044939f",
+      "source": "Toronto Star",
+      "title": "Calgary pair arrested after people on dating app extorted, threatened with hammer",
+      "url": "https://www.thestar.com/news/canada/alberta/calgary-pair-arrested-after-people-on-dating-app-extorted-threatened-with-hammer/article_4ae21ddd-0401-5784-8be7-44bcf1dc96f8.html",
+      "published": "2026-12-30T17:31:25+00:00",
+      "content_status": "full",
+      "word_count": 219,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "9d1dc0ab8044939f",
+      "source": "Toronto Star",
+      "title": "Calgary pair arrested after people on dating app extorted, threatened with hammer",
+      "url": "https://www.thestar.com/news/canada/alberta/calgary-pair-arrested-after-people-on-dating-app-extorted-threatened-with-hammer/article_4ae21ddd-0401-5784-8be7-44bcf1dc96f8.html",
+      "published": "2026-12-30T17:31:25+00:00",
+      "content_status": "full",
+      "word_count": 219,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "be423bb0c4f4fc7c",
+      "source": "Toronto Star",
+      "title": "Three fishers fined $7,500 for illegal shellfish harvest in Metro Vancouver",
+      "url": "https://www.thestar.com/news/canada/three-fishers-fined-7-500-for-illegal-shellfish-harvest-in-metro-vancouver/article_8883c01d-bd02-56f3-ae30-76ae0f5e3fa5.html",
+      "published": "2026-12-30T17:33:19+00:00",
+      "content_status": "full",
+      "word_count": 228,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "be423bb0c4f4fc7c",
+      "source": "Toronto Star",
+      "title": "Three fishers fined $7,500 for illegal shellfish harvest in Metro Vancouver",
+      "url": "https://www.thestar.com/news/canada/three-fishers-fined-7-500-for-illegal-shellfish-harvest-in-metro-vancouver/article_8883c01d-bd02-56f3-ae30-76ae0f5e3fa5.html",
+      "published": "2026-12-30T17:33:19+00:00",
+      "content_status": "full",
+      "word_count": 228,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1856,6 +1902,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "9d1dc0ab8044939f",
+      "source": "Toronto Star",
+      "title": "Calgary pair arrested after people on dating app extorted, threatened with hammer",
+      "url": "https://www.thestar.com/news/canada/alberta/calgary-pair-arrested-after-people-on-dating-app-extorted-threatened-with-hammer/article_4ae21ddd-0401-5784-8be7-44bcf1dc96f8.html",
+      "published": "2026-12-30T17:31:25+00:00",
+      "content_status": "full",
+      "word_count": 219,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "908dcc94fc41d453",
       "source": "Toronto Star",
       "title": "Canadian carmakers ‘cautiously optimistic’ that Trump will hold off on threatened Jan. 1 hike to 50% tariffs",
@@ -1916,21 +1977,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "653c255adc511829",
-      "source": "Toronto Star",
-      "title": "Ontario university student killed in Mexico, 3 other Canadians arrested: officials",
-      "url": "https://www.thestar.com/news/canada/ontario-university-student-killed-in-mexico-3-other-canadians-arrested-officials/article_9cb06ac1-c8d7-5009-9344-edf90cbb7826.html",
-      "published": "2026-12-29T21:33:57+00:00",
-      "content_status": "full",
-      "word_count": 58,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "aa77d7490d2f0523",
       "source": "Toronto Star",
       "title": "PAL Airlines pilots ratify collective agreement reached with airline this month",
@@ -1961,15 +2007,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "de1342320249e3f3",
+      "story_id": "be423bb0c4f4fc7c",
       "source": "Toronto Star",
-      "title": "Utilities work to restore power in Atlantic Canada ahead of forecasted snowfall",
-      "url": "https://www.thestar.com/news/canada/utilities-work-to-restore-power-in-atlantic-canada-ahead-of-forecasted-snowfall/article_890f437e-f3be-5945-8042-1d3699b8e452.html",
-      "published": "2026-12-29T21:38:00+00:00",
+      "title": "Three fishers fined $7,500 for illegal shellfish harvest in Metro Vancouver",
+      "url": "https://www.thestar.com/news/canada/three-fishers-fined-7-500-for-illegal-shellfish-harvest-in-metro-vancouver/article_8883c01d-bd02-56f3-ae30-76ae0f5e3fa5.html",
+      "published": "2026-12-30T17:33:19+00:00",
       "content_status": "full",
-      "word_count": 427,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 228,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3516,6 +3562,88 @@
       ]
     },
     {
+      "id": "be423bb0c4f4fc7c",
+      "source": "Toronto Star",
+      "title": "Three fishers fined $7,500 for illegal shellfish harvest in Metro Vancouver",
+      "url": "https://www.thestar.com/news/canada/three-fishers-fined-7-500-for-illegal-shellfish-harvest-in-metro-vancouver/article_8883c01d-bd02-56f3-ae30-76ae0f5e3fa5.html",
+      "published": "2026-12-30T17:33:19+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 228,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "9d1dc0ab8044939f",
+      "source": "Toronto Star",
+      "title": "Calgary pair arrested after people on dating app extorted, threatened with hammer",
+      "url": "https://www.thestar.com/news/canada/alberta/calgary-pair-arrested-after-people-on-dating-app-extorted-threatened-with-hammer/article_4ae21ddd-0401-5784-8be7-44bcf1dc96f8.html",
+      "published": "2026-12-30T17:31:25+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 219,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "695a365b69774e0f",
       "source": "Toronto Star",
       "title": "Groups demand action on workplace violence after nurse killed at Ottawa hospital",
@@ -3739,70 +3867,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "de1342320249e3f3",
-      "source": "Toronto Star",
-      "title": "Utilities work to restore power in Atlantic Canada ahead of forecasted snowfall",
-      "url": "https://www.thestar.com/news/canada/utilities-work-to-restore-power-in-atlantic-canada-ahead-of-forecasted-snowfall/article_890f437e-f3be-5945-8042-1d3699b8e452.html",
-      "published": "2026-12-29T21:38:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 427,
-      "paragraph_count": 26,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "653c255adc511829",
-      "source": "Toronto Star",
-      "title": "Ontario university student killed in Mexico, 3 other Canadians arrested: officials",
-      "url": "https://www.thestar.com/news/canada/ontario-university-student-killed-in-mexico-3-other-canadians-arrested-officials/article_9cb06ac1-c8d7-5009-9344-edf90cbb7826.html",
-      "published": "2026-12-29T21:33:57+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 58,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "58 words"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
