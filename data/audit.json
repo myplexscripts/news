@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-30T01:54:39.046827+00:00",
-  "generated_at_london": "2026-12-29T20:54:39.046827-05:00",
+  "generated_at": "2026-12-30T01:57:11.082071+00:00",
+  "generated_at_london": "2026-12-29T20:57:11.082071-05:00",
   "news_generated_at": "2026-12-30T01:53:44.679128+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 366,
     "source_count": 28,
     "audited_story_count": 71,
-    "pass_story_count": 66,
+    "pass_story_count": 65,
     "review_story_count": 4,
-    "fail_story_count": 1,
-    "critical_issue_count": 1,
+    "fail_story_count": 2,
+    "critical_issue_count": 2,
     "warning_issue_count": 4,
     "info_issue_count": 77,
-    "healthy_source_count": 5,
-    "review_source_count": 3,
+    "healthy_source_count": 4,
+    "review_source_count": 4,
     "error_source_count": 0,
     "waiting_source_count": 20
   },
@@ -98,6 +98,32 @@
       "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2026-12-29T22:58:49.667506+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 0,
+      "fail": 1,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 372,
+      "average_quality": 96,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "reader:semantic-rich-v1": 10
+      },
+      "critical_issues": 1,
+      "warning_issues": 0,
+      "info_issues": 10,
+      "latest_published": "2026-12-29T22:23:20+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-29T22:58:54.455318+00:00",
       "last_error": ""
     },
     {
@@ -684,32 +710,6 @@
       "tracked": 30,
       "last_scrape": "2026-12-30T01:36:11.473311+00:00",
       "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 379,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-29T22:23:20+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-29T22:58:54.455318+00:00",
-      "last_error": ""
     }
   ],
   "issues": [
@@ -727,6 +727,21 @@
       "word_count": 78,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "critical",
+      "code": "status_mismatch",
+      "message": "Story is marked full but the extracted body is extremely short.",
+      "detail": "59 words",
+      "story_id": "50822041c90e5a1a",
+      "source": "Toronto Star",
+      "title": "Suspect in possible femicide dies during police intervention in Quebec",
+      "url": "https://www.thestar.com/news/canada/quebec/suspect-in-possible-femicide-dies-during-police-intervention-in-quebec/article_f99722e6-05fd-5cf2-abd9-93762d218473.html",
+      "published": "2026-12-29T17:13:01+00:00",
+      "content_status": "full",
+      "word_count": 59,
+      "quality_score": 96,
+      "extraction_method": "reader:semantic-rich-v1"
     },
     {
       "severity": "warning",
@@ -1909,7 +1924,7 @@
       "url": "https://www.thestar.com/news/canada/quebec/suspect-in-possible-femicide-dies-during-police-intervention-in-quebec/article_f99722e6-05fd-5cf2-abd9-93762d218473.html",
       "published": "2026-12-29T17:13:01+00:00",
       "content_status": "full",
-      "word_count": 131,
+      "word_count": 59,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3691,14 +3706,14 @@
       "title": "Suspect in possible femicide dies during police intervention in Quebec",
       "url": "https://www.thestar.com/news/canada/quebec/suspect-in-possible-femicide-dies-during-police-intervention-in-quebec/article_f99722e6-05fd-5cf2-abd9-93762d218473.html",
       "published": "2026-12-29T17:13:01+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
+      "audit_status": "fail",
+      "audit_score": 62,
+      "critical_count": 1,
       "warning_count": 0,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 131,
-      "paragraph_count": 10,
+      "word_count": 59,
+      "paragraph_count": 2,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
@@ -3706,6 +3721,12 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "critical",
+          "code": "status_mismatch",
+          "message": "Story is marked full but the extracted body is extremely short.",
+          "detail": "59 words"
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
