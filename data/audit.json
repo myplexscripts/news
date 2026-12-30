@@ -1,18 +1,18 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-30T09:11:39.952877+00:00",
-  "generated_at_london": "2026-12-30T04:11:39.952877-05:00",
-  "news_generated_at": "2026-12-30T09:07:49.217157+00:00",
+  "generated_at": "2026-12-30T09:25:19.293528+00:00",
+  "generated_at_london": "2026-12-30T04:25:19.293528-05:00",
+  "news_generated_at": "2026-12-30T09:24:12.299422+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 365,
+    "archive_story_count": 366,
     "source_count": 28,
     "audited_story_count": 70,
-    "pass_story_count": 62,
+    "pass_story_count": 61,
     "review_story_count": 4,
-    "fail_story_count": 4,
-    "critical_issue_count": 4,
+    "fail_story_count": 5,
+    "critical_issue_count": 5,
     "warning_issue_count": 4,
     "info_issue_count": 75,
     "healthy_source_count": 3,
@@ -103,28 +103,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 7,
+      "pass": 6,
       "review": 0,
-      "fail": 3,
-      "pass_rate": 70,
+      "fail": 4,
+      "pass_rate": 60,
       "usable_body_rate": 100,
-      "average_words": 296,
-      "average_quality": 96,
+      "average_words": 238,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
-      "critical_issues": 3,
+      "critical_issues": 4,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-30T03:54:20+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-30T09:00:09+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-30T04:12:02.702710+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-30T09:22:55.154621+00:00",
+      "last_error": ""
     },
     {
       "source": "104.7 Heart FM",
@@ -433,7 +434,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 9,
+      "found_this_run": 10,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -654,7 +655,7 @@
       "latest_published": "2026-12-29T20:14:20.692000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-30T08:54:39.127293+00:00",
+      "last_scrape": "2026-12-30T09:09:27.610995+00:00",
       "last_error": ""
     },
     {
@@ -681,7 +682,7 @@
       "latest_published": "2026-12-30T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 25,
-      "last_scrape": "2026-12-30T09:06:55.786166+00:00",
+      "last_scrape": "2026-12-30T09:22:53.437287+00:00",
       "last_error": ""
     },
     {
@@ -726,6 +727,21 @@
       "word_count": 78,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "critical",
+      "code": "status_mismatch",
+      "message": "Story is marked full but the extracted body is extremely short.",
+      "detail": "57 words",
+      "story_id": "288775da4ee9e752",
+      "source": "Toronto Star",
+      "title": "Alberta government says regulated online gambling rollout has yielded some surprises",
+      "url": "https://www.thestar.com/news/canada/alberta/alberta-government-says-regulated-online-gambling-rollout-has-yielded-some-surprises/article_a165897f-af10-5e9f-89e5-156549973dc7.html",
+      "published": "2026-12-30T09:00:09+00:00",
+      "content_status": "full",
+      "word_count": 57,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "critical",
@@ -1812,15 +1828,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "c65ef8afbea8cdc7",
+      "story_id": "288775da4ee9e752",
       "source": "Toronto Star",
-      "title": "B.C. government defends student loan freeze, citing $30M lost to fraud last year",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-government-defends-student-loan-freeze-citing-30m-lost-to-fraud-last-year/article_b2179d21-4481-56f7-9493-8b59c461f3b9.html",
-      "published": "2026-12-29T16:24:45+00:00",
+      "title": "Alberta government says regulated online gambling rollout has yielded some surprises",
+      "url": "https://www.thestar.com/news/canada/alberta/alberta-government-says-regulated-online-gambling-rollout-has-yielded-some-surprises/article_a165897f-af10-5e9f-89e5-156549973dc7.html",
+      "published": "2026-12-30T09:00:09+00:00",
       "content_status": "full",
-      "word_count": 646,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 57,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -3462,6 +3478,41 @@
       ]
     },
     {
+      "id": "288775da4ee9e752",
+      "source": "Toronto Star",
+      "title": "Alberta government says regulated online gambling rollout has yielded some surprises",
+      "url": "https://www.thestar.com/news/canada/alberta/alberta-government-says-regulated-online-gambling-rollout-has-yielded-some-surprises/article_a165897f-af10-5e9f-89e5-156549973dc7.html",
+      "published": "2026-12-30T09:00:09+00:00",
+      "audit_status": "fail",
+      "audit_score": 62,
+      "critical_count": 1,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 57,
+      "paragraph_count": 2,
+      "inline_image_count": 4,
+      "quality_score": 62,
+      "quality_grade": "partial",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "status_mismatch",
+          "message": "Story is marked full but the extracted body is extremely short.",
+          "detail": "57 words"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "aa77d7490d2f0523",
       "source": "Toronto Star",
       "title": "PAL Airlines pilots ratify collective agreement reached with airline this month",
@@ -3732,35 +3783,6 @@
           "message": "Story is marked full but the extracted body is extremely short.",
           "detail": "59 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c65ef8afbea8cdc7",
-      "source": "Toronto Star",
-      "title": "B.C. government defends student loan freeze, citing $30M lost to fraud last year",
-      "url": "https://www.thestar.com/news/canada/british-columbia/b-c-government-defends-student-loan-freeze-citing-30m-lost-to-fraud-last-year/article_b2179d21-4481-56f7-9493-8b59c461f3b9.html",
-      "published": "2026-12-29T16:24:45+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 646,
-      "paragraph_count": 21,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
