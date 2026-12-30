@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-30T00:53:20.829651+00:00",
-  "generated_at_london": "2026-12-29T19:53:20.829651-05:00",
-  "news_generated_at": "2026-12-30T00:50:00.334213+00:00",
+  "generated_at": "2026-12-30T01:07:41.753878+00:00",
+  "generated_at_london": "2026-12-29T20:07:41.753878-05:00",
+  "news_generated_at": "2026-12-30T01:06:57.491611+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 366,
+    "archive_story_count": 367,
     "source_count": 28,
     "audited_story_count": 71,
     "pass_story_count": 66,
@@ -223,7 +223,7 @@
     {
       "source": "Environment Canada London Alerts",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -239,10 +239,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 1,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='weather.gc.ca', port=443): Max retries exceeded with url: /rss/battleboard/onrm117_e.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='weather.gc.ca', port=443) at 0x7fbaf90095e0>, 'Connection to weather.gc"
     },
     {
       "source": "Fanshawe College Newsroom",
@@ -335,7 +335,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 8,
+      "found_this_run": 7,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -604,7 +604,7 @@
       "latest_published": "2026-12-29T20:14:20.692000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-30T00:36:25.731776+00:00",
+      "last_scrape": "2026-12-30T00:51:45.422773+00:00",
       "last_error": ""
     },
     {
@@ -644,11 +644,12 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 847,
+      "average_words": 770,
       "average_quality": 78,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "reader:semantic-rich-v1": 9,
+        "trafilatura:postmedia-last-resort": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -656,7 +657,7 @@
       "latest_published": "2026-12-29T23:36:35+00:00",
       "found_this_run": 10,
       "tracked": 25,
-      "last_scrape": "2026-12-30T00:49:00.480242+00:00",
+      "last_scrape": "2026-12-30T01:05:26.327908+00:00",
       "last_error": ""
     },
     {
@@ -1483,6 +1484,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "a6b000d708ffa6c5",
+      "source": "National Post",
+      "title": "Canadian woman trying to save money with one-way ticket to Hawaii blocked by U.S. customs: report",
+      "url": "https://nationalpost.com/news/canada/canadian-woman-trying-to-save-money-with-one-way-ticket-to-hawaii-blocked-by-u-s-customs-report",
+      "published": "2026-12-28T16:40:34+00:00",
+      "content_status": "full",
+      "word_count": 619,
+      "quality_score": 76,
+      "extraction_method": "trafilatura:postmedia-last-resort"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "f10ddbf3e8dd054a",
       "source": "National Post",
       "title": "Canadian woman trying to save money with one-way ticket to Hawaii blocked by U.S. customs: report",
@@ -1580,21 +1596,6 @@
       "published": "2026-12-29T23:36:35+00:00",
       "content_status": "full",
       "word_count": 982,
-      "quality_score": 79,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "db8cfb03f959471c",
-      "source": "National Post",
-      "title": "‘Heroin on your phone’: Gambling addicts suing the apps they say are feeding their addiction",
-      "url": "https://nationalpost.com/news/canada/gambling-addicts-suing-app-makers",
-      "published": "2026-12-28T11:06:32+00:00",
-      "content_status": "full",
-      "word_count": 1388,
       "quality_score": 79,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3446,6 +3447,35 @@
       ]
     },
     {
+      "id": "a6b000d708ffa6c5",
+      "source": "National Post",
+      "title": "Canadian woman trying to save money with one-way ticket to Hawaii blocked by U.S. customs: report",
+      "url": "https://nationalpost.com/news/canada/canadian-woman-trying-to-save-money-with-one-way-ticket-to-hawaii-blocked-by-u-s-customs-report",
+      "published": "2026-12-28T16:40:34+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 619,
+      "paragraph_count": 21,
+      "inline_image_count": 0,
+      "quality_score": 76,
+      "quality_grade": "good",
+      "extraction_method": "trafilatura:postmedia-last-resort",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "f10ddbf3e8dd054a",
       "source": "National Post",
       "title": "Canadian woman trying to save money with one-way ticket to Hawaii blocked by U.S. customs: report",
@@ -3461,35 +3491,6 @@
       "paragraph_count": 23,
       "inline_image_count": 0,
       "quality_score": 74,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "db8cfb03f959471c",
-      "source": "National Post",
-      "title": "‘Heroin on your phone’: Gambling addicts suing the apps they say are feeding their addiction",
-      "url": "https://nationalpost.com/news/canada/gambling-addicts-suing-app-makers",
-      "published": "2026-12-28T11:06:32+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1388,
-      "paragraph_count": 38,
-      "inline_image_count": 0,
-      "quality_score": 79,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
