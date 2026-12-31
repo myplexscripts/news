@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-31T17:29:53.572746+00:00",
-  "generated_at_london": "2026-12-31T12:29:53.572746-05:00",
-  "news_generated_at": "2026-12-31T17:25:59.461378+00:00",
+  "generated_at": "2026-12-31T17:40:40.204912+00:00",
+  "generated_at_london": "2026-12-31T12:40:40.204912-05:00",
+  "news_generated_at": "2026-12-31T17:39:56.499299+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 362,
@@ -14,9 +14,9 @@
     "fail_story_count": 3,
     "critical_issue_count": 3,
     "warning_issue_count": 2,
-    "info_issue_count": 75,
-    "healthy_source_count": 4,
-    "review_source_count": 4,
+    "info_issue_count": 77,
+    "healthy_source_count": 3,
+    "review_source_count": 5,
     "error_source_count": 0,
     "waiting_source_count": 20
   },
@@ -44,7 +44,35 @@
       "latest_published": "2026-12-31T17:09:48.182000+00:00",
       "found_this_run": 5,
       "tracked": 30,
-      "last_scrape": "2026-12-31T17:24:21.063388+00:00",
+      "last_scrape": "2026-12-31T17:27:55.399554+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "CTV News London",
+      "status": "review",
+      "collector_status": "degraded",
+      "profile": "ctv",
+      "sample_size": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0,
+      "pass_rate": 100,
+      "usable_body_rate": 70,
+      "average_words": 173,
+      "average_quality": 59,
+      "primary_method": "embedded-json:ctv",
+      "method_counts": {
+        "jsonld:ctv": 1,
+        "ctv:summary-fallback": 3,
+        "embedded-json:ctv": 6
+      },
+      "critical_issues": 0,
+      "warning_issues": 0,
+      "info_issues": 10,
+      "latest_published": "2026-12-31T17:30:20.710000+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2026-12-31T17:36:54.904023+00:00",
       "last_error": ""
     },
     {
@@ -103,7 +131,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 8,
@@ -121,10 +149,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-31T17:04:40+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-31T17:24:25.802431+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "104.7 Heart FM",
@@ -607,33 +635,6 @@
       "last_error": ""
     },
     {
-      "source": "CTV News London",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "ctv",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 70,
-      "average_words": 164,
-      "average_quality": 59,
-      "primary_method": "embedded-json:ctv",
-      "method_counts": {
-        "ctv:summary-fallback": 3,
-        "embedded-json:ctv": 7
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 8,
-      "latest_published": "2026-12-31T17:20:37.564000+00:00",
-      "found_this_run": 10,
-      "tracked": 30,
-      "last_scrape": "2026-12-31T17:21:35.889630+00:00",
-      "last_error": ""
-    },
-    {
       "source": "London Police Service",
       "status": "healthy",
       "collector_status": "healthy",
@@ -682,7 +683,7 @@
       "latest_published": "2026-12-31T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 24,
-      "last_scrape": "2026-12-31T17:24:23.369225+00:00",
+      "last_scrape": "2026-12-31T17:38:50.039222+00:00",
       "last_error": ""
     },
     {
@@ -1088,6 +1089,36 @@
       "word_count": 122,
       "quality_score": 57,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "7797f2f4b62332bd",
+      "source": "CTV News London",
+      "title": "‘It doesn’t stop you from enjoying life’: Ringing in 2027 without booze",
+      "url": "https://www.ctvnews.ca/london/article/it-doesnt-stop-you-from-enjoying-life-ringing-in-2027-without-booze",
+      "published": "2026-12-31T17:30:20.710000+00:00",
+      "content_status": "full",
+      "word_count": 257,
+      "quality_score": 69,
+      "extraction_method": "jsonld:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 12/100",
+      "story_id": "7797f2f4b62332bd",
+      "source": "CTV News London",
+      "title": "‘It doesn’t stop you from enjoying life’: Ringing in 2027 without booze",
+      "url": "https://www.ctvnews.ca/london/article/it-doesnt-stop-you-from-enjoying-life-ringing-in-2027-without-booze",
+      "published": "2026-12-31T17:30:20.710000+00:00",
+      "content_status": "full",
+      "word_count": 257,
+      "quality_score": 69,
+      "extraction_method": "jsonld:ctv"
     },
     {
       "severity": "info",
@@ -1917,6 +1948,41 @@
   ],
   "stories": [
     {
+      "id": "7797f2f4b62332bd",
+      "source": "CTV News London",
+      "title": "‘It doesn’t stop you from enjoying life’: Ringing in 2027 without booze",
+      "url": "https://www.ctvnews.ca/london/article/it-doesnt-stop-you-from-enjoying-life-ringing-in-2027-without-booze",
+      "published": "2026-12-31T17:30:20.710000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 257,
+      "paragraph_count": 5,
+      "inline_image_count": 0,
+      "quality_score": 69,
+      "quality_grade": "good",
+      "extraction_method": "jsonld:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 12,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 12/100"
+        }
+      ]
+    },
+    {
       "id": "17e5cc6ad79b694a",
       "source": "CTV News London",
       "title": "Fire takes one life, causes $500,000 in damage",
@@ -2165,28 +2231,6 @@
       "extraction_method": "embedded-json:ctv",
       "extraction_profile": "ctv",
       "local_score": 38,
-      "issues": []
-    },
-    {
-      "id": "8d64f2defc1fb0d4",
-      "source": "CTV News London",
-      "title": "Brazen jewellery store robbery under investigation: LPS",
-      "url": "https://www.ctvnews.ca/london/article/brazen-jewellery-store-robbery-under-investigation-lps",
-      "published": "2026-12-30T22:16:10.350000+00:00",
-      "audit_status": "pass",
-      "audit_score": 100,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 0,
-      "content_status": "full",
-      "word_count": 168,
-      "paragraph_count": 9,
-      "inline_image_count": 2,
-      "quality_score": 70,
-      "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 28,
       "issues": []
     },
     {
