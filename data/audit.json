@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-31T15:39:16.654826+00:00",
-  "generated_at_london": "2026-12-31T10:39:16.654826-05:00",
-  "news_generated_at": "2026-12-31T15:35:24.394429+00:00",
+  "generated_at": "2026-12-31T15:52:15.726125+00:00",
+  "generated_at_london": "2026-12-31T10:52:15.726125-05:00",
+  "news_generated_at": "2026-12-31T15:51:23.121874+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 354,
+    "archive_story_count": 357,
     "source_count": 28,
     "audited_story_count": 73,
-    "pass_story_count": 68,
-    "review_story_count": 3,
-    "fail_story_count": 2,
-    "critical_issue_count": 2,
-    "warning_issue_count": 3,
+    "pass_story_count": 66,
+    "review_story_count": 4,
+    "fail_story_count": 3,
+    "critical_issue_count": 4,
+    "warning_issue_count": 5,
     "info_issue_count": 79,
     "healthy_source_count": 4,
     "review_source_count": 4,
@@ -80,24 +80,25 @@
       "collector_status": "healthy",
       "profile": "global",
       "sample_size": 10,
-      "pass": 9,
+      "pass": 8,
       "review": 1,
-      "fail": 0,
-      "pass_rate": 90,
-      "usable_body_rate": 100,
-      "average_words": 594,
+      "fail": 1,
+      "pass_rate": 80,
+      "usable_body_rate": 90,
+      "average_words": 584,
       "average_quality": 96,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "failed:request": 1,
+        "dom:semantic-rich-v1": 9
       },
-      "critical_issues": 0,
+      "critical_issues": 2,
       "warning_issues": 1,
       "info_issues": 10,
-      "latest_published": "2026-12-31T15:27:57+00:00",
+      "latest_published": "2026-12-31T15:47:14+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-31T15:34:08.962052+00:00",
+      "last_scrape": "2026-12-31T15:50:02.285329+00:00",
       "last_error": ""
     },
     {
@@ -106,24 +107,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
+      "pass": 7,
+      "review": 1,
       "fail": 2,
-      "pass_rate": 80,
+      "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 500,
-      "average_quality": 96,
+      "average_words": 475,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 2,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-31T09:00:18+00:00",
+      "latest_published": "2026-12-31T14:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-31T11:40:33.391204+00:00",
+      "last_scrape": "2026-12-31T15:50:09.832330+00:00",
       "last_error": ""
     },
     {
@@ -630,7 +632,7 @@
       "latest_published": "2026-12-31T11:51:32.180000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-31T15:21:57.154878+00:00",
+      "last_scrape": "2026-12-31T15:37:19.235181+00:00",
       "last_error": ""
     },
     {
@@ -682,7 +684,7 @@
       "latest_published": "2026-12-31T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 26,
-      "last_scrape": "2026-12-31T15:34:11.893280+00:00",
+      "last_scrape": "2026-12-31T15:50:07.006747+00:00",
       "last_error": ""
     },
     {
@@ -696,24 +698,55 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1003,
-      "average_quality": 95,
+      "average_words": 992,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 9,
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 8,
         "reader:semantic-rich-v1": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 12,
-      "latest_published": "2026-12-31T12:25:12.858000+00:00",
+      "latest_published": "2026-12-31T15:36:59.877000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-31T12:43:30.161984+00:00",
+      "last_scrape": "2026-12-31T15:50:04.362801+00:00",
       "last_error": ""
     }
   ],
   "issues": [
+    {
+      "severity": "critical",
+      "code": "scrape_error",
+      "message": "Scoop recorded a scraping error.",
+      "detail": "403 Client Error: Forbidden for url: https://globalnews.ca/news/12211025/new-brunswick-top-baby-names-2026",
+      "story_id": "fb72dd906b86f989",
+      "source": "Global News Canada",
+      "title": "Hello Noah and Olivia! New Brunswick reveals most popular baby names of 2026",
+      "url": "https://globalnews.ca/news/12211025/new-brunswick-top-baby-names-2026",
+      "published": "2026-12-31T15:47:14+00:00",
+      "content_status": "failed",
+      "word_count": 0,
+      "quality_score": 0,
+      "extraction_method": "failed:request"
+    },
+    {
+      "severity": "critical",
+      "code": "failed_body",
+      "message": "Article extraction failed.",
+      "detail": "",
+      "story_id": "fb72dd906b86f989",
+      "source": "Global News Canada",
+      "title": "Hello Noah and Olivia! New Brunswick reveals most popular baby names of 2026",
+      "url": "https://globalnews.ca/news/12211025/new-brunswick-top-baby-names-2026",
+      "published": "2026-12-31T15:47:14+00:00",
+      "content_status": "failed",
+      "word_count": 0,
+      "quality_score": 0,
+      "extraction_method": "failed:request"
+    },
     {
       "severity": "critical",
       "code": "status_mismatch",
@@ -788,6 +821,36 @@
       "word_count": 719,
       "quality_score": 97,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "7c63da503f84c4d4",
+      "source": "Toronto Star",
+      "title": "Rocker Carole Pope, hockey star Marie-Philip Poulin among Order of Canada appointees",
+      "url": "https://www.thestar.com/news/canada/rocker-carole-pope-hockey-star-marie-philip-poulin-among-order-of-canada-appointees/article_b953c0cd-dd37-516f-8e09-5f1084dd4863.html",
+      "published": "2026-12-31T14:00:00+00:00",
+      "content_status": "full",
+      "word_count": 209,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "7c63da503f84c4d4",
+      "source": "Toronto Star",
+      "title": "Rocker Carole Pope, hockey star Marie-Philip Poulin among Order of Canada appointees",
+      "url": "https://www.thestar.com/news/canada/rocker-carole-pope-hockey-star-marie-philip-poulin-among-order-of-canada-appointees/article_b953c0cd-dd37-516f-8e09-5f1084dd4863.html",
+      "published": "2026-12-31T14:00:00+00:00",
+      "content_status": "full",
+      "word_count": 209,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1364,6 +1427,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "fb72dd906b86f989",
+      "source": "Global News Canada",
+      "title": "Hello Noah and Olivia! New Brunswick reveals most popular baby names of 2026",
+      "url": "https://globalnews.ca/news/12211025/new-brunswick-top-baby-names-2026",
+      "published": "2026-12-31T15:47:14+00:00",
+      "content_status": "failed",
+      "word_count": 0,
+      "quality_score": 0,
+      "extraction_method": "failed:request"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "27af34688c557a10",
       "source": "Global News Canada",
       "title": "Key tax changes Canadians can expect in 2027",
@@ -1371,21 +1449,6 @@
       "published": "2026-12-31T11:00:41+00:00",
       "content_status": "full",
       "word_count": 887,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "b6520daa02058aad",
-      "source": "Global News Canada",
-      "title": "Liberal MP Bardish Chagger tabled constituent petition to axe Ukraine aid",
-      "url": "https://globalnews.ca/news/12210410/liberal-mp-tabled-constituent-petition-to-end-ukraine-aid",
-      "published": "2026-12-30T21:38:45+00:00",
-      "content_status": "full",
-      "word_count": 679,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -1649,21 +1712,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "c7366aff53da6fb3",
-      "source": "The Globe and Mail",
-      "title": "B.C. implements student loan safeguards for private institutions to prevent fraud",
-      "url": "https://www.theglobeandmail.com/canada/article-bc-implements-student-loan-safeguards-prevent-fraud",
-      "published": "2026-12-30T22:50:55.398000+00:00",
-      "content_status": "full",
-      "word_count": 894,
-      "quality_score": 94,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "f802244da655fa39",
       "source": "The Globe and Mail",
       "title": "B.C. port trucking regulator a model for wage recovery, working conditions, advocates say",
@@ -1829,6 +1877,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "9642f78a61ddac7b",
+      "source": "The Globe and Mail",
+      "title": "This new year, Canada needs to resolve to make reconciliation actually mean something",
+      "url": "https://www.theglobeandmail.com/opinion/article-canada-needs-to-make-reconciliation-mean-something",
+      "published": "2026-12-31T15:36:59.877000+00:00",
+      "content_status": "full",
+      "word_count": 787,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "3fcad5e360011441",
       "source": "Toronto Star",
       "title": "'An optimistic future': Canadian astronaut reflects on 2027 from 400 km straight up",
@@ -1851,21 +1914,6 @@
       "published": "2026-12-31T09:00:10+00:00",
       "content_status": "full",
       "word_count": 27,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "dc621af1f5d3c65c",
-      "source": "Toronto Star",
-      "title": "'Where are the parents?' Doug Ford asks after Boxing Day fights at Square One mall",
-      "url": "https://www.thestar.com/news/ontario/where-are-the-parents-doug-ford-asks-after-boxing-day-fights-at-square-one-mall/article_06b026d9-b509-5a10-a3bf-362c696d2e57.html",
-      "published": "2026-12-30T18:13:33+00:00",
-      "content_status": "full",
-      "word_count": 460,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -1973,6 +2021,21 @@
       "word_count": 351,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "7c63da503f84c4d4",
+      "source": "Toronto Star",
+      "title": "Rocker Carole Pope, hockey star Marie-Philip Poulin among Order of Canada appointees",
+      "url": "https://www.thestar.com/news/canada/rocker-carole-pope-hockey-star-marie-philip-poulin-among-order-of-canada-appointees/article_b953c0cd-dd37-516f-8e09-5f1084dd4863.html",
+      "published": "2026-12-31T14:00:00+00:00",
+      "content_status": "full",
+      "word_count": 209,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     }
   ],
   "stories": [
@@ -2369,6 +2432,47 @@
       ]
     },
     {
+      "id": "fb72dd906b86f989",
+      "source": "Global News Canada",
+      "title": "Hello Noah and Olivia! New Brunswick reveals most popular baby names of 2026",
+      "url": "https://globalnews.ca/news/12211025/new-brunswick-top-baby-names-2026",
+      "published": "2026-12-31T15:47:14+00:00",
+      "audit_status": "fail",
+      "audit_score": 27,
+      "critical_count": 2,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "failed",
+      "word_count": 0,
+      "paragraph_count": 0,
+      "inline_image_count": 0,
+      "quality_score": 0,
+      "quality_grade": "poor",
+      "extraction_method": "failed:request",
+      "extraction_profile": "unknown",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "scrape_error",
+          "message": "Scoop recorded a scraping error.",
+          "detail": "403 Client Error: Forbidden for url: https://globalnews.ca/news/12211025/new-brunswick-top-baby-names-2026"
+        },
+        {
+          "severity": "critical",
+          "code": "failed_body",
+          "message": "Article extraction failed.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "d82da3a05ebe187e",
       "source": "Global News Canada",
       "title": "U.S. eyeing caps on foreign student athletes. What it means for Canadians",
@@ -2621,35 +2725,6 @@
       "word_count": 849,
       "paragraph_count": 29,
       "inline_image_count": 6,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "b6520daa02058aad",
-      "source": "Global News Canada",
-      "title": "Liberal MP Bardish Chagger tabled constituent petition to axe Ukraine aid",
-      "url": "https://globalnews.ca/news/12210410/liberal-mp-tabled-constituent-petition-to-end-ukraine-aid",
-      "published": "2026-12-30T21:38:45+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 679,
-      "paragraph_count": 23,
-      "inline_image_count": 3,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
@@ -2967,6 +3042,35 @@
       ]
     },
     {
+      "id": "9642f78a61ddac7b",
+      "source": "The Globe and Mail",
+      "title": "This new year, Canada needs to resolve to make reconciliation actually mean something",
+      "url": "https://www.theglobeandmail.com/opinion/article-canada-needs-to-make-reconciliation-mean-something",
+      "published": "2026-12-31T15:36:59.877000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 787,
+      "paragraph_count": 16,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "f43ef6b3972968b7",
       "source": "The Globe and Mail",
       "title": "From spacewalks to shaving, Canadian astronaut Joshua Kutryk reflects on 2027",
@@ -3226,35 +3330,6 @@
       "paragraph_count": 21,
       "inline_image_count": 0,
       "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c7366aff53da6fb3",
-      "source": "The Globe and Mail",
-      "title": "B.C. implements student loan safeguards for private institutions to prevent fraud",
-      "url": "https://www.theglobeandmail.com/canada/article-bc-implements-student-loan-safeguards-prevent-fraud",
-      "published": "2026-12-30T22:50:55.398000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 894,
-      "paragraph_count": 31,
-      "inline_image_count": 0,
-      "quality_score": 94,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "globe",
@@ -3559,6 +3634,47 @@
       ]
     },
     {
+      "id": "7c63da503f84c4d4",
+      "source": "Toronto Star",
+      "title": "Rocker Carole Pope, hockey star Marie-Philip Poulin among Order of Canada appointees",
+      "url": "https://www.thestar.com/news/canada/rocker-carole-pope-hockey-star-marie-philip-poulin-among-order-of-canada-appointees/article_b953c0cd-dd37-516f-8e09-5f1084dd4863.html",
+      "published": "2026-12-31T14:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 209,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "ebdf5725ec16e86e",
       "source": "Toronto Star",
       "title": "Canada's top diplomat and her American counterpart discuss U.S. airstrikes on Cuba",
@@ -3816,35 +3932,6 @@
       "content_status": "full",
       "word_count": 421,
       "paragraph_count": 23,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "dc621af1f5d3c65c",
-      "source": "Toronto Star",
-      "title": "'Where are the parents?' Doug Ford asks after Boxing Day fights at Square One mall",
-      "url": "https://www.thestar.com/news/ontario/where-are-the-parents-doug-ford-asks-after-boxing-day-fights-at-square-one-mall/article_06b026d9-b509-5a10-a3bf-362c696d2e57.html",
-      "published": "2026-12-30T18:13:33+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 460,
-      "paragraph_count": 17,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
