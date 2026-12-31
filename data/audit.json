@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-31T09:08:08.190057+00:00",
-  "generated_at_london": "2026-12-31T04:08:08.190057-05:00",
-  "news_generated_at": "2026-12-31T09:04:54.081351+00:00",
+  "generated_at": "2026-12-31T09:22:09.571805+00:00",
+  "generated_at_london": "2026-12-31T04:22:09.571805-05:00",
+  "news_generated_at": "2026-12-31T09:21:10.339730+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 344,
+    "archive_story_count": 349,
     "source_count": 28,
     "audited_story_count": 73,
     "pass_story_count": 68,
@@ -14,9 +14,9 @@
     "fail_story_count": 0,
     "critical_issue_count": 0,
     "warning_issue_count": 5,
-    "info_issue_count": 80,
-    "healthy_source_count": 4,
-    "review_source_count": 4,
+    "info_issue_count": 81,
+    "healthy_source_count": 5,
+    "review_source_count": 3,
     "error_source_count": 0,
     "waiting_source_count": 20
   },
@@ -99,32 +99,6 @@
       "tracked": 30,
       "last_scrape": "2026-12-31T01:46:32.647180+00:00",
       "last_error": ""
-    },
-    {
-      "source": "Toronto Star",
-      "status": "review",
-      "collector_status": "degraded",
-      "profile": "star",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 544,
-      "average_quality": 96,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2026-12-30T21:39:20+00:00",
-      "found_this_run": 0,
-      "tracked": 30,
-      "last_scrape": "2026-12-30T21:51:31.619883+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "104.7 Heart FM",
@@ -630,7 +604,7 @@
       "latest_published": "2026-12-30T22:16:10.350000+00:00",
       "found_this_run": 10,
       "tracked": 29,
-      "last_scrape": "2026-12-31T08:50:21.174353+00:00",
+      "last_scrape": "2026-12-31T09:06:39.482703+00:00",
       "last_error": ""
     },
     {
@@ -683,7 +657,7 @@
       "latest_published": "2026-12-31T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 27,
-      "last_scrape": "2026-12-31T09:03:47.236358+00:00",
+      "last_scrape": "2026-12-31T09:19:50.910222+00:00",
       "last_error": ""
     },
     {
@@ -697,19 +671,48 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 877,
-      "average_quality": 95,
+      "average_words": 880,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 11,
-      "latest_published": "2026-12-31T01:43:48.559000+00:00",
+      "info_issues": 12,
+      "latest_published": "2026-12-31T09:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-31T02:02:01.035688+00:00",
+      "last_scrape": "2026-12-31T09:19:49.419985+00:00",
+      "last_error": ""
+    },
+    {
+      "source": "Toronto Star",
+      "status": "healthy",
+      "collector_status": "healthy",
+      "profile": "star",
+      "sample_size": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0,
+      "pass_rate": 100,
+      "usable_body_rate": 80,
+      "average_words": 430,
+      "average_quality": 82,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "trafilatura:fallback": 3,
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 6
+      },
+      "critical_issues": 0,
+      "warning_issues": 0,
+      "info_issues": 10,
+      "latest_published": "2026-12-31T09:00:18+00:00",
+      "found_this_run": 9,
+      "tracked": 30,
+      "last_scrape": "2026-12-31T09:19:55.846159+00:00",
       "last_error": ""
     }
   ],
@@ -1826,18 +1829,48 @@
     },
     {
       "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "c23c56d7b5084b27",
+      "source": "The Globe and Mail",
+      "title": "Steep home-price declines leave more Canadians underwater on their mortgages",
+      "url": "https://www.theglobeandmail.com/business/article-more-canadians-underwater-on-their-mortgages-equifax",
+      "published": "2026-12-31T09:00:00+00:00",
+      "content_status": "full",
+      "word_count": 962,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "53de2216089ad782",
+      "story_id": "c23c56d7b5084b27",
       "source": "The Globe and Mail",
-      "title": "Report details Soviet spy quest for Canadian technology half a century ago",
-      "url": "https://www.theglobeandmail.com/canada/article-soviet-spies-coveted-canadas-technology-report",
-      "published": "2026-12-30T11:46:23.147000+00:00",
+      "title": "Steep home-price declines leave more Canadians underwater on their mortgages",
+      "url": "https://www.theglobeandmail.com/business/article-more-canadians-underwater-on-their-mortgages-equifax",
+      "published": "2026-12-31T09:00:00+00:00",
       "content_status": "full",
-      "word_count": 926,
-      "quality_score": 94,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 962,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "0f511996b0e6e129",
+      "source": "Toronto Star",
+      "title": "'Spirit of solidarity' brings Canadians together, Governor General says",
+      "url": "https://www.thestar.com/news/canada/spirit-of-solidarity-brings-canadians-together-governor-general-says/article_252b44c8-552b-529d-95b7-a8fd5d517be6.html",
+      "published": "2026-12-31T09:00:10+00:00",
+      "content_status": "summary",
+      "word_count": 0,
+      "quality_score": 30,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
@@ -1874,45 +1907,30 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "9d1dc0ab8044939f",
+      "story_id": "ebdf5725ec16e86e",
       "source": "Toronto Star",
-      "title": "Calgary pair arrested after people on dating app extorted, threatened with hammer",
-      "url": "https://www.thestar.com/news/canada/alberta/calgary-pair-arrested-after-people-on-dating-app-extorted-threatened-with-hammer/article_4ae21ddd-0401-5784-8be7-44bcf1dc96f8.html",
-      "published": "2026-12-30T17:31:25+00:00",
+      "title": "Canada's top diplomat and her American counterpart discuss U.S. airstrikes on Cuba",
+      "url": "https://www.thestar.com/news/canada/canada-s-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba/article_cb85a859-cbf3-59c8-b441-f4b8b31a94e8.html",
+      "published": "2026-12-31T09:00:18+00:00",
       "content_status": "full",
-      "word_count": 485,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 233,
+      "quality_score": 69,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "fc2823374daaebff",
+      "story_id": "6486124a7e0b17ac",
       "source": "Toronto Star",
-      "title": "Crews work to restore power as outages drag on in parts of Atlantic Canada",
-      "url": "https://www.thestar.com/news/canada/crews-work-to-restore-power-as-outages-drag-on-in-parts-of-atlantic-canada/article_ecbbed52-a6a3-5d85-a0b7-6a94e7f056ca.html",
-      "published": "2026-12-30T10:43:17+00:00",
-      "content_status": "full",
-      "word_count": 433,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "695a365b69774e0f",
-      "source": "Toronto Star",
-      "title": "Groups demand action on workplace violence after nurse killed at Ottawa hospital",
-      "url": "https://www.thestar.com/news/ontario/groups-demand-action-on-workplace-violence-after-nurse-killed-at-ottawa-hospital/article_4f2899d1-d2cd-5ade-9746-bd6c392afbd5.html",
-      "published": "2026-12-30T16:39:44+00:00",
-      "content_status": "full",
-      "word_count": 792,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026",
+      "url": "https://www.thestar.com/news/canada/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_724b443b-58d9-57a2-bf60-f32af5ca76ba.html",
+      "published": "2026-12-31T09:00:03+00:00",
+      "content_status": "summary",
+      "word_count": 54,
+      "quality_score": 62,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1949,15 +1967,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "746b58a06c7f441d",
+      "story_id": "e35f2f870f047f78",
       "source": "Toronto Star",
-      "title": "Liberal MP Bardish Chagger tables petition to end aid to Ukraine and probe corruption",
-      "url": "https://www.thestar.com/news/canada/liberal-mp-bardish-chagger-tables-petition-to-end-aid-to-ukraine-and-probe-corruption/article_18876946-dca7-5e71-9f9b-69bbf8e742c6.html",
-      "published": "2026-12-30T15:54:26+00:00",
+      "title": "NYE to Y2K: Why some partygoers are ringing in the New Year by turning back the clock",
+      "url": "https://www.thestar.com/news/canada/nye-to-y2k-why-some-partygoers-are-ringing-in-the-new-year-by-turning-back-the-clock/article_f5324108-12f9-53b2-92d8-1ea19ea619b4.html",
+      "published": "2026-12-31T09:00:14+00:00",
       "content_status": "full",
-      "word_count": 960,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 816,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
@@ -3007,6 +3025,41 @@
       ]
     },
     {
+      "id": "c23c56d7b5084b27",
+      "source": "The Globe and Mail",
+      "title": "Steep home-price declines leave more Canadians underwater on their mortgages",
+      "url": "https://www.theglobeandmail.com/business/article-more-canadians-underwater-on-their-mortgages-equifax",
+      "published": "2026-12-31T09:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 962,
+      "paragraph_count": 32,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "aefc63f124867120",
       "source": "The Globe and Mail",
       "title": "Christmas Day winds strand thousands of dovekies, an Arctic seabird, across Nova Scotia",
@@ -3258,35 +3311,6 @@
       "content_status": "full",
       "word_count": 1473,
       "paragraph_count": 53,
-      "inline_image_count": 0,
-      "quality_score": 94,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "53de2216089ad782",
-      "source": "The Globe and Mail",
-      "title": "Report details Soviet spy quest for Canadian technology half a century ago",
-      "url": "https://www.theglobeandmail.com/canada/article-soviet-spies-coveted-canadas-technology-report",
-      "published": "2026-12-30T11:46:23.147000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 926,
-      "paragraph_count": 29,
       "inline_image_count": 0,
       "quality_score": 94,
       "quality_grade": "good",
@@ -3593,6 +3617,122 @@
       ]
     },
     {
+      "id": "ebdf5725ec16e86e",
+      "source": "Toronto Star",
+      "title": "Canada's top diplomat and her American counterpart discuss U.S. airstrikes on Cuba",
+      "url": "https://www.thestar.com/news/canada/canada-s-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba/article_cb85a859-cbf3-59c8-b441-f4b8b31a94e8.html",
+      "published": "2026-12-31T09:00:18+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 233,
+      "paragraph_count": 10,
+      "inline_image_count": 3,
+      "quality_score": 69,
+      "quality_grade": "good",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "e35f2f870f047f78",
+      "source": "Toronto Star",
+      "title": "NYE to Y2K: Why some partygoers are ringing in the New Year by turning back the clock",
+      "url": "https://www.thestar.com/news/canada/nye-to-y2k-why-some-partygoers-are-ringing-in-the-new-year-by-turning-back-the-clock/article_f5324108-12f9-53b2-92d8-1ea19ea619b4.html",
+      "published": "2026-12-31T09:00:14+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 816,
+      "paragraph_count": 23,
+      "inline_image_count": 7,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "0f511996b0e6e129",
+      "source": "Toronto Star",
+      "title": "'Spirit of solidarity' brings Canadians together, Governor General says",
+      "url": "https://www.thestar.com/news/canada/spirit-of-solidarity-brings-canadians-together-governor-general-says/article_252b44c8-552b-529d-95b7-a8fd5d517be6.html",
+      "published": "2026-12-31T09:00:10+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 0,
+      "paragraph_count": 0,
+      "inline_image_count": 0,
+      "quality_score": 30,
+      "quality_grade": "poor",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "6486124a7e0b17ac",
+      "source": "Toronto Star",
+      "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026",
+      "url": "https://www.thestar.com/news/canada/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_724b443b-58d9-57a2-bf60-f32af5ca76ba.html",
+      "published": "2026-12-31T09:00:03+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 54,
+      "paragraph_count": 2,
+      "inline_image_count": 5,
+      "quality_score": 62,
+      "quality_grade": "partial",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "6ffa3eedcc508ec5",
       "source": "Toronto Star",
       "title": "Quebec politicians offer condolences to family woman killed in possible femicide",
@@ -3751,122 +3891,6 @@
       "content_status": "full",
       "word_count": 80,
       "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "9d1dc0ab8044939f",
-      "source": "Toronto Star",
-      "title": "Calgary pair arrested after people on dating app extorted, threatened with hammer",
-      "url": "https://www.thestar.com/news/canada/alberta/calgary-pair-arrested-after-people-on-dating-app-extorted-threatened-with-hammer/article_4ae21ddd-0401-5784-8be7-44bcf1dc96f8.html",
-      "published": "2026-12-30T17:31:25+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 485,
-      "paragraph_count": 17,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "695a365b69774e0f",
-      "source": "Toronto Star",
-      "title": "Groups demand action on workplace violence after nurse killed at Ottawa hospital",
-      "url": "https://www.thestar.com/news/ontario/groups-demand-action-on-workplace-violence-after-nurse-killed-at-ottawa-hospital/article_4f2899d1-d2cd-5ade-9746-bd6c392afbd5.html",
-      "published": "2026-12-30T16:39:44+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 792,
-      "paragraph_count": 27,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "746b58a06c7f441d",
-      "source": "Toronto Star",
-      "title": "Liberal MP Bardish Chagger tables petition to end aid to Ukraine and probe corruption",
-      "url": "https://www.thestar.com/news/canada/liberal-mp-bardish-chagger-tables-petition-to-end-aid-to-ukraine-and-probe-corruption/article_18876946-dca7-5e71-9f9b-69bbf8e742c6.html",
-      "published": "2026-12-30T15:54:26+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 960,
-      "paragraph_count": 33,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "fc2823374daaebff",
-      "source": "Toronto Star",
-      "title": "Crews work to restore power as outages drag on in parts of Atlantic Canada",
-      "url": "https://www.thestar.com/news/canada/crews-work-to-restore-power-as-outages-drag-on-in-parts-of-atlantic-canada/article_ecbbed52-a6a3-5d85-a0b7-6a94e7f056ca.html",
-      "published": "2026-12-30T10:43:17+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 433,
-      "paragraph_count": 19,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
