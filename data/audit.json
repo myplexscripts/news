@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-31T16:41:12.760495+00:00",
-  "generated_at_london": "2026-12-31T11:41:12.760495-05:00",
-  "news_generated_at": "2026-12-31T16:38:11.288149+00:00",
+  "generated_at": "2026-12-31T16:54:50.513506+00:00",
+  "generated_at_london": "2026-12-31T11:54:50.513506-05:00",
+  "news_generated_at": "2026-12-31T16:53:53.802212+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 355,
+    "archive_story_count": 356,
     "source_count": 28,
     "audited_story_count": 73,
     "pass_story_count": 67,
     "review_story_count": 3,
     "fail_story_count": 3,
     "critical_issue_count": 3,
-    "warning_issue_count": 3,
+    "warning_issue_count": 4,
     "info_issue_count": 73,
     "healthy_source_count": 4,
     "review_source_count": 4,
@@ -80,24 +80,25 @@
       "collector_status": "healthy",
       "profile": "global",
       "sample_size": 10,
-      "pass": 8,
-      "review": 1,
+      "pass": 9,
+      "review": 0,
       "fail": 1,
-      "pass_rate": 80,
+      "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 471,
-      "average_quality": 96,
+      "average_words": 468,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 1,
-      "warning_issues": 1,
+      "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-31T16:10:21+00:00",
+      "latest_published": "2026-12-31T16:41:58+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-31T16:21:03.611601+00:00",
+      "last_scrape": "2026-12-31T16:52:33.895365+00:00",
       "last_error": ""
     },
     {
@@ -106,24 +107,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
+      "pass": 7,
+      "review": 1,
       "fail": 2,
-      "pass_rate": 80,
+      "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 549,
-      "average_quality": 96,
+      "average_words": 530,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 2,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-31T14:00:00+00:00",
-      "found_this_run": 8,
+      "latest_published": "2026-12-31T15:40:00+00:00",
+      "found_this_run": 9,
       "tracked": 30,
-      "last_scrape": "2026-12-31T11:40:33.391204+00:00",
+      "last_scrape": "2026-12-31T16:52:40.125091+00:00",
       "last_error": ""
     },
     {
@@ -630,7 +632,7 @@
       "latest_published": "2026-12-31T16:32:28.753000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-31T16:34:45.888578+00:00",
+      "last_scrape": "2026-12-31T16:39:56.477496+00:00",
       "last_error": ""
     },
     {
@@ -681,8 +683,8 @@
       "info_issues": 10,
       "latest_published": "2026-12-31T12:00:00+00:00",
       "found_this_run": 10,
-      "tracked": 25,
-      "last_scrape": "2026-12-31T16:37:05.312268+00:00",
+      "tracked": 24,
+      "last_scrape": "2026-12-31T16:52:36.527694+00:00",
       "last_error": ""
     },
     {
@@ -791,18 +793,33 @@
     },
     {
       "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "6d627931a683ddfb",
+      "source": "Toronto Star",
+      "title": "Alberta court orders separatist Jeff Rath to repay $14.4M to First Nation Trust",
+      "url": "https://www.thestar.com/news/canada/alberta/alberta-court-orders-separatist-jeff-rath-to-repay-14-4m-to-first-nation-trust/article_cab89566-0714-54d3-849a-31dc505548de.html",
+      "published": "2026-12-31T15:40:00+00:00",
+      "content_status": "full",
+      "word_count": 236,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
       "code": "too_many_images",
       "message": "Article contains an unusually large number of inline images.",
-      "detail": "9 inline images",
-      "story_id": "0947f5ad7bd35b51",
-      "source": "Global News Canada",
-      "title": "Young cancer warrior Ben Thomas,12, dies surrounded by love on Boxing Day",
-      "url": "https://globalnews.ca/news/12210554/ben-thomas-cancer-death",
-      "published": "2026-12-31T01:37:38+00:00",
+      "detail": "14 inline images",
+      "story_id": "6d627931a683ddfb",
+      "source": "Toronto Star",
+      "title": "Alberta court orders separatist Jeff Rath to repay $14.4M to First Nation Trust",
+      "url": "https://www.thestar.com/news/canada/alberta/alberta-court-orders-separatist-jeff-rath-to-repay-14-4m-to-first-nation-trust/article_cab89566-0714-54d3-849a-31dc505548de.html",
+      "published": "2026-12-31T15:40:00+00:00",
       "content_status": "full",
-      "word_count": 719,
-      "quality_score": 97,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 236,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1364,15 +1381,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "0947f5ad7bd35b51",
+      "story_id": "e6f8ef45e8fd9df3",
       "source": "Global News Canada",
-      "title": "Young cancer warrior Ben Thomas,12, dies surrounded by love on Boxing Day",
-      "url": "https://globalnews.ca/news/12210554/ben-thomas-cancer-death",
-      "published": "2026-12-31T01:37:38+00:00",
+      "title": "U.S. tariff uncertainty looms over Canadian auto, steel sectors",
+      "url": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1",
+      "published": "2026-12-31T16:41:58+00:00",
       "content_status": "full",
-      "word_count": 719,
-      "quality_score": 97,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 685,
+      "quality_score": 83,
+      "extraction_method": "dom:global:main:strict"
     },
     {
       "severity": "info",
@@ -1784,6 +1801,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "6d627931a683ddfb",
+      "source": "Toronto Star",
+      "title": "Alberta court orders separatist Jeff Rath to repay $14.4M to First Nation Trust",
+      "url": "https://www.thestar.com/news/canada/alberta/alberta-court-orders-separatist-jeff-rath-to-repay-14-4m-to-first-nation-trust/article_cab89566-0714-54d3-849a-31dc505548de.html",
+      "published": "2026-12-31T15:40:00+00:00",
+      "content_status": "full",
+      "word_count": 236,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "ebdf5725ec16e86e",
       "source": "Toronto Star",
       "title": "Canada's top diplomat and her American counterpart discuss U.S. airstrikes on Cuba",
@@ -1821,21 +1853,6 @@
       "published": "2026-12-30T20:12:55+00:00",
       "content_status": "full",
       "word_count": 600,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "ff73a3e9d3645040",
-      "source": "Toronto Star",
-      "title": "How an alleged tire scheme grew from a $150,000 complaint to the shutdown of a $1M operation",
-      "url": "https://www.thestar.com/news/ontario/guelph-police-bust-1-million-high-end-tire-fraud/article_5c76ee69-1752-59f3-8d99-e5073788ab54.html",
-      "published": "2026-12-30T18:17:00+00:00",
-      "content_status": "full",
-      "word_count": 421,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -2255,6 +2272,35 @@
       ]
     },
     {
+      "id": "e6f8ef45e8fd9df3",
+      "source": "Global News Canada",
+      "title": "U.S. tariff uncertainty looms over Canadian auto, steel sectors",
+      "url": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1",
+      "published": "2026-12-31T16:41:58+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 685,
+      "paragraph_count": 22,
+      "inline_image_count": 1,
+      "quality_score": 83,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "d2f1fa456cb3c030",
       "source": "Global News Canada",
       "title": "N.S. police watchdog says an arrest that resulted in a broken arm was not criminal",
@@ -2513,41 +2559,6 @@
       "extraction_profile": "global",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "0947f5ad7bd35b51",
-      "source": "Global News Canada",
-      "title": "Young cancer warrior Ben Thomas,12, dies surrounded by love on Boxing Day",
-      "url": "https://globalnews.ca/news/12210554/ben-thomas-cancer-death",
-      "published": "2026-12-31T01:37:38+00:00",
-      "audit_status": "review",
-      "audit_score": 85,
-      "critical_count": 0,
-      "warning_count": 1,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 719,
-      "paragraph_count": 32,
-      "inline_image_count": 9,
-      "quality_score": 97,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "too_many_images",
-          "message": "Article contains an unusually large number of inline images.",
-          "detail": "9 inline images"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -3451,6 +3462,47 @@
       ]
     },
     {
+      "id": "6d627931a683ddfb",
+      "source": "Toronto Star",
+      "title": "Alberta court orders separatist Jeff Rath to repay $14.4M to First Nation Trust",
+      "url": "https://www.thestar.com/news/canada/alberta/alberta-court-orders-separatist-jeff-rath-to-repay-14-4m-to-first-nation-trust/article_cab89566-0714-54d3-849a-31dc505548de.html",
+      "published": "2026-12-31T15:40:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 236,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "7c63da503f84c4d4",
       "source": "Toronto Star",
       "title": "Rocker Carole Pope, hockey star Marie-Philip Poulin among Order of Canada appointees",
@@ -3708,35 +3760,6 @@
       "content_status": "full",
       "word_count": 369,
       "paragraph_count": 26,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "ff73a3e9d3645040",
-      "source": "Toronto Star",
-      "title": "How an alleged tire scheme grew from a $150,000 complaint to the shutdown of a $1M operation",
-      "url": "https://www.thestar.com/news/ontario/guelph-police-bust-1-million-high-end-tire-fraud/article_5c76ee69-1752-59f3-8d99-e5073788ab54.html",
-      "published": "2026-12-30T18:17:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 421,
-      "paragraph_count": 23,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
