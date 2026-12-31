@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-31T22:25:53.777625+00:00",
-  "generated_at_london": "2026-12-31T17:25:53.777625-05:00",
-  "news_generated_at": "2026-12-31T22:22:23.857446+00:00",
+  "generated_at": "2026-12-31T22:39:08.459655+00:00",
+  "generated_at_london": "2026-12-31T17:39:08.459655-05:00",
+  "news_generated_at": "2026-12-31T22:38:11.798284+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 366,
+    "archive_story_count": 367,
     "source_count": 28,
     "audited_story_count": 74,
     "pass_story_count": 72,
@@ -50,7 +50,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -68,10 +68,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-31T20:17:03+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-31T20:31:38.849773+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "104.7 Heart FM",
@@ -578,7 +578,7 @@
       "latest_published": "2026-12-31T19:36:24.768000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-31T22:07:59.144380+00:00",
+      "last_scrape": "2026-12-31T22:24:11.167842+00:00",
       "last_error": ""
     },
     {
@@ -670,19 +670,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 832,
-      "average_quality": 80,
+      "average_words": 711,
+      "average_quality": 78,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "trafilatura:postmedia-last-resort": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2026-12-31T20:16:46+00:00",
+      "latest_published": "2026-12-31T22:25:16+00:00",
       "found_this_run": 10,
-      "tracked": 27,
-      "last_scrape": "2026-12-31T22:20:49.448853+00:00",
+      "tracked": 28,
+      "last_scrape": "2026-12-31T22:36:43.537750+00:00",
       "last_error": ""
     },
     {
@@ -1544,15 +1545,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "8b77771aa780eaec",
+      "story_id": "8994927c2f95a9b6",
       "source": "National Post",
-      "title": "The Liberals’ secret weapon in the House of Commons is an MP who never stops talking",
-      "url": "https://nationalpost.com/news/canadian-politics/the-liberals-secret-weapon-in-the-house-of-commons-is-an-mp-who-never-stops-talking",
-      "published": "2026-12-30T09:00:00+00:00",
-      "content_status": "partial",
-      "word_count": 1404,
-      "quality_score": 83,
-      "extraction_method": "reader:semantic-rich-v1"
+      "title": "Trump to raise tariffs on Canadian autos, parts to 35%",
+      "url": "https://nationalpost.com/news/trump-to-raise-tariffs-on-canadian-autos-parts",
+      "published": "2026-12-31T22:25:16+00:00",
+      "content_status": "full",
+      "word_count": 191,
+      "quality_score": 61,
+      "extraction_method": "trafilatura:postmedia-last-resort"
     },
     {
       "severity": "info",
@@ -3198,6 +3199,35 @@
       ]
     },
     {
+      "id": "8994927c2f95a9b6",
+      "source": "National Post",
+      "title": "Trump to raise tariffs on Canadian autos, parts to 35%",
+      "url": "https://nationalpost.com/news/trump-to-raise-tariffs-on-canadian-autos-parts",
+      "published": "2026-12-31T22:25:16+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 191,
+      "paragraph_count": 6,
+      "inline_image_count": 0,
+      "quality_score": 61,
+      "quality_grade": "partial",
+      "extraction_method": "trafilatura:postmedia-last-resort",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "ec93cbef83e3ff5e",
       "source": "National Post",
       "title": "U.S. Marine Corps removes photo of Canadian soldier from its website after ‘oversight’",
@@ -3443,35 +3473,6 @@
       "content_status": "partial",
       "word_count": 1008,
       "paragraph_count": 29,
-      "inline_image_count": 0,
-      "quality_score": 83,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "8b77771aa780eaec",
-      "source": "National Post",
-      "title": "The Liberals’ secret weapon in the House of Commons is an MP who never stops talking",
-      "url": "https://nationalpost.com/news/canadian-politics/the-liberals-secret-weapon-in-the-house-of-commons-is-an-mp-who-never-stops-talking",
-      "published": "2026-12-30T09:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 1404,
-      "paragraph_count": 48,
       "inline_image_count": 0,
       "quality_score": 83,
       "quality_grade": "good",
