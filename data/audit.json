@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2026-12-31T17:43:07.325195+00:00",
-  "generated_at_london": "2026-12-31T12:43:07.325195-05:00",
-  "news_generated_at": "2026-12-31T17:39:56.499299+00:00",
+  "generated_at": "2026-12-31T17:57:55.738264+00:00",
+  "generated_at_london": "2026-12-31T12:57:55.738264-05:00",
+  "news_generated_at": "2026-12-31T17:56:52.204651+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 362,
+    "archive_story_count": 360,
     "source_count": 28,
     "audited_story_count": 73,
-    "pass_story_count": 68,
-    "review_story_count": 2,
+    "pass_story_count": 67,
+    "review_story_count": 3,
     "fail_story_count": 3,
     "critical_issue_count": 3,
-    "warning_issue_count": 2,
+    "warning_issue_count": 4,
     "info_issue_count": 77,
     "healthy_source_count": 3,
     "review_source_count": 5,
@@ -72,7 +72,7 @@
       "latest_published": "2026-12-31T17:30:20.710000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-31T17:36:54.904023+00:00",
+      "last_scrape": "2026-12-31T17:41:37.103406+00:00",
       "last_error": ""
     },
     {
@@ -98,7 +98,7 @@
       "info_issues": 10,
       "latest_published": "2026-12-31T15:47:49+00:00",
       "found_this_run": 10,
-      "tracked": 15,
+      "tracked": 14,
       "last_scrape": "2026-12-31T16:21:10.237230+00:00",
       "last_error": ""
     },
@@ -131,28 +131,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
+      "pass": 7,
+      "review": 1,
       "fail": 2,
-      "pass_rate": 80,
+      "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 472,
-      "average_quality": 96,
+      "average_words": 461,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 2,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2026-12-31T17:04:40+00:00",
-      "found_this_run": 0,
+      "latest_published": "2026-12-31T17:15:00+00:00",
+      "found_this_run": 8,
       "tracked": 30,
-      "last_scrape": "2026-12-31T17:24:25.802431+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2026-12-31T17:55:20.207023+00:00",
+      "last_error": ""
     },
     {
       "source": "104.7 Heart FM",
@@ -683,7 +684,7 @@
       "latest_published": "2026-12-31T12:00:00+00:00",
       "found_this_run": 10,
       "tracked": 24,
-      "last_scrape": "2026-12-31T17:38:50.039222+00:00",
+      "last_scrape": "2026-12-31T17:55:17.103622+00:00",
       "last_error": ""
     },
     {
@@ -789,6 +790,36 @@
       "word_count": 1305,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "d4a20db14948c107",
+      "source": "Toronto Star",
+      "title": "German city gifted Canada a backup 'Lake Ontario' in jab at Trump. Sister city Belleville is sending Cheezies in return",
+      "url": "https://www.thestar.com/news/canada/german-city-gifted-canada-a-backup-lake-ontario-in-jab-at-trump-sister-city-belleville-is-sending-cheezies-in-return/article_28a21219-cba8-4195-8274-011c0002d6c9.html",
+      "published": "2026-12-31T17:15:00+00:00",
+      "content_status": "full",
+      "word_count": 240,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "14 inline images",
+      "story_id": "d4a20db14948c107",
+      "source": "Toronto Star",
+      "title": "German city gifted Canada a backup 'Lake Ontario' in jab at Trump. Sister city Belleville is sending Cheezies in return",
+      "url": "https://www.thestar.com/news/canada/german-city-gifted-canada-a-backup-lake-ontario-in-jab-at-trump-sister-city-belleville-is-sending-cheezies-in-return/article_28a21219-cba8-4195-8274-011c0002d6c9.html",
+      "published": "2026-12-31T17:15:00+00:00",
+      "content_status": "full",
+      "word_count": 240,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1875,6 +1906,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "d4a20db14948c107",
+      "source": "Toronto Star",
+      "title": "German city gifted Canada a backup 'Lake Ontario' in jab at Trump. Sister city Belleville is sending Cheezies in return",
+      "url": "https://www.thestar.com/news/canada/german-city-gifted-canada-a-backup-lake-ontario-in-jab-at-trump-sister-city-belleville-is-sending-cheezies-in-return/article_28a21219-cba8-4195-8274-011c0002d6c9.html",
+      "published": "2026-12-31T17:15:00+00:00",
+      "content_status": "full",
+      "word_count": 240,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "e35f2f870f047f78",
       "source": "Toronto Star",
       "title": "NYE to Y2K: Why some partygoers are ringing in the New Year by turning back the clock",
@@ -1897,21 +1943,6 @@
       "published": "2026-12-31T17:04:40+00:00",
       "content_status": "full",
       "word_count": 154,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "6ffa3eedcc508ec5",
-      "source": "Toronto Star",
-      "title": "Quebec politicians offer condolences to family woman killed in possible femicide",
-      "url": "https://www.thestar.com/news/canada/quebec/quebec-politicians-offer-condolences-to-family-woman-killed-in-possible-femicide/article_34a9a30f-1b83-579f-bd75-cd47428af52d.html",
-      "published": "2026-12-30T21:39:20+00:00",
-      "content_status": "full",
-      "word_count": 351,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3517,6 +3548,47 @@
       ]
     },
     {
+      "id": "d4a20db14948c107",
+      "source": "Toronto Star",
+      "title": "German city gifted Canada a backup 'Lake Ontario' in jab at Trump. Sister city Belleville is sending Cheezies in return",
+      "url": "https://www.thestar.com/news/canada/german-city-gifted-canada-a-backup-lake-ontario-in-jab-at-trump-sister-city-belleville-is-sending-cheezies-in-return/article_28a21219-cba8-4195-8274-011c0002d6c9.html",
+      "published": "2026-12-31T17:15:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 240,
+      "paragraph_count": 2,
+      "inline_image_count": 14,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "14 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "e8f05d0dd0d7bc55",
       "source": "Toronto Star",
       "title": "Quebec needs more foster families for children with special needs",
@@ -3774,35 +3846,6 @@
       "content_status": "full",
       "word_count": 933,
       "paragraph_count": 29,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "6ffa3eedcc508ec5",
-      "source": "Toronto Star",
-      "title": "Quebec politicians offer condolences to family woman killed in possible femicide",
-      "url": "https://www.thestar.com/news/canada/quebec/quebec-politicians-offer-condolences-to-family-woman-killed-in-possible-femicide/article_34a9a30f-1b83-579f-bd75-cd47428af52d.html",
-      "published": "2026-12-30T21:39:20+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 351,
-      "paragraph_count": 16,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
