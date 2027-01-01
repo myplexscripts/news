@@ -1,8 +1,8 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-01T15:15:37.506584+00:00",
-  "generated_at_london": "2027-01-01T10:15:37.506584-05:00",
+  "generated_at": "2027-01-01T15:18:42.988393+00:00",
+  "generated_at_london": "2027-01-01T10:18:42.988393-05:00",
   "news_generated_at": "2027-01-01T15:14:30.314853+00:00",
   "sample_per_source": 10,
   "overview": {
@@ -14,7 +14,7 @@
     "fail_story_count": 0,
     "critical_issue_count": 0,
     "warning_issue_count": 10,
-    "info_issue_count": 72,
+    "info_issue_count": 74,
     "healthy_source_count": 5,
     "review_source_count": 3,
     "error_source_count": 0,
@@ -589,18 +589,18 @@
       "review": 0,
       "fail": 0,
       "pass_rate": 100,
-      "usable_body_rate": 90,
-      "average_words": 214,
+      "usable_body_rate": 80,
+      "average_words": 209,
       "average_quality": 62,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
-        "embedded-json:ctv": 8,
-        "jsonld:ctv": 1,
-        "ctv:summary-fallback": 1
+        "ctv:summary-fallback": 2,
+        "embedded-json:ctv": 7,
+        "jsonld:ctv": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 7,
+      "info_issues": 9,
       "latest_published": "2027-01-01T15:09:12.903000+00:00",
       "found_this_run": 10,
       "tracked": 30,
@@ -696,12 +696,11 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1062,
-      "average_quality": 76,
+      "average_words": 1066,
+      "average_quality": 75,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "trafilatura:postmedia-repair": 1,
-        "reader:semantic-rich-v1": 9
+        "reader:semantic-rich-v1": 10
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -1103,6 +1102,36 @@
       "word_count": 384,
       "quality_score": 75,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "1b6f1e226991f9d5",
+      "source": "CTV News London",
+      "title": "Overnight fire guts south London business",
+      "url": "https://www.ctvnews.ca/london/article/overnight-fire-guts-south-london-business",
+      "published": "2027-01-01T15:05:30.502000+00:00",
+      "content_status": "full",
+      "word_count": 193,
+      "quality_score": 68,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 12/100",
+      "story_id": "1b6e3593dde1e3f0",
+      "source": "CTV News London",
+      "title": "Structure fire on Lyman Street under investigation",
+      "url": "https://www.ctvnews.ca/london/article/structure-fire-on-lyman-street-under-investigation",
+      "published": "2027-01-01T15:09:12.903000+00:00",
+      "content_status": "summary",
+      "word_count": 17,
+      "quality_score": 40,
+      "extraction_method": "ctv:summary-fallback"
     },
     {
       "severity": "info",
@@ -1580,9 +1609,9 @@
       "url": "https://nationalpost.com/news/canada/zionist-label-demonized-but-must-be-reclaimed-say-advocates",
       "published": "2027-01-01T14:06:56+00:00",
       "content_status": "partial",
-      "word_count": 880,
-      "quality_score": 86,
-      "extraction_method": "trafilatura:postmedia-repair"
+      "word_count": 926,
+      "quality_score": 83,
+      "extraction_method": "reader:semantic-rich-v1"
     },
     {
       "severity": "info",
@@ -1953,20 +1982,27 @@
       "url": "https://www.ctvnews.ca/london/article/structure-fire-on-lyman-street-under-investigation",
       "published": "2027-01-01T15:09:12.903000+00:00",
       "audit_status": "pass",
-      "audit_score": 100,
+      "audit_score": 97,
       "critical_count": 0,
       "warning_count": 0,
-      "info_count": 0,
-      "content_status": "partial",
-      "word_count": 70,
-      "paragraph_count": 5,
+      "info_count": 1,
+      "content_status": "summary",
+      "word_count": 17,
+      "paragraph_count": 1,
       "inline_image_count": 0,
-      "quality_score": 44,
+      "quality_score": 40,
       "quality_grade": "poor",
-      "extraction_method": "embedded-json:ctv",
+      "extraction_method": "ctv:summary-fallback",
       "extraction_profile": "ctv",
-      "local_score": 28,
-      "issues": []
+      "local_score": 12,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 12/100"
+        }
+      ]
     },
     {
       "id": "1b6f1e226991f9d5",
@@ -1975,10 +2011,10 @@
       "url": "https://www.ctvnews.ca/london/article/overnight-fire-guts-south-london-business",
       "published": "2027-01-01T15:05:30.502000+00:00",
       "audit_status": "pass",
-      "audit_score": 100,
+      "audit_score": 97,
       "critical_count": 0,
       "warning_count": 0,
-      "info_count": 0,
+      "info_count": 1,
       "content_status": "full",
       "word_count": 193,
       "paragraph_count": 6,
@@ -1988,7 +2024,14 @@
       "extraction_method": "embedded-json:ctv",
       "extraction_profile": "ctv",
       "local_score": 28,
-      "issues": []
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        }
+      ]
     },
     {
       "id": "1e8ccfeefea7e9d8",
@@ -3235,12 +3278,12 @@
       "warning_count": 0,
       "info_count": 1,
       "content_status": "partial",
-      "word_count": 880,
-      "paragraph_count": 26,
-      "inline_image_count": 3,
-      "quality_score": 86,
-      "quality_grade": "excellent",
-      "extraction_method": "trafilatura:postmedia-repair",
+      "word_count": 926,
+      "paragraph_count": 25,
+      "inline_image_count": 0,
+      "quality_score": 83,
+      "quality_grade": "good",
+      "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
       "local_score": 0,
       "issues": [
