@@ -1,52 +1,26 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-01T02:32:41.299219+00:00",
-  "generated_at_london": "2026-12-31T21:32:41.299219-05:00",
-  "news_generated_at": "2027-01-01T02:31:49.089906+00:00",
+  "generated_at": "2027-01-01T02:49:00.089205+00:00",
+  "generated_at_london": "2026-12-31T21:49:00.089205-05:00",
+  "news_generated_at": "2027-01-01T02:48:12.736537+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 377,
+    "archive_story_count": 378,
     "source_count": 28,
     "audited_story_count": 74,
-    "pass_story_count": 71,
-    "review_story_count": 2,
+    "pass_story_count": 72,
+    "review_story_count": 1,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 2,
+    "warning_issue_count": 1,
     "info_issue_count": 78,
-    "healthy_source_count": 6,
-    "review_source_count": 2,
+    "healthy_source_count": 7,
+    "review_source_count": 1,
     "error_source_count": 0,
     "waiting_source_count": 20
   },
   "source_reports": [
-    {
-      "source": "CTV News Canada",
-      "status": "review",
-      "collector_status": "healthy",
-      "profile": "ctv",
-      "sample_size": 10,
-      "pass": 9,
-      "review": 1,
-      "fail": 0,
-      "pass_rate": 90,
-      "usable_body_rate": 100,
-      "average_words": 527,
-      "average_quality": 82,
-      "primary_method": "embedded-json:ctv",
-      "method_counts": {
-        "embedded-json:ctv": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 1,
-      "info_issues": 11,
-      "latest_published": "2027-01-01T00:58:00.597000+00:00",
-      "found_this_run": 2,
-      "tracked": 30,
-      "last_scrape": "2027-01-01T01:15:13.881970+00:00",
-      "last_error": ""
-    },
     {
       "source": "Toronto Star",
       "status": "review",
@@ -268,7 +242,7 @@
     {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "error",
+      "collector_status": "waiting",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -287,7 +261,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb0lMMjB2TUdJeGRERW9"
+      "last_error": ""
     },
     {
       "source": "Government of Canada News",
@@ -554,6 +528,32 @@
       "last_error": ""
     },
     {
+      "source": "CTV News Canada",
+      "status": "healthy",
+      "collector_status": "healthy",
+      "profile": "ctv",
+      "sample_size": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0,
+      "pass_rate": 100,
+      "usable_body_rate": 100,
+      "average_words": 548,
+      "average_quality": 83,
+      "primary_method": "embedded-json:ctv",
+      "method_counts": {
+        "embedded-json:ctv": 10
+      },
+      "critical_issues": 0,
+      "warning_issues": 0,
+      "info_issues": 11,
+      "latest_published": "2027-01-01T02:42:44.689000+00:00",
+      "found_this_run": 3,
+      "tracked": 30,
+      "last_scrape": "2027-01-01T02:46:42.614573+00:00",
+      "last_error": ""
+    },
+    {
       "source": "CTV News London",
       "status": "healthy",
       "collector_status": "healthy",
@@ -602,7 +602,7 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2026-12-31T18:43:14+00:00",
-      "found_this_run": 10,
+      "found_this_run": 9,
       "tracked": 18,
       "last_scrape": "2026-12-31T21:18:49.729648+00:00",
       "last_error": ""
@@ -682,7 +682,7 @@
       "latest_published": "2027-01-01T00:23:40+00:00",
       "found_this_run": 10,
       "tracked": 29,
-      "last_scrape": "2027-01-01T02:30:29.318377+00:00",
+      "last_scrape": "2027-01-01T02:46:44.111238+00:00",
       "last_error": ""
     },
     {
@@ -728,21 +728,6 @@
       "word_count": 39,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "warning",
-      "code": "image_gallery_leak",
-      "message": "Several images appear consecutively with no article text between them.",
-      "detail": "6 consecutive images",
-      "story_id": "624db5600f92afd4",
-      "source": "CTV News Canada",
-      "title": "Canadians travelling to Caribbean could face longer flights as airlines avoid Cuba",
-      "url": "https://www.ctvnews.ca/canada/article/canadians-travelling-to-caribbean-could-face-longer-flights-as-airlines-avoid-cuba",
-      "published": "2026-12-29T21:06:03.400000+00:00",
-      "content_status": "full",
-      "word_count": 190,
-      "quality_score": 66,
-      "extraction_method": "embedded-json:ctv"
     },
     {
       "severity": "warning",
@@ -794,21 +779,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "624db5600f92afd4",
-      "source": "CTV News Canada",
-      "title": "Canadians travelling to Caribbean could face longer flights as airlines avoid Cuba",
-      "url": "https://www.ctvnews.ca/canada/article/canadians-travelling-to-caribbean-could-face-longer-flights-as-airlines-avoid-cuba",
-      "published": "2026-12-29T21:06:03.400000+00:00",
-      "content_status": "full",
-      "word_count": 190,
-      "quality_score": 66,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "cee1280a72f6798e",
       "source": "CTV News Canada",
       "title": "German town unofficially renames local lake ‘Lake Ontario’",
@@ -817,6 +787,21 @@
       "content_status": "full",
       "word_count": 257,
       "quality_score": 78,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "ebefbeaf76a5150d",
+      "source": "CTV News Canada",
+      "title": "Green grass, little snow as Canadians ring in new year",
+      "url": "https://www.ctvnews.ca/canada/article/green-grass-little-snow-as-canadians-ring-in-new-year",
+      "published": "2027-01-01T02:42:44.689000+00:00",
+      "content_status": "full",
+      "word_count": 399,
+      "quality_score": 81,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -2618,6 +2603,35 @@
       ]
     },
     {
+      "id": "ebefbeaf76a5150d",
+      "source": "CTV News Canada",
+      "title": "Green grass, little snow as Canadians ring in new year",
+      "url": "https://www.ctvnews.ca/canada/article/green-grass-little-snow-as-canadians-ring-in-new-year",
+      "published": "2027-01-01T02:42:44.689000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 399,
+      "paragraph_count": 16,
+      "inline_image_count": 0,
+      "quality_score": 81,
+      "quality_grade": "good",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "e146e738a5c4bbfa",
       "source": "CTV News Canada",
       "title": "Some people in Saskatchewan switch to Newfoundland time zone to ring in New Year",
@@ -2876,41 +2890,6 @@
       "extraction_profile": "ctv",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "624db5600f92afd4",
-      "source": "CTV News Canada",
-      "title": "Canadians travelling to Caribbean could face longer flights as airlines avoid Cuba",
-      "url": "https://www.ctvnews.ca/canada/article/canadians-travelling-to-caribbean-could-face-longer-flights-as-airlines-avoid-cuba",
-      "published": "2026-12-29T21:06:03.400000+00:00",
-      "audit_status": "review",
-      "audit_score": 85,
-      "critical_count": 0,
-      "warning_count": 1,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 190,
-      "paragraph_count": 8,
-      "inline_image_count": 6,
-      "quality_score": 66,
-      "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "image_gallery_leak",
-          "message": "Several images appear consecutively with no article text between them.",
-          "detail": "6 consecutive images"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
