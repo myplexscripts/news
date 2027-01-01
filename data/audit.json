@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-01T08:03:20.843963+00:00",
-  "generated_at_london": "2027-01-01T03:03:20.843963-05:00",
-  "news_generated_at": "2027-01-01T07:59:22.021661+00:00",
+  "generated_at": "2027-01-01T08:17:07.995464+00:00",
+  "generated_at_london": "2027-01-01T03:17:07.995464-05:00",
+  "news_generated_at": "2027-01-01T08:16:00.463285+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 386,
+    "archive_story_count": 389,
     "source_count": 28,
     "audited_story_count": 74,
-    "pass_story_count": 65,
-    "review_story_count": 9,
+    "pass_story_count": 64,
+    "review_story_count": 10,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 10,
+    "warning_issue_count": 13,
     "info_issue_count": 77,
     "healthy_source_count": 7,
     "review_source_count": 1,
@@ -27,25 +27,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 1,
-      "review": 9,
+      "pass": 0,
+      "review": 10,
       "fail": 0,
-      "pass_rate": 10,
+      "pass_rate": 0,
       "usable_body_rate": 100,
-      "average_words": 4988,
-      "average_quality": 94,
-      "primary_method": "reader:semantic-rich-v1",
+      "average_words": 5098,
+      "average_quality": 91,
+      "primary_method": "trafilatura:fallback",
       "method_counts": {
-        "trafilatura:fallback": 2,
-        "reader:semantic-rich-v1": 8
+        "trafilatura:fallback": 5,
+        "reader:semantic-rich-v1": 5
       },
       "critical_issues": 0,
-      "warning_issues": 10,
+      "warning_issues": 13,
       "info_issues": 9,
-      "latest_published": "2027-01-01T07:35:03+00:00",
+      "latest_published": "2027-01-01T07:50:03+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T07:57:55.206076+00:00",
+      "last_scrape": "2027-01-01T08:14:09.828056+00:00",
       "last_error": ""
     },
     {
@@ -142,7 +142,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10003 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "City of London Newsroom",
@@ -195,7 +195,7 @@
     {
       "source": "Fanshawe College Newsroom",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -211,10 +211,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='www.fanshawec.ca', port=443): Max retries exceeded with url: /about-fanshawe/news (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.fanshawec.ca', port=443): Read timed out. (read timeout=8)\"))"
     },
     {
       "source": "Global News London",
@@ -579,7 +579,7 @@
       "latest_published": "2026-12-31T19:36:24.768000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T07:45:01.130225+00:00",
+      "last_scrape": "2027-01-01T08:01:29.625737+00:00",
       "last_error": ""
     },
     {
@@ -683,7 +683,7 @@
       "latest_published": "2027-01-01T00:23:40+00:00",
       "found_this_run": 10,
       "tracked": 29,
-      "last_scrape": "2027-01-01T07:57:49.097192+00:00",
+      "last_scrape": "2027-01-01T08:13:59.909182+00:00",
       "last_error": ""
     },
     {
@@ -714,36 +714,6 @@
     }
   ],
   "issues": [
-    {
-      "severity": "warning",
-      "code": "oversized_body",
-      "message": "Extracted body is unusually long and may contain page furniture.",
-      "detail": "7996 words",
-      "story_id": "3e36fea51153e24f",
-      "source": "Toronto Star",
-      "title": "Trump tariffs live updates: U.S. to impose 35 per cent tariff on Canadian vehicles, auto parts, slaps new duty on refined copper parts",
-      "url": "https://www.thestar.com/politics/federal/trump-canada-tariffs-live/article_2f92bbcc-34a8-4e9f-8703-9d7e13f21f4b.html",
-      "published": "2026-12-31T23:15:00+00:00",
-      "content_status": "full",
-      "word_count": 7996,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "warning",
-      "code": "too_many_images",
-      "message": "Article contains an unusually large number of inline images.",
-      "detail": "16 inline images",
-      "story_id": "3e36fea51153e24f",
-      "source": "Toronto Star",
-      "title": "Trump tariffs live updates: U.S. to impose 35 per cent tariff on Canadian vehicles, auto parts, slaps new duty on refined copper parts",
-      "url": "https://www.thestar.com/politics/federal/trump-canada-tariffs-live/article_2f92bbcc-34a8-4e9f-8703-9d7e13f21f4b.html",
-      "published": "2026-12-31T23:15:00+00:00",
-      "content_status": "full",
-      "word_count": 7996,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
     {
       "severity": "warning",
       "code": "oversized_body",
@@ -786,21 +756,6 @@
       "published": "2027-01-01T07:05:03+00:00",
       "content_status": "full",
       "word_count": 5136,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "warning",
-      "code": "oversized_body",
-      "message": "Extracted body is unusually long and may contain page furniture.",
-      "detail": "4708 words",
-      "story_id": "d576ef2e5c076465",
-      "source": "Toronto Star",
-      "title": "Year in review: A look at events in January 2026",
-      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-january-2026/article_1360a563-931c-56d8-807c-8aacf8d5d9f4.html",
-      "published": "2027-01-01T07:00:03+00:00",
-      "content_status": "full",
-      "word_count": 4708,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -863,6 +818,96 @@
       "word_count": 5334,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "oversized_body",
+      "message": "Extracted body is unusually long and may contain page furniture.",
+      "detail": "4950 words",
+      "story_id": "358ff74c19c92ea8",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in November 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-november-2026/article_5c607062-9898-51ac-be0e-3ab9c97639e4.html",
+      "published": "2027-01-01T07:50:03+00:00",
+      "content_status": "full",
+      "word_count": 4950,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "10 inline images",
+      "story_id": "358ff74c19c92ea8",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in November 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-november-2026/article_5c607062-9898-51ac-be0e-3ab9c97639e4.html",
+      "published": "2027-01-01T07:50:03+00:00",
+      "content_status": "full",
+      "word_count": 4950,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "oversized_body",
+      "message": "Extracted body is unusually long and may contain page furniture.",
+      "detail": "4675 words",
+      "story_id": "562a27154657fc68",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in October 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-october-2026/article_81a3933d-8d0c-5444-b94a-1963112869d9.html",
+      "published": "2027-01-01T07:45:04+00:00",
+      "content_status": "full",
+      "word_count": 4675,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "10 inline images",
+      "story_id": "562a27154657fc68",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in October 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-october-2026/article_81a3933d-8d0c-5444-b94a-1963112869d9.html",
+      "published": "2027-01-01T07:45:04+00:00",
+      "content_status": "full",
+      "word_count": 4675,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "oversized_body",
+      "message": "Extracted body is unusually long and may contain page furniture.",
+      "detail": "5201 words",
+      "story_id": "c57736fecf94cfb4",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in September 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-september-2026/article_7b158da4-237a-54b5-a30d-0efaf5f77322.html",
+      "published": "2027-01-01T07:40:03+00:00",
+      "content_status": "full",
+      "word_count": 5201,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "10 inline images",
+      "story_id": "c57736fecf94cfb4",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in September 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-september-2026/article_7b158da4-237a-54b5-a30d-0efaf5f77322.html",
+      "published": "2027-01-01T07:40:03+00:00",
+      "content_status": "full",
+      "word_count": 5201,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
@@ -1889,36 +1934,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "31ba510de567b68d",
-      "source": "Toronto Star",
-      "title": "Auto sector braces for impact as U.S. tariff deadline approaches",
-      "url": "https://www.thestar.com/news/canada/auto-sector-braces-for-impact-as-u-s-tariff-deadline-approaches/article_e55c84da-9c3a-5dc2-8b0f-b51bf96b120c.html",
-      "published": "2026-12-31T20:17:03+00:00",
-      "content_status": "full",
-      "word_count": 1025,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "3e36fea51153e24f",
-      "source": "Toronto Star",
-      "title": "Trump tariffs live updates: U.S. to impose 35 per cent tariff on Canadian vehicles, auto parts, slaps new duty on refined copper parts",
-      "url": "https://www.thestar.com/politics/federal/trump-canada-tariffs-live/article_2f92bbcc-34a8-4e9f-8703-9d7e13f21f4b.html",
-      "published": "2026-12-31T23:15:00+00:00",
-      "content_status": "full",
-      "word_count": 7996,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "c334bf94f99bffa6",
       "source": "Toronto Star",
       "title": "Year in review: A look at events in August 2026",
@@ -1941,21 +1956,6 @@
       "published": "2027-01-01T07:05:03+00:00",
       "content_status": "full",
       "word_count": 5136,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "d576ef2e5c076465",
-      "source": "Toronto Star",
-      "title": "Year in review: A look at events in January 2026",
-      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-january-2026/article_1360a563-931c-56d8-807c-8aacf8d5d9f4.html",
-      "published": "2027-01-01T07:00:03+00:00",
-      "content_status": "full",
-      "word_count": 4708,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -2018,6 +2018,51 @@
       "word_count": 5334,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "358ff74c19c92ea8",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in November 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-november-2026/article_5c607062-9898-51ac-be0e-3ab9c97639e4.html",
+      "published": "2027-01-01T07:50:03+00:00",
+      "content_status": "full",
+      "word_count": 4950,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "562a27154657fc68",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in October 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-october-2026/article_81a3933d-8d0c-5444-b94a-1963112869d9.html",
+      "published": "2027-01-01T07:45:04+00:00",
+      "content_status": "full",
+      "word_count": 4675,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "c57736fecf94cfb4",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in September 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-september-2026/article_7b158da4-237a-54b5-a30d-0efaf5f77322.html",
+      "published": "2027-01-01T07:40:03+00:00",
+      "content_status": "full",
+      "word_count": 5201,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
     }
   ],
   "stories": [
@@ -3608,6 +3653,129 @@
       ]
     },
     {
+      "id": "358ff74c19c92ea8",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in November 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-november-2026/article_5c607062-9898-51ac-be0e-3ab9c97639e4.html",
+      "published": "2027-01-01T07:50:03+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 4950,
+      "paragraph_count": 60,
+      "inline_image_count": 10,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "oversized_body",
+          "message": "Extracted body is unusually long and may contain page furniture.",
+          "detail": "4950 words"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "10 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "562a27154657fc68",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in October 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-october-2026/article_81a3933d-8d0c-5444-b94a-1963112869d9.html",
+      "published": "2027-01-01T07:45:04+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 4675,
+      "paragraph_count": 56,
+      "inline_image_count": 10,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "oversized_body",
+          "message": "Extracted body is unusually long and may contain page furniture.",
+          "detail": "4675 words"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "10 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "c57736fecf94cfb4",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in September 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-september-2026/article_7b158da4-237a-54b5-a30d-0efaf5f77322.html",
+      "published": "2027-01-01T07:40:03+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 5201,
+      "paragraph_count": 61,
+      "inline_image_count": 10,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "oversized_body",
+          "message": "Extracted body is unusually long and may contain page furniture.",
+          "detail": "5201 words"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "10 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "c334bf94f99bffa6",
       "source": "Toronto Star",
       "title": "Year in review: A look at events in August 2026",
@@ -3838,111 +4006,6 @@
           "message": "Extracted body is unusually long and may contain page furniture.",
           "detail": "5136 words"
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "d576ef2e5c076465",
-      "source": "Toronto Star",
-      "title": "Year in review: A look at events in January 2026",
-      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-january-2026/article_1360a563-931c-56d8-807c-8aacf8d5d9f4.html",
-      "published": "2027-01-01T07:00:03+00:00",
-      "audit_status": "review",
-      "audit_score": 85,
-      "critical_count": 0,
-      "warning_count": 1,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 4708,
-      "paragraph_count": 64,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "oversized_body",
-          "message": "Extracted body is unusually long and may contain page furniture.",
-          "detail": "4708 words"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "3e36fea51153e24f",
-      "source": "Toronto Star",
-      "title": "Trump tariffs live updates: U.S. to impose 35 per cent tariff on Canadian vehicles, auto parts, slaps new duty on refined copper parts",
-      "url": "https://www.thestar.com/politics/federal/trump-canada-tariffs-live/article_2f92bbcc-34a8-4e9f-8703-9d7e13f21f4b.html",
-      "published": "2026-12-31T23:15:00+00:00",
-      "audit_status": "review",
-      "audit_score": 73,
-      "critical_count": 0,
-      "warning_count": 2,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 7996,
-      "paragraph_count": 208,
-      "inline_image_count": 16,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "oversized_body",
-          "message": "Extracted body is unusually long and may contain page furniture.",
-          "detail": "7996 words"
-        },
-        {
-          "severity": "warning",
-          "code": "too_many_images",
-          "message": "Article contains an unusually large number of inline images.",
-          "detail": "16 inline images"
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "31ba510de567b68d",
-      "source": "Toronto Star",
-      "title": "Auto sector braces for impact as U.S. tariff deadline approaches",
-      "url": "https://www.thestar.com/news/canada/auto-sector-braces-for-impact-as-u-s-tariff-deadline-approaches/article_e55c84da-9c3a-5dc2-8b0f-b51bf96b120c.html",
-      "published": "2026-12-31T20:17:03+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1025,
-      "paragraph_count": 35,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
