@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-01T07:16:26.570362+00:00",
-  "generated_at_london": "2027-01-01T02:16:26.570362-05:00",
-  "news_generated_at": "2027-01-01T07:12:46.962654+00:00",
+  "generated_at": "2027-01-01T07:28:51.647548+00:00",
+  "generated_at_london": "2027-01-01T02:28:51.647548-05:00",
+  "news_generated_at": "2027-01-01T07:28:07.647922+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 378,
+    "archive_story_count": 380,
     "source_count": 28,
     "audited_story_count": 74,
-    "pass_story_count": 72,
-    "review_story_count": 1,
+    "pass_story_count": 70,
+    "review_story_count": 3,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 1,
+    "warning_issue_count": 5,
     "info_issue_count": 78,
     "healthy_source_count": 7,
     "review_source_count": 1,
@@ -27,24 +27,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 1,
+      "pass": 6,
+      "review": 3,
       "fail": 1,
-      "pass_rate": 80,
+      "pass_rate": 60,
       "usable_body_rate": 100,
-      "average_words": 1008,
-      "average_quality": 96,
+      "average_words": 1879,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "trafilatura:fallback": 2,
+        "reader:semantic-rich-v1": 8
       },
       "critical_issues": 1,
-      "warning_issues": 1,
+      "warning_issues": 5,
       "info_issues": 10,
-      "latest_published": "2026-12-31T23:15:00+00:00",
+      "latest_published": "2027-01-01T07:05:03+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-31T23:23:45.173456+00:00",
+      "last_scrape": "2027-01-01T07:26:50.350690+00:00",
       "last_error": ""
     },
     {
@@ -141,7 +142,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10001 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "City of London Newsroom",
@@ -578,7 +579,7 @@
       "latest_published": "2026-12-31T19:36:24.768000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T06:59:26.303528+00:00",
+      "last_scrape": "2027-01-01T07:14:33.350956+00:00",
       "last_error": ""
     },
     {
@@ -682,7 +683,7 @@
       "latest_published": "2027-01-01T00:23:40+00:00",
       "found_this_run": 10,
       "tracked": 29,
-      "last_scrape": "2027-01-01T07:11:23.575305+00:00",
+      "last_scrape": "2027-01-01T07:26:45.977396+00:00",
       "last_error": ""
     },
     {
@@ -742,6 +743,66 @@
       "word_count": 5343,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "oversized_body",
+      "message": "Extracted body is unusually long and may contain page furniture.",
+      "detail": "4879 words",
+      "story_id": "a445a4ac25450446",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in February 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-february-2026/article_8f712091-2b24-5889-938c-db87e0e3b43d.html",
+      "published": "2027-01-01T07:05:03+00:00",
+      "content_status": "full",
+      "word_count": 4879,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "10 inline images",
+      "story_id": "a445a4ac25450446",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in February 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-february-2026/article_8f712091-2b24-5889-938c-db87e0e3b43d.html",
+      "published": "2027-01-01T07:05:03+00:00",
+      "content_status": "full",
+      "word_count": 4879,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "oversized_body",
+      "message": "Extracted body is unusually long and may contain page furniture.",
+      "detail": "4707 words",
+      "story_id": "d576ef2e5c076465",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in January 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-january-2026/article_1360a563-931c-56d8-807c-8aacf8d5d9f4.html",
+      "published": "2027-01-01T07:00:03+00:00",
+      "content_status": "full",
+      "word_count": 4707,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "10 inline images",
+      "story_id": "d576ef2e5c076465",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in January 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-january-2026/article_1360a563-931c-56d8-807c-8aacf8d5d9f4.html",
+      "published": "2027-01-01T07:00:03+00:00",
+      "content_status": "full",
+      "word_count": 4707,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
@@ -1798,21 +1859,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "d4a20db14948c107",
-      "source": "Toronto Star",
-      "title": "German city gifted Canada a backup 'Lake Ontario' in jab at Trump. Sister city Belleville is sending Cheezies in return",
-      "url": "https://www.thestar.com/news/canada/german-city-gifted-canada-a-backup-lake-ontario-in-jab-at-trump-sister-city-belleville-is-sending-cheezies-in-return/article_28a21219-cba8-4195-8274-011c0002d6c9.html",
-      "published": "2026-12-31T17:15:00+00:00",
-      "content_status": "full",
-      "word_count": 410,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "fc6119f9ed52af70",
       "source": "Toronto Star",
       "title": "Man suspected in the killing of his ex had been released from detention weeks earlier",
@@ -1820,21 +1866,6 @@
       "published": "2026-12-31T19:32:11+00:00",
       "content_status": "full",
       "word_count": 632,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "e8f05d0dd0d7bc55",
-      "source": "Toronto Star",
-      "title": "Quebec needs more foster families for children with special needs",
-      "url": "https://www.thestar.com/news/canada/quebec/quebec-needs-more-foster-families-for-children-with-special-needs/article_97dffa9a-6ee6-58fc-99e0-cc818377729f.html",
-      "published": "2026-12-31T17:04:40+00:00",
-      "content_status": "full",
-      "word_count": 470,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -1897,6 +1928,36 @@
       "word_count": 668,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "a445a4ac25450446",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in February 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-february-2026/article_8f712091-2b24-5889-938c-db87e0e3b43d.html",
+      "published": "2027-01-01T07:05:03+00:00",
+      "content_status": "full",
+      "word_count": 4879,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "d576ef2e5c076465",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in January 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-january-2026/article_1360a563-931c-56d8-807c-8aacf8d5d9f4.html",
+      "published": "2027-01-01T07:00:03+00:00",
+      "content_status": "full",
+      "word_count": 4707,
+      "quality_score": 86,
+      "extraction_method": "trafilatura:fallback"
     },
     {
       "severity": "info",
@@ -3502,6 +3563,88 @@
       ]
     },
     {
+      "id": "a445a4ac25450446",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in February 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-february-2026/article_8f712091-2b24-5889-938c-db87e0e3b43d.html",
+      "published": "2027-01-01T07:05:03+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 4879,
+      "paragraph_count": 60,
+      "inline_image_count": 10,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "oversized_body",
+          "message": "Extracted body is unusually long and may contain page furniture.",
+          "detail": "4879 words"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "10 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "d576ef2e5c076465",
+      "source": "Toronto Star",
+      "title": "Year in review: A look at events in January 2026",
+      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-january-2026/article_1360a563-931c-56d8-807c-8aacf8d5d9f4.html",
+      "published": "2027-01-01T07:00:03+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 4707,
+      "paragraph_count": 62,
+      "inline_image_count": 10,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "trafilatura:fallback",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "oversized_body",
+          "message": "Extracted body is unusually long and may contain page furniture.",
+          "detail": "4707 words"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "10 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "3e36fea51153e24f",
       "source": "Toronto Star",
       "title": "Trump tariffs live updates: U.S. to impose 35 per cent tariff on Canadian vehicles, auto parts, slaps new duty on refined copper parts",
@@ -3730,64 +3873,6 @@
       "content_status": "full",
       "word_count": 142,
       "paragraph_count": 9,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "d4a20db14948c107",
-      "source": "Toronto Star",
-      "title": "German city gifted Canada a backup 'Lake Ontario' in jab at Trump. Sister city Belleville is sending Cheezies in return",
-      "url": "https://www.thestar.com/news/canada/german-city-gifted-canada-a-backup-lake-ontario-in-jab-at-trump-sister-city-belleville-is-sending-cheezies-in-return/article_28a21219-cba8-4195-8274-011c0002d6c9.html",
-      "published": "2026-12-31T17:15:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 410,
-      "paragraph_count": 17,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "e8f05d0dd0d7bc55",
-      "source": "Toronto Star",
-      "title": "Quebec needs more foster families for children with special needs",
-      "url": "https://www.thestar.com/news/canada/quebec/quebec-needs-more-foster-families-for-children-with-special-needs/article_97dffa9a-6ee6-58fc-99e0-cc818377729f.html",
-      "published": "2026-12-31T17:04:40+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 470,
-      "paragraph_count": 17,
       "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
