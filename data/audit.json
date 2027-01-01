@@ -1,22 +1,22 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-01T10:50:34.679494+00:00",
-  "generated_at_london": "2027-01-01T05:50:34.679494-05:00",
-  "news_generated_at": "2027-01-01T10:47:07.422366+00:00",
+  "generated_at": "2027-01-01T11:03:39.813683+00:00",
+  "generated_at_london": "2027-01-01T06:03:39.813683-05:00",
+  "news_generated_at": "2027-01-01T11:02:44.322650+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 392,
+    "archive_story_count": 393,
     "source_count": 28,
     "audited_story_count": 74,
-    "pass_story_count": 64,
-    "review_story_count": 10,
+    "pass_story_count": 63,
+    "review_story_count": 11,
     "fail_story_count": 0,
     "critical_issue_count": 0,
-    "warning_issue_count": 10,
+    "warning_issue_count": 11,
     "info_issue_count": 76,
-    "healthy_source_count": 6,
-    "review_source_count": 2,
+    "healthy_source_count": 5,
+    "review_source_count": 3,
     "error_source_count": 0,
     "waiting_source_count": 20
   },
@@ -48,9 +48,36 @@
       "last_error": ""
     },
     {
+      "source": "National Post",
+      "status": "review",
+      "collector_status": "healthy",
+      "profile": "postmedia",
+      "sample_size": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0,
+      "pass_rate": 90,
+      "usable_body_rate": 100,
+      "average_words": 1134,
+      "average_quality": 75,
+      "primary_method": "reader:semantic-rich-v1",
+      "method_counts": {
+        "trafilatura:postmedia-last-resort": 1,
+        "reader:semantic-rich-v1": 9
+      },
+      "critical_issues": 0,
+      "warning_issues": 1,
+      "info_issues": 10,
+      "latest_published": "2027-01-01T11:00:00+00:00",
+      "found_this_run": 10,
+      "tracked": 30,
+      "last_scrape": "2027-01-01T11:01:17.036503+00:00",
+      "last_error": ""
+    },
+    {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
       "pass": 1,
@@ -68,10 +95,10 @@
       "warning_issues": 9,
       "info_issues": 9,
       "latest_published": "2027-01-01T10:00:00+00:00",
-      "found_this_run": 0,
+      "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2027-01-01T10:29:54.685177+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_error": ""
     },
     {
       "source": "104.7 Heart FM",
@@ -578,7 +605,7 @@
       "latest_published": "2026-12-31T19:36:24.768000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T10:33:14.887020+00:00",
+      "last_scrape": "2027-01-01T10:49:00.635273+00:00",
       "last_error": ""
     },
     {
@@ -660,32 +687,6 @@
       "last_error": ""
     },
     {
-      "source": "National Post",
-      "status": "healthy",
-      "collector_status": "healthy",
-      "profile": "postmedia",
-      "sample_size": 10,
-      "pass": 10,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 100,
-      "usable_body_rate": 100,
-      "average_words": 727,
-      "average_quality": 74,
-      "primary_method": "reader:semantic-rich-v1",
-      "method_counts": {
-        "reader:semantic-rich-v1": 10
-      },
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 10,
-      "latest_published": "2027-01-01T00:23:40+00:00",
-      "found_this_run": 10,
-      "tracked": 29,
-      "last_scrape": "2027-01-01T10:45:36.147680+00:00",
-      "last_error": ""
-    },
-    {
       "source": "The Globe and Mail",
       "status": "healthy",
       "collector_status": "healthy",
@@ -696,19 +697,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 838,
-      "average_quality": 95,
+      "average_words": 846,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:semantic-rich-v1": 9,
+        "dom:globe:article#content-gate": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 13,
       "latest_published": "2027-01-01T10:00:00+00:00",
-      "found_this_run": 9,
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T10:29:51.402317+00:00",
+      "last_scrape": "2027-01-01T11:01:12.847298+00:00",
       "last_error": ""
     }
   ],
@@ -727,6 +729,21 @@
       "word_count": 1282,
       "quality_score": 91,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "oversized_body",
+      "message": "Extracted body is unusually long and may contain page furniture.",
+      "detail": "4680 words",
+      "story_id": "5c778d052b47ccda",
+      "source": "National Post",
+      "title": "Despite public spats, ‘there’s still a Team Canada approach,’ says the man in charge of keeping provincial peace",
+      "url": "https://nationalpost.com/news/canadian-politics/theres-still-a-team-canada-approach-says-the-man-in-charge-of-keeping-provincial-peace",
+      "published": "2027-01-01T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 4680,
+      "quality_score": 81,
+      "extraction_method": "trafilatura:postmedia-last-resort"
     },
     {
       "severity": "warning",
@@ -1558,15 +1575,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "063ce57c328415cd",
+      "story_id": "5c778d052b47ccda",
       "source": "National Post",
-      "title": "Conservative MP questions Ottawa’s PR targets with many refugees still on social assistance after 10 years",
-      "url": "https://nationalpost.com/news/canada/conservative-mp-questions-ottawas-pr-targets-with-many-refugees-still-on-social-assistance-after-10-years",
-      "published": "2026-12-30T17:39:04+00:00",
-      "content_status": "partial",
-      "word_count": 613,
-      "quality_score": 78,
-      "extraction_method": "reader:semantic-rich-v1"
+      "title": "Despite public spats, ‘there’s still a Team Canada approach,’ says the man in charge of keeping provincial peace",
+      "url": "https://nationalpost.com/news/canadian-politics/theres-still-a-team-canada-approach-says-the-man-in-charge-of-keeping-provincial-peace",
+      "published": "2027-01-01T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 4680,
+      "quality_score": 81,
+      "extraction_method": "trafilatura:postmedia-last-resort"
     },
     {
       "severity": "info",
@@ -1687,6 +1704,21 @@
       "word_count": 1827,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "2d9cf1e313fec1fa",
+      "source": "The Globe and Mail",
+      "title": "Car insurance prices are easing, but you’ll have to seek out savings",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-car-insurance-prices-are-easing-but-youll-have-to-seek-out-savings",
+      "published": "2027-01-01T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 834,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -1851,21 +1883,6 @@
       "content_status": "full",
       "word_count": 386,
       "quality_score": 86,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "9642f78a61ddac7b",
-      "source": "The Globe and Mail",
-      "title": "This new year, Canada needs to resolve to make reconciliation actually mean something",
-      "url": "https://www.theglobeandmail.com/opinion/article-canada-needs-to-make-reconciliation-mean-something",
-      "published": "2026-12-31T15:36:59.877000+00:00",
-      "content_status": "full",
-      "word_count": 754,
-      "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
@@ -3052,6 +3069,35 @@
       ]
     },
     {
+      "id": "2d9cf1e313fec1fa",
+      "source": "The Globe and Mail",
+      "title": "Car insurance prices are easing, but you’ll have to seek out savings",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-car-insurance-prices-are-easing-but-youll-have-to-seek-out-savings",
+      "published": "2027-01-01T10:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 834,
+      "paragraph_count": 26,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "013697aabe0f010b",
       "source": "The Globe and Mail",
       "title": "Ottawa hospital to introduce metal detectors, tighter screening after nurse’s fatal stabbing",
@@ -3273,26 +3319,32 @@
       ]
     },
     {
-      "id": "9642f78a61ddac7b",
-      "source": "The Globe and Mail",
-      "title": "This new year, Canada needs to resolve to make reconciliation actually mean something",
-      "url": "https://www.theglobeandmail.com/opinion/article-canada-needs-to-make-reconciliation-mean-something",
-      "published": "2026-12-31T15:36:59.877000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
+      "id": "5c778d052b47ccda",
+      "source": "National Post",
+      "title": "Despite public spats, ‘there’s still a Team Canada approach,’ says the man in charge of keeping provincial peace",
+      "url": "https://nationalpost.com/news/canadian-politics/theres-still-a-team-canada-approach-says-the-man-in-charge-of-keeping-provincial-peace",
+      "published": "2027-01-01T11:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 85,
       "critical_count": 0,
-      "warning_count": 0,
+      "warning_count": 1,
       "info_count": 1,
       "content_status": "full",
-      "word_count": 754,
-      "paragraph_count": 12,
+      "word_count": 4680,
+      "paragraph_count": 54,
       "inline_image_count": 0,
-      "quality_score": 96,
+      "quality_score": 81,
       "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
+      "extraction_method": "trafilatura:postmedia-last-resort",
+      "extraction_profile": "postmedia",
       "local_score": 0,
       "issues": [
+        {
+          "severity": "warning",
+          "code": "oversized_body",
+          "message": "Extracted body is unusually long and may contain page furniture.",
+          "detail": "4680 words"
+        },
         {
           "severity": "info",
           "code": "low_local_relevance",
@@ -3549,35 +3601,6 @@
       "paragraph_count": 23,
       "inline_image_count": 0,
       "quality_score": 79,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "063ce57c328415cd",
-      "source": "National Post",
-      "title": "Conservative MP questions Ottawa’s PR targets with many refugees still on social assistance after 10 years",
-      "url": "https://nationalpost.com/news/canada/conservative-mp-questions-ottawas-pr-targets-with-many-refugees-still-on-social-assistance-after-10-years",
-      "published": "2026-12-30T17:39:04+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 613,
-      "paragraph_count": 17,
-      "inline_image_count": 0,
-      "quality_score": 78,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "postmedia",
