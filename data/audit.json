@@ -1,9 +1,9 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-01T16:37:12.763114+00:00",
-  "generated_at_london": "2027-01-01T11:37:12.763114-05:00",
-  "news_generated_at": "2027-01-01T16:33:13.839351+00:00",
+  "generated_at": "2027-01-01T16:48:18.560287+00:00",
+  "generated_at_london": "2027-01-01T11:48:18.560287-05:00",
+  "news_generated_at": "2027-01-01T16:47:32.928635+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 404,
@@ -72,7 +72,7 @@
       "latest_published": "2027-01-01T15:59:11.134000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T16:18:53.698642+00:00",
+      "last_scrape": "2027-01-01T16:35:24.365937+00:00",
       "last_error": ""
     },
     {
@@ -104,7 +104,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 3,
@@ -122,10 +122,10 @@
       "warning_issues": 7,
       "info_issues": 10,
       "latest_published": "2027-01-01T15:11:17+00:00",
-      "found_this_run": 9,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2027-01-01T16:31:25.887247+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "104.7 Heart FM",
@@ -618,19 +618,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 748,
-      "average_quality": 94,
+      "average_words": 686,
+      "average_quality": 92,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:citynews:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2027-01-01T16:30:49+00:00",
+      "latest_published": "2027-01-01T16:40:28+00:00",
       "found_this_run": 10,
-      "tracked": 20,
-      "last_scrape": "2027-01-01T16:31:28.557868+00:00",
+      "tracked": 21,
+      "last_scrape": "2027-01-01T16:46:20.279256+00:00",
       "last_error": ""
     },
     {
@@ -708,7 +709,7 @@
       "latest_published": "2027-01-01T14:06:56+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T16:31:21.290964+00:00",
+      "last_scrape": "2027-01-01T16:46:15.962614+00:00",
       "last_error": ""
     }
   ],
@@ -1228,15 +1229,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "7a7f2a3b865aa90e",
+      "story_id": "957e05e8618ad856",
       "source": "CityNews Canada",
-      "title": "Liberal MP tables constituent’s petition to end aid to Ukraine, probe corruption",
-      "url": "https://toronto.citynews.ca/2026/12/30/liberal-mp-petition-end-aid-ukraine",
-      "published": "2026-12-30T15:54:26+00:00",
+      "title": "Maddox Schultz nets most points by 16-year-old Canadian at WJC since Gretzky",
+      "url": "https://toronto.citynews.ca/2027/01/01/maddox-schultz-canada-world-juniors-hockey",
+      "published": "2027-01-01T16:40:28+00:00",
       "content_status": "full",
-      "word_count": 965,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
+      "word_count": 346,
+      "quality_score": 76,
+      "extraction_method": "dom:citynews:article"
     },
     {
       "severity": "info",
@@ -3889,6 +3890,35 @@
       ]
     },
     {
+      "id": "957e05e8618ad856",
+      "source": "CityNews Canada",
+      "title": "Maddox Schultz nets most points by 16-year-old Canadian at WJC since Gretzky",
+      "url": "https://toronto.citynews.ca/2027/01/01/maddox-schultz-canada-world-juniors-hockey",
+      "published": "2027-01-01T16:40:28+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 346,
+      "paragraph_count": 15,
+      "inline_image_count": 0,
+      "quality_score": 76,
+      "quality_grade": "good",
+      "extraction_method": "dom:citynews:article",
+      "extraction_profile": "citynews",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "1cf68230feeabd18",
       "source": "CityNews Canada",
       "title": "Ottawa mental health hospital to beef up security after nurse fatally stabbed",
@@ -4136,35 +4166,6 @@
       "paragraph_count": 41,
       "inline_image_count": 0,
       "quality_score": 86,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "citynews",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "7a7f2a3b865aa90e",
-      "source": "CityNews Canada",
-      "title": "Liberal MP tables constituent’s petition to end aid to Ukraine, probe corruption",
-      "url": "https://toronto.citynews.ca/2026/12/30/liberal-mp-petition-end-aid-ukraine",
-      "published": "2026-12-30T15:54:26+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 965,
-      "paragraph_count": 34,
-      "inline_image_count": 0,
-      "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
       "extraction_profile": "citynews",
