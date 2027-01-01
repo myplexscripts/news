@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-01T00:47:23.517986+00:00",
-  "generated_at_london": "2026-12-31T19:47:23.517986-05:00",
-  "news_generated_at": "2027-01-01T00:43:19.698170+00:00",
+  "generated_at": "2027-01-01T00:59:11.625340+00:00",
+  "generated_at_london": "2026-12-31T19:59:11.625340-05:00",
+  "news_generated_at": "2027-01-01T00:58:23.625451+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 371,
+    "archive_story_count": 372,
     "source_count": 28,
     "audited_story_count": 74,
     "pass_story_count": 72,
@@ -14,7 +14,7 @@
     "fail_story_count": 0,
     "critical_issue_count": 0,
     "warning_issue_count": 2,
-    "info_issue_count": 77,
+    "info_issue_count": 78,
     "healthy_source_count": 6,
     "review_source_count": 2,
     "error_source_count": 0,
@@ -388,7 +388,7 @@
     {
       "source": "London Transit Commission",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -404,10 +404,10 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 3,
+      "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "500 Server Error: Internal Server Error for url: https://www.londontransit.ca/"
     },
     {
       "source": "Middlesex County",
@@ -452,7 +452,7 @@
       "warning_issues": 0,
       "info_issues": 0,
       "latest_published": "",
-      "found_this_run": 9,
+      "found_this_run": 10,
       "tracked": 0,
       "last_scrape": "",
       "last_error": ""
@@ -578,7 +578,7 @@
       "latest_published": "2026-12-31T19:36:24.768000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T00:28:28.140454+00:00",
+      "last_scrape": "2027-01-01T00:45:28.359060+00:00",
       "last_error": ""
     },
     {
@@ -682,7 +682,7 @@
       "latest_published": "2027-01-01T00:23:40+00:00",
       "found_this_run": 10,
       "tracked": 29,
-      "last_scrape": "2027-01-01T00:41:57.158478+00:00",
+      "last_scrape": "2027-01-01T00:57:00.773659+00:00",
       "last_error": ""
     },
     {
@@ -696,20 +696,21 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1016,
-      "average_quality": 95,
+      "average_words": 929,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 9,
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 8,
         "reader:semantic-rich-v1": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
-      "info_issues": 12,
-      "latest_published": "2027-01-01T00:13:47.857000+00:00",
+      "info_issues": 13,
+      "latest_published": "2027-01-01T00:45:49.350000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T00:25:38.070901+00:00",
+      "last_scrape": "2027-01-01T00:56:59.866990+00:00",
       "last_error": ""
     }
   ],
@@ -1631,21 +1632,6 @@
     },
     {
       "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "ec891f762086b96c",
-      "source": "The Globe and Mail",
-      "title": "How AI is reshaping the delivery of emergency medicine at this pediatric hospital",
-      "url": "https://www.theglobeandmail.com/life/article-sickkids-hospital-ai-tools-reshaping-emergency-medicine",
-      "published": "2026-12-31T11:00:00+00:00",
-      "content_status": "full",
-      "word_count": 1491,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1703,6 +1689,36 @@
       "word_count": 801,
       "quality_score": 94,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "21ccf6c46d61553e",
+      "source": "The Globe and Mail",
+      "title": "Parks Canada to spare 800 jobs after $40-million budget boost",
+      "url": "https://www.theglobeandmail.com/canada/article-parks-canada-to-spares-jobs-after-budget-boost",
+      "published": "2027-01-01T00:45:49.350000+00:00",
+      "content_status": "full",
+      "word_count": 620,
+      "quality_score": 81,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "21ccf6c46d61553e",
+      "source": "The Globe and Mail",
+      "title": "Parks Canada to spare 800 jobs after $40-million budget boost",
+      "url": "https://www.theglobeandmail.com/canada/article-parks-canada-to-spares-jobs-after-budget-boost",
+      "published": "2027-01-01T00:45:49.350000+00:00",
+      "content_status": "full",
+      "word_count": 620,
+      "quality_score": 81,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2896,6 +2912,41 @@
       ]
     },
     {
+      "id": "21ccf6c46d61553e",
+      "source": "The Globe and Mail",
+      "title": "Parks Canada to spare 800 jobs after $40-million budget boost",
+      "url": "https://www.theglobeandmail.com/canada/article-parks-canada-to-spares-jobs-after-budget-boost",
+      "published": "2027-01-01T00:45:49.350000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 620,
+      "paragraph_count": 21,
+      "inline_image_count": 0,
+      "quality_score": 81,
+      "quality_grade": "good",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "9ec3fedf039093f5",
       "source": "The Globe and Mail",
       "title": "Ottawa asks top public servants to report in-office compliance",
@@ -3154,35 +3205,6 @@
       "word_count": 958,
       "paragraph_count": 27,
       "inline_image_count": 3,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "ec891f762086b96c",
-      "source": "The Globe and Mail",
-      "title": "How AI is reshaping the delivery of emergency medicine at this pediatric hospital",
-      "url": "https://www.theglobeandmail.com/life/article-sickkids-hospital-ai-tools-reshaping-emergency-medicine",
-      "published": "2026-12-31T11:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1491,
-      "paragraph_count": 36,
-      "inline_image_count": 4,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "dom:semantic-rich-v1",
