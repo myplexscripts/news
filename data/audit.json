@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-01T02:20:04.783223+00:00",
-  "generated_at_london": "2026-12-31T21:20:04.783223-05:00",
-  "news_generated_at": "2027-01-01T02:16:21.728536+00:00",
+  "generated_at": "2027-01-01T02:32:41.299219+00:00",
+  "generated_at_london": "2026-12-31T21:32:41.299219-05:00",
+  "news_generated_at": "2027-01-01T02:31:49.089906+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 376,
+    "archive_story_count": 377,
     "source_count": 28,
     "audited_story_count": 74,
     "pass_story_count": 71,
@@ -268,7 +268,7 @@
     {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -287,7 +287,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb0lMMjB2TUdJeGRERW9"
     },
     {
       "source": "Government of Canada News",
@@ -578,7 +578,7 @@
       "latest_published": "2026-12-31T19:36:24.768000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T02:02:34.853908+00:00",
+      "last_scrape": "2027-01-01T02:18:24.478806+00:00",
       "last_error": ""
     },
     {
@@ -682,7 +682,7 @@
       "latest_published": "2027-01-01T00:23:40+00:00",
       "found_this_run": 10,
       "tracked": 29,
-      "last_scrape": "2027-01-01T02:15:03.420818+00:00",
+      "last_scrape": "2027-01-01T02:30:29.318377+00:00",
       "last_error": ""
     },
     {
@@ -696,12 +696,12 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 884,
-      "average_quality": 95,
+      "average_words": 920,
+      "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
         "dom:semantic-rich-v1": 9,
-        "reader:semantic-rich-v1": 1
+        "dom:globe:main": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -709,7 +709,7 @@
       "latest_published": "2027-01-01T01:58:55.896000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T02:15:02.504129+00:00",
+      "last_scrape": "2027-01-01T02:30:28.429102+00:00",
       "last_error": ""
     }
   ],
@@ -1679,21 +1679,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "2008ddc91f2462f7",
-      "source": "The Globe and Mail",
-      "title": "On the Toronto Islands, aging residents aren’t done resisting yet",
-      "url": "https://www.theglobeandmail.com/canada/article-toronto-islands-residents-community-aging-population-underexposed",
-      "published": "2026-12-31T12:00:00+00:00",
-      "content_status": "full",
-      "word_count": 1190,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "9ec3fedf039093f5",
       "source": "The Globe and Mail",
       "title": "Ottawa asks top public servants to report in-office compliance",
@@ -1778,6 +1763,21 @@
       "word_count": 754,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "f76884ab4c82efc8",
+      "source": "The Globe and Mail",
+      "title": "Will the housing market break out of its slump in 2027? Here are 10 charts to watch",
+      "url": "https://www.theglobeandmail.com/business/article-charts-to-watch-2027-housing-and-households",
+      "published": "2026-12-31T14:00:00+00:00",
+      "content_status": "full",
+      "word_count": 1547,
+      "quality_score": 92,
+      "extraction_method": "dom:globe:main"
     },
     {
       "severity": "info",
@@ -3170,6 +3170,35 @@
       ]
     },
     {
+      "id": "f76884ab4c82efc8",
+      "source": "The Globe and Mail",
+      "title": "Will the housing market break out of its slump in 2027? Here are 10 charts to watch",
+      "url": "https://www.theglobeandmail.com/business/article-charts-to-watch-2027-housing-and-households",
+      "published": "2026-12-31T14:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1547,
+      "paragraph_count": 47,
+      "inline_image_count": 0,
+      "quality_score": 92,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:main",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "f43ef6b3972968b7",
       "source": "The Globe and Mail",
       "title": "From spacewalks to shaving, Canadian astronaut Joshua Kutryk reflects on 2027",
@@ -3196,35 +3225,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "2008ddc91f2462f7",
-      "source": "The Globe and Mail",
-      "title": "On the Toronto Islands, aging residents aren’t done resisting yet",
-      "url": "https://www.theglobeandmail.com/canada/article-toronto-islands-residents-community-aging-population-underexposed",
-      "published": "2026-12-31T12:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1190,
-      "paragraph_count": 42,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
