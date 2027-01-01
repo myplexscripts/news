@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-01T14:30:40.063107+00:00",
-  "generated_at_london": "2027-01-01T09:30:40.063107-05:00",
-  "news_generated_at": "2027-01-01T14:26:48.242397+00:00",
+  "generated_at": "2027-01-01T14:43:29.071518+00:00",
+  "generated_at_london": "2027-01-01T09:43:29.071518-05:00",
+  "news_generated_at": "2027-01-01T14:42:32.057447+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 398,
+    "archive_story_count": 399,
     "source_count": 28,
     "audited_story_count": 74,
     "pass_story_count": 64,
@@ -14,7 +14,7 @@
     "fail_story_count": 0,
     "critical_issue_count": 0,
     "warning_issue_count": 10,
-    "info_issue_count": 75,
+    "info_issue_count": 74,
     "healthy_source_count": 5,
     "review_source_count": 3,
     "error_source_count": 0,
@@ -58,25 +58,26 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 958,
-      "average_quality": 94,
+      "average_words": 1012,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 1,
-      "info_issues": 12,
-      "latest_published": "2027-01-01T12:00:00+00:00",
-      "found_this_run": 9,
+      "info_issues": 11,
+      "latest_published": "2027-01-01T14:00:00+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T12:19:38.774031+00:00",
+      "last_scrape": "2027-01-01T14:41:11.172171+00:00",
       "last_error": ""
     },
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 2,
@@ -94,10 +95,10 @@
       "warning_issues": 8,
       "info_issues": 9,
       "latest_published": "2027-01-01T11:00:04+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2027-01-01T11:32:56.510293+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "104.7 Heart FM",
@@ -294,7 +295,7 @@
     {
       "source": "Google News London Discovery",
       "status": "waiting",
-      "collector_status": "waiting",
+      "collector_status": "error",
       "profile": "generic",
       "sample_size": 0,
       "pass": 0,
@@ -313,7 +314,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": ""
+      "last_error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR0l4ZERGNkNnb"
     },
     {
       "source": "Government of Canada News",
@@ -604,7 +605,7 @@
       "latest_published": "2026-12-31T19:36:24.768000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T14:14:20.242095+00:00",
+      "last_scrape": "2027-01-01T14:29:00.980206+00:00",
       "last_error": ""
     },
     {
@@ -709,7 +710,7 @@
       "latest_published": "2027-01-01T14:06:56+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T14:25:20.100392+00:00",
+      "last_scrape": "2027-01-01T14:41:12.000375+00:00",
       "last_error": ""
     }
   ],
@@ -1706,6 +1707,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "42128ddbb15f13b2",
+      "source": "The Globe and Mail",
+      "title": "Committed: Making a long-distance relationship work isn’t easy – neither is making a transatlantic romcom",
+      "url": "https://www.theglobeandmail.com/culture/film-and-tv/television/article-committed-making-a-long-distance-relationship-work-and-neither-is",
+      "published": "2027-01-01T14:00:00+00:00",
+      "content_status": "full",
+      "word_count": 1142,
+      "quality_score": 90,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1807,36 +1823,6 @@
       "content_status": "partial",
       "word_count": 690,
       "quality_score": 86,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "21ccf6c46d61553e",
-      "source": "The Globe and Mail",
-      "title": "Parks Canada to spare 800 jobs after $40-million budget boost",
-      "url": "https://www.theglobeandmail.com/canada/article-parks-canada-to-spares-jobs-after-budget-boost",
-      "published": "2027-01-01T00:45:49.350000+00:00",
-      "content_status": "full",
-      "word_count": 607,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "21ccf6c46d61553e",
-      "source": "The Globe and Mail",
-      "title": "Parks Canada to spare 800 jobs after $40-million budget boost",
-      "url": "https://www.theglobeandmail.com/canada/article-parks-canada-to-spares-jobs-after-budget-boost",
-      "published": "2027-01-01T00:45:49.350000+00:00",
-      "content_status": "full",
-      "word_count": 607,
-      "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
@@ -2980,6 +2966,35 @@
       ]
     },
     {
+      "id": "42128ddbb15f13b2",
+      "source": "The Globe and Mail",
+      "title": "Committed: Making a long-distance relationship work isn’t easy – neither is making a transatlantic romcom",
+      "url": "https://www.theglobeandmail.com/culture/film-and-tv/television/article-committed-making-a-long-distance-relationship-work-and-neither-is",
+      "published": "2027-01-01T14:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1142,
+      "paragraph_count": 33,
+      "inline_image_count": 2,
+      "quality_score": 90,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "412fa45a35c3cb96",
       "source": "The Globe and Mail",
       "title": "Alcorn Partners bucks industry norms with decades-long investment horizons",
@@ -3231,41 +3246,6 @@
       "content_status": "full",
       "word_count": 972,
       "paragraph_count": 30,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "21ccf6c46d61553e",
-      "source": "The Globe and Mail",
-      "title": "Parks Canada to spare 800 jobs after $40-million budget boost",
-      "url": "https://www.theglobeandmail.com/canada/article-parks-canada-to-spares-jobs-after-budget-boost",
-      "published": "2027-01-01T00:45:49.350000+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 607,
-      "paragraph_count": 20,
       "inline_image_count": 1,
       "quality_score": 96,
       "quality_grade": "good",
