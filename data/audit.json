@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-01T11:06:28.263364+00:00",
-  "generated_at_london": "2027-01-01T06:06:28.263364-05:00",
-  "news_generated_at": "2027-01-01T11:02:44.322650+00:00",
+  "generated_at": "2027-01-01T11:19:10.494671+00:00",
+  "generated_at_london": "2027-01-01T06:19:10.494671-05:00",
+  "news_generated_at": "2027-01-01T11:18:20.349066+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 393,
+    "archive_story_count": 396,
     "source_count": 28,
     "audited_story_count": 74,
     "pass_story_count": 63,
@@ -71,13 +71,13 @@
       "latest_published": "2027-01-01T11:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T11:01:17.036503+00:00",
+      "last_scrape": "2027-01-01T11:17:05.057451+00:00",
       "last_error": ""
     },
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 1,
@@ -95,10 +95,10 @@
       "warning_issues": 9,
       "info_issues": 9,
       "latest_published": "2027-01-01T10:00:00+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2027-01-01T10:29:54.685177+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "104.7 Heart FM",
@@ -605,7 +605,7 @@
       "latest_published": "2026-12-31T19:36:24.768000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T10:49:00.635273+00:00",
+      "last_scrape": "2027-01-01T11:04:48.582473+00:00",
       "last_error": ""
     },
     {
@@ -645,19 +645,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 485,
-      "average_quality": 96,
+      "average_words": 531,
+      "average_quality": 95,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:global:main:strict": 1,
+        "dom:semantic-rich-v1": 9
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 10,
-      "latest_published": "2027-01-01T10:00:24+00:00",
+      "latest_published": "2027-01-01T11:00:35+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T10:03:13.376755+00:00",
+      "last_scrape": "2027-01-01T11:17:00.515479+00:00",
       "last_error": ""
     },
     {
@@ -697,19 +698,20 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 842,
+      "average_words": 822,
       "average_quality": 94,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 10
+        "dom:globe:article#content-gate": 2,
+        "dom:semantic-rich-v1": 8
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 13,
-      "latest_published": "2027-01-01T10:00:00+00:00",
+      "latest_published": "2027-01-01T11:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T11:01:12.847298+00:00",
+      "last_scrape": "2027-01-01T11:17:04.641685+00:00",
       "last_error": ""
     }
   ],
@@ -1334,6 +1336,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "c0b103346fba51ba",
+      "source": "Global News Canada",
+      "title": "6 in 10 Canadians optimistic about their finances in 2027: Ipsos poll",
+      "url": "https://globalnews.ca/news/12202735/finances-outlook-2027-ipsos-poll",
+      "published": "2027-01-01T11:00:35+00:00",
+      "content_status": "full",
+      "word_count": 643,
+      "quality_score": 83,
+      "extraction_method": "dom:global:main:strict"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "d946c3ef1b7e33e1",
       "source": "Global News Canada",
       "title": "After announcing cuts, Parks Canada funding boost will spare 800 jobs",
@@ -1371,21 +1388,6 @@
       "published": "2026-12-31T20:20:39+00:00",
       "content_status": "full",
       "word_count": 407,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "c34f76c4e0ccdfeb",
-      "source": "Global News Canada",
-      "title": "Hi Henry! Nova Scotia reveals most popular baby names for 2026",
-      "url": "https://globalnews.ca/news/12211090/nova-scotia-most-popular-baby-names-2026",
-      "published": "2026-12-31T17:00:38+00:00",
-      "content_status": "full",
-      "word_count": 185,
       "quality_score": 96,
       "extraction_method": "dom:semantic-rich-v1"
     },
@@ -1694,21 +1696,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "97590266c24fa53c",
-      "source": "The Globe and Mail",
-      "title": "Blues legend Donnie Walsh was an inspiration for The Blues Brothers",
-      "url": "https://www.theglobeandmail.com/canada/article-blues-legend-donnie-walsh-downchild-inspiration-for-the-blues-brothers",
-      "published": "2026-12-31T22:09:27.138000+00:00",
-      "content_status": "full",
-      "word_count": 1827,
-      "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "2d9cf1e313fec1fa",
       "source": "The Globe and Mail",
       "title": "Car insurance prices are easing, but you’ll have to seek out savings",
@@ -1841,6 +1828,21 @@
     },
     {
       "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "3892d1b3c94645a0",
+      "source": "The Globe and Mail",
+      "title": "Ottawa must say no to the costly, redundant Alto high-speed rail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-ottawa-alto-high-speed-rail-costly-redundant",
+      "published": "2027-01-01T11:00:00+00:00",
+      "content_status": "full",
+      "word_count": 708,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
@@ -1874,15 +1876,15 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "4e0769a3863b032a",
+      "story_id": "d7f7365c53527147",
       "source": "The Globe and Mail",
-      "title": "Pitching in: A scholarship fund for Toronto Metropolitan University students",
-      "url": "https://www.theglobeandmail.com/business/article-pitching-in-a-scholarship-fund-for-toronto-metropolitan-university",
-      "published": "2026-12-31T20:30:00+00:00",
+      "title": "Right whale recovery depends on allowing its mothers to thrive",
+      "url": "https://www.theglobeandmail.com/canada/science/article-right-whale-population-recovery-mothers",
+      "published": "2027-01-01T11:00:00+00:00",
       "content_status": "full",
-      "word_count": 386,
-      "quality_score": 86,
-      "extraction_method": "dom:semantic-rich-v1"
+      "word_count": 1304,
+      "quality_score": 97,
+      "extraction_method": "dom:globe:article#content-gate"
     },
     {
       "severity": "info",
@@ -2418,6 +2420,35 @@
       ]
     },
     {
+      "id": "c0b103346fba51ba",
+      "source": "Global News Canada",
+      "title": "6 in 10 Canadians optimistic about their finances in 2027: Ipsos poll",
+      "url": "https://globalnews.ca/news/12202735/finances-outlook-2027-ipsos-poll",
+      "published": "2027-01-01T11:00:35+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 643,
+      "paragraph_count": 19,
+      "inline_image_count": 1,
+      "quality_score": 83,
+      "quality_grade": "good",
+      "extraction_method": "dom:global:main:strict",
+      "extraction_profile": "global",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "87b3a26cd38ba494",
       "source": "Global News Canada",
       "title": "What a smuggled hard drive revealed about AI in the lucrative scam industry",
@@ -2663,35 +2694,6 @@
       "content_status": "full",
       "word_count": 271,
       "paragraph_count": 12,
-      "inline_image_count": 1,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "global",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c34f76c4e0ccdfeb",
-      "source": "Global News Canada",
-      "title": "Hi Henry! Nova Scotia reveals most popular baby names for 2026",
-      "url": "https://globalnews.ca/news/12211090/nova-scotia-most-popular-baby-names-2026",
-      "published": "2026-12-31T17:00:38+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 185,
-      "paragraph_count": 9,
       "inline_image_count": 1,
       "quality_score": 96,
       "quality_grade": "good",
@@ -3010,6 +3012,64 @@
       ]
     },
     {
+      "id": "d7f7365c53527147",
+      "source": "The Globe and Mail",
+      "title": "Right whale recovery depends on allowing its mothers to thrive",
+      "url": "https://www.theglobeandmail.com/canada/science/article-right-whale-population-recovery-mothers",
+      "published": "2027-01-01T11:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 1304,
+      "paragraph_count": 37,
+      "inline_image_count": 4,
+      "quality_score": 97,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "3892d1b3c94645a0",
+      "source": "The Globe and Mail",
+      "title": "Ottawa must say no to the costly, redundant Alto high-speed rail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-ottawa-alto-high-speed-rail-costly-redundant",
+      "published": "2027-01-01T11:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 708,
+      "paragraph_count": 18,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "5e3d4158e9640d79",
       "source": "The Globe and Mail",
       "title": "He was sentenced for bigamy, decorated for bravery and never lost his connection to Canada",
@@ -3251,64 +3311,6 @@
           "message": "Story has no hero image.",
           "detail": ""
         },
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "97590266c24fa53c",
-      "source": "The Globe and Mail",
-      "title": "Blues legend Donnie Walsh was an inspiration for The Blues Brothers",
-      "url": "https://www.theglobeandmail.com/canada/article-blues-legend-donnie-walsh-downchild-inspiration-for-the-blues-brothers",
-      "published": "2026-12-31T22:09:27.138000+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1827,
-      "paragraph_count": 44,
-      "inline_image_count": 2,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "4e0769a3863b032a",
-      "source": "The Globe and Mail",
-      "title": "Pitching in: A scholarship fund for Toronto Metropolitan University students",
-      "url": "https://www.theglobeandmail.com/business/article-pitching-in-a-scholarship-fund-for-toronto-metropolitan-university",
-      "published": "2026-12-31T20:30:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 386,
-      "paragraph_count": 10,
-      "inline_image_count": 0,
-      "quality_score": 86,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
         {
           "severity": "info",
           "code": "low_local_relevance",
