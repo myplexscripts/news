@@ -1,24 +1,24 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-01T16:51:14.900586+00:00",
-  "generated_at_london": "2027-01-01T11:51:14.900586-05:00",
-  "news_generated_at": "2027-01-01T16:47:32.928635+00:00",
+  "generated_at": "2027-01-01T17:05:08.855322+00:00",
+  "generated_at_london": "2027-01-01T12:05:08.855322-05:00",
+  "news_generated_at": "2027-01-01T17:03:57.513029+00:00",
   "sample_per_source": 10,
   "overview": {
     "archive_story_count": 404,
     "source_count": 28,
-    "audited_story_count": 74,
-    "pass_story_count": 65,
+    "audited_story_count": 75,
+    "pass_story_count": 66,
     "review_story_count": 9,
     "fail_story_count": 0,
     "critical_issue_count": 0,
     "warning_issue_count": 9,
-    "info_issue_count": 75,
-    "healthy_source_count": 4,
+    "info_issue_count": 76,
+    "healthy_source_count": 5,
     "review_source_count": 4,
     "error_source_count": 0,
-    "waiting_source_count": 20
+    "waiting_source_count": 19
   },
   "source_reports": [
     {
@@ -72,7 +72,7 @@
       "latest_published": "2027-01-01T15:59:11.134000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T16:35:24.365937+00:00",
+      "last_scrape": "2027-01-01T16:49:30.912776+00:00",
       "last_error": ""
     },
     {
@@ -104,7 +104,7 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
       "pass": 3,
@@ -122,10 +122,10 @@
       "warning_issues": 7,
       "info_issues": 10,
       "latest_published": "2027-01-01T15:11:17+00:00",
-      "found_this_run": 0,
+      "found_this_run": 10,
       "tracked": 30,
       "last_scrape": "2027-01-01T16:31:25.887247+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_error": ""
     },
     {
       "source": "104.7 Heart FM",
@@ -416,30 +416,6 @@
       "last_error": ""
     },
     {
-      "source": "London Health Sciences Centre",
-      "status": "waiting",
-      "collector_status": "waiting",
-      "profile": "generic",
-      "sample_size": 0,
-      "pass": 0,
-      "review": 0,
-      "fail": 0,
-      "pass_rate": 0,
-      "usable_body_rate": 0,
-      "average_words": 0,
-      "average_quality": 0,
-      "primary_method": "unknown",
-      "method_counts": {},
-      "critical_issues": 0,
-      "warning_issues": 0,
-      "info_issues": 0,
-      "latest_published": "",
-      "found_this_run": 10,
-      "tracked": 0,
-      "last_scrape": "",
-      "last_error": ""
-    },
-    {
       "source": "London Transit Commission",
       "status": "waiting",
       "collector_status": "waiting",
@@ -660,6 +636,32 @@
       "last_error": ""
     },
     {
+      "source": "London Health Sciences Centre",
+      "status": "healthy",
+      "collector_status": "healthy",
+      "profile": "generic",
+      "sample_size": 1,
+      "pass": 1,
+      "review": 0,
+      "fail": 0,
+      "pass_rate": 100,
+      "usable_body_rate": 100,
+      "average_words": 247,
+      "average_quality": 54,
+      "primary_method": "dom:generic:main",
+      "method_counts": {
+        "dom:generic:main": 1
+      },
+      "critical_issues": 0,
+      "warning_issues": 0,
+      "info_issues": 1,
+      "latest_published": "2027-01-01T05:00:00+00:00",
+      "found_this_run": 10,
+      "tracked": 1,
+      "last_scrape": "2027-01-01T17:00:42.148817+00:00",
+      "last_error": ""
+    },
+    {
       "source": "London Police Service",
       "status": "healthy",
       "collector_status": "healthy",
@@ -696,11 +698,12 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1066,
+      "average_words": 1042,
       "average_quality": 75,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "reader:semantic-rich-v1": 9,
+        "dom:postmedia:article:strict": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
@@ -708,7 +711,7 @@
       "latest_published": "2027-01-01T14:06:56+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-01T16:46:15.962614+00:00",
+      "last_scrape": "2027-01-01T17:02:19.095175+00:00",
       "last_error": ""
     }
   ],
@@ -1453,6 +1456,21 @@
       "code": "missing_hero_image",
       "message": "Story has no hero image.",
       "detail": "",
+      "story_id": "05627b76b7c74e18",
+      "source": "London Health Sciences Centre",
+      "title": "London Health Sciences Centre welcomes first baby of 2027",
+      "url": "https://www.lhsc.on.ca/news/london-health-sciences-centre-welcomes-first-baby-of-2027",
+      "published": "2027-01-01T05:00:00+00:00",
+      "content_status": "partial",
+      "word_count": 247,
+      "quality_score": 54,
+      "extraction_method": "dom:generic:main"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
       "story_id": "2c91b6c736364b9a",
       "source": "London Police Service",
       "title": "Armed robbery",
@@ -1513,21 +1531,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "e6254394536c4844",
-      "source": "National Post",
-      "title": "Canadian auto sector hopes for off-ramp from Trump’s 50% tariff",
-      "url": "https://nationalpost.com/news/canada/canadian-auto-sector-hopes-for-off-ramp-from-trumps-50-tariff",
-      "published": "2026-12-31T09:00:00+00:00",
-      "content_status": "partial",
-      "word_count": 756,
-      "quality_score": 83,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "5c778d052b47ccda",
       "source": "National Post",
       "title": "Despite public spats, ‘there’s still a Team Canada approach,’ says the man in charge of keeping provincial peace",
@@ -1567,6 +1570,21 @@
       "word_count": 580,
       "quality_score": 74,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "c95fca00f2486d67",
+      "source": "National Post",
+      "title": "Marie-Philip Poulin, 13 other Montrealers named to Order of Canada",
+      "url": "https://nationalpost.com/news/marie-philip-poulin-order-of-canada-montrealers",
+      "published": "2026-12-31T17:43:57+00:00",
+      "content_status": "full",
+      "word_count": 517,
+      "quality_score": 81,
+      "extraction_method": "dom:postmedia:article:strict"
     },
     {
       "severity": "info",
@@ -2363,6 +2381,35 @@
       "extraction_method": "dom:semantic-rich-v1",
       "extraction_profile": "police",
       "local_score": 100,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "05627b76b7c74e18",
+      "source": "London Health Sciences Centre",
+      "title": "London Health Sciences Centre welcomes first baby of 2027",
+      "url": "https://www.lhsc.on.ca/news/london-health-sciences-centre-welcomes-first-baby-of-2027",
+      "published": "2027-01-01T05:00:00+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "partial",
+      "word_count": 247,
+      "paragraph_count": 4,
+      "inline_image_count": 0,
+      "quality_score": 54,
+      "quality_grade": "partial",
+      "extraction_method": "dom:generic:main",
+      "extraction_profile": "generic",
+      "local_score": 61,
       "issues": [
         {
           "severity": "info",
@@ -3499,6 +3546,35 @@
       ]
     },
     {
+      "id": "c95fca00f2486d67",
+      "source": "National Post",
+      "title": "Marie-Philip Poulin, 13 other Montrealers named to Order of Canada",
+      "url": "https://nationalpost.com/news/marie-philip-poulin-order-of-canada-montrealers",
+      "published": "2026-12-31T17:43:57+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 517,
+      "paragraph_count": 14,
+      "inline_image_count": 0,
+      "quality_score": 81,
+      "quality_grade": "good",
+      "extraction_method": "dom:postmedia:article:strict",
+      "extraction_profile": "postmedia",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "421c08e341bf369d",
       "source": "National Post",
       "title": "Ex-soldier who came home from Afghanistan hearing voices has reduced moral responsibility for stabbing strangers, judge says",
@@ -3512,35 +3588,6 @@
       "content_status": "partial",
       "word_count": 1080,
       "paragraph_count": 33,
-      "inline_image_count": 0,
-      "quality_score": 83,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "postmedia",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "e6254394536c4844",
-      "source": "National Post",
-      "title": "Canadian auto sector hopes for off-ramp from Trump’s 50% tariff",
-      "url": "https://nationalpost.com/news/canada/canadian-auto-sector-hopes-for-off-ramp-from-trumps-50-tariff",
-      "published": "2026-12-31T09:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "partial",
-      "word_count": 756,
-      "paragraph_count": 22,
       "inline_image_count": 0,
       "quality_score": 83,
       "quality_grade": "good",
