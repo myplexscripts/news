@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-01T00:15:41.663479+00:00",
-  "generated_at_london": "2026-12-31T19:15:41.663479-05:00",
-  "news_generated_at": "2027-01-01T00:11:50.400807+00:00",
+  "generated_at": "2027-01-01T00:27:41.362838+00:00",
+  "generated_at_london": "2026-12-31T19:27:41.362838-05:00",
+  "news_generated_at": "2027-01-01T00:26:55.310001+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 369,
+    "archive_story_count": 371,
     "source_count": 28,
     "audited_story_count": 74,
     "pass_story_count": 72,
@@ -44,13 +44,13 @@
       "latest_published": "2027-01-01T00:00:08.130000+00:00",
       "found_this_run": 2,
       "tracked": 30,
-      "last_scrape": "2027-01-01T00:10:26.017280+00:00",
+      "last_scrape": "2027-01-01T00:13:30.681923+00:00",
       "last_error": ""
     },
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -68,10 +68,10 @@
       "warning_issues": 1,
       "info_issues": 10,
       "latest_published": "2026-12-31T23:15:00+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2026-12-31T23:23:45.173456+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "104.7 Heart FM",
@@ -578,7 +578,7 @@
       "latest_published": "2026-12-31T19:36:24.768000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-31T23:57:50.599131+00:00",
+      "last_scrape": "2027-01-01T00:13:36.199744+00:00",
       "last_error": ""
     },
     {
@@ -682,7 +682,7 @@
       "latest_published": "2026-12-31T23:36:13+00:00",
       "found_this_run": 10,
       "tracked": 29,
-      "last_scrape": "2027-01-01T00:10:29.349671+00:00",
+      "last_scrape": "2027-01-01T00:25:39.779300+00:00",
       "last_error": ""
     },
     {
@@ -696,20 +696,21 @@
       "fail": 0,
       "pass_rate": 100,
       "usable_body_rate": 100,
-      "average_words": 1047,
-      "average_quality": 94,
+      "average_words": 1020,
+      "average_quality": 93,
       "primary_method": "dom:semantic-rich-v1",
       "method_counts": {
-        "dom:semantic-rich-v1": 9,
+        "dom:globe:article#content-gate": 2,
+        "dom:semantic-rich-v1": 7,
         "reader:semantic-rich-v1": 1
       },
       "critical_issues": 0,
       "warning_issues": 0,
       "info_issues": 12,
-      "latest_published": "2026-12-31T22:09:27.138000+00:00",
+      "latest_published": "2027-01-01T00:13:47.857000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2026-12-31T22:20:48.116686+00:00",
+      "last_scrape": "2027-01-01T00:25:38.070901+00:00",
       "last_error": ""
     }
   ],
@@ -1646,6 +1647,36 @@
     },
     {
       "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "d9edc6cbf928f394",
+      "source": "The Globe and Mail",
+      "title": "Nova Scotia quietly eliminates law that would have regulated bar bouncers",
+      "url": "https://www.theglobeandmail.com/canada/article-nova-scotia-quietly-eliminates-security-and-investigative-services-act",
+      "published": "2027-01-01T00:07:43.419000+00:00",
+      "content_status": "full",
+      "word_count": 823,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "d9edc6cbf928f394",
+      "source": "The Globe and Mail",
+      "title": "Nova Scotia quietly eliminates law that would have regulated bar bouncers",
+      "url": "https://www.theglobeandmail.com/canada/article-nova-scotia-quietly-eliminates-security-and-investigative-services-act",
+      "published": "2027-01-01T00:07:43.419000+00:00",
+      "content_status": "full",
+      "word_count": 823,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
@@ -1664,6 +1695,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "9ec3fedf039093f5",
+      "source": "The Globe and Mail",
+      "title": "Ottawa asks top public servants to report in-office compliance",
+      "url": "https://www.theglobeandmail.com/canada/article-ottawa-top-public-servants-in-office-compliance",
+      "published": "2027-01-01T00:13:47.857000+00:00",
+      "content_status": "full",
+      "word_count": 819,
+      "quality_score": 86,
+      "extraction_method": "dom:globe:article#content-gate"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "4e0769a3863b032a",
       "source": "The Globe and Mail",
       "title": "Pitching in: A scholarship fund for Toronto Metropolitan University students",
@@ -1672,36 +1718,6 @@
       "content_status": "partial",
       "word_count": 394,
       "quality_score": 86,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "missing_hero_image",
-      "message": "Story has no hero image.",
-      "detail": "",
-      "story_id": "c23c56d7b5084b27",
-      "source": "The Globe and Mail",
-      "title": "Steep home-price declines leave more Canadians underwater on their mortgages",
-      "url": "https://www.theglobeandmail.com/business/article-more-canadians-underwater-on-their-mortgages-equifax",
-      "published": "2026-12-31T09:00:00+00:00",
-      "content_status": "full",
-      "word_count": 927,
-      "quality_score": 89,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "c23c56d7b5084b27",
-      "source": "The Globe and Mail",
-      "title": "Steep home-price declines leave more Canadians underwater on their mortgages",
-      "url": "https://www.theglobeandmail.com/business/article-more-canadians-underwater-on-their-mortgages-equifax",
-      "published": "2026-12-31T09:00:00+00:00",
-      "content_status": "full",
-      "word_count": 927,
-      "quality_score": 89,
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
@@ -1717,21 +1733,6 @@
       "content_status": "full",
       "word_count": 958,
       "quality_score": 96,
-      "extraction_method": "dom:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "e8a244a2f82fe811",
-      "source": "The Globe and Mail",
-      "title": "This Vancouver deacon and DJ is mixing his faith with his artistic pursuits",
-      "url": "https://www.theglobeandmail.com/canada/article-vancouver-deacon-dj-zak-santiago-mixing-faith-artistic-pursuits",
-      "published": "2026-12-31T10:00:00+00:00",
-      "content_status": "full",
-      "word_count": 988,
-      "quality_score": 92,
       "extraction_method": "dom:semantic-rich-v1"
     },
     {
@@ -2896,6 +2897,70 @@
       ]
     },
     {
+      "id": "9ec3fedf039093f5",
+      "source": "The Globe and Mail",
+      "title": "Ottawa asks top public servants to report in-office compliance",
+      "url": "https://www.theglobeandmail.com/canada/article-ottawa-top-public-servants-in-office-compliance",
+      "published": "2027-01-01T00:13:47.857000+00:00",
+      "audit_status": "pass",
+      "audit_score": 97,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 819,
+      "paragraph_count": 27,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "d9edc6cbf928f394",
+      "source": "The Globe and Mail",
+      "title": "Nova Scotia quietly eliminates law that would have regulated bar bouncers",
+      "url": "https://www.theglobeandmail.com/canada/article-nova-scotia-quietly-eliminates-security-and-investigative-services-act",
+      "published": "2027-01-01T00:07:43.419000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 823,
+      "paragraph_count": 32,
+      "inline_image_count": 0,
+      "quality_score": 86,
+      "quality_grade": "excellent",
+      "extraction_method": "dom:globe:article#content-gate",
+      "extraction_profile": "globe",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "97590266c24fa53c",
       "source": "The Globe and Mail",
       "title": "Blues legend Donnie Walsh was an inspiration for The Blues Brothers",
@@ -3125,70 +3190,6 @@
       "extraction_profile": "globe",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "e8a244a2f82fe811",
-      "source": "The Globe and Mail",
-      "title": "This Vancouver deacon and DJ is mixing his faith with his artistic pursuits",
-      "url": "https://www.theglobeandmail.com/canada/article-vancouver-deacon-dj-zak-santiago-mixing-faith-artistic-pursuits",
-      "published": "2026-12-31T10:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 988,
-      "paragraph_count": 28,
-      "inline_image_count": 6,
-      "quality_score": 92,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "c23c56d7b5084b27",
-      "source": "The Globe and Mail",
-      "title": "Steep home-price declines leave more Canadians underwater on their mortgages",
-      "url": "https://www.theglobeandmail.com/business/article-more-canadians-underwater-on-their-mortgages-equifax",
-      "published": "2026-12-31T09:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 94,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 2,
-      "content_status": "full",
-      "word_count": 927,
-      "paragraph_count": 28,
-      "inline_image_count": 1,
-      "quality_score": 89,
-      "quality_grade": "good",
-      "extraction_method": "dom:semantic-rich-v1",
-      "extraction_profile": "globe",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "missing_hero_image",
-          "message": "Story has no hero image.",
-          "detail": ""
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
