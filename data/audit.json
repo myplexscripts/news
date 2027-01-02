@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-02T10:02:48.439420+00:00",
-  "generated_at_london": "2027-01-02T05:02:48.439420-05:00",
-  "news_generated_at": "2027-01-02T09:58:26.951014+00:00",
+  "generated_at": "2027-01-02T10:16:02.856272+00:00",
+  "generated_at_london": "2027-01-02T05:16:02.856272-05:00",
+  "news_generated_at": "2027-01-02T10:14:54.413122+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 419,
+    "archive_story_count": 421,
     "source_count": 28,
     "audited_story_count": 75,
-    "pass_story_count": 72,
-    "review_story_count": 1,
-    "fail_story_count": 2,
-    "critical_issue_count": 2,
-    "warning_issue_count": 1,
+    "pass_story_count": 71,
+    "review_story_count": 3,
+    "fail_story_count": 1,
+    "critical_issue_count": 1,
+    "warning_issue_count": 5,
     "info_issue_count": 76,
     "healthy_source_count": 6,
     "review_source_count": 3,
@@ -72,7 +72,7 @@
       "latest_published": "2027-01-01T21:42:53.783000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-02T09:44:42.417611+00:00",
+      "last_scrape": "2027-01-02T10:00:20.233955+00:00",
       "last_error": ""
     },
     {
@@ -81,24 +81,25 @@
       "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 8,
-      "review": 0,
-      "fail": 2,
-      "pass_rate": 80,
+      "pass": 7,
+      "review": 2,
+      "fail": 1,
+      "pass_rate": 70,
       "usable_body_rate": 100,
-      "average_words": 673,
-      "average_quality": 96,
+      "average_words": 646,
+      "average_quality": 93,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 2,
+        "reader:semantic-rich-v1": 8
       },
-      "critical_issues": 2,
-      "warning_issues": 0,
+      "critical_issues": 1,
+      "warning_issues": 4,
       "info_issues": 10,
-      "latest_published": "2027-01-02T01:35:00+00:00",
+      "latest_published": "2027-01-02T10:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-02T02:56:30.498375+00:00",
+      "last_scrape": "2027-01-02T10:13:09.535633+00:00",
       "last_error": ""
     },
     {
@@ -685,7 +686,7 @@
       "latest_published": "2027-01-01T14:06:56+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-02T09:57:00.442628+00:00",
+      "last_scrape": "2027-01-02T10:13:04.803872+00:00",
       "last_error": ""
     },
     {
@@ -720,21 +721,6 @@
       "severity": "critical",
       "code": "status_mismatch",
       "message": "Story is marked full but the extracted body is extremely short.",
-      "detail": "56 words",
-      "story_id": "3e30197da44e4981",
-      "source": "Toronto Star",
-      "title": "Baby zebra on the lam in rural Hamilton after New Year’s Eve escape",
-      "url": "https://www.thestar.com/news/baby-zebra-on-the-lam-in-rural-hamilton-after-new-year-s-eve-escape/article_4643a5ab-9fef-4d28-84e9-fd608c3179f6.html",
-      "published": "2027-01-01T17:45:00+00:00",
-      "content_status": "full",
-      "word_count": 56,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "critical",
-      "code": "status_mismatch",
-      "message": "Story is marked full but the extracted body is extremely short.",
       "detail": "68 words",
       "story_id": "3c1b300876afb068",
       "source": "Toronto Star",
@@ -760,6 +746,66 @@
       "word_count": 1282,
       "quality_score": 91,
       "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "7d9d8237011aa48a",
+      "source": "Toronto Star",
+      "title": "He survived cancer. Now he braves hours of Toronto gridlock to help others in the same battle",
+      "url": "https://www.thestar.com/news/gta/he-survived-cancer-now-he-braves-hours-of-toronto-gridlock-to-help-others-in-the-same-battle/article_685fb688-95de-4e63-b83e-691f38046d80.html",
+      "published": "2027-01-02T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 200,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "7d9d8237011aa48a",
+      "source": "Toronto Star",
+      "title": "He survived cancer. Now he braves hours of Toronto gridlock to help others in the same battle",
+      "url": "https://www.thestar.com/news/gta/he-survived-cancer-now-he-braves-hours-of-toronto-gridlock-to-help-others-in-the-same-battle/article_685fb688-95de-4e63-b83e-691f38046d80.html",
+      "published": "2027-01-02T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 200,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "e4598bf61dc82188",
+      "source": "Toronto Star",
+      "title": "Ottawa cracks down on immigrants who vow to leave Quebec, demanding proof they’ll do it",
+      "url": "https://www.thestar.com/news/canada/why-some-canadian-immigrants-face-new-demands-for-proof-they-will-leave-quebec/article_89b64791-a8fd-4db5-9a3d-111446e67e72.html",
+      "published": "2027-01-02T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 192,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "e4598bf61dc82188",
+      "source": "Toronto Star",
+      "title": "Ottawa cracks down on immigrants who vow to leave Quebec, demanding proof they’ll do it",
+      "url": "https://www.thestar.com/news/canada/why-some-canadian-immigrants-face-new-demands-for-proof-they-will-leave-quebec/article_89b64791-a8fd-4db5-9a3d-111446e67e72.html",
+      "published": "2027-01-02T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 192,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1771,21 +1817,6 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
-      "story_id": "3e30197da44e4981",
-      "source": "Toronto Star",
-      "title": "Baby zebra on the lam in rural Hamilton after New Year’s Eve escape",
-      "url": "https://www.thestar.com/news/baby-zebra-on-the-lam-in-rural-hamilton-after-new-year-s-eve-escape/article_4643a5ab-9fef-4d28-84e9-fd608c3179f6.html",
-      "published": "2027-01-01T17:45:00+00:00",
-      "content_status": "full",
-      "word_count": 56,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
       "story_id": "04f5d93a9f43daa3",
       "source": "Toronto Star",
       "title": "Business leaders say signals ‘not good’ for trade deal in wake of Donald Trump’s new auto tariffs",
@@ -1831,6 +1862,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "7d9d8237011aa48a",
+      "source": "Toronto Star",
+      "title": "He survived cancer. Now he braves hours of Toronto gridlock to help others in the same battle",
+      "url": "https://www.thestar.com/news/gta/he-survived-cancer-now-he-braves-hours-of-toronto-gridlock-to-help-others-in-the-same-battle/article_685fb688-95de-4e63-b83e-691f38046d80.html",
+      "published": "2027-01-02T10:00:00+00:00",
+      "content_status": "full",
+      "word_count": 200,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "eb8659cf4830ad4f",
       "source": "Toronto Star",
       "title": "Manitoba Workers Compensation Board hit by cyberattack, personal information exposed",
@@ -1840,6 +1886,21 @@
       "word_count": 122,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "e4598bf61dc82188",
+      "source": "Toronto Star",
+      "title": "Ottawa cracks down on immigrants who vow to leave Quebec, demanding proof they’ll do it",
+      "url": "https://www.thestar.com/news/canada/why-some-canadian-immigrants-face-new-demands-for-proof-they-will-leave-quebec/article_89b64791-a8fd-4db5-9a3d-111446e67e72.html",
+      "published": "2027-01-02T05:00:00+00:00",
+      "content_status": "full",
+      "word_count": 192,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1868,21 +1929,6 @@
       "published": "2027-01-01T21:00:00+00:00",
       "content_status": "full",
       "word_count": 319,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "8585273e5aa47061",
-      "source": "Toronto Star",
-      "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
-      "url": "https://www.thestar.com/news/canada/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe/article_bddc0861-4d7d-582e-8021-39135a15fe64.html",
-      "published": "2027-01-01T18:00:31+00:00",
-      "content_status": "full",
-      "word_count": 601,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     },
@@ -3507,6 +3553,88 @@
       ]
     },
     {
+      "id": "7d9d8237011aa48a",
+      "source": "Toronto Star",
+      "title": "He survived cancer. Now he braves hours of Toronto gridlock to help others in the same battle",
+      "url": "https://www.thestar.com/news/gta/he-survived-cancer-now-he-braves-hours-of-toronto-gridlock-to-help-others-in-the-same-battle/article_685fb688-95de-4e63-b83e-691f38046d80.html",
+      "published": "2027-01-02T10:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 200,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
+      "id": "e4598bf61dc82188",
+      "source": "Toronto Star",
+      "title": "Ottawa cracks down on immigrants who vow to leave Quebec, demanding proof they’ll do it",
+      "url": "https://www.thestar.com/news/canada/why-some-canadian-immigrants-face-new-demands-for-proof-they-will-leave-quebec/article_89b64791-a8fd-4db5-9a3d-111446e67e72.html",
+      "published": "2027-01-02T05:00:00+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 192,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "04f5d93a9f43daa3",
       "source": "Toronto Star",
       "title": "Business leaders say signals ‘not good’ for trade deal in wake of Donald Trump’s new auto tariffs",
@@ -3736,70 +3864,6 @@
       "extraction_profile": "star",
       "local_score": 0,
       "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "8585273e5aa47061",
-      "source": "Toronto Star",
-      "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
-      "url": "https://www.thestar.com/news/canada/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe/article_bddc0861-4d7d-582e-8021-39135a15fe64.html",
-      "published": "2027-01-01T18:00:31+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 601,
-      "paragraph_count": 20,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "3e30197da44e4981",
-      "source": "Toronto Star",
-      "title": "Baby zebra on the lam in rural Hamilton after New Year’s Eve escape",
-      "url": "https://www.thestar.com/news/baby-zebra-on-the-lam-in-rural-hamilton-after-new-year-s-eve-escape/article_4643a5ab-9fef-4d28-84e9-fd608c3179f6.html",
-      "published": "2027-01-01T17:45:00+00:00",
-      "audit_status": "fail",
-      "audit_score": 62,
-      "critical_count": 1,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 56,
-      "paragraph_count": 2,
-      "inline_image_count": 0,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "status_mismatch",
-          "message": "Story is marked full but the extracted body is extremely short.",
-          "detail": "56 words"
-        },
         {
           "severity": "info",
           "code": "low_local_relevance",
