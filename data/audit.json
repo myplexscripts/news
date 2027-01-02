@@ -1,12 +1,12 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-02T03:34:10.231970+00:00",
-  "generated_at_london": "2027-01-01T22:34:10.231970-05:00",
-  "news_generated_at": "2027-01-02T03:29:43.452674+00:00",
+  "generated_at": "2027-01-02T03:46:46.367738+00:00",
+  "generated_at_london": "2027-01-01T22:46:46.367738-05:00",
+  "news_generated_at": "2027-01-02T03:45:38.047670+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 418,
+    "archive_story_count": 419,
     "source_count": 28,
     "audited_story_count": 75,
     "pass_story_count": 73,
@@ -14,7 +14,7 @@
     "fail_story_count": 1,
     "critical_issue_count": 1,
     "warning_issue_count": 1,
-    "info_issue_count": 74,
+    "info_issue_count": 75,
     "healthy_source_count": 6,
     "review_source_count": 3,
     "error_source_count": 0,
@@ -32,19 +32,19 @@
       "fail": 0,
       "pass_rate": 90,
       "usable_body_rate": 100,
-      "average_words": 633,
-      "average_quality": 84,
+      "average_words": 535,
+      "average_quality": 81,
       "primary_method": "embedded-json:ctv",
       "method_counts": {
         "embedded-json:ctv": 10
       },
       "critical_issues": 0,
       "warning_issues": 1,
-      "info_issues": 11,
-      "latest_published": "2027-01-01T10:00:00+00:00",
-      "found_this_run": 1,
-      "tracked": 28,
-      "last_scrape": "2027-01-01T10:06:56.614020+00:00",
+      "info_issues": 12,
+      "latest_published": "2027-01-02T03:29:57.415000+00:00",
+      "found_this_run": 2,
+      "tracked": 29,
+      "last_scrape": "2027-01-02T03:43:50.170408+00:00",
       "last_error": ""
     },
     {
@@ -72,13 +72,13 @@
       "latest_published": "2027-01-01T21:42:53.783000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-02T03:16:49.483185+00:00",
+      "last_scrape": "2027-01-02T03:31:53.339808+00:00",
       "last_error": ""
     },
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "healthy",
+      "collector_status": "degraded",
       "profile": "star",
       "sample_size": 10,
       "pass": 9,
@@ -96,10 +96,10 @@
       "warning_issues": 0,
       "info_issues": 10,
       "latest_published": "2027-01-02T01:35:00+00:00",
-      "found_this_run": 10,
+      "found_this_run": 0,
       "tracked": 30,
       "last_scrape": "2027-01-02T02:56:30.498375+00:00",
-      "last_error": ""
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
     },
     {
       "source": "104.7 Heart FM",
@@ -195,7 +195,7 @@
       "found_this_run": 0,
       "tracked": 0,
       "last_scrape": "",
-      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
+      "last_error": "CBC discovery routes unavailable; cached CBC stories retained: https://www.cbc.ca/webfeed/rss/rss-canada-london: CBC curl fallback failed: curl: (28) Operation timed out after 10003 milliseconds with 0 bytes received | https://rss.cbc.ca/li"
     },
     {
       "source": "City of London Newsroom",
@@ -685,7 +685,7 @@
       "latest_published": "2027-01-01T14:06:56+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-02T03:28:03.766499+00:00",
+      "last_scrape": "2027-01-02T03:43:51.606907+00:00",
       "last_error": ""
     },
     {
@@ -744,6 +744,36 @@
       "content_status": "full",
       "word_count": 1282,
       "quality_score": 91,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "missing_hero_image",
+      "message": "Story has no hero image.",
+      "detail": "",
+      "story_id": "c5e1590adf5c6abc",
+      "source": "CTV News Canada",
+      "title": "Canada raises travel risk levels in Middle East amid military strikes",
+      "url": "https://www.ctvnews.ca/canada/article/canada-raises-travel-risk-levels-in-middle-east-amid-military-strikes",
+      "published": "2027-01-02T03:29:57.415000+00:00",
+      "content_status": "full",
+      "word_count": 148,
+      "quality_score": 57,
+      "extraction_method": "embedded-json:ctv"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
+      "story_id": "c5e1590adf5c6abc",
+      "source": "CTV News Canada",
+      "title": "Canada raises travel risk levels in Middle East amid military strikes",
+      "url": "https://www.ctvnews.ca/canada/article/canada-raises-travel-risk-levels-in-middle-east-amid-military-strikes",
+      "published": "2027-01-02T03:29:57.415000+00:00",
+      "content_status": "full",
+      "word_count": 148,
+      "quality_score": 57,
       "extraction_method": "embedded-json:ctv"
     },
     {
@@ -861,21 +891,6 @@
       "title": "The death of 3G, and some more: Here’s everything that’s being discontinued in Canada",
       "url": "https://www.ctvnews.ca/canada/article/the-death-of-3g-and-some-more-heres-everything-thats-being-discontinued-in-canada",
       "published": "2026-12-31T12:27:10.632000+00:00",
-      "content_status": "full",
-      "word_count": 1131,
-      "quality_score": 91,
-      "extraction_method": "embedded-json:ctv"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "bbea4d37460eb25b",
-      "source": "CTV News Canada",
-      "title": "The end of an era: Here’s everything Canadians have to say goodbye to this year",
-      "url": "https://www.ctvnews.ca/canada/article/the-end-of-an-era-heres-everything-canadians-have-to-say-goodbye-to-this-year",
-      "published": "2026-12-31T10:00:00+00:00",
       "content_status": "full",
       "word_count": 1131,
       "quality_score": 91,
@@ -2562,6 +2577,41 @@
       ]
     },
     {
+      "id": "c5e1590adf5c6abc",
+      "source": "CTV News Canada",
+      "title": "Canada raises travel risk levels in Middle East amid military strikes",
+      "url": "https://www.ctvnews.ca/canada/article/canada-raises-travel-risk-levels-in-middle-east-amid-military-strikes",
+      "published": "2027-01-02T03:29:57.415000+00:00",
+      "audit_status": "pass",
+      "audit_score": 94,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 2,
+      "content_status": "full",
+      "word_count": 148,
+      "paragraph_count": 8,
+      "inline_image_count": 0,
+      "quality_score": 57,
+      "quality_grade": "partial",
+      "extraction_method": "embedded-json:ctv",
+      "extraction_profile": "ctv",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "info",
+          "code": "missing_hero_image",
+          "message": "Story has no hero image.",
+          "detail": ""
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "7d8e406c27eee25f",
       "source": "CTV News Canada",
       "title": "The laws and rules coming into effect in Canada in 2027",
@@ -2822,35 +2872,6 @@
       "inline_image_count": 1,
       "quality_score": 78,
       "quality_grade": "good",
-      "extraction_method": "embedded-json:ctv",
-      "extraction_profile": "ctv",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "bbea4d37460eb25b",
-      "source": "CTV News Canada",
-      "title": "The end of an era: Here’s everything Canadians have to say goodbye to this year",
-      "url": "https://www.ctvnews.ca/canada/article/the-end-of-an-era-heres-everything-canadians-have-to-say-goodbye-to-this-year",
-      "published": "2026-12-31T10:00:00+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 1131,
-      "paragraph_count": 47,
-      "inline_image_count": 6,
-      "quality_score": 91,
-      "quality_grade": "excellent",
       "extraction_method": "embedded-json:ctv",
       "extraction_profile": "ctv",
       "local_score": 0,
