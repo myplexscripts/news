@@ -1,19 +1,19 @@
 {
   "audit_schema_version": 1,
   "news_schema_version": 16,
-  "generated_at": "2027-01-02T11:22:09.024042+00:00",
-  "generated_at_london": "2027-01-02T06:22:09.024042-05:00",
-  "news_generated_at": "2027-01-02T11:16:52.143076+00:00",
+  "generated_at": "2027-01-02T11:33:21.891025+00:00",
+  "generated_at_london": "2027-01-02T06:33:21.891025-05:00",
+  "news_generated_at": "2027-01-02T11:32:27.497781+00:00",
   "sample_per_source": 10,
   "overview": {
-    "archive_story_count": 422,
+    "archive_story_count": 423,
     "source_count": 28,
     "audited_story_count": 75,
-    "pass_story_count": 72,
-    "review_story_count": 2,
+    "pass_story_count": 71,
+    "review_story_count": 3,
     "fail_story_count": 1,
     "critical_issue_count": 1,
-    "warning_issue_count": 3,
+    "warning_issue_count": 5,
     "info_issue_count": 76,
     "healthy_source_count": 5,
     "review_source_count": 4,
@@ -44,7 +44,7 @@
       "latest_published": "2027-01-02T11:00:00+00:00",
       "found_this_run": 3,
       "tracked": 29,
-      "last_scrape": "2027-01-02T11:14:57.206554+00:00",
+      "last_scrape": "2027-01-02T11:19:13.881365+00:00",
       "last_error": ""
     },
     {
@@ -72,7 +72,7 @@
       "latest_published": "2027-01-01T21:42:53.783000+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-02T11:02:51.797405+00:00",
+      "last_scrape": "2027-01-02T11:19:15.711576+00:00",
       "last_error": ""
     },
     {
@@ -104,28 +104,29 @@
     {
       "source": "Toronto Star",
       "status": "review",
-      "collector_status": "degraded",
+      "collector_status": "healthy",
       "profile": "star",
       "sample_size": 10,
-      "pass": 9,
-      "review": 0,
+      "pass": 8,
+      "review": 1,
       "fail": 1,
-      "pass_rate": 90,
+      "pass_rate": 80,
       "usable_body_rate": 100,
-      "average_words": 890,
-      "average_quality": 96,
+      "average_words": 546,
+      "average_quality": 94,
       "primary_method": "reader:semantic-rich-v1",
       "method_counts": {
-        "reader:semantic-rich-v1": 10
+        "dom:star:article": 1,
+        "reader:semantic-rich-v1": 9
       },
       "critical_issues": 1,
-      "warning_issues": 0,
+      "warning_issues": 2,
       "info_issues": 10,
-      "latest_published": "2027-01-02T10:00:00+00:00",
-      "found_this_run": 0,
+      "latest_published": "2027-01-02T11:00:14+00:00",
+      "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-02T10:13:09.535633+00:00",
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.thestar.com/news/canada/"
+      "last_scrape": "2027-01-02T11:30:57.711057+00:00",
+      "last_error": ""
     },
     {
       "source": "104.7 Heart FM",
@@ -710,7 +711,7 @@
       "latest_published": "2027-01-02T11:00:00+00:00",
       "found_this_run": 10,
       "tracked": 30,
-      "last_scrape": "2027-01-02T11:15:08.835933+00:00",
+      "last_scrape": "2027-01-02T11:30:54.323930+00:00",
       "last_error": ""
     }
   ],
@@ -774,6 +775,36 @@
       "word_count": 2866,
       "quality_score": 97,
       "extraction_method": "dom:semantic-rich-v1"
+    },
+    {
+      "severity": "warning",
+      "code": "inline_related_content",
+      "message": "Possible publisher module leaked into the article body.",
+      "detail": "Trending",
+      "story_id": "a615746029def946",
+      "source": "Toronto Star",
+      "title": "A plaza west of Toronto quickly became a major attraction. Then came the complaints",
+      "url": "https://www.thestar.com/news/ontario/a-plaza-west-of-toronto-quickly-became-a-major-attraction-then-came-the-complaints/article_e0a1825e-e2f9-595f-934b-a21760c1c7c8.html",
+      "published": "2027-01-02T11:00:14+00:00",
+      "content_status": "full",
+      "word_count": 183,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "warning",
+      "code": "too_many_images",
+      "message": "Article contains an unusually large number of inline images.",
+      "detail": "13 inline images",
+      "story_id": "a615746029def946",
+      "source": "Toronto Star",
+      "title": "A plaza west of Toronto quickly became a major attraction. Then came the complaints",
+      "url": "https://www.thestar.com/news/ontario/a-plaza-west-of-toronto-quickly-became-a-major-attraction-then-came-the-complaints/article_e0a1825e-e2f9-595f-934b-a21760c1c7c8.html",
+      "published": "2027-01-02T11:00:14+00:00",
+      "content_status": "full",
+      "word_count": 183,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
     },
     {
       "severity": "info",
@@ -1785,6 +1816,21 @@
       "code": "low_local_relevance",
       "message": "Story has a low London relevance score.",
       "detail": "Local score 0/100",
+      "story_id": "a615746029def946",
+      "source": "Toronto Star",
+      "title": "A plaza west of Toronto quickly became a major attraction. Then came the complaints",
+      "url": "https://www.thestar.com/news/ontario/a-plaza-west-of-toronto-quickly-became-a-major-attraction-then-came-the-complaints/article_e0a1825e-e2f9-595f-934b-a21760c1c7c8.html",
+      "published": "2027-01-02T11:00:14+00:00",
+      "content_status": "full",
+      "word_count": 183,
+      "quality_score": 80,
+      "extraction_method": "dom:star:article"
+    },
+    {
+      "severity": "info",
+      "code": "low_local_relevance",
+      "message": "Story has a low London relevance score.",
+      "detail": "Local score 0/100",
       "story_id": "04f5d93a9f43daa3",
       "source": "Toronto Star",
       "title": "Business leaders say signals ‘not good’ for trade deal in wake of Donald Trump’s new auto tariffs",
@@ -1897,21 +1943,6 @@
       "published": "2027-01-01T21:00:00+00:00",
       "content_status": "full",
       "word_count": 319,
-      "quality_score": 96,
-      "extraction_method": "reader:semantic-rich-v1"
-    },
-    {
-      "severity": "info",
-      "code": "low_local_relevance",
-      "message": "Story has a low London relevance score.",
-      "detail": "Local score 0/100",
-      "story_id": "6cd56b30bc2b84c7",
-      "source": "Toronto Star",
-      "title": "Year in review: A look at events in December 2026",
-      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-december-2026/article_4e8177ca-a560-50cf-b066-62d582c7cd6c.html",
-      "published": "2027-01-01T19:55:03+00:00",
-      "content_status": "full",
-      "word_count": 3622,
       "quality_score": 96,
       "extraction_method": "reader:semantic-rich-v1"
     }
@@ -3533,6 +3564,47 @@
       ]
     },
     {
+      "id": "a615746029def946",
+      "source": "Toronto Star",
+      "title": "A plaza west of Toronto quickly became a major attraction. Then came the complaints",
+      "url": "https://www.thestar.com/news/ontario/a-plaza-west-of-toronto-quickly-became-a-major-attraction-then-came-the-complaints/article_e0a1825e-e2f9-595f-934b-a21760c1c7c8.html",
+      "published": "2027-01-02T11:00:14+00:00",
+      "audit_status": "review",
+      "audit_score": 73,
+      "critical_count": 0,
+      "warning_count": 2,
+      "info_count": 1,
+      "content_status": "full",
+      "word_count": 183,
+      "paragraph_count": 2,
+      "inline_image_count": 13,
+      "quality_score": 80,
+      "quality_grade": "good",
+      "extraction_method": "dom:star:article",
+      "extraction_profile": "star",
+      "local_score": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "inline_related_content",
+          "message": "Possible publisher module leaked into the article body.",
+          "detail": "Trending"
+        },
+        {
+          "severity": "warning",
+          "code": "too_many_images",
+          "message": "Article contains an unusually large number of inline images.",
+          "detail": "13 inline images"
+        },
+        {
+          "severity": "info",
+          "code": "low_local_relevance",
+          "message": "Story has a low London relevance score.",
+          "detail": "Local score 0/100"
+        }
+      ]
+    },
+    {
       "id": "7d9d8237011aa48a",
       "source": "Toronto Star",
       "title": "He survived cancer. Now he braves hours of Toronto gridlock to help others in the same battle",
@@ -3785,35 +3857,6 @@
       "word_count": 480,
       "paragraph_count": 23,
       "inline_image_count": 3,
-      "quality_score": 96,
-      "quality_grade": "good",
-      "extraction_method": "reader:semantic-rich-v1",
-      "extraction_profile": "star",
-      "local_score": 0,
-      "issues": [
-        {
-          "severity": "info",
-          "code": "low_local_relevance",
-          "message": "Story has a low London relevance score.",
-          "detail": "Local score 0/100"
-        }
-      ]
-    },
-    {
-      "id": "6cd56b30bc2b84c7",
-      "source": "Toronto Star",
-      "title": "Year in review: A look at events in December 2026",
-      "url": "https://www.thestar.com/news/canada/year-in-review-a-look-at-events-in-december-2026/article_4e8177ca-a560-50cf-b066-62d582c7cd6c.html",
-      "published": "2027-01-01T19:55:03+00:00",
-      "audit_status": "pass",
-      "audit_score": 97,
-      "critical_count": 0,
-      "warning_count": 0,
-      "info_count": 1,
-      "content_status": "full",
-      "word_count": 3622,
-      "paragraph_count": 51,
-      "inline_image_count": 0,
       "quality_score": 96,
       "quality_grade": "good",
       "extraction_method": "reader:semantic-rich-v1",
